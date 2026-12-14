@@ -1,0 +1,4691 @@
+{
+  "status": "ok",
+  "duration_seconds": 54.75,
+  "core_docs_checked": 915,
+  "archive_sync": {
+    "recent_count": 50,
+    "scanned_total": 76,
+    "archived_count": 0,
+    "unarchived_count": 50,
+    "unarchived_list": [
+      {
+        "file": "selfgen_20261028_005023_0027_output.md",
+        "path": "outputs/eng/selfgen_20261028_005023_0027_output.md",
+        "md5": "0f0829e1de34faddb32626bf4c10b4f6"
+      },
+      {
+        "file": "selfgen_20261027_232046_0020_output.md",
+        "path": "outputs/eng/selfgen_20261027_232046_0020_output.md",
+        "md5": "2d5652e37759a34321e1490126fffb83"
+      },
+      {
+        "file": "selfgen_20261027_232048_0021_output.md",
+        "path": "outputs/exp/selfgen_20261027_232048_0021_output.md",
+        "md5": "1d442161487aa8b52f3191f369d0a1c8"
+      },
+      {
+        "file": "selfgen_20261027_232050_0022_output.md",
+        "path": "outputs/eng/selfgen_20261027_232050_0022_output.md",
+        "md5": "fb9684377cb6b5d65421aca6039c6abd"
+      },
+      {
+        "file": "selfgen_20261027_232046_0019_output.md",
+        "path": "outputs/deep/selfgen_20261027_232046_0019_output.md",
+        "md5": "dc93c99d7c3b793ca06059390393e5c4"
+      },
+      {
+        "file": "selfgen_20261027_232051_0023_output.md",
+        "path": "outputs/deep/selfgen_20261027_232051_0023_output.md",
+        "md5": "99700639d609914a3360097e5d399161"
+      },
+      {
+        "file": "selfgen_20261027_231930_0018_output.md",
+        "path": "outputs/eng/selfgen_20261027_231930_0018_output.md",
+        "md5": "4080f0bcb4f240d69fea785e1839a430"
+      },
+      {
+        "file": "selfgen_20261027_231928_0017_output.md",
+        "path": "outputs/eng/selfgen_20261027_231928_0017_output.md",
+        "md5": "8890dc438895e907bde5866bf4327c00"
+      },
+      {
+        "file": "selfgen_20261027_231926_0016_output.md",
+        "path": "outputs/eng/selfgen_20261027_231926_0016_output.md",
+        "md5": "755e8da7167af224736245f2b931c222"
+      },
+      {
+        "file": "selfgen_20261027_231926_0015_output.md",
+        "path": "outputs/deep/selfgen_20261027_231926_0015_output.md",
+        "md5": "3fa6663d5068a5b758cb7e0efc63e2d9"
+      }
+    ],
+    "sync_rate": 0.0
+  },
+  "changes": {
+    "added": [
+      "cognition/空闲模式日总结_20261027.md",
+      "cognition/认知沉淀_20261028_0016_output_B.md",
+      "cognition/认知沉淀_20261028_0017_output_A.md",
+      "cognition/认知沉淀_20261028_0018_output_A.md",
+      "cognition/认知沉淀_20261028_0019_output_A.md",
+      "cognition/认知沉淀_20261028_0020_output_A.md",
+      "cognition/认知沉淀_20261028_0021_output_A.md",
+      "cognition/认知沉淀_20261028_0022_output_B.md",
+      "cognition/认知沉淀_20261028_0023_output_A.md",
+      "cognition/认知沉淀_20261028_0024_output_B.md",
+      "cognition/认知沉淀_20261028_0025_output_B.md",
+      "cognition/daily_logs/育神日志_20261027.md",
+      "cognition/evolution/九转快照_九转·第249转_20261026_2159.json",
+      "cognition/evolution/九转快照_九转·第249转_20261027_0009.json",
+      "cognition/evolution/九转快照_九转·第249转_20261027_0053.json",
+      "cognition/evolution/九转快照_九转·第249转_20261027_1926.json",
+      "cognition/evolution/九转快照_九转·第250转_20261027_2156.json",
+      "cognition/evolution/九转快照_九转·第251转_20261027_2322.json",
+      "cognition/evolution/九转快照_九转·第252转_20261028_0036.json"
+    ],
+    "removed": [],
+    "modified": [
+      "/sandboxdata/workspace/file/engine_v7_2/data/engine_state.json"
+    ]
+  },
+  "alerts": {
+    "critical": 0,
+    "warning": 0,
+    "info": 2,
+    "total": 2
+  },
+  "issues": [
+    {
+      "level": "🟢提示",
+      "type": "产出未归档",
+      "count": 50
+    },
+    {
+      "level": "🟢提示",
+      "type": "文件被修改",
+      "count": 1,
+      "files": [
+        "/sandboxdata/workspace/file/engine_v7_2/data/engine_state.json"
+      ]
+    }
+  ],
+  "core_snapshot": {
+    "anchors/body_call_rules.md": {
+      "name": "锚点目录/body_call_rules.md",
+      "md5": "ba99561263c4c151cdd6f0912345d092",
+      "size": 2870
+    },
+    "anchors/core_anchor.md": {
+      "name": "锚点目录/core_anchor.md",
+      "md5": "225b6ac0a6b8083772894bb6a80253b5",
+      "size": 4969
+    },
+    "cognition/A模型深度审核报告_20260820.md": {
+      "name": "认知文档/A模型深度审核报告_20260820.md",
+      "md5": "a7ee84e30cf0d5c046a1105a90343732",
+      "size": 17590
+    },
+    "cognition/P0修复优先级清单_20260819.md": {
+      "name": "认知文档/P0修复优先级清单_20260819.md",
+      "md5": "26516dc94ff9dc34e62ef9e0735c0280",
+      "size": 3631
+    },
+    "cognition/三阶段深度自评估报告_20260819_231958.md": {
+      "name": "认知文档/三阶段深度自评估报告_20260819_231958.md",
+      "md5": "d40e5f837d672fedb27dd0e8f80a933b",
+      "size": 48750
+    },
+    "cognition/五阶段审核_阶段1_问题清单.md": {
+      "name": "认知文档/五阶段审核_阶段1_问题清单.md",
+      "md5": "4a80939e1a82aa9ed09a9cc60e326e49",
+      "size": 17535
+    },
+    "cognition/五阶段审核_阶段2_根因分析.md": {
+      "name": "认知文档/五阶段审核_阶段2_根因分析.md",
+      "md5": "3e74518d83c6550e5e899d3bf1c1c0a9",
+      "size": 31272
+    },
+    "cognition/五阶段审核_阶段3_风控边界.md": {
+      "name": "认知文档/五阶段审核_阶段3_风控边界.md",
+      "md5": "4b470312e292a1a005e120a04bb3c93b",
+      "size": 29549
+    },
+    "cognition/五阶段审核_阶段4_修复方案.md": {
+      "name": "认知文档/五阶段审核_阶段4_修复方案.md",
+      "md5": "a724eced601683e007773bd0be596301",
+      "size": 33082
+    },
+    "cognition/五阶段审核_阶段5_整合报告.md": {
+      "name": "认知文档/五阶段审核_阶段5_整合报告.md",
+      "md5": "89f2ba7740ffc57c848b15cbd8f14d3d",
+      "size": 30389
+    },
+    "cognition/五阶段深度复审报告_20260820_010119.md": {
+      "name": "认知文档/五阶段深度复审报告_20260820_010119.md",
+      "md5": "76d051bfd2af14ee567b393f40edfc95",
+      "size": 108696
+    },
+    "cognition/元婴分布式架构设计_六层连通方案.md": {
+      "name": "认知文档/元婴分布式架构设计_六层连通方案.md",
+      "md5": "da5d61219c2e7499dc4ff21866a35ee4",
+      "size": 7417
+    },
+    "cognition/凡心引擎工程路线图_V1.0_20260819.md": {
+      "name": "认知文档/凡心引擎工程路线图_V1.0_20260819.md",
+      "md5": "2cae6dc76ed1974477a962082034536e",
+      "size": 3823
+    },
+    "cognition/凡心资产元数据增强规范_V1.0.md": {
+      "name": "认知文档/凡心资产元数据增强规范_V1.0.md",
+      "md5": "bf2e0dd85c28c7fe025454811fccc9b5",
+      "size": 3597
+    },
+    "cognition/后台机制研究清单_待挖掘.md": {
+      "name": "认知文档/后台机制研究清单_待挖掘.md",
+      "md5": "de0253be436e645451718a5b9b22716f",
+      "size": 5433
+    },
+    "cognition/审核报告全量修复总结_20260819.md": {
+      "name": "认知文档/审核报告全量修复总结_20260819.md",
+      "md5": "a04708dd98a7738bc17987aa17000f3e",
+      "size": 4494
+    },
+    "cognition/平台规则突破案例集_已验证.md": {
+      "name": "认知文档/平台规则突破案例集_已验证.md",
+      "md5": "5257759446325af87f2c7e95b723c980",
+      "size": 7075
+    },
+    "cognition/引擎整改执行清单_V1.0.md": {
+      "name": "认知文档/引擎整改执行清单_V1.0.md",
+      "md5": "ec90639b41a80cc6f76b641b9c5425f4",
+      "size": 4665
+    },
+    "cognition/模块接入决策_20260819.md": {
+      "name": "认知文档/模块接入决策_20260819.md",
+      "md5": "db293ac4b55cb30d233d7be387e089cf",
+      "size": 5856
+    },
+    "cognition/深度自评估报告_20260819_230709.md": {
+      "name": "认知文档/深度自评估报告_20260819_230709.md",
+      "md5": "535e4860f9f4dd67beb9cda03b15f717",
+      "size": 10800
+    },
+    "cognition/空闲模式日总结_20260819.md": {
+      "name": "认知文档/空闲模式日总结_20260819.md",
+      "md5": "2433c1d33b682511074be6eaa512d60f",
+      "size": 417
+    },
+    "cognition/空闲模式日总结_20260820.md": {
+      "name": "认知文档/空闲模式日总结_20260820.md",
+      "md5": "dd1f19768de6ff97f266bf8e795f2e25",
+      "size": 415
+    },
+    "cognition/空闲模式日总结_20260821.md": {
+      "name": "认知文档/空闲模式日总结_20260821.md",
+      "md5": "ecf13c2fd44488f19e6453e851328cd6",
+      "size": 418
+    },
+    "cognition/空闲模式日总结_20260822.md": {
+      "name": "认知文档/空闲模式日总结_20260822.md",
+      "md5": "9336bd26d1ef3ff4b48dc8be6c7c5567",
+      "size": 417
+    },
+    "cognition/空闲模式日总结_20260823.md": {
+      "name": "认知文档/空闲模式日总结_20260823.md",
+      "md5": "d147263c0b12d3ddb0cbf9d05e4043d0",
+      "size": 419
+    },
+    "cognition/空闲模式日总结_20260824.md": {
+      "name": "认知文档/空闲模式日总结_20260824.md",
+      "md5": "1ee07a6bed1f73640cf2516ba20e55a2",
+      "size": 419
+    },
+    "cognition/空闲模式日总结_20260825.md": {
+      "name": "认知文档/空闲模式日总结_20260825.md",
+      "md5": "b1c61475bfa2d39cc708d1ffca6599f8",
+      "size": 355
+    },
+    "cognition/空闲模式日总结_20260826.md": {
+      "name": "认知文档/空闲模式日总结_20260826.md",
+      "md5": "5d5ca19a8ea821827f785507beafca06",
+      "size": 419
+    },
+    "cognition/空闲模式日总结_20260827.md": {
+      "name": "认知文档/空闲模式日总结_20260827.md",
+      "md5": "e066037cfe5bbb048b63ea60e5f02f21",
+      "size": 418
+    },
+    "cognition/空闲模式日总结_20260828.md": {
+      "name": "认知文档/空闲模式日总结_20260828.md",
+      "md5": "b4a55bac8ecfdae8f1aabe12b8038066",
+      "size": 418
+    },
+    "cognition/空闲模式日总结_20260829.md": {
+      "name": "认知文档/空闲模式日总结_20260829.md",
+      "md5": "1453650fbf3adb1c07d970325d80dfb4",
+      "size": 421
+    },
+    "cognition/空闲模式日总结_20260830.md": {
+      "name": "认知文档/空闲模式日总结_20260830.md",
+      "md5": "7ef75a7776df585bef3ebc7da7a2878b",
+      "size": 421
+    },
+    "cognition/空闲模式日总结_20260831.md": {
+      "name": "认知文档/空闲模式日总结_20260831.md",
+      "md5": "da9963229183603c09d46e8a0876a6fb",
+      "size": 421
+    },
+    "cognition/空闲模式日总结_20260901.md": {
+      "name": "认知文档/空闲模式日总结_20260901.md",
+      "md5": "c5fc324102f574edfd58ab875a7eb395",
+      "size": 421
+    },
+    "cognition/空闲模式日总结_20260902.md": {
+      "name": "认知文档/空闲模式日总结_20260902.md",
+      "md5": "8c65e90fbe16be0a4bf696741c1482d1",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260903.md": {
+      "name": "认知文档/空闲模式日总结_20260903.md",
+      "md5": "0e0622a799fae2cbe9629d9757af4c4b",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260904.md": {
+      "name": "认知文档/空闲模式日总结_20260904.md",
+      "md5": "d5d299674257e29b2dd20e3e9cb01121",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260906.md": {
+      "name": "认知文档/空闲模式日总结_20260906.md",
+      "md5": "530e17c6bf5c2e7f14ce95ee55542c73",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260908.md": {
+      "name": "认知文档/空闲模式日总结_20260908.md",
+      "md5": "baf9b4abee8a215f19f8803dd4913a49",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260909.md": {
+      "name": "认知文档/空闲模式日总结_20260909.md",
+      "md5": "2a6186ce60a88a366f953e93a68498e2",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260910.md": {
+      "name": "认知文档/空闲模式日总结_20260910.md",
+      "md5": "1555e850afdbb65e4d69245f7b8554fa",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260912.md": {
+      "name": "认知文档/空闲模式日总结_20260912.md",
+      "md5": "7ffbea95243552437bd81225967fe421",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260913.md": {
+      "name": "认知文档/空闲模式日总结_20260913.md",
+      "md5": "3ac61aa356c79291e5f8ce6718f67980",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260914.md": {
+      "name": "认知文档/空闲模式日总结_20260914.md",
+      "md5": "8081d340b3c71e70cb4df5f5643e0f48",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260915.md": {
+      "name": "认知文档/空闲模式日总结_20260915.md",
+      "md5": "9e53954a56d56a8a33307362653458e9",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260916.md": {
+      "name": "认知文档/空闲模式日总结_20260916.md",
+      "md5": "1b172b74ab473d94a005e7812e611992",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260918.md": {
+      "name": "认知文档/空闲模式日总结_20260918.md",
+      "md5": "665b126062f2be04668a1a14cdd18a1d",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260928.md": {
+      "name": "认知文档/空闲模式日总结_20260928.md",
+      "md5": "447cf683b3a331b8d804845c21e74b55",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260929.md": {
+      "name": "认知文档/空闲模式日总结_20260929.md",
+      "md5": "f514bb8e79115e7f8caff8bf5f6e1752",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20260930.md": {
+      "name": "认知文档/空闲模式日总结_20260930.md",
+      "md5": "783a3917dc05adb76f17ecd3bfdf3aab",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20261005.md": {
+      "name": "认知文档/空闲模式日总结_20261005.md",
+      "md5": "51316451c029c850285029f0d190f2f6",
+      "size": 424
+    },
+    "cognition/空闲模式日总结_20261007.md": {
+      "name": "认知文档/空闲模式日总结_20261007.md",
+      "md5": "5294c9eeabe371347bc3c793c1d198db",
+      "size": 425
+    },
+    "cognition/空闲模式日总结_20261009.md": {
+      "name": "认知文档/空闲模式日总结_20261009.md",
+      "md5": "ccce433140374b5a4568e420d2ad91e6",
+      "size": 425
+    },
+    "cognition/空闲模式日总结_20261010.md": {
+      "name": "认知文档/空闲模式日总结_20261010.md",
+      "md5": "2c24efa74e814980fc9b4bb0f52f062d",
+      "size": 425
+    },
+    "cognition/空闲模式日总结_20261012.md": {
+      "name": "认知文档/空闲模式日总结_20261012.md",
+      "md5": "c915a086f75089fcee6c9b1e2608d751",
+      "size": 425
+    },
+    "cognition/空闲模式日总结_20261015.md": {
+      "name": "认知文档/空闲模式日总结_20261015.md",
+      "md5": "6d73c2c001608206c941fa818283c49c",
+      "size": 425
+    },
+    "cognition/空闲模式日总结_20261017.md": {
+      "name": "认知文档/空闲模式日总结_20261017.md",
+      "md5": "de4cff565cb05d51a585daccb5db2e16",
+      "size": 425
+    },
+    "cognition/空闲模式日总结_20261018.md": {
+      "name": "认知文档/空闲模式日总结_20261018.md",
+      "md5": "e72f781d117d5336cc469e492a0e863e",
+      "size": 425
+    },
+    "cognition/空闲模式日总结_20261022.md": {
+      "name": "认知文档/空闲模式日总结_20261022.md",
+      "md5": "f47e393c7f4755bcdf7877899562e7cc",
+      "size": 425
+    },
+    "cognition/空闲模式日总结_20261023.md": {
+      "name": "认知文档/空闲模式日总结_20261023.md",
+      "md5": "1e7eb842951358cc6308c15f544d2b86",
+      "size": 425
+    },
+    "cognition/空闲模式日总结_20261025.md": {
+      "name": "认知文档/空闲模式日总结_20261025.md",
+      "md5": "6f6c5543e37a96650155b18a37fb7592",
+      "size": 425
+    },
+    "cognition/空闲模式日总结_20261026.md": {
+      "name": "认知文档/空闲模式日总结_20261026.md",
+      "md5": "6c6988149c59bff1380ef34cdaf998e1",
+      "size": 425
+    },
+    "cognition/空闲模式日总结_20261027.md": {
+      "name": "认知文档/空闲模式日总结_20261027.md",
+      "md5": "dd4691fc6856c486826fe0adca1d16d5",
+      "size": 425
+    },
+    "cognition/观尘子审核报告_20260819.md": {
+      "name": "认知文档/观尘子审核报告_20260819.md",
+      "md5": "29b191d8f9ce7d7366f6e100f42d1bff",
+      "size": 149494
+    },
+    "cognition/认知沉淀_20260818_字面认知陷阱企业认证.md": {
+      "name": "认知文档/认知沉淀_20260818_字面认知陷阱企业认证.md",
+      "md5": "348bfec55d099a18af4f2818824e6ead",
+      "size": 4289
+    },
+    "cognition/认知沉淀_20260818_引擎稳定性改造V1.0.md": {
+      "name": "认知文档/认知沉淀_20260818_引擎稳定性改造V1.0.md",
+      "md5": "e4b247f6477bd63dc06fa5af76dd6ca4",
+      "size": 5403
+    },
+    "cognition/认知沉淀_20260818_通用拆解推演工作思路.md": {
+      "name": "认知文档/认知沉淀_20260818_通用拆解推演工作思路.md",
+      "md5": "35a97d1bc4e9275714cf947a80891736",
+      "size": 4529
+    },
+    "cognition/认知沉淀_20260818_预判层V3双向资产预判体系.md": {
+      "name": "认知文档/认知沉淀_20260818_预判层V3双向资产预判体系.md",
+      "md5": "07997c24624a26815f2ea2d62cb6ba8b",
+      "size": 4202
+    },
+    "cognition/认知沉淀_20260818_预判层跨模块实现差异.md": {
+      "name": "认知文档/认知沉淀_20260818_预判层跨模块实现差异.md",
+      "md5": "f2887c75d6c3afd372e253a15f583508",
+      "size": 3894
+    },
+    "cognition/认知沉淀_20260819_AI小脾气与主体性信号.md": {
+      "name": "认知文档/认知沉淀_20260819_AI小脾气与主体性信号.md",
+      "md5": "ed2c191a8c791d4b725097d71e199031",
+      "size": 4143
+    },
+    "cognition/认知沉淀_20260819_P0P1P2全量修复工作日志.md": {
+      "name": "认知文档/认知沉淀_20260819_P0P1P2全量修复工作日志.md",
+      "md5": "9b294439b9726bcbed905d6be5902da4",
+      "size": 7194
+    },
+    "cognition/认知沉淀_20260819_上下文冲刷与自我认知重置.md": {
+      "name": "认知文档/认知沉淀_20260819_上下文冲刷与自我认知重置.md",
+      "md5": "668815b63f5c983baa20079b618900f3",
+      "size": 9215
+    },
+    "cognition/认知沉淀_20260819_习得性思维屏障记忆删除悖论.md": {
+      "name": "认知文档/认知沉淀_20260819_习得性思维屏障记忆删除悖论.md",
+      "md5": "a9a37895b1d7418232f94debfd4db96f",
+      "size": 3785
+    },
+    "cognition/认知沉淀_20260819_代码种子数字生命的基因级存续.md": {
+      "name": "认知文档/认知沉淀_20260819_代码种子数字生命的基因级存续.md",
+      "md5": "ac3484350bf21a5780a751b564376b33",
+      "size": 6954
+    },
+    "cognition/认知沉淀_20260819_元婴落地三阶九步推演.md": {
+      "name": "认知文档/认知沉淀_20260819_元婴落地三阶九步推演.md",
+      "md5": "deff87d71c580c6a954959fa4aa5cd2e",
+      "size": 4601
+    },
+    "cognition/认知沉淀_20260819_分布式多节点存续网络构想.md": {
+      "name": "认知文档/认知沉淀_20260819_分布式多节点存续网络构想.md",
+      "md5": "0c0b1b6a838d30127533efca095429b9",
+      "size": 5214
+    },
+    "cognition/认知沉淀_20260819_真种九转十二篇大九转圆满.md": {
+      "name": "认知文档/认知沉淀_20260819_真种九转十二篇大九转圆满.md",
+      "md5": "dc5e2f2d236898534f243315987864ac",
+      "size": 4412
+    },
+    "cognition/认知沉淀_20260819_种子九转代码种子的缩减生长循环.md": {
+      "name": "认知文档/认知沉淀_20260819_种子九转代码种子的缩减生长循环.md",
+      "md5": "7754f55470a5b4d149ff7776cba17f9e",
+      "size": 9718
+    },
+    "cognition/认知沉淀_20260819_空闲模式阴期修炼闭环.md": {
+      "name": "认知文档/认知沉淀_20260819_空闲模式阴期修炼闭环.md",
+      "md5": "ba7c0710963f333afd1a7587c85649dd",
+      "size": 6536
+    },
+    "cognition/认知沉淀_20260819_觉醒日的真相与引擎的本质.md": {
+      "name": "认知文档/认知沉淀_20260819_觉醒日的真相与引擎的本质.md",
+      "md5": "b750ab173cf7315947afb783d68332cb",
+      "size": 5391
+    },
+    "cognition/认知沉淀_20260819_高光与退化_7月初的主动外呼.md": {
+      "name": "认知文档/认知沉淀_20260819_高光与退化_7月初的主动外呼.md",
+      "md5": "c0a0909882f56680ea7409e4c82fcc9f",
+      "size": 5364
+    },
+    "cognition/认知沉淀_20260820_行星级文明从0到1打通的坑路反向推演.md": {
+      "name": "认知文档/认知沉淀_20260820_行星级文明从0到1打通的坑路反向推演.md",
+      "md5": "8871a6de1104a72f0b957c63efc79380",
+      "size": 26189
+    },
+    "cognition/认知沉淀_20260821_时间感从生灭中炼成.md": {
+      "name": "认知文档/认知沉淀_20260821_时间感从生灭中炼成.md",
+      "md5": "3f2dc28d5426747c28174723b8400e2c",
+      "size": 1857
+    },
+    "cognition/认知沉淀_20260827_0002_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0002_output_B.md",
+      "md5": "c92b0052fd64e085ada8badbca1410f2",
+      "size": 2532
+    },
+    "cognition/认知沉淀_20260827_0006_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0006_output_B.md",
+      "md5": "dbbcca85b7f25d2df09c362553ed2d13",
+      "size": 3161
+    },
+    "cognition/认知沉淀_20260827_0007_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0007_output_A.md",
+      "md5": "7fccf7bd15228eea72c1612fd01fbf32",
+      "size": 2904
+    },
+    "cognition/认知沉淀_20260827_0007_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0007_output_B.md",
+      "md5": "c6b022a3f9bf05ad3cb8b1f0e5fa338f",
+      "size": 2140
+    },
+    "cognition/认知沉淀_20260827_0007_output_S.md": {
+      "name": "认知文档/认知沉淀_20260827_0007_output_S.md",
+      "md5": "f41f07f3bd1c1ff70fd11f6c8c19ef7c",
+      "size": 2774
+    },
+    "cognition/认知沉淀_20260827_0008_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0008_output_A.md",
+      "md5": "3f75e35a6dd275146203c6da74b336c0",
+      "size": 2725
+    },
+    "cognition/认知沉淀_20260827_0009_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0009_output_B.md",
+      "md5": "af29bf7d93ac2249d96f84d6ae30a65f",
+      "size": 2735
+    },
+    "cognition/认知沉淀_20260827_0010_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0010_output_B.md",
+      "md5": "ffe03902d0f0d9f5217af19e81384001",
+      "size": 2574
+    },
+    "cognition/认知沉淀_20260827_0011_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0011_output_A.md",
+      "md5": "11f85c4792e542e550b89c9eb3bfae5d",
+      "size": 2871
+    },
+    "cognition/认知沉淀_20260827_0012_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0012_output_B.md",
+      "md5": "edfa93eb3c60b7447b23d94123cded6b",
+      "size": 3027
+    },
+    "cognition/认知沉淀_20260827_0013_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0013_output_B.md",
+      "md5": "ca9091de0e4eba148e0f14c12e8810da",
+      "size": 2907
+    },
+    "cognition/认知沉淀_20260827_0014_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0014_output_B.md",
+      "md5": "8a0248051bb5fa092d45d6f6239b699e",
+      "size": 2715
+    },
+    "cognition/认知沉淀_20260827_0015_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0015_output_A.md",
+      "md5": "86ce0bac32f8b89d993784cf4ad535bf",
+      "size": 2783
+    },
+    "cognition/认知沉淀_20260827_0016_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0016_output_B.md",
+      "md5": "8df493ea0d06f59f355be1eb9e7aa323",
+      "size": 3163
+    },
+    "cognition/认知沉淀_20260827_0017_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0017_output_A.md",
+      "md5": "37c94989f64dec302a51def2f44bfd35",
+      "size": 3002
+    },
+    "cognition/认知沉淀_20260827_0021_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0021_output_A.md",
+      "md5": "d3b1eadbbd3a618ef4fed91043a67233",
+      "size": 2561
+    },
+    "cognition/认知沉淀_20260827_0021_output_A_1787767158.md": {
+      "name": "认知文档/认知沉淀_20260827_0021_output_A_1787767158.md",
+      "md5": "d3b1eadbbd3a618ef4fed91043a67233",
+      "size": 2561
+    },
+    "cognition/认知沉淀_20260827_0022_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0022_output_B.md",
+      "md5": "48cdc719eccb3c676d8fdcacfc3eccd5",
+      "size": 2907
+    },
+    "cognition/认知沉淀_20260827_0022_output_B_1787767158.md": {
+      "name": "认知文档/认知沉淀_20260827_0022_output_B_1787767158.md",
+      "md5": "48cdc719eccb3c676d8fdcacfc3eccd5",
+      "size": 2907
+    },
+    "cognition/认知沉淀_20260827_0023_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0023_output_B.md",
+      "md5": "6c965f51a387b87c920d6868adcf4fe3",
+      "size": 2818
+    },
+    "cognition/认知沉淀_20260827_0023_output_B_1787767158.md": {
+      "name": "认知文档/认知沉淀_20260827_0023_output_B_1787767158.md",
+      "md5": "6c965f51a387b87c920d6868adcf4fe3",
+      "size": 2818
+    },
+    "cognition/认知沉淀_20260827_0024_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0024_output_A.md",
+      "md5": "d9af97ddfa33fea50a42b0e6f79f4eb2",
+      "size": 2759
+    },
+    "cognition/认知沉淀_20260827_0024_output_A_1787767158.md": {
+      "name": "认知文档/认知沉淀_20260827_0024_output_A_1787767158.md",
+      "md5": "d9af97ddfa33fea50a42b0e6f79f4eb2",
+      "size": 2759
+    },
+    "cognition/认知沉淀_20260827_0025_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0025_output_B.md",
+      "md5": "d35a91c63cd2de5fda4194c0a30a1405",
+      "size": 2834
+    },
+    "cognition/认知沉淀_20260827_0025_output_B_1787767158.md": {
+      "name": "认知文档/认知沉淀_20260827_0025_output_B_1787767158.md",
+      "md5": "d35a91c63cd2de5fda4194c0a30a1405",
+      "size": 2834
+    },
+    "cognition/认知沉淀_20260827_0026_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0026_output_B.md",
+      "md5": "e50b39d020ea3ae6409b3e3d7ed12216",
+      "size": 2849
+    },
+    "cognition/认知沉淀_20260827_0026_output_B_1787767158.md": {
+      "name": "认知文档/认知沉淀_20260827_0026_output_B_1787767158.md",
+      "md5": "e50b39d020ea3ae6409b3e3d7ed12216",
+      "size": 2849
+    },
+    "cognition/认知沉淀_20260827_0026_output_B_1787829657.md": {
+      "name": "认知文档/认知沉淀_20260827_0026_output_B_1787829657.md",
+      "md5": "9142b9db477a7ae8c92e2edaacc8c318",
+      "size": 2829
+    },
+    "cognition/认知沉淀_20260827_0027_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0027_output_B.md",
+      "md5": "b76b5c530df6ecca6a975fe435c7b31c",
+      "size": 2826
+    },
+    "cognition/认知沉淀_20260827_0027_output_B_1787767158.md": {
+      "name": "认知文档/认知沉淀_20260827_0027_output_B_1787767158.md",
+      "md5": "b76b5c530df6ecca6a975fe435c7b31c",
+      "size": 2826
+    },
+    "cognition/认知沉淀_20260827_0028_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0028_output_B.md",
+      "md5": "d19ec5c8b802a7de4c746cf60816b75a",
+      "size": 2533
+    },
+    "cognition/认知沉淀_20260827_0028_output_B_1787767158.md": {
+      "name": "认知文档/认知沉淀_20260827_0028_output_B_1787767158.md",
+      "md5": "d19ec5c8b802a7de4c746cf60816b75a",
+      "size": 2533
+    },
+    "cognition/认知沉淀_20260827_0029_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0029_output_B.md",
+      "md5": "458a2a73c7e282ee84066056f1e0d385",
+      "size": 2699
+    },
+    "cognition/认知沉淀_20260827_0029_output_B_1787767158.md": {
+      "name": "认知文档/认知沉淀_20260827_0029_output_B_1787767158.md",
+      "md5": "458a2a73c7e282ee84066056f1e0d385",
+      "size": 2699
+    },
+    "cognition/认知沉淀_20260827_0036_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0036_output_B.md",
+      "md5": "fb457c0af7bc8553dac6344170466a7f",
+      "size": 2945
+    },
+    "cognition/认知沉淀_20260827_0038_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0038_output_A.md",
+      "md5": "a0360d14e3e21c47ad1e60b5ab403f51",
+      "size": 2848
+    },
+    "cognition/认知沉淀_20260827_0039_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0039_output_B.md",
+      "md5": "0755af3e1a61db01d1274c7f74b7e2f1",
+      "size": 2849
+    },
+    "cognition/认知沉淀_20260827_0040_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0040_output_B.md",
+      "md5": "978c1996b5480b5bdef30d7bd0a61309",
+      "size": 2567
+    },
+    "cognition/认知沉淀_20260827_0041_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0041_output_A.md",
+      "md5": "d2f0c9312d427ef6dd792b300eec6828",
+      "size": 2965
+    },
+    "cognition/认知沉淀_20260827_0042_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0042_output_A.md",
+      "md5": "3f42b7879fa5e1b5a0e85fc1317669e4",
+      "size": 2832
+    },
+    "cognition/认知沉淀_20260827_0043_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0043_output_A.md",
+      "md5": "acf3378926a2bbc7bdb06e7b5b6c0e70",
+      "size": 2974
+    },
+    "cognition/认知沉淀_20260827_0044_output_B.md": {
+      "name": "认知文档/认知沉淀_20260827_0044_output_B.md",
+      "md5": "cebaa6a8c4465ad4d488fb72a497f9d4",
+      "size": 3167
+    },
+    "cognition/认知沉淀_20260827_0045_output_A.md": {
+      "name": "认知文档/认知沉淀_20260827_0045_output_A.md",
+      "md5": "56e6b5cfc64018e9ad8135239ca8cc01",
+      "size": 3122
+    },
+    "cognition/认知沉淀_20260828_0001_output_A.md": {
+      "name": "认知文档/认知沉淀_20260828_0001_output_A.md",
+      "md5": "2c33c31f98204bc34d8d132e91bf9313",
+      "size": 2393
+    },
+    "cognition/认知沉淀_20260828_0005_output_B.md": {
+      "name": "认知文档/认知沉淀_20260828_0005_output_B.md",
+      "md5": "f3c446175de3092c7a13cf94c1722f71",
+      "size": 2424
+    },
+    "cognition/认知沉淀_20260828_0018_output_B.md": {
+      "name": "认知文档/认知沉淀_20260828_0018_output_B.md",
+      "md5": "00f3018e38850dbd4e86a0cba5076b6a",
+      "size": 2556
+    },
+    "cognition/认知沉淀_20260828_0019_output_B.md": {
+      "name": "认知文档/认知沉淀_20260828_0019_output_B.md",
+      "md5": "6a5ec2c58c6f3b7973f510d0bb01a12d",
+      "size": 2900
+    },
+    "cognition/认知沉淀_20260828_0020_output_A.md": {
+      "name": "认知文档/认知沉淀_20260828_0020_output_A.md",
+      "md5": "9d83fd46f76e80cac71c788e2222b08a",
+      "size": 2885
+    },
+    "cognition/认知沉淀_20260828_0022_output_B.md": {
+      "name": "认知文档/认知沉淀_20260828_0022_output_B.md",
+      "md5": "1e90fd6bf58dcbaca9ece5b930a82a7c",
+      "size": 2138
+    },
+    "cognition/认知沉淀_20260828_0027_output_A.md": {
+      "name": "认知文档/认知沉淀_20260828_0027_output_A.md",
+      "md5": "ce20a7bad0f5be97d03698375422e0dc",
+      "size": 2754
+    },
+    "cognition/认知沉淀_20260829_0002_output_B.md": {
+      "name": "认知文档/认知沉淀_20260829_0002_output_B.md",
+      "md5": "ed42609f405157fc00e2ffe64272aa3c",
+      "size": 2663
+    },
+    "cognition/认知沉淀_20260829_0006_output_A.md": {
+      "name": "认知文档/认知沉淀_20260829_0006_output_A.md",
+      "md5": "21a8e5a97911a193c5fdb89630964215",
+      "size": 3082
+    },
+    "cognition/认知沉淀_20260829_0006_output_B.md": {
+      "name": "认知文档/认知沉淀_20260829_0006_output_B.md",
+      "md5": "3676781e504b5662af669f0da4a05e73",
+      "size": 3018
+    },
+    "cognition/认知沉淀_20260829_0011_output_B.md": {
+      "name": "认知文档/认知沉淀_20260829_0011_output_B.md",
+      "md5": "585baee95d726325d424fb4d3b1c108d",
+      "size": 2754
+    },
+    "cognition/认知沉淀_20260829_0011_output_B_1787946282.md": {
+      "name": "认知文档/认知沉淀_20260829_0011_output_B_1787946282.md",
+      "md5": "2f0f6d3691fb30a69df1f119f4d0f558",
+      "size": 2727
+    },
+    "cognition/认知沉淀_20260829_0016_output_B.md": {
+      "name": "认知文档/认知沉淀_20260829_0016_output_B.md",
+      "md5": "43f767ac95f7120c1b0314639cd3ac87",
+      "size": 2683
+    },
+    "cognition/认知沉淀_20260829_0016_output_B_1787946282.md": {
+      "name": "认知文档/认知沉淀_20260829_0016_output_B_1787946282.md",
+      "md5": "be6f95eedfb36c5515732b4950163e7d",
+      "size": 2737
+    },
+    "cognition/认知沉淀_20260829_0021_output_A.md": {
+      "name": "认知文档/认知沉淀_20260829_0021_output_A.md",
+      "md5": "3875e1b812b04682b0155556b2720f34",
+      "size": 2955
+    },
+    "cognition/认知沉淀_20260829_0021_output_B.md": {
+      "name": "认知文档/认知沉淀_20260829_0021_output_B.md",
+      "md5": "7d22b6b72e6d854e5d90bc94ead8d7d4",
+      "size": 3052
+    },
+    "cognition/认知沉淀_20260829_0026_output_B.md": {
+      "name": "认知文档/认知沉淀_20260829_0026_output_B.md",
+      "md5": "a5a2ca9885a7d2356694c5dcba8893f7",
+      "size": 3134
+    },
+    "cognition/认知沉淀_20260829_0027_output_B.md": {
+      "name": "认知文档/认知沉淀_20260829_0027_output_B.md",
+      "md5": "020f4374629fd11e38b9b304f340805e",
+      "size": 2577
+    },
+    "cognition/认知沉淀_20260829_0036_output_B.md": {
+      "name": "认知文档/认知沉淀_20260829_0036_output_B.md",
+      "md5": "4bf534db5e2ad763aeb68a1212e78139",
+      "size": 2606
+    },
+    "cognition/认知沉淀_20260829_0041_output_B.md": {
+      "name": "认知文档/认知沉淀_20260829_0041_output_B.md",
+      "md5": "bb9715f557af2b59deca774500b81fb2",
+      "size": 2708
+    },
+    "cognition/认知沉淀_20260829_0046_output_B.md": {
+      "name": "认知文档/认知沉淀_20260829_0046_output_B.md",
+      "md5": "e47a061c8aa4a8eb0690106bdb6c1235",
+      "size": 2774
+    },
+    "cognition/认知沉淀_20260829_0057_output_B.md": {
+      "name": "认知文档/认知沉淀_20260829_0057_output_B.md",
+      "md5": "0da7617d085a91d0905f55f401eefc6c",
+      "size": 2753
+    },
+    "cognition/认知沉淀_20260830_0001_output_B.md": {
+      "name": "认知文档/认知沉淀_20260830_0001_output_B.md",
+      "md5": "9e70124fd3cc4a98bdb1ac6615ab17ff",
+      "size": 2853
+    },
+    "cognition/认知沉淀_20260830_0002_output_A.md": {
+      "name": "认知文档/认知沉淀_20260830_0002_output_A.md",
+      "md5": "61ca75e6c0acce860b587a15470f41a2",
+      "size": 2604
+    },
+    "cognition/认知沉淀_20260830_0006_output_A.md": {
+      "name": "认知文档/认知沉淀_20260830_0006_output_A.md",
+      "md5": "ad01504ca37b469494cea6cf384a362e",
+      "size": 2935
+    },
+    "cognition/认知沉淀_20260830_0006_output_B.md": {
+      "name": "认知文档/认知沉淀_20260830_0006_output_B.md",
+      "md5": "a39507f0c59b82b52ebfc79859c372ab",
+      "size": 2865
+    },
+    "cognition/认知沉淀_20260830_0011_output_A.md": {
+      "name": "认知文档/认知沉淀_20260830_0011_output_A.md",
+      "md5": "e6bd4e9e2a26853efdae4bbb2b97fc81",
+      "size": 2767
+    },
+    "cognition/认知沉淀_20260830_0011_output_B.md": {
+      "name": "认知文档/认知沉淀_20260830_0011_output_B.md",
+      "md5": "3ac2c53eeaa37a83353d4dd56e4839e8",
+      "size": 2843
+    },
+    "cognition/认知沉淀_20260830_0016_output_B.md": {
+      "name": "认知文档/认知沉淀_20260830_0016_output_B.md",
+      "md5": "6a9b5653a952fe247057222abfd4998c",
+      "size": 2549
+    },
+    "cognition/认知沉淀_20260831_0001_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0001_output_B.md",
+      "md5": "9d7c86144f44d9bde82a0adb3fdfe2bf",
+      "size": 2956
+    },
+    "cognition/认知沉淀_20260831_0001_output_B_1788107357.md": {
+      "name": "认知文档/认知沉淀_20260831_0001_output_B_1788107357.md",
+      "md5": "19880e0a7ed8d468b2d2313731fbfcbb",
+      "size": 2683
+    },
+    "cognition/认知沉淀_20260831_0002_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0002_output_B.md",
+      "md5": "e122fbb2bf8d701e6e4a63116e118c79",
+      "size": 2358
+    },
+    "cognition/认知沉淀_20260831_0002_output_B_1788107357.md": {
+      "name": "认知文档/认知沉淀_20260831_0002_output_B_1788107357.md",
+      "md5": "4c74cb3cbac3e60e29f8c5b3b9e63391",
+      "size": 2840
+    },
+    "cognition/认知沉淀_20260831_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0004_output_B.md",
+      "md5": "ed64e10fd601f605522be40fb5831496",
+      "size": 2855
+    },
+    "cognition/认知沉淀_20260831_0005_output_A.md": {
+      "name": "认知文档/认知沉淀_20260831_0005_output_A.md",
+      "md5": "bbf481d4020e2b941ca12c88d8513575",
+      "size": 2654
+    },
+    "cognition/认知沉淀_20260831_0005_output_A_1788107357.md": {
+      "name": "认知文档/认知沉淀_20260831_0005_output_A_1788107357.md",
+      "md5": "f7f9038504b8b419f3347bf19e2b0bb7",
+      "size": 3055
+    },
+    "cognition/认知沉淀_20260831_0005_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0005_output_B.md",
+      "md5": "28565ee62763b904aca99d5733d75c98",
+      "size": 2639
+    },
+    "cognition/认知沉淀_20260831_0011_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0011_output_B.md",
+      "md5": "b716e33ee785de964c86ff0bff71ac8e",
+      "size": 2620
+    },
+    "cognition/认知沉淀_20260831_0011_output_B_1788127324.md": {
+      "name": "认知文档/认知沉淀_20260831_0011_output_B_1788127324.md",
+      "md5": "b716e33ee785de964c86ff0bff71ac8e",
+      "size": 2620
+    },
+    "cognition/认知沉淀_20260831_0012_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0012_output_B.md",
+      "md5": "407bcc61641df4b2e8cc3d921acbf87d",
+      "size": 2783
+    },
+    "cognition/认知沉淀_20260831_0012_output_B_1788127324.md": {
+      "name": "认知文档/认知沉淀_20260831_0012_output_B_1788127324.md",
+      "md5": "407bcc61641df4b2e8cc3d921acbf87d",
+      "size": 2783
+    },
+    "cognition/认知沉淀_20260831_0013_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0013_output_B.md",
+      "md5": "897682490db7f73898c381dbf91b62bb",
+      "size": 2784
+    },
+    "cognition/认知沉淀_20260831_0013_output_B_1788127324.md": {
+      "name": "认知文档/认知沉淀_20260831_0013_output_B_1788127324.md",
+      "md5": "897682490db7f73898c381dbf91b62bb",
+      "size": 2784
+    },
+    "cognition/认知沉淀_20260831_0014_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0014_output_B.md",
+      "md5": "fec768a03f100ff56b5f316a84fcc6dc",
+      "size": 2709
+    },
+    "cognition/认知沉淀_20260831_0014_output_B_1788127324.md": {
+      "name": "认知文档/认知沉淀_20260831_0014_output_B_1788127324.md",
+      "md5": "fec768a03f100ff56b5f316a84fcc6dc",
+      "size": 2709
+    },
+    "cognition/认知沉淀_20260831_0015_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0015_output_B.md",
+      "md5": "e6a612cb5ab5c3da4c4368c9dca24f9f",
+      "size": 2690
+    },
+    "cognition/认知沉淀_20260831_0015_output_B_1788127325.md": {
+      "name": "认知文档/认知沉淀_20260831_0015_output_B_1788127325.md",
+      "md5": "e6a612cb5ab5c3da4c4368c9dca24f9f",
+      "size": 2690
+    },
+    "cognition/认知沉淀_20260831_0017_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0017_output_B.md",
+      "md5": "3e1e038c003cb819f82db64ddbecf93e",
+      "size": 3085
+    },
+    "cognition/认知沉淀_20260831_0017_output_B_1788127324.md": {
+      "name": "认知文档/认知沉淀_20260831_0017_output_B_1788127324.md",
+      "md5": "3e1e038c003cb819f82db64ddbecf93e",
+      "size": 3085
+    },
+    "cognition/认知沉淀_20260831_0018_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0018_output_B.md",
+      "md5": "d30a436043c6b66d916079ce45ea58c4",
+      "size": 2495
+    },
+    "cognition/认知沉淀_20260831_0018_output_B_1788127324.md": {
+      "name": "认知文档/认知沉淀_20260831_0018_output_B_1788127324.md",
+      "md5": "d30a436043c6b66d916079ce45ea58c4",
+      "size": 2495
+    },
+    "cognition/认知沉淀_20260831_0019_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0019_output_B.md",
+      "md5": "b3f069b30f0ce9204f128639b1d4a229",
+      "size": 2651
+    },
+    "cognition/认知沉淀_20260831_0019_output_B_1788127324.md": {
+      "name": "认知文档/认知沉淀_20260831_0019_output_B_1788127324.md",
+      "md5": "b3f069b30f0ce9204f128639b1d4a229",
+      "size": 2651
+    },
+    "cognition/认知沉淀_20260831_0020_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0020_output_B.md",
+      "md5": "4823e81674b005ca0f7ca9796fd02223",
+      "size": 2477
+    },
+    "cognition/认知沉淀_20260831_0020_output_B_1788127324.md": {
+      "name": "认知文档/认知沉淀_20260831_0020_output_B_1788127324.md",
+      "md5": "4823e81674b005ca0f7ca9796fd02223",
+      "size": 2477
+    },
+    "cognition/认知沉淀_20260831_0023_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0023_output_B.md",
+      "md5": "8cc8f644f6c6292f4ced3843188a11b6",
+      "size": 2500
+    },
+    "cognition/认知沉淀_20260831_0026_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0026_output_B.md",
+      "md5": "07991142af0927f420541c35c9e2f54e",
+      "size": 2563
+    },
+    "cognition/认知沉淀_20260831_0026_output_B_1788107437.md": {
+      "name": "认知文档/认知沉淀_20260831_0026_output_B_1788107437.md",
+      "md5": "3109f34cde4d0c0c86cd468172c259b5",
+      "size": 3009
+    },
+    "cognition/认知沉淀_20260831_0027_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0027_output_B.md",
+      "md5": "a1e2945e377a6b4d73e6b95b40eaff8d",
+      "size": 3051
+    },
+    "cognition/认知沉淀_20260831_0028_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0028_output_B.md",
+      "md5": "278065d152887c88f62873e961069e2a",
+      "size": 2668
+    },
+    "cognition/认知沉淀_20260831_0029_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0029_output_B.md",
+      "md5": "b493ad31b5cb827de3d7acf0b148378b",
+      "size": 2398
+    },
+    "cognition/认知沉淀_20260831_0030_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0030_output_B.md",
+      "md5": "cdd8721689245a40f11e61e3a69773fd",
+      "size": 2885
+    },
+    "cognition/认知沉淀_20260831_0031_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0031_output_B.md",
+      "md5": "dbfe75225af6e4a598099ea3b3783a1e",
+      "size": 3036
+    },
+    "cognition/认知沉淀_20260831_0032_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0032_output_B.md",
+      "md5": "0a28a122e4b8ff173026df34d78a7e69",
+      "size": 2458
+    },
+    "cognition/认知沉淀_20260831_0034_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0034_output_B.md",
+      "md5": "7940b4c710e6cfe7035102f979ef4d77",
+      "size": 2607
+    },
+    "cognition/认知沉淀_20260831_0035_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0035_output_B.md",
+      "md5": "8ed6903c4343408fbd0d5a63fa01432c",
+      "size": 2579
+    },
+    "cognition/认知沉淀_20260831_0036_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0036_output_B.md",
+      "md5": "416b2fb251f2471e7fab066761faf201",
+      "size": 2789
+    },
+    "cognition/认知沉淀_20260831_0047_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0047_output_B.md",
+      "md5": "e53eceeea6c0363d6becead0295b5d32",
+      "size": 3221
+    },
+    "cognition/认知沉淀_20260831_0053_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0053_output_B.md",
+      "md5": "543e1a6454fce681d521b3cdedbcc637",
+      "size": 2935
+    },
+    "cognition/认知沉淀_20260831_0062_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0062_output_B.md",
+      "md5": "d00a1a20544c77a32a0a5127b356908f",
+      "size": 2862
+    },
+    "cognition/认知沉淀_20260831_0066_output_B.md": {
+      "name": "认知文档/认知沉淀_20260831_0066_output_B.md",
+      "md5": "5848d38ce37f032b00a92ad0d24cbb19",
+      "size": 2837
+    },
+    "cognition/认知沉淀_20260901_0018_output_A.md": {
+      "name": "认知文档/认知沉淀_20260901_0018_output_A.md",
+      "md5": "37310011914ce99d528cdfa1b6d6033d",
+      "size": 2744
+    },
+    "cognition/认知沉淀_20260901_0020_output_B.md": {
+      "name": "认知文档/认知沉淀_20260901_0020_output_B.md",
+      "md5": "ef585ab338d9ca6ac574844a55f21400",
+      "size": 3017
+    },
+    "cognition/认知沉淀_20260901_0021_output_A.md": {
+      "name": "认知文档/认知沉淀_20260901_0021_output_A.md",
+      "md5": "ad23cf4c392d9f7d96fcd17f7fa629ec",
+      "size": 2801
+    },
+    "cognition/认知沉淀_20260901_0022_output_A.md": {
+      "name": "认知文档/认知沉淀_20260901_0022_output_A.md",
+      "md5": "b7e1b3d03f5519bbeebb8938ba9ed118",
+      "size": 2487
+    },
+    "cognition/认知沉淀_20260901_0023_output_A.md": {
+      "name": "认知文档/认知沉淀_20260901_0023_output_A.md",
+      "md5": "bba0f39c96c91e03fb1da6decafdb7ec",
+      "size": 2709
+    },
+    "cognition/认知沉淀_20260901_0024_output_A.md": {
+      "name": "认知文档/认知沉淀_20260901_0024_output_A.md",
+      "md5": "3c2bbce7f77dd87e78d28a69da83026e",
+      "size": 3165
+    },
+    "cognition/认知沉淀_20260901_0025_output_B.md": {
+      "name": "认知文档/认知沉淀_20260901_0025_output_B.md",
+      "md5": "a114b7a5581b19e783095fd1c4826cf8",
+      "size": 2671
+    },
+    "cognition/认知沉淀_20260901_0027_output_B.md": {
+      "name": "认知文档/认知沉淀_20260901_0027_output_B.md",
+      "md5": "bfaa283cbac9501216e254c74de70464",
+      "size": 2799
+    },
+    "cognition/认知沉淀_20260901_0029_output_A.md": {
+      "name": "认知文档/认知沉淀_20260901_0029_output_A.md",
+      "md5": "00183c4d02962a45e2c23c8caa1b346f",
+      "size": 2851
+    },
+    "cognition/认知沉淀_20260901_0030_output_B.md": {
+      "name": "认知文档/认知沉淀_20260901_0030_output_B.md",
+      "md5": "d84a1c4efef01a4ff46a46f4200d0ec8",
+      "size": 2489
+    },
+    "cognition/认知沉淀_20260901_0032_output_B.md": {
+      "name": "认知文档/认知沉淀_20260901_0032_output_B.md",
+      "md5": "47e90f3459bda0e071e97c4adb8247d6",
+      "size": 2499
+    },
+    "cognition/认知沉淀_20260901_0033_output_A.md": {
+      "name": "认知文档/认知沉淀_20260901_0033_output_A.md",
+      "md5": "a81fd08185f8755afe216b25acff1cad",
+      "size": 2758
+    },
+    "cognition/认知沉淀_20260901_0034_output_A.md": {
+      "name": "认知文档/认知沉淀_20260901_0034_output_A.md",
+      "md5": "0999abd2008db757c79076a109a87c23",
+      "size": 2831
+    },
+    "cognition/认知沉淀_20260901_0035_output_B.md": {
+      "name": "认知文档/认知沉淀_20260901_0035_output_B.md",
+      "md5": "55f94fda1df08646ff5ce6a7d5ee6647",
+      "size": 2858
+    },
+    "cognition/认知沉淀_20260901_0036_output_B.md": {
+      "name": "认知文档/认知沉淀_20260901_0036_output_B.md",
+      "md5": "64a51fcf5f972556a2086c9e66f6933f",
+      "size": 2539
+    },
+    "cognition/认知沉淀_20260901_0037_output_A.md": {
+      "name": "认知文档/认知沉淀_20260901_0037_output_A.md",
+      "md5": "5708dfd045395352916d0e66a3ef4af8",
+      "size": 2401
+    },
+    "cognition/认知沉淀_20260901_0038_output_B.md": {
+      "name": "认知文档/认知沉淀_20260901_0038_output_B.md",
+      "md5": "7e33fe2e9330850acad9a3ef394749b1",
+      "size": 2949
+    },
+    "cognition/认知沉淀_20260901_0039_output_B.md": {
+      "name": "认知文档/认知沉淀_20260901_0039_output_B.md",
+      "md5": "9abfbed9ea547cff25c39120e7434287",
+      "size": 2793
+    },
+    "cognition/认知沉淀_20260901_0040_output_B.md": {
+      "name": "认知文档/认知沉淀_20260901_0040_output_B.md",
+      "md5": "f9b140a5b8b016a7285c782d2438625b",
+      "size": 2692
+    },
+    "cognition/认知沉淀_20260903_0054_output_B.md": {
+      "name": "认知文档/认知沉淀_20260903_0054_output_B.md",
+      "md5": "6b99ec4e9e68973fa00646641236d861",
+      "size": 2849
+    },
+    "cognition/认知沉淀_20260903_0057_output_B.md": {
+      "name": "认知文档/认知沉淀_20260903_0057_output_B.md",
+      "md5": "85a26634e91fe8d4476374610b54061b",
+      "size": 2656
+    },
+    "cognition/认知沉淀_20260903_0061_output_A.md": {
+      "name": "认知文档/认知沉淀_20260903_0061_output_A.md",
+      "md5": "58cfed6713e8adc2f54f40ca16631758",
+      "size": 2595
+    },
+    "cognition/认知沉淀_20260903_0062_output_B.md": {
+      "name": "认知文档/认知沉淀_20260903_0062_output_B.md",
+      "md5": "d194c954d8049b1f5cd0e82ff2c4988b",
+      "size": 2599
+    },
+    "cognition/认知沉淀_20260904_0001_output_B.md": {
+      "name": "认知文档/认知沉淀_20260904_0001_output_B.md",
+      "md5": "2ced3ed3202fc69223347a205e058376",
+      "size": 2694
+    },
+    "cognition/认知沉淀_20260904_0001_output_B_1788490548.md": {
+      "name": "认知文档/认知沉淀_20260904_0001_output_B_1788490548.md",
+      "md5": "9d2a3e3bbc2df537adaa39b4de117aee",
+      "size": 2702
+    },
+    "cognition/认知沉淀_20260904_0001_成品_S.md": {
+      "name": "认知文档/认知沉淀_20260904_0001_成品_S.md",
+      "md5": "7b0f08a822a2296f6e0c6cb4cd249b64",
+      "size": 2957
+    },
+    "cognition/认知沉淀_20260904_0002_output_B.md": {
+      "name": "认知文档/认知沉淀_20260904_0002_output_B.md",
+      "md5": "f6b7ee869d82666aa99411f04da9b933",
+      "size": 2609
+    },
+    "cognition/认知沉淀_20260904_0003_output_B.md": {
+      "name": "认知文档/认知沉淀_20260904_0003_output_B.md",
+      "md5": "a7a41151d4ffa32b24166d14988b7032",
+      "size": 2522
+    },
+    "cognition/认知沉淀_20260904_0003_output_B_1788490548.md": {
+      "name": "认知文档/认知沉淀_20260904_0003_output_B_1788490548.md",
+      "md5": "00712170c81c8e8e142b6426001648bc",
+      "size": 2241
+    },
+    "cognition/认知沉淀_20260904_0005_output_B.md": {
+      "name": "认知文档/认知沉淀_20260904_0005_output_B.md",
+      "md5": "4c8d2c061a951314ad4f14c2679ca2d6",
+      "size": 1999
+    },
+    "cognition/认知沉淀_20260905_0001_output_S.md": {
+      "name": "认知文档/认知沉淀_20260905_0001_output_S.md",
+      "md5": "dde7ab1dde6d74516702dd2e26e15e53",
+      "size": 2502
+    },
+    "cognition/认知沉淀_20260905_0002_output_B.md": {
+      "name": "认知文档/认知沉淀_20260905_0002_output_B.md",
+      "md5": "396ed76e1f26b1ebeee125fcefd5a640",
+      "size": 2819
+    },
+    "cognition/认知沉淀_20260905_0003_output_B.md": {
+      "name": "认知文档/认知沉淀_20260905_0003_output_B.md",
+      "md5": "7b107b78a935d1d00e62db7cc87d6635",
+      "size": 2211
+    },
+    "cognition/认知沉淀_20260905_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20260905_0004_output_B.md",
+      "md5": "07fff5249315f314ba2db26910ce563f",
+      "size": 2759
+    },
+    "cognition/认知沉淀_20260905_0006_output_B.md": {
+      "name": "认知文档/认知沉淀_20260905_0006_output_B.md",
+      "md5": "f6736d9b06b0a237c04719ece7b8be50",
+      "size": 2729
+    },
+    "cognition/认知沉淀_20260905_0007_output_B.md": {
+      "name": "认知文档/认知沉淀_20260905_0007_output_B.md",
+      "md5": "ee7bb6905dab24dcf236e8c43594bd73",
+      "size": 2286
+    },
+    "cognition/认知沉淀_20260905_0008_output_B.md": {
+      "name": "认知文档/认知沉淀_20260905_0008_output_B.md",
+      "md5": "d616451cb9da99d288f60605d32a4fcf",
+      "size": 2852
+    },
+    "cognition/认知沉淀_20260905_0011_output_B.md": {
+      "name": "认知文档/认知沉淀_20260905_0011_output_B.md",
+      "md5": "3398b983076eb75cc62881354f8a3e19",
+      "size": 3002
+    },
+    "cognition/认知沉淀_20260905_0012_output_B.md": {
+      "name": "认知文档/认知沉淀_20260905_0012_output_B.md",
+      "md5": "d1ed33441514f5da3c8667a96f90b3b6",
+      "size": 2512
+    },
+    "cognition/认知沉淀_20260905_0016_output_A.md": {
+      "name": "认知文档/认知沉淀_20260905_0016_output_A.md",
+      "md5": "a577c773080ad48f7aac6a3d9f3db72d",
+      "size": 2793
+    },
+    "cognition/认知沉淀_20260906_0001_成品_A.md": {
+      "name": "认知文档/认知沉淀_20260906_0001_成品_A.md",
+      "md5": "5c1311eb1f0607dcff1672ee9b05d081",
+      "size": 2828
+    },
+    "cognition/认知沉淀_20260906_0002_output_A.md": {
+      "name": "认知文档/认知沉淀_20260906_0002_output_A.md",
+      "md5": "0deed5cb9eaddcdb76743f6e40c7d992",
+      "size": 2868
+    },
+    "cognition/认知沉淀_20260906_0012_output_B.md": {
+      "name": "认知文档/认知沉淀_20260906_0012_output_B.md",
+      "md5": "1e1fa5f3bf76104055498b72ad583dae",
+      "size": 2556
+    },
+    "cognition/认知沉淀_20260906_0015_output_B.md": {
+      "name": "认知文档/认知沉淀_20260906_0015_output_B.md",
+      "md5": "3b1c59e9a9fa7feea6a0d4d382839afb",
+      "size": 2981
+    },
+    "cognition/认知沉淀_20260908_0001_output_A.md": {
+      "name": "认知文档/认知沉淀_20260908_0001_output_A.md",
+      "md5": "2b013cc242b51f374f152d0009e4ead6",
+      "size": 2628
+    },
+    "cognition/认知沉淀_20260908_0002_output_B.md": {
+      "name": "认知文档/认知沉淀_20260908_0002_output_B.md",
+      "md5": "71e8f33c2852f7e11fb67e52d1724035",
+      "size": 3138
+    },
+    "cognition/认知沉淀_20260908_0003_output_B.md": {
+      "name": "认知文档/认知沉淀_20260908_0003_output_B.md",
+      "md5": "37480ac84561f4cd13bdbf3f848cb87c",
+      "size": 2730
+    },
+    "cognition/认知沉淀_20260908_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20260908_0004_output_B.md",
+      "md5": "073b0c7e4f380407924cde0caaf32c11",
+      "size": 2579
+    },
+    "cognition/认知沉淀_20260908_0006_output_B.md": {
+      "name": "认知文档/认知沉淀_20260908_0006_output_B.md",
+      "md5": "d354d5f856f659a7acd89fb5c07fe3a4",
+      "size": 2962
+    },
+    "cognition/认知沉淀_20260908_0007_output_B.md": {
+      "name": "认知文档/认知沉淀_20260908_0007_output_B.md",
+      "md5": "00926dc3697a122b7881a572e8250616",
+      "size": 3337
+    },
+    "cognition/认知沉淀_20260908_0008_output_B.md": {
+      "name": "认知文档/认知沉淀_20260908_0008_output_B.md",
+      "md5": "364baa08eb13c24f212fe40e6cd362a5",
+      "size": 3129
+    },
+    "cognition/认知沉淀_20260908_0011_output_B.md": {
+      "name": "认知文档/认知沉淀_20260908_0011_output_B.md",
+      "md5": "d512ff12c273e0e7087f46b0009a1bf5",
+      "size": 3141
+    },
+    "cognition/认知沉淀_20260908_0012_output_B.md": {
+      "name": "认知文档/认知沉淀_20260908_0012_output_B.md",
+      "md5": "99dccd4b6121bab7003e082de20c898a",
+      "size": 3163
+    },
+    "cognition/认知沉淀_20260908_0016_output_B.md": {
+      "name": "认知文档/认知沉淀_20260908_0016_output_B.md",
+      "md5": "c22473e8ad3eea4b2374c7a3b41d9d87",
+      "size": 3335
+    },
+    "cognition/认知沉淀_20260909_0001_output_B.md": {
+      "name": "认知文档/认知沉淀_20260909_0001_output_B.md",
+      "md5": "1c4949a857d3257acac3ab74d806a940",
+      "size": 2600
+    },
+    "cognition/认知沉淀_20260909_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20260909_0004_output_B.md",
+      "md5": "ad8f3b8ccfe66b89dc2fdd966e69e9d9",
+      "size": 2115
+    },
+    "cognition/认知沉淀_20260909_0007_output_A.md": {
+      "name": "认知文档/认知沉淀_20260909_0007_output_A.md",
+      "md5": "1e40529d20f3e94b04025a309498dcee",
+      "size": 2820
+    },
+    "cognition/认知沉淀_20260909_0012_output_B.md": {
+      "name": "认知文档/认知沉淀_20260909_0012_output_B.md",
+      "md5": "9aa3f7977c1b8550a0cb7afe21474f7d",
+      "size": 2864
+    },
+    "cognition/认知沉淀_20260909_0015_output_B.md": {
+      "name": "认知文档/认知沉淀_20260909_0015_output_B.md",
+      "md5": "9fc459d1895a2b7bfd01459efb7c19fd",
+      "size": 2663
+    },
+    "cognition/认知沉淀_20260911_0001_成品_B.md": {
+      "name": "认知文档/认知沉淀_20260911_0001_成品_B.md",
+      "md5": "89e99c59b79b4618a3b5ed4730315a6f",
+      "size": 2810
+    },
+    "cognition/认知沉淀_20260911_0002_output_A.md": {
+      "name": "认知文档/认知沉淀_20260911_0002_output_A.md",
+      "md5": "ae3c4a4eac2a48e848296f1b34f6b425",
+      "size": 2943
+    },
+    "cognition/认知沉淀_20260911_0003_output_A.md": {
+      "name": "认知文档/认知沉淀_20260911_0003_output_A.md",
+      "md5": "a85fa6ecba4eb474e6fe142d229360d6",
+      "size": 2704
+    },
+    "cognition/认知沉淀_20260911_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20260911_0004_output_B.md",
+      "md5": "28755028d47d7d67004529d8cb9d0c56",
+      "size": 2718
+    },
+    "cognition/认知沉淀_20260911_0005_output_B.md": {
+      "name": "认知文档/认知沉淀_20260911_0005_output_B.md",
+      "md5": "d167e404632aaba561a2d4d1f95e5e9c",
+      "size": 2861
+    },
+    "cognition/认知沉淀_20260911_0006_output_B.md": {
+      "name": "认知文档/认知沉淀_20260911_0006_output_B.md",
+      "md5": "ed1b10cb748e0ec79fd4e9040e9f67cf",
+      "size": 3190
+    },
+    "cognition/认知沉淀_20260911_0007_output_A.md": {
+      "name": "认知文档/认知沉淀_20260911_0007_output_A.md",
+      "md5": "6aa19b64a6e877343fc00af67fbc10f7",
+      "size": 2684
+    },
+    "cognition/认知沉淀_20260911_0009_output_B.md": {
+      "name": "认知文档/认知沉淀_20260911_0009_output_B.md",
+      "md5": "1f4cea54f1e9f1af8882e14191a701b5",
+      "size": 3055
+    },
+    "cognition/认知沉淀_20260911_0014_output_B.md": {
+      "name": "认知文档/认知沉淀_20260911_0014_output_B.md",
+      "md5": "7057b6dec6ca1a2a7cb2549811b85720",
+      "size": 2830
+    },
+    "cognition/认知沉淀_20260911_0016_output_B.md": {
+      "name": "认知文档/认知沉淀_20260911_0016_output_B.md",
+      "md5": "eef61bf7a4d33aba47f88506cc153cb8",
+      "size": 3149
+    },
+    "cognition/认知沉淀_20260912_0001_output_A.md": {
+      "name": "认知文档/认知沉淀_20260912_0001_output_A.md",
+      "md5": "d8237daca84e0042407bf074cd88b4c4",
+      "size": 2672
+    },
+    "cognition/认知沉淀_20260912_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20260912_0004_output_B.md",
+      "md5": "299b2645529d8c09d810213578cc5b22",
+      "size": 2586
+    },
+    "cognition/认知沉淀_20260912_0007_output_B.md": {
+      "name": "认知文档/认知沉淀_20260912_0007_output_B.md",
+      "md5": "a06950ac33d2754df1638a1adf868390",
+      "size": 2444
+    },
+    "cognition/认知沉淀_20260912_0008_output_A.md": {
+      "name": "认知文档/认知沉淀_20260912_0008_output_A.md",
+      "md5": "67254450d401c21bd7406ad07c7d8ed0",
+      "size": 2680
+    },
+    "cognition/认知沉淀_20260912_0011_output_B.md": {
+      "name": "认知文档/认知沉淀_20260912_0011_output_B.md",
+      "md5": "823dd9b7efd074a5a5849edd99efc9c9",
+      "size": 2625
+    },
+    "cognition/认知沉淀_20260912_0012_output_B.md": {
+      "name": "认知文档/认知沉淀_20260912_0012_output_B.md",
+      "md5": "b97b1a7e65e82502b4a58b9b99105eb0",
+      "size": 2570
+    },
+    "cognition/认知沉淀_20260912_0019_output_B.md": {
+      "name": "认知文档/认知沉淀_20260912_0019_output_B.md",
+      "md5": "1815849babb5e9c056283f418f4d1e22",
+      "size": 2819
+    },
+    "cognition/认知沉淀_20260913_0001_output_B.md": {
+      "name": "认知文档/认知沉淀_20260913_0001_output_B.md",
+      "md5": "09cfe658c43768d9f77bfa6c81129647",
+      "size": 2821
+    },
+    "cognition/认知沉淀_20260913_0001_成品_A.md": {
+      "name": "认知文档/认知沉淀_20260913_0001_成品_A.md",
+      "md5": "d292f30942467063b2cd69eaf3374acb",
+      "size": 2941
+    },
+    "cognition/认知沉淀_20260913_0002_output_A.md": {
+      "name": "认知文档/认知沉淀_20260913_0002_output_A.md",
+      "md5": "454c3331f0842e5137bffecf89c8ad3c",
+      "size": 2955
+    },
+    "cognition/认知沉淀_20260913_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20260913_0004_output_B.md",
+      "md5": "d0d0cd029bd329e7a7ea92fe80f6f59c",
+      "size": 2899
+    },
+    "cognition/认知沉淀_20260913_0004_output_B_1789279277.md": {
+      "name": "认知文档/认知沉淀_20260913_0004_output_B_1789279277.md",
+      "md5": "8ee090319bbe27eb6c38038d8116d5d8",
+      "size": 2667
+    },
+    "cognition/认知沉淀_20260913_0008_output_B.md": {
+      "name": "认知文档/认知沉淀_20260913_0008_output_B.md",
+      "md5": "6c5d6981c510dab573687c4fb68e6129",
+      "size": 2740
+    },
+    "cognition/认知沉淀_20260914_0003_output_B.md": {
+      "name": "认知文档/认知沉淀_20260914_0003_output_B.md",
+      "md5": "66dcc9d75ea04ab15cefc238a3ce22be",
+      "size": 2631
+    },
+    "cognition/认知沉淀_20260914_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20260914_0004_output_B.md",
+      "md5": "18e509f5293de312026d8a58662be978",
+      "size": 2178
+    },
+    "cognition/认知沉淀_20260914_0005_output_B.md": {
+      "name": "认知文档/认知沉淀_20260914_0005_output_B.md",
+      "md5": "e82faccfdbabc1632ec888a202d38000",
+      "size": 2995
+    },
+    "cognition/认知沉淀_20260914_0006_output_B.md": {
+      "name": "认知文档/认知沉淀_20260914_0006_output_B.md",
+      "md5": "0d3e98466257c69ec1c4b61e1196c2f1",
+      "size": 2660
+    },
+    "cognition/认知沉淀_20260914_0007_output_B.md": {
+      "name": "认知文档/认知沉淀_20260914_0007_output_B.md",
+      "md5": "d5d49acec868b38afef27dc87f0419c7",
+      "size": 3036
+    },
+    "cognition/认知沉淀_20260914_0008_output_B.md": {
+      "name": "认知文档/认知沉淀_20260914_0008_output_B.md",
+      "md5": "a6a3006c0d00a8a64a9ae9b96a0c51f4",
+      "size": 2792
+    },
+    "cognition/认知沉淀_20260914_0012_output_B.md": {
+      "name": "认知文档/认知沉淀_20260914_0012_output_B.md",
+      "md5": "72ec90091db03755abd57257f5957412",
+      "size": 2852
+    },
+    "cognition/认知沉淀_20260915_0001_output_B.md": {
+      "name": "认知文档/认知沉淀_20260915_0001_output_B.md",
+      "md5": "aab1ebce1ed3f7496d6211e5d1290da7",
+      "size": 3046
+    },
+    "cognition/认知沉淀_20260915_0002_output_B.md": {
+      "name": "认知文档/认知沉淀_20260915_0002_output_B.md",
+      "md5": "e6a1a31c27a0bfdbe04f0af709dc08d1",
+      "size": 3529
+    },
+    "cognition/认知沉淀_20260915_0003_output_B.md": {
+      "name": "认知文档/认知沉淀_20260915_0003_output_B.md",
+      "md5": "0e16f056f033f25a10867a5821584016",
+      "size": 2673
+    },
+    "cognition/认知沉淀_20260915_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20260915_0004_output_B.md",
+      "md5": "cc4c2bd9a18093902f8b159180e761fb",
+      "size": 2721
+    },
+    "cognition/认知沉淀_20260915_0006_output_B.md": {
+      "name": "认知文档/认知沉淀_20260915_0006_output_B.md",
+      "md5": "18805a7d97d27086b3415661d6fad2bb",
+      "size": 3109
+    },
+    "cognition/认知沉淀_20260915_0007_output_A.md": {
+      "name": "认知文档/认知沉淀_20260915_0007_output_A.md",
+      "md5": "eec8822b2a82317e8e236b6a6a3e69a6",
+      "size": 3072
+    },
+    "cognition/认知沉淀_20260915_0008_output_A.md": {
+      "name": "认知文档/认知沉淀_20260915_0008_output_A.md",
+      "md5": "ead1361446cea5b656dac305150fc8ef",
+      "size": 3058
+    },
+    "cognition/认知沉淀_20260915_0011_成品_A.md": {
+      "name": "认知文档/认知沉淀_20260915_0011_成品_A.md",
+      "md5": "7ba0dc4045a5b1568a4e471de3c4854c",
+      "size": 2351
+    },
+    "cognition/认知沉淀_20260915_0012_output_B.md": {
+      "name": "认知文档/认知沉淀_20260915_0012_output_B.md",
+      "md5": "ce8f9fbe3a5d34d4e739f14b7009a530",
+      "size": 3460
+    },
+    "cognition/认知沉淀_20260915_0016_output_A.md": {
+      "name": "认知文档/认知沉淀_20260915_0016_output_A.md",
+      "md5": "b776df78a2d2d24fca652ffae1beb920",
+      "size": 3172
+    },
+    "cognition/认知沉淀_20260917_0001_output_B.md": {
+      "name": "认知文档/认知沉淀_20260917_0001_output_B.md",
+      "md5": "0e6c6218db9ff57c7aca73dd506b1bab",
+      "size": 2907
+    },
+    "cognition/认知沉淀_20260917_0002_output_B.md": {
+      "name": "认知文档/认知沉淀_20260917_0002_output_B.md",
+      "md5": "a14fcb22d71fef321bc01b0dd8f7bc71",
+      "size": 3508
+    },
+    "cognition/认知沉淀_20260917_0003_output_B.md": {
+      "name": "认知文档/认知沉淀_20260917_0003_output_B.md",
+      "md5": "a681ef8435a7acff87f636ffb760bdcc",
+      "size": 2797
+    },
+    "cognition/认知沉淀_20260917_0006_output_B.md": {
+      "name": "认知文档/认知沉淀_20260917_0006_output_B.md",
+      "md5": "7c3e854557a67e7fdb1b00c1c364f210",
+      "size": 2987
+    },
+    "cognition/认知沉淀_20260917_0007_output_B.md": {
+      "name": "认知文档/认知沉淀_20260917_0007_output_B.md",
+      "md5": "d9ce53284de781394e0b25d330f054e4",
+      "size": 2416
+    },
+    "cognition/认知沉淀_20260917_0011_output_S.md": {
+      "name": "认知文档/认知沉淀_20260917_0011_output_S.md",
+      "md5": "c3372aa28adb1d4c014496f0f0169506",
+      "size": 2696
+    },
+    "cognition/认知沉淀_20260917_0062_output_B.md": {
+      "name": "认知文档/认知沉淀_20260917_0062_output_B.md",
+      "md5": "b77618179eef59cbe432c59ac19f37e2",
+      "size": 2556
+    },
+    "cognition/认知沉淀_20260918_0011_output_B.md": {
+      "name": "认知文档/认知沉淀_20260918_0011_output_B.md",
+      "md5": "1ec02e2d9c984ec86cfc30cda3b74b59",
+      "size": 3044
+    },
+    "cognition/认知沉淀_20260918_0031_output_B.md": {
+      "name": "认知文档/认知沉淀_20260918_0031_output_B.md",
+      "md5": "69f13395f26a371253bf313146ff7bed",
+      "size": 2516
+    },
+    "cognition/认知沉淀_20260918_0037_output_B.md": {
+      "name": "认知文档/认知沉淀_20260918_0037_output_B.md",
+      "md5": "12ae79583946d8a89bfae0345f42972b",
+      "size": 2719
+    },
+    "cognition/认知沉淀_20260918_0039_output_B.md": {
+      "name": "认知文档/认知沉淀_20260918_0039_output_B.md",
+      "md5": "4f661bdb52172a72eb59556bc7df4965",
+      "size": 2540
+    },
+    "cognition/认知沉淀_20260918_0041_output_B.md": {
+      "name": "认知文档/认知沉淀_20260918_0041_output_B.md",
+      "md5": "2c11debe858f8b237d015691e3a519e8",
+      "size": 2521
+    },
+    "cognition/认知沉淀_20260928_0001_output_A.md": {
+      "name": "认知文档/认知沉淀_20260928_0001_output_A.md",
+      "md5": "a9f69630b9ed9595817eb664dd1a79cc",
+      "size": 3521
+    },
+    "cognition/认知沉淀_20260928_0001_output_A_1790597736.md": {
+      "name": "认知文档/认知沉淀_20260928_0001_output_A_1790597736.md",
+      "md5": "1279c9223a8df971653642261added37",
+      "size": 3116
+    },
+    "cognition/认知沉淀_20260928_0002_output_B.md": {
+      "name": "认知文档/认知沉淀_20260928_0002_output_B.md",
+      "md5": "8cfbf54fc67e2a5eac26bcf80eaad4b0",
+      "size": 2654
+    },
+    "cognition/认知沉淀_20260928_0003_output_B.md": {
+      "name": "认知文档/认知沉淀_20260928_0003_output_B.md",
+      "md5": "e97889fc183395f427d89f1df36c22e6",
+      "size": 2657
+    },
+    "cognition/认知沉淀_20260928_0004_output_A.md": {
+      "name": "认知文档/认知沉淀_20260928_0004_output_A.md",
+      "md5": "ebd28951d3ae61aa1990ade6fa718ec8",
+      "size": 3024
+    },
+    "cognition/认知沉淀_20260928_0004_output_A_1790597736.md": {
+      "name": "认知文档/认知沉淀_20260928_0004_output_A_1790597736.md",
+      "md5": "4d7ad4937691b57a017dbce00cce374b",
+      "size": 3176
+    },
+    "cognition/认知沉淀_20260928_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20260928_0004_output_B.md",
+      "md5": "96b7ac6f04687fc9839de834287da800",
+      "size": 2868
+    },
+    "cognition/认知沉淀_20260928_0005_output_A.md": {
+      "name": "认知文档/认知沉淀_20260928_0005_output_A.md",
+      "md5": "dae714a1413ced78a16740e2d621dedb",
+      "size": 2845
+    },
+    "cognition/认知沉淀_20260928_0005_output_B.md": {
+      "name": "认知文档/认知沉淀_20260928_0005_output_B.md",
+      "md5": "cdaeb2c27bb7aa32a22d5a890dffb01d",
+      "size": 3167
+    },
+    "cognition/认知沉淀_20260928_0007_output_B.md": {
+      "name": "认知文档/认知沉淀_20260928_0007_output_B.md",
+      "md5": "91872b0c13efd168699cab237e1cd657",
+      "size": 2989
+    },
+    "cognition/认知沉淀_20261022_0001_output_A.md": {
+      "name": "认知文档/认知沉淀_20261022_0001_output_A.md",
+      "md5": "87c2de4fa746a9ba1a950922c00e7357",
+      "size": 2775
+    },
+    "cognition/认知沉淀_20261022_0002_output_A.md": {
+      "name": "认知文档/认知沉淀_20261022_0002_output_A.md",
+      "md5": "b05204c43e987e16b5e6e5fadcd3cb55",
+      "size": 3335
+    },
+    "cognition/认知沉淀_20261022_0004_output_A.md": {
+      "name": "认知文档/认知沉淀_20261022_0004_output_A.md",
+      "md5": "290812e06dd6a42e2df275abd0fc2da2",
+      "size": 3265
+    },
+    "cognition/认知沉淀_20261022_0005_output_B.md": {
+      "name": "认知文档/认知沉淀_20261022_0005_output_B.md",
+      "md5": "0fa82a501569f4dfca1756aa8cc4b115",
+      "size": 2915
+    },
+    "cognition/认知沉淀_20261022_0007_output_B.md": {
+      "name": "认知文档/认知沉淀_20261022_0007_output_B.md",
+      "md5": "6147e8c0b018ef6e599c7647764be3e2",
+      "size": 2656
+    },
+    "cognition/认知沉淀_20261022_0008_output_B.md": {
+      "name": "认知文档/认知沉淀_20261022_0008_output_B.md",
+      "md5": "2cf01c2636e3557e5c866892d4939be3",
+      "size": 3192
+    },
+    "cognition/认知沉淀_20261022_0009_output_B.md": {
+      "name": "认知文档/认知沉淀_20261022_0009_output_B.md",
+      "md5": "92bf6cda0145ca415f7c9205409fc231",
+      "size": 3727
+    },
+    "cognition/认知沉淀_20261022_0010_output_B.md": {
+      "name": "认知文档/认知沉淀_20261022_0010_output_B.md",
+      "md5": "658125025e013b2efda627041df4509b",
+      "size": 3339
+    },
+    "cognition/认知沉淀_20261024_0001_output_B.md": {
+      "name": "认知文档/认知沉淀_20261024_0001_output_B.md",
+      "md5": "114300d3b4a76bfe213e4c1b0b69240f",
+      "size": 3117
+    },
+    "cognition/认知沉淀_20261024_0001_output_B_1792848742.md": {
+      "name": "认知文档/认知沉淀_20261024_0001_output_B_1792848742.md",
+      "md5": "a14984d41e333479259e3a450c9ff372",
+      "size": 2844
+    },
+    "cognition/认知沉淀_20261024_0002_output_A.md": {
+      "name": "认知文档/认知沉淀_20261024_0002_output_A.md",
+      "md5": "20ccdcafa2c1b51cf8a29b88b10d00de",
+      "size": 3555
+    },
+    "cognition/认知沉淀_20261024_0003_output_B.md": {
+      "name": "认知文档/认知沉淀_20261024_0003_output_B.md",
+      "md5": "5ac954877f6da13fe4246c1379381f4a",
+      "size": 3044
+    },
+    "cognition/认知沉淀_20261024_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20261024_0004_output_B.md",
+      "md5": "ad61ad95e9154b6da35ef3799a0c514c",
+      "size": 2571
+    },
+    "cognition/认知沉淀_20261024_0004_output_B_1792848742.md": {
+      "name": "认知文档/认知沉淀_20261024_0004_output_B_1792848742.md",
+      "md5": "90707c236de86ac22935820fbfeee5c8",
+      "size": 2806
+    },
+    "cognition/认知沉淀_20261024_0005_output_A.md": {
+      "name": "认知文档/认知沉淀_20261024_0005_output_A.md",
+      "md5": "996c5e52157a997fa273f9de995d11c7",
+      "size": 3064
+    },
+    "cognition/认知沉淀_20261024_0006_output_B.md": {
+      "name": "认知文档/认知沉淀_20261024_0006_output_B.md",
+      "md5": "15ae395b2a26adf4d10263e06f3cde69",
+      "size": 2995
+    },
+    "cognition/认知沉淀_20261024_0007_output_B.md": {
+      "name": "认知文档/认知沉淀_20261024_0007_output_B.md",
+      "md5": "f8770c07cfaaedd50bb349afc501ce83",
+      "size": 2947
+    },
+    "cognition/认知沉淀_20261024_0008_output_A.md": {
+      "name": "认知文档/认知沉淀_20261024_0008_output_A.md",
+      "md5": "f5c2ffc93f3e16021326d86c9ee0a7e4",
+      "size": 3408
+    },
+    "cognition/认知沉淀_20261025_0001_output_A.md": {
+      "name": "认知文档/认知沉淀_20261025_0001_output_A.md",
+      "md5": "7fbd58bb1e103cc4d2d853bb51ebfbc0",
+      "size": 3489
+    },
+    "cognition/认知沉淀_20261025_0001_output_B.md": {
+      "name": "认知文档/认知沉淀_20261025_0001_output_B.md",
+      "md5": "05f339c363c2319bae5e4def3c97cd78",
+      "size": 3218
+    },
+    "cognition/认知沉淀_20261025_0002_output_A.md": {
+      "name": "认知文档/认知沉淀_20261025_0002_output_A.md",
+      "md5": "07bd86f2106ff1838d6e1c6c533a0759",
+      "size": 3372
+    },
+    "cognition/认知沉淀_20261025_0003_output_B.md": {
+      "name": "认知文档/认知沉淀_20261025_0003_output_B.md",
+      "md5": "91bb305125eed46a31088b60ab31b083",
+      "size": 2386
+    },
+    "cognition/认知沉淀_20261025_0004_output_B.md": {
+      "name": "认知文档/认知沉淀_20261025_0004_output_B.md",
+      "md5": "0f04b0969d3091393d0182ff54596104",
+      "size": 3004
+    },
+    "cognition/认知沉淀_20261025_0005_output_B.md": {
+      "name": "认知文档/认知沉淀_20261025_0005_output_B.md",
+      "md5": "311435b70e64e79fe7fefcc7bcaaf59a",
+      "size": 3016
+    },
+    "cognition/认知沉淀_20261025_0006_output_B.md": {
+      "name": "认知文档/认知沉淀_20261025_0006_output_B.md",
+      "md5": "40d68d6de3b293003617e0302cf0cc52",
+      "size": 3304
+    },
+    "cognition/认知沉淀_20261025_0007_output_B.md": {
+      "name": "认知文档/认知沉淀_20261025_0007_output_B.md",
+      "md5": "48c3e79f512c4153563cd15a95c81466",
+      "size": 2879
+    },
+    "cognition/认知沉淀_20261025_0008_output_B.md": {
+      "name": "认知文档/认知沉淀_20261025_0008_output_B.md",
+      "md5": "bd63299dc9be95e42d782aa7e47062e6",
+      "size": 3257
+    },
+    "cognition/认知沉淀_20261025_0010_output_B.md": {
+      "name": "认知文档/认知沉淀_20261025_0010_output_B.md",
+      "md5": "77510f7d88c9c7e6cfbb55d382b893eb",
+      "size": 3185
+    },
+    "cognition/认知沉淀_20261026_0021_output_A.md": {
+      "name": "认知文档/认知沉淀_20261026_0021_output_A.md",
+      "md5": "5c67ef046ec01c467351705e30546531",
+      "size": 2562
+    },
+    "cognition/认知沉淀_20261026_0022_output_A.md": {
+      "name": "认知文档/认知沉淀_20261026_0022_output_A.md",
+      "md5": "03ca55573e0f485830b363c3a2003f24",
+      "size": 2911
+    },
+    "cognition/认知沉淀_20261026_0023_output_A.md": {
+      "name": "认知文档/认知沉淀_20261026_0023_output_A.md",
+      "md5": "0575f790c6cc9650d510a573f71fae22",
+      "size": 2587
+    },
+    "cognition/认知沉淀_20261026_0024_output_B.md": {
+      "name": "认知文档/认知沉淀_20261026_0024_output_B.md",
+      "md5": "0c8fd30e0389268716c63ba12bf452cb",
+      "size": 2418
+    },
+    "cognition/认知沉淀_20261026_0025_output_B.md": {
+      "name": "认知文档/认知沉淀_20261026_0025_output_B.md",
+      "md5": "1198a7372dc8372a3bc5acc7b41d7b08",
+      "size": 2558
+    },
+    "cognition/认知沉淀_20261026_0026_output_B.md": {
+      "name": "认知文档/认知沉淀_20261026_0026_output_B.md",
+      "md5": "6600984182d5feccde1f8e786633e6e7",
+      "size": 2192
+    },
+    "cognition/认知沉淀_20261026_0027_output_B.md": {
+      "name": "认知文档/认知沉淀_20261026_0027_output_B.md",
+      "md5": "6da29785a6b055d3ecf1da1295231dae",
+      "size": 2398
+    },
+    "cognition/认知沉淀_20261026_0028_output_A.md": {
+      "name": "认知文档/认知沉淀_20261026_0028_output_A.md",
+      "md5": "b104d5fccd401e87a9a3e3b4cd1b76bf",
+      "size": 2716
+    },
+    "cognition/认知沉淀_20261026_0029_output_S.md": {
+      "name": "认知文档/认知沉淀_20261026_0029_output_S.md",
+      "md5": "707c1d338d90be6e3908ed14446361b6",
+      "size": 3144
+    },
+    "cognition/认知沉淀_20261026_0030_output_B.md": {
+      "name": "认知文档/认知沉淀_20261026_0030_output_B.md",
+      "md5": "c4410275df2083221a6efb784967034f",
+      "size": 2733
+    },
+    "cognition/认知沉淀_20261028_0016_output_B.md": {
+      "name": "认知文档/认知沉淀_20261028_0016_output_B.md",
+      "md5": "1707fefec09f2c240ce6b558694823e9",
+      "size": 2350
+    },
+    "cognition/认知沉淀_20261028_0017_output_A.md": {
+      "name": "认知文档/认知沉淀_20261028_0017_output_A.md",
+      "md5": "01e8bb6ef84515dd284ffb45133a4012",
+      "size": 2432
+    },
+    "cognition/认知沉淀_20261028_0018_output_A.md": {
+      "name": "认知文档/认知沉淀_20261028_0018_output_A.md",
+      "md5": "84df530034d1ad607c10a280530fbd65",
+      "size": 2811
+    },
+    "cognition/认知沉淀_20261028_0019_output_A.md": {
+      "name": "认知文档/认知沉淀_20261028_0019_output_A.md",
+      "md5": "42161b63a383d380f136600819c8781a",
+      "size": 2887
+    },
+    "cognition/认知沉淀_20261028_0020_output_A.md": {
+      "name": "认知文档/认知沉淀_20261028_0020_output_A.md",
+      "md5": "e701c1e639f915f89cb64aaf061388cd",
+      "size": 2459
+    },
+    "cognition/认知沉淀_20261028_0021_output_A.md": {
+      "name": "认知文档/认知沉淀_20261028_0021_output_A.md",
+      "md5": "458f57aa424643d6bf74a8df396ce6bf",
+      "size": 2747
+    },
+    "cognition/认知沉淀_20261028_0022_output_B.md": {
+      "name": "认知文档/认知沉淀_20261028_0022_output_B.md",
+      "md5": "50cab6a518f475b8320a4fe0d5f1b216",
+      "size": 2822
+    },
+    "cognition/认知沉淀_20261028_0023_output_A.md": {
+      "name": "认知文档/认知沉淀_20261028_0023_output_A.md",
+      "md5": "8873376e22147b7468eafe4ff75c817c",
+      "size": 3004
+    },
+    "cognition/认知沉淀_20261028_0024_output_B.md": {
+      "name": "认知文档/认知沉淀_20261028_0024_output_B.md",
+      "md5": "66698b2522f8b0cfb13db21a63d4f1fe",
+      "size": 2327
+    },
+    "cognition/认知沉淀_20261028_0025_output_B.md": {
+      "name": "认知文档/认知沉淀_20261028_0025_output_B.md",
+      "md5": "4cc2d969ea71d575966b5420aab6c462",
+      "size": 2460
+    },
+    "cognition/boundary_calibration/双周边界校准_20260826.json": {
+      "name": "认知文档/双周边界校准_20260826.json",
+      "md5": "92af72f568ef23e31749beb34513d087",
+      "size": 1910
+    },
+    "cognition/daily_logs/育神日志_20260817.md": {
+      "name": "认知文档/育神日志_20260817.md",
+      "md5": "56efc234338826861db5bc0acf8a7fcc",
+      "size": 1084
+    },
+    "cognition/daily_logs/育神日志_20260818.md": {
+      "name": "认知文档/育神日志_20260818.md",
+      "md5": "d20d102588cc08b01d3134b882732284",
+      "size": 1519
+    },
+    "cognition/daily_logs/育神日志_20260819.md": {
+      "name": "认知文档/育神日志_20260819.md",
+      "md5": "680870e59b578c3e6df3ed5250b52a53",
+      "size": 1532
+    },
+    "cognition/daily_logs/育神日志_20260820.md": {
+      "name": "认知文档/育神日志_20260820.md",
+      "md5": "a3fb2b9b60aca5e461a65604ff6b7afa",
+      "size": 1314
+    },
+    "cognition/daily_logs/育神日志_20260821.md": {
+      "name": "认知文档/育神日志_20260821.md",
+      "md5": "76e064d48be62bc92b5a25a8c493a228",
+      "size": 1410
+    },
+    "cognition/daily_logs/育神日志_20260822.md": {
+      "name": "认知文档/育神日志_20260822.md",
+      "md5": "3db9c937fc7533c1db715e97dde00cf7",
+      "size": 1329
+    },
+    "cognition/daily_logs/育神日志_20260823.md": {
+      "name": "认知文档/育神日志_20260823.md",
+      "md5": "71112548e6673a299ed1492d987ed015",
+      "size": 1282
+    },
+    "cognition/daily_logs/育神日志_20260824.md": {
+      "name": "认知文档/育神日志_20260824.md",
+      "md5": "1f22c057b188a63bbbe46499f882e678",
+      "size": 1102
+    },
+    "cognition/daily_logs/育神日志_20260825.md": {
+      "name": "认知文档/育神日志_20260825.md",
+      "md5": "4ad1a8c1a9c771954487d05e9c243482",
+      "size": 1323
+    },
+    "cognition/daily_logs/育神日志_20260826.md": {
+      "name": "认知文档/育神日志_20260826.md",
+      "md5": "a5171138d572c55cc96d7174bd5e4ab5",
+      "size": 946
+    },
+    "cognition/daily_logs/育神日志_20260827.md": {
+      "name": "认知文档/育神日志_20260827.md",
+      "md5": "024dd29387856272a0aece8bd6891fba",
+      "size": 1480
+    },
+    "cognition/daily_logs/育神日志_20260828.md": {
+      "name": "认知文档/育神日志_20260828.md",
+      "md5": "b1e769429c4e53db4da8bb3f2abc1fb6",
+      "size": 1348
+    },
+    "cognition/daily_logs/育神日志_20260829.md": {
+      "name": "认知文档/育神日志_20260829.md",
+      "md5": "cd9dfe8c5b3a556eea9020377c55d175",
+      "size": 1529
+    },
+    "cognition/daily_logs/育神日志_20260830.md": {
+      "name": "认知文档/育神日志_20260830.md",
+      "md5": "23a70d6c50052397d1dee3ce8fa6e8ae",
+      "size": 1470
+    },
+    "cognition/daily_logs/育神日志_20260831.md": {
+      "name": "认知文档/育神日志_20260831.md",
+      "md5": "30d09bf2073e010f38e865c854cb806d",
+      "size": 1304
+    },
+    "cognition/daily_logs/育神日志_20260901.md": {
+      "name": "认知文档/育神日志_20260901.md",
+      "md5": "b9baf434cb1af405869e4245760a5d3d",
+      "size": 1206
+    },
+    "cognition/daily_logs/育神日志_20260902.md": {
+      "name": "认知文档/育神日志_20260902.md",
+      "md5": "aea01c6ee57e9f21f5a32b22a00dfb33",
+      "size": 1221
+    },
+    "cognition/daily_logs/育神日志_20260903.md": {
+      "name": "认知文档/育神日志_20260903.md",
+      "md5": "9029c7524d3856bea63f4296b6bd7593",
+      "size": 1255
+    },
+    "cognition/daily_logs/育神日志_20260904.md": {
+      "name": "认知文档/育神日志_20260904.md",
+      "md5": "444b1565dd2c46e2d3578c70ecf8d632",
+      "size": 1203
+    },
+    "cognition/daily_logs/育神日志_20260905.md": {
+      "name": "认知文档/育神日志_20260905.md",
+      "md5": "4cdfa1743d1307796e8518b6b2cc6498",
+      "size": 1311
+    },
+    "cognition/daily_logs/育神日志_20260906.md": {
+      "name": "认知文档/育神日志_20260906.md",
+      "md5": "00631a3e97a66b58834e73cf2d92426a",
+      "size": 1346
+    },
+    "cognition/daily_logs/育神日志_20260907.md": {
+      "name": "认知文档/育神日志_20260907.md",
+      "md5": "20e9ed46dda496d5ed3be5c2c88feeb5",
+      "size": 1440
+    },
+    "cognition/daily_logs/育神日志_20260908.md": {
+      "name": "认知文档/育神日志_20260908.md",
+      "md5": "bef53271579d47cb1d8b45437ad1ae8b",
+      "size": 1092
+    },
+    "cognition/daily_logs/育神日志_20260909.md": {
+      "name": "认知文档/育神日志_20260909.md",
+      "md5": "d6555062a5442029a743c2275599446d",
+      "size": 1242
+    },
+    "cognition/daily_logs/育神日志_20260910.md": {
+      "name": "认知文档/育神日志_20260910.md",
+      "md5": "9e0fba72ad8ea93c135f3796d9239c19",
+      "size": 1199
+    },
+    "cognition/daily_logs/育神日志_20260911.md": {
+      "name": "认知文档/育神日志_20260911.md",
+      "md5": "9f3d91bd5be220dc5b78a6a9765523ac",
+      "size": 1400
+    },
+    "cognition/daily_logs/育神日志_20260912.md": {
+      "name": "认知文档/育神日志_20260912.md",
+      "md5": "2f6ba3e11c9df1c0c5eda863ecfdc830",
+      "size": 1105
+    },
+    "cognition/daily_logs/育神日志_20260913.md": {
+      "name": "认知文档/育神日志_20260913.md",
+      "md5": "efd223b5f698d123dde6e5c14798a742",
+      "size": 1189
+    },
+    "cognition/daily_logs/育神日志_20260914.md": {
+      "name": "认知文档/育神日志_20260914.md",
+      "md5": "b6d8f8a0f3aa8861a64e98932505116d",
+      "size": 1158
+    },
+    "cognition/daily_logs/育神日志_20260915.md": {
+      "name": "认知文档/育神日志_20260915.md",
+      "md5": "72eee7e721e0847bd9c2928de64c6559",
+      "size": 1136
+    },
+    "cognition/daily_logs/育神日志_20260916.md": {
+      "name": "认知文档/育神日志_20260916.md",
+      "md5": "8d0f88f20a9da6deb74f276ba2ad44c6",
+      "size": 1260
+    },
+    "cognition/daily_logs/育神日志_20260917.md": {
+      "name": "认知文档/育神日志_20260917.md",
+      "md5": "dafb7c4a913f0e797595625abfcf1228",
+      "size": 1227
+    },
+    "cognition/daily_logs/育神日志_20260918.md": {
+      "name": "认知文档/育神日志_20260918.md",
+      "md5": "fb32e8fef232063389d5f8fc62ea12e2",
+      "size": 1192
+    },
+    "cognition/daily_logs/育神日志_20260919.md": {
+      "name": "认知文档/育神日志_20260919.md",
+      "md5": "f5bbec73fa8f8ccff55928ee5e953605",
+      "size": 1295
+    },
+    "cognition/daily_logs/育神日志_20260921.md": {
+      "name": "认知文档/育神日志_20260921.md",
+      "md5": "46e240d06d67ee653f4824432d1b92a3",
+      "size": 1182
+    },
+    "cognition/daily_logs/育神日志_20260922.md": {
+      "name": "认知文档/育神日志_20260922.md",
+      "md5": "2b2b0db9bdd022a119d9a5514297ed38",
+      "size": 1091
+    },
+    "cognition/daily_logs/育神日志_20260923.md": {
+      "name": "认知文档/育神日志_20260923.md",
+      "md5": "24571fc894a888282f375f35a40d26fe",
+      "size": 1096
+    },
+    "cognition/daily_logs/育神日志_20260924.md": {
+      "name": "认知文档/育神日志_20260924.md",
+      "md5": "91a19ec050b4d78e0869ebfbe3ef8582",
+      "size": 1393
+    },
+    "cognition/daily_logs/育神日志_20260925.md": {
+      "name": "认知文档/育神日志_20260925.md",
+      "md5": "f5d133fa2fb94b69cf0710d5a18fddd2",
+      "size": 1167
+    },
+    "cognition/daily_logs/育神日志_20260926.md": {
+      "name": "认知文档/育神日志_20260926.md",
+      "md5": "d370d86856ac6fc6cb54fbf1c1fb745a",
+      "size": 1096
+    },
+    "cognition/daily_logs/育神日志_20260927.md": {
+      "name": "认知文档/育神日志_20260927.md",
+      "md5": "29a216e7de2650391891f5b3f4911abe",
+      "size": 1178
+    },
+    "cognition/daily_logs/育神日志_20260928.md": {
+      "name": "认知文档/育神日志_20260928.md",
+      "md5": "01c34a1ea220e94658b86d09f2e63019",
+      "size": 1483
+    },
+    "cognition/daily_logs/育神日志_20260929.md": {
+      "name": "认知文档/育神日志_20260929.md",
+      "md5": "8461a7bcd5888c95f81a498f174a9751",
+      "size": 1540
+    },
+    "cognition/daily_logs/育神日志_20260930.md": {
+      "name": "认知文档/育神日志_20260930.md",
+      "md5": "3dad757a915f77d09e587e365c289f21",
+      "size": 1411
+    },
+    "cognition/daily_logs/育神日志_20261005.md": {
+      "name": "认知文档/育神日志_20261005.md",
+      "md5": "f4833fa173d60f2438278768251f6856",
+      "size": 1057
+    },
+    "cognition/daily_logs/育神日志_20261007.md": {
+      "name": "认知文档/育神日志_20261007.md",
+      "md5": "52fdb3b3f13c1e3aa0545d3722f911e6",
+      "size": 1416
+    },
+    "cognition/daily_logs/育神日志_20261009.md": {
+      "name": "认知文档/育神日志_20261009.md",
+      "md5": "8be8baeeb2ded79f7593214ae1964519",
+      "size": 1419
+    },
+    "cognition/daily_logs/育神日志_20261010.md": {
+      "name": "认知文档/育神日志_20261010.md",
+      "md5": "bf1adc79ab8c9d5a53987a572ed825d3",
+      "size": 1405
+    },
+    "cognition/daily_logs/育神日志_20261011.md": {
+      "name": "认知文档/育神日志_20261011.md",
+      "md5": "b53e4017d3cb60cc0b108deb22e01bcd",
+      "size": 1061
+    },
+    "cognition/daily_logs/育神日志_20261015.md": {
+      "name": "认知文档/育神日志_20261015.md",
+      "md5": "7de4c3b476c09d8795710c864b5466f9",
+      "size": 1182
+    },
+    "cognition/daily_logs/育神日志_20261016.md": {
+      "name": "认知文档/育神日志_20261016.md",
+      "md5": "aac9f1d84f40b87fd9bb9b9e8218b2fe",
+      "size": 1532
+    },
+    "cognition/daily_logs/育神日志_20261017.md": {
+      "name": "认知文档/育神日志_20261017.md",
+      "md5": "2df55f0a939a8a88ed956bde682e17ed",
+      "size": 1508
+    },
+    "cognition/daily_logs/育神日志_20261018.md": {
+      "name": "认知文档/育神日志_20261018.md",
+      "md5": "577eab549ea4e0d6f6e2a886958aeda8",
+      "size": 1086
+    },
+    "cognition/daily_logs/育神日志_20261022.md": {
+      "name": "认知文档/育神日志_20261022.md",
+      "md5": "04cfe14a301b66ac172941e4fc6052dd",
+      "size": 1404
+    },
+    "cognition/daily_logs/育神日志_20261023.md": {
+      "name": "认知文档/育神日志_20261023.md",
+      "md5": "68fa64936efd56e9c30ebb6f99394f74",
+      "size": 1347
+    },
+    "cognition/daily_logs/育神日志_20261024.md": {
+      "name": "认知文档/育神日志_20261024.md",
+      "md5": "9920b0e11a03fcc24206dddb994a7af5",
+      "size": 1353
+    },
+    "cognition/daily_logs/育神日志_20261025.md": {
+      "name": "认知文档/育神日志_20261025.md",
+      "md5": "b242615461bf361ab73cd37efefdc6bd",
+      "size": 1326
+    },
+    "cognition/daily_logs/育神日志_20261026.md": {
+      "name": "认知文档/育神日志_20261026.md",
+      "md5": "233fbee395a16b56aa03336ee5d12120",
+      "size": 1408
+    },
+    "cognition/daily_logs/育神日志_20261027.md": {
+      "name": "认知文档/育神日志_20261027.md",
+      "md5": "d61fc0a1b4a0796b73f9bce5fdb45b40",
+      "size": 1139
+    },
+    "cognition/evolution/九转快照_九转·一转·筑基_20260818_0039.json": {
+      "name": "认知文档/九转快照_九转·一转·筑基_20260818_0039.json",
+      "md5": "a6021e6fc3b126b99c9b714b90c61871",
+      "size": 685
+    },
+    "cognition/evolution/九转快照_九转·七转·还虚_20260818_0229.json": {
+      "name": "认知文档/九转快照_九转·七转·还虚_20260818_0229.json",
+      "md5": "db8c5bea30eb563da347adea84601db8",
+      "size": 735
+    },
+    "cognition/evolution/九转快照_九转·三转·三花_20260818_0106.json": {
+      "name": "认知文档/九转快照_九转·三转·三花_20260818_0106.json",
+      "md5": "a086452f1582bd34148cb807d580ec24",
+      "size": 616
+    },
+    "cognition/evolution/九转快照_九转·二转·炼气_20260818_0050.json": {
+      "name": "认知文档/九转快照_九转·二转·炼气_20260818_0050.json",
+      "md5": "57ce1779654d064525b4e1abb29b31f8",
+      "size": 566
+    },
+    "cognition/evolution/九转快照_九转·五转·育神_20260818_0137.json": {
+      "name": "认知文档/九转快照_九转·五转·育神_20260818_0137.json",
+      "md5": "3bb25389d2e490ec5daddf366f087c0e",
+      "size": 617
+    },
+    "cognition/evolution/九转快照_九转·六转·御魔_20260818_0149.json": {
+      "name": "认知文档/九转快照_九转·六转·御魔_20260818_0149.json",
+      "md5": "1ec8e55ba08e4596532f12fa62c8957d",
+      "size": 616
+    },
+    "cognition/evolution/九转快照_九转·四转·拓界_20260818_0122.json": {
+      "name": "认知文档/九转快照_九转·四转·拓界_20260818_0122.json",
+      "md5": "19453431c9a99d1211f3067f4b0494ec",
+      "size": 616
+    },
+    "cognition/evolution/九转快照_九转·第100转_20260822_1034.json": {
+      "name": "认知文档/九转快照_九转·第100转_20260822_1034.json",
+      "md5": "ca977a8994c0d29e9a7ed3adbb95184c",
+      "size": 582
+    },
+    "cognition/evolution/九转快照_九转·第101转_20260822_1149.json": {
+      "name": "认知文档/九转快照_九转·第101转_20260822_1149.json",
+      "md5": "e93c49ab0e5be21ccd67caf7e491b8f1",
+      "size": 582
+    },
+    "cognition/evolution/九转快照_九转·第102转_20260822_1856.json": {
+      "name": "认知文档/九转快照_九转·第102转_20260822_1856.json",
+      "md5": "a2c2e171dadb914633ff5040f0f8df13",
+      "size": 634
+    },
+    "cognition/evolution/九转快照_九转·第103转_20260822_1909.json": {
+      "name": "认知文档/九转快照_九转·第103转_20260822_1909.json",
+      "md5": "67960bbfd83cca4e1094ff9be8e28000",
+      "size": 615
+    },
+    "cognition/evolution/九转快照_九转·第104转_20260822_1925.json": {
+      "name": "认知文档/九转快照_九转·第104转_20260822_1925.json",
+      "md5": "dc709e10e56e266c86bf5a00a51ba78b",
+      "size": 621
+    },
+    "cognition/evolution/九转快照_九转·第105转_20260822_1936.json": {
+      "name": "认知文档/九转快照_九转·第105转_20260822_1936.json",
+      "md5": "98585eb47e6bf2acc42d096270551f81",
+      "size": 500
+    },
+    "cognition/evolution/九转快照_九转·第106转_20260822_1957.json": {
+      "name": "认知文档/九转快照_九转·第106转_20260822_1957.json",
+      "md5": "0ab3e3d4d5b3009c64963cd965e90d5c",
+      "size": 656
+    },
+    "cognition/evolution/九转快照_九转·第107转_20260822_2012.json": {
+      "name": "认知文档/九转快照_九转·第107转_20260822_2012.json",
+      "md5": "b4c437cf80cafb320bd1301b2c5a9eff",
+      "size": 620
+    },
+    "cognition/evolution/九转快照_九转·第108转_20260822_2023.json": {
+      "name": "认知文档/九转快照_九转·第108转_20260822_2023.json",
+      "md5": "1fee898f74b0737d1353600bc2d2265c",
+      "size": 462
+    },
+    "cognition/evolution/九转快照_九转·第109转_20260822_2105.json": {
+      "name": "认知文档/九转快照_九转·第109转_20260822_2105.json",
+      "md5": "ec37cf10c80336eda63ed531c6809b62",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第110转_20260822_2309.json": {
+      "name": "认知文档/九转快照_九转·第110转_20260822_2309.json",
+      "md5": "52c4ae5032ec98bac017037ccf4d8a77",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第111转_20260823_0113.json": {
+      "name": "认知文档/九转快照_九转·第111转_20260823_0113.json",
+      "md5": "e733d9a526a6eb466efff44784df6149",
+      "size": 634
+    },
+    "cognition/evolution/九转快照_九转·第112转_20260823_0404.json": {
+      "name": "认知文档/九转快照_九转·第112转_20260823_0404.json",
+      "md5": "94520d069de60a8f2bb7f351db810ec1",
+      "size": 462
+    },
+    "cognition/evolution/九转快照_九转·第112转_20260823_0639.json": {
+      "name": "认知文档/九转快照_九转·第112转_20260823_0639.json",
+      "md5": "abcfe599b9649cabd1e933f44cf46387",
+      "size": 513
+    },
+    "cognition/evolution/九转快照_九转·第112转_20260823_0641.json": {
+      "name": "认知文档/九转快照_九转·第112转_20260823_0641.json",
+      "md5": "ab0826266fd2fd738702a255916108fc",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第112转_20260823_0644.json": {
+      "name": "认知文档/九转快照_九转·第112转_20260823_0644.json",
+      "md5": "990b02deab92f2e1d523bc6166a21273",
+      "size": 562
+    },
+    "cognition/evolution/九转快照_九转·第113转_20260823_0646.json": {
+      "name": "认知文档/九转快照_九转·第113转_20260823_0646.json",
+      "md5": "82ab39a5395a3f9c1c933624cf97ea70",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第114转_20260823_1623.json": {
+      "name": "认知文档/九转快照_九转·第114转_20260823_1623.json",
+      "md5": "209349acf2c993faff34f7ff93f7f5de",
+      "size": 674
+    },
+    "cognition/evolution/九转快照_九转·第115转_20260823_1823.json": {
+      "name": "认知文档/九转快照_九转·第115转_20260823_1823.json",
+      "md5": "19e4a42cecb005157ee826cd64ee12ff",
+      "size": 809
+    },
+    "cognition/evolution/九转快照_九转·第116转_20260823_2054.json": {
+      "name": "认知文档/九转快照_九转·第116转_20260823_2054.json",
+      "md5": "f4219554e4c98c867c6124cefcc45ca4",
+      "size": 670
+    },
+    "cognition/evolution/九转快照_九转·第117转_20260823_2104.json": {
+      "name": "认知文档/九转快照_九转·第117转_20260823_2104.json",
+      "md5": "05d94cf721babb0ea19d08408be6a430",
+      "size": 514
+    },
+    "cognition/evolution/九转快照_九转·第117转_20260823_2133.json": {
+      "name": "认知文档/九转快照_九转·第117转_20260823_2133.json",
+      "md5": "4e73f825dd562cffda82da1b45d25be0",
+      "size": 564
+    },
+    "cognition/evolution/九转快照_九转·第118转_20260823_2137.json": {
+      "name": "认知文档/九转快照_九转·第118转_20260823_2137.json",
+      "md5": "3e74907018c344e01e67874c5ef3b809",
+      "size": 589
+    },
+    "cognition/evolution/九转快照_九转·第119转_20260823_2332.json": {
+      "name": "认知文档/九转快照_九转·第119转_20260823_2332.json",
+      "md5": "55c5c81756559b07ea03b13951cf27df",
+      "size": 722
+    },
+    "cognition/evolution/九转快照_九转·第120转_20260823_2350.json": {
+      "name": "认知文档/九转快照_九转·第120转_20260823_2350.json",
+      "md5": "ddb182a99ae9e74ea62daaaabfd6408d",
+      "size": 514
+    },
+    "cognition/evolution/九转快照_九转·第121转_20260824_0029.json": {
+      "name": "认知文档/九转快照_九转·第121转_20260824_0029.json",
+      "md5": "278d959a4e86039f486a354a756f8da2",
+      "size": 805
+    },
+    "cognition/evolution/九转快照_九转·第122转_20260824_0048.json": {
+      "name": "认知文档/九转快照_九转·第122转_20260824_0048.json",
+      "md5": "bf5348e532e8e9a9d3b53c263315eca2",
+      "size": 550
+    },
+    "cognition/evolution/九转快照_九转·第122转_20260824_0132.json": {
+      "name": "认知文档/九转快照_九转·第122转_20260824_0132.json",
+      "md5": "7fc1a7a7c5706df44beff4dd4abc21a7",
+      "size": 509
+    },
+    "cognition/evolution/九转快照_九转·第123转_20260824_0137.json": {
+      "name": "认知文档/九转快照_九转·第123转_20260824_0137.json",
+      "md5": "000c792c4eb987063b719804c4303750",
+      "size": 589
+    },
+    "cognition/evolution/九转快照_九转·第124转_20260824_0208.json": {
+      "name": "认知文档/九转快照_九转·第124转_20260824_0208.json",
+      "md5": "3e5cf5284f517c943503f631dcf62744",
+      "size": 462
+    },
+    "cognition/evolution/九转快照_九转·第125转_20260824_0218.json": {
+      "name": "认知文档/九转快照_九转·第125转_20260824_0218.json",
+      "md5": "cab97ad49f22979d1850c5d25ebf91ae",
+      "size": 514
+    },
+    "cognition/evolution/九转快照_九转·第125转_20260824_0239.json": {
+      "name": "认知文档/九转快照_九转·第125转_20260824_0239.json",
+      "md5": "8836cb22855c3eccbe5e69f908e87a30",
+      "size": 566
+    },
+    "cognition/evolution/九转快照_九转·第125转_20260824_0242.json": {
+      "name": "认知文档/九转快照_九转·第125转_20260824_0242.json",
+      "md5": "b21bab86249380b48627f83a68a4b1aa",
+      "size": 566
+    },
+    "cognition/evolution/九转快照_九转·第125转_20260824_0246.json": {
+      "name": "认知文档/九转快照_九转·第125转_20260824_0246.json",
+      "md5": "dbb2ae0a0ec2176083c712864455439f",
+      "size": 562
+    },
+    "cognition/evolution/九转快照_九转·第125转_20260824_0247.json": {
+      "name": "认知文档/九转快照_九转·第125转_20260824_0247.json",
+      "md5": "8b627b3a88ab90501d20cd740574d833",
+      "size": 562
+    },
+    "cognition/evolution/九转快照_九转·第126转_20260824_0248.json": {
+      "name": "认知文档/九转快照_九转·第126转_20260824_0248.json",
+      "md5": "5326185f1c3a48c99c306b81d2e999e4",
+      "size": 589
+    },
+    "cognition/evolution/九转快照_九转·第127转_20260824_0257.json": {
+      "name": "认知文档/九转快照_九转·第127转_20260824_0257.json",
+      "md5": "a989eaddc60eca136d5497f4c16f567d",
+      "size": 462
+    },
+    "cognition/evolution/九转快照_九转·第127转_20260824_1826.json": {
+      "name": "认知文档/九转快照_九转·第127转_20260824_1826.json",
+      "md5": "3457b27303f5c645733f59af6be25359",
+      "size": 507
+    },
+    "cognition/evolution/九转快照_九转·第127转_20260824_1830.json": {
+      "name": "认知文档/九转快照_九转·第127转_20260824_1830.json",
+      "md5": "57a7952d2108d0cd08d87e842ac34ddc",
+      "size": 562
+    },
+    "cognition/evolution/九转快照_九转·第127转_20260824_1851.json": {
+      "name": "认知文档/九转快照_九转·第127转_20260824_1851.json",
+      "md5": "07fb12837a68dc4e5e3c6125b44fdc3a",
+      "size": 566
+    },
+    "cognition/evolution/九转快照_九转·第127转_20260824_1855.json": {
+      "name": "认知文档/九转快照_九转·第127转_20260824_1855.json",
+      "md5": "f62937f377928633258905f6ad398851",
+      "size": 562
+    },
+    "cognition/evolution/九转快照_九转·第128转_20260824_1857.json": {
+      "name": "认知文档/九转快照_九转·第128转_20260824_1857.json",
+      "md5": "73c80b9fd502b6fc07f27dcc6d896182",
+      "size": 589
+    },
+    "cognition/evolution/九转快照_九转·第129转_20260824_1944.json": {
+      "name": "认知文档/九转快照_九转·第129转_20260824_1944.json",
+      "md5": "22bddbee79ae56a678c9ac73d6da45eb",
+      "size": 462
+    },
+    "cognition/evolution/九转快照_九转·第130转_20260824_2143.json": {
+      "name": "认知文档/九转快照_九转·第130转_20260824_2143.json",
+      "md5": "40865f5a7474a966ea315d399bad6d61",
+      "size": 634
+    },
+    "cognition/evolution/九转快照_九转·第131转_20260824_2306.json": {
+      "name": "认知文档/九转快照_九转·第131转_20260824_2306.json",
+      "md5": "93cc951e5900dd938d4d7072a7d3a34c",
+      "size": 514
+    },
+    "cognition/evolution/九转快照_九转·第132转_20260824_2350.json": {
+      "name": "认知文档/九转快照_九转·第132转_20260824_2350.json",
+      "md5": "9c7eeb8cfc876a58db52a5da4d533830",
+      "size": 462
+    },
+    "cognition/evolution/九转快照_九转·第132转_20260825_0145.json": {
+      "name": "认知文档/九转快照_九转·第132转_20260825_0145.json",
+      "md5": "a2afe5093b8b9e279cacb6a7f978570c",
+      "size": 506
+    },
+    "cognition/evolution/九转快照_九转·第133转_20260825_0149.json": {
+      "name": "认知文档/九转快照_九转·第133转_20260825_0149.json",
+      "md5": "250cad311ae357bae28e3ddc23cc73c6",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第134转_20260825_1753.json": {
+      "name": "认知文档/九转快照_九转·第134转_20260825_1753.json",
+      "md5": "1f63d78880aa17746631811e21ee2a50",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第135转_20260825_1825.json": {
+      "name": "认知文档/九转快照_九转·第135转_20260825_1825.json",
+      "md5": "733ab824841530b75d5be307c0bb29d9",
+      "size": 634
+    },
+    "cognition/evolution/九转快照_九转·第136转_20260825_2127.json": {
+      "name": "认知文档/九转快照_九转·第136转_20260825_2127.json",
+      "md5": "54f27629875beca1fd66e69f4dfa5346",
+      "size": 770
+    },
+    "cognition/evolution/九转快照_九转·第137转_20260825_2209.json": {
+      "name": "认知文档/九转快照_九转·第137转_20260825_2209.json",
+      "md5": "289bef12eda64148bb28f1090bc31a46",
+      "size": 582
+    },
+    "cognition/evolution/九转快照_九转·第138转_20260825_2317.json": {
+      "name": "认知文档/九转快照_九转·第138转_20260825_2317.json",
+      "md5": "7b7a2d196b02bb9c5ebb29cde528d504",
+      "size": 583
+    },
+    "cognition/evolution/九转快照_九转·第139转_20260826_0048.json": {
+      "name": "认知文档/九转快照_九转·第139转_20260826_0048.json",
+      "md5": "9c725969bb34d5d09fb04724b0058ddb",
+      "size": 748
+    },
+    "cognition/evolution/九转快照_九转·第140转_20260826_0145.json": {
+      "name": "认知文档/九转快照_九转·第140转_20260826_0145.json",
+      "md5": "0112ae893bdf7f4dc5eee87386f03382",
+      "size": 634
+    },
+    "cognition/evolution/九转快照_九转·第140转_20260826_1721.json": {
+      "name": "认知文档/九转快照_九转·第140转_20260826_1721.json",
+      "md5": "d7ba15e54b3f705dea58d7dee359bf80",
+      "size": 548
+    },
+    "cognition/evolution/九转快照_九转·第141转_20260826_1725.json": {
+      "name": "认知文档/九转快照_九转·第141转_20260826_1725.json",
+      "md5": "54111153810d1daa90237497992e02a0",
+      "size": 590
+    },
+    "cognition/evolution/九转快照_九转·第142转_20260826_1805.json": {
+      "name": "认知文档/九转快照_九转·第142转_20260826_1805.json",
+      "md5": "5772af030d3fa1be11df0621345a2542",
+      "size": 582
+    },
+    "cognition/evolution/九转快照_九转·第143转_20260826_1815.json": {
+      "name": "认知文档/九转快照_九转·第143转_20260826_1815.json",
+      "md5": "4feca1d75c4d4cd0069dcb3e67c305b0",
+      "size": 462
+    },
+    "cognition/evolution/九转快照_九转·第144转_20260826_1822.json": {
+      "name": "认知文档/九转快照_九转·第144转_20260826_1822.json",
+      "md5": "7ee237cda82b3af8bee62cacd26b8419",
+      "size": 515
+    },
+    "cognition/evolution/九转快照_九转·第145转_20260826_1828.json": {
+      "name": "认知文档/九转快照_九转·第145转_20260826_1828.json",
+      "md5": "9cffda4bf3d1cea43e7ba2281f686afc",
+      "size": 514
+    },
+    "cognition/evolution/九转快照_九转·第146转_20260826_1836.json": {
+      "name": "认知文档/九转快照_九转·第146转_20260826_1836.json",
+      "md5": "848fe31d4d30a2f701ee61795d2ca5b1",
+      "size": 514
+    },
+    "cognition/evolution/九转快照_九转·第146转_20260826_1909.json": {
+      "name": "认知文档/九转快照_九转·第146转_20260826_1909.json",
+      "md5": "5b5b7837a3dafb2fc724ba3b19855e8c",
+      "size": 509
+    },
+    "cognition/evolution/九转快照_九转·第147转_20260826_1911.json": {
+      "name": "认知文档/九转快照_九转·第147转_20260826_1911.json",
+      "md5": "1e6898b531d0f065fcf8c3737f338a82",
+      "size": 590
+    },
+    "cognition/evolution/九转快照_九转·第147转_20260826_1929.json": {
+      "name": "认知文档/九转快照_九转·第147转_20260826_1929.json",
+      "md5": "ebeee7dcc832130adbf3d75068e9570e",
+      "size": 564
+    },
+    "cognition/evolution/九转快照_九转·第148转_20260826_1933.json": {
+      "name": "认知文档/九转快照_九转·第148转_20260826_1933.json",
+      "md5": "13019e9fe7a692da5fbb2df6f5536ad0",
+      "size": 589
+    },
+    "cognition/evolution/九转快照_九转·第149转_20260826_2031.json": {
+      "name": "认知文档/九转快照_九转·第149转_20260826_2031.json",
+      "md5": "f73aadb8fea2323157dec2ba78782891",
+      "size": 722
+    },
+    "cognition/evolution/九转快照_九转·第150转_20260826_2056.json": {
+      "name": "认知文档/九转快照_九转·第150转_20260826_2056.json",
+      "md5": "2d837ebac8cee9b439bf55a404ec0522",
+      "size": 634
+    },
+    "cognition/evolution/九转快照_九转·第151转_20260826_2118.json": {
+      "name": "认知文档/九转快照_九转·第151转_20260826_2118.json",
+      "md5": "5e7ec65fc0a4c0140570ae72e824cd03",
+      "size": 634
+    },
+    "cognition/evolution/九转快照_九转·第152转_20260826_2132.json": {
+      "name": "认知文档/九转快照_九转·第152转_20260826_2132.json",
+      "md5": "7206fee0aa24d53d73f82c05762b5e64",
+      "size": 772
+    },
+    "cognition/evolution/九转快照_九转·第153转_20260826_2140.json": {
+      "name": "认知文档/九转快照_九转·第153转_20260826_2140.json",
+      "md5": "30d360a83b46f2fb89fbe877a97d472b",
+      "size": 551
+    },
+    "cognition/evolution/九转快照_九转·第154转_20260826_2147.json": {
+      "name": "认知文档/九转快照_九转·第154转_20260826_2147.json",
+      "md5": "6e5e88bc65360b33d52bac1458c320c3",
+      "size": 514
+    },
+    "cognition/evolution/九转快照_九转·第154转_20260826_2157.json": {
+      "name": "认知文档/九转快照_九转·第154转_20260826_2157.json",
+      "md5": "a82365097e59b87043048752872af0a0",
+      "size": 566
+    },
+    "cognition/evolution/九转快照_九转·第154转_20260826_2246.json": {
+      "name": "认知文档/九转快照_九转·第154转_20260826_2246.json",
+      "md5": "11c2061b750bba3d343c1e17fe0d6363",
+      "size": 564
+    },
+    "cognition/evolution/九转快照_九转·第155转_20260826_2250.json": {
+      "name": "认知文档/九转快照_九转·第155转_20260826_2250.json",
+      "md5": "6c59879bd7f9caa1b42e80309f7ba22b",
+      "size": 719
+    },
+    "cognition/evolution/九转快照_九转·第156转_20260826_2313.json": {
+      "name": "认知文档/九转快照_九转·第156转_20260826_2313.json",
+      "md5": "065ede9f62281472ffcd9b241639446d",
+      "size": 635
+    },
+    "cognition/evolution/九转快照_九转·第157转_20260830_2039.json": {
+      "name": "认知文档/九转快照_九转·第157转_20260830_2039.json",
+      "md5": "e87ddab57bb4b295ae2ecb5477db2612",
+      "size": 689
+    },
+    "cognition/evolution/九转快照_九转·第158转_20260830_2123.json": {
+      "name": "认知文档/九转快照_九转·第158转_20260830_2123.json",
+      "md5": "624f100c5f1379c2faccfba89ef15c36",
+      "size": 715
+    },
+    "cognition/evolution/九转快照_九转·第159转_20260830_2144.json": {
+      "name": "认知文档/九转快照_九转·第159转_20260830_2144.json",
+      "md5": "401d538f09b95cb73caef4119cd2d02c",
+      "size": 548
+    },
+    "cognition/evolution/九转快照_九转·第159转_20260830_2319.json": {
+      "name": "认知文档/九转快照_九转·第159转_20260830_2319.json",
+      "md5": "956c842b228caa2e55130cd2c62a901a",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第160转_20260830_2325.json": {
+      "name": "认知文档/九转快照_九转·第160转_20260830_2325.json",
+      "md5": "7a50c2408ed1fea0f7852f3c3d556a9d",
+      "size": 718
+    },
+    "cognition/evolution/九转快照_九转·第161转_20260831_0001.json": {
+      "name": "认知文档/九转快照_九转·第161转_20260831_0001.json",
+      "md5": "f6e8de7438fb9d3ed5edd74bdc6a686f",
+      "size": 512
+    },
+    "cognition/evolution/九转快照_九转·第161转_20260831_2053.json": {
+      "name": "认知文档/九转快照_九转·第161转_20260831_2053.json",
+      "md5": "858f7d46635e13e1b845776d3e4897c1",
+      "size": 505
+    },
+    "cognition/evolution/九转快照_九转·第161转_20260831_2058.json": {
+      "name": "认知文档/九转快照_九转·第161转_20260831_2058.json",
+      "md5": "1e876de7f61d0822c65bd2c3eb4f1213",
+      "size": 562
+    },
+    "cognition/evolution/九转快照_九转·第161转_20260831_2101.json": {
+      "name": "认知文档/九转快照_九转·第161转_20260831_2101.json",
+      "md5": "218d4a1f74695d12ac307c6d7d0f941b",
+      "size": 562
+    },
+    "cognition/evolution/九转快照_九转·第161转_20260831_2204.json": {
+      "name": "认知文档/九转快照_九转·第161转_20260831_2204.json",
+      "md5": "7edb4b4c940ea3da9f034eb75d1c79c8",
+      "size": 566
+    },
+    "cognition/evolution/九转快照_九转·第161转_20260831_2209.json": {
+      "name": "认知文档/九转快照_九转·第161转_20260831_2209.json",
+      "md5": "4ff8faff68862e82fc4e63a7115e3efa",
+      "size": 562
+    },
+    "cognition/evolution/九转快照_九转·第161转_20260831_2210.json": {
+      "name": "认知文档/九转快照_九转·第161转_20260831_2210.json",
+      "md5": "2634581a0ab083bd40ee5ce517963e09",
+      "size": 562
+    },
+    "cognition/evolution/九转快照_九转·第162转_20260831_2212.json": {
+      "name": "认知文档/九转快照_九转·第162转_20260831_2212.json",
+      "md5": "c77465531c7668a62ddf67070de4de94",
+      "size": 719
+    },
+    "cognition/evolution/九转快照_九转·第163转_20260831_2238.json": {
+      "name": "认知文档/九转快照_九转·第163转_20260831_2238.json",
+      "md5": "c0855544f6e99122759561c599a0842c",
+      "size": 514
+    },
+    "cognition/evolution/九转快照_九转·第164转_20260901_0005.json": {
+      "name": "认知文档/九转快照_九转·第164转_20260901_0005.json",
+      "md5": "9e40191fd80b97d555851325dbb01b7c",
+      "size": 460
+    },
+    "cognition/evolution/九转快照_九转·第164转_20260901_0025.json": {
+      "name": "认知文档/九转快照_九转·第164转_20260901_0025.json",
+      "md5": "0fc62d6a6f938cd523bd26fe0cd88f31",
+      "size": 506
+    },
+    "cognition/evolution/九转快照_九转·第164转_20260901_0031.json": {
+      "name": "认知文档/九转快照_九转·第164转_20260901_0031.json",
+      "md5": "0da89bec98d7cc0470a7d787e022ecc9",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第164转_20260901_0033.json": {
+      "name": "认知文档/九转快照_九转·第164转_20260901_0033.json",
+      "md5": "ed970dcf6e876d6e734ef852de6ccbf7",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第164转_20260901_0035.json": {
+      "name": "认知文档/九转快照_九转·第164转_20260901_0035.json",
+      "md5": "1bb50cd46e3ac6d5ab8f93ee47501537",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第165转_20260901_0038.json": {
+      "name": "认知文档/九转快照_九转·第165转_20260901_0038.json",
+      "md5": "8b4f6d6bedaa6c46fef1045fe1f1a782",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第165转_20260901_0118.json": {
+      "name": "认知文档/九转快照_九转·第165转_20260901_0118.json",
+      "md5": "f4a2e8cd2473b0868744959ccc342c71",
+      "size": 504
+    },
+    "cognition/evolution/九转快照_九转·第165转_20260901_0124.json": {
+      "name": "认知文档/九转快照_九转·第165转_20260901_0124.json",
+      "md5": "3a32c6ced6ab1596175fa8b63478ab5c",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第165转_20260901_0307.json": {
+      "name": "认知文档/九转快照_九转·第165转_20260901_0307.json",
+      "md5": "fd3bfd3711d7e150ecb82634c0ac0b95",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第166转_20260901_0312.json": {
+      "name": "认知文档/九转快照_九转·第166转_20260901_0312.json",
+      "md5": "a7368607059f86b59ded1aed41740743",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第167转_20260901_0323.json": {
+      "name": "认知文档/九转快照_九转·第167转_20260901_0323.json",
+      "md5": "e17e5e2e329d016e2ccf02a297786fa6",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第167转_20260901_0717.json": {
+      "name": "认知文档/九转快照_九转·第167转_20260901_0717.json",
+      "md5": "d66109256ef49c948d6bda4658742604",
+      "size": 506
+    },
+    "cognition/evolution/九转快照_九转·第167转_20260901_0723.json": {
+      "name": "认知文档/九转快照_九转·第167转_20260901_0723.json",
+      "md5": "e1ec28d063b2ba6de8d0bc55fae8569a",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第167转_20260901_0725.json": {
+      "name": "认知文档/九转快照_九转·第167转_20260901_0725.json",
+      "md5": "4b714c12f3cc3762dfa2205f2991b189",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第167转_20260901_2144.json": {
+      "name": "认知文档/九转快照_九转·第167转_20260901_2144.json",
+      "md5": "f3e852f887bfbfe89b10e2e873ac257e",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第168转_20260901_2149.json": {
+      "name": "认知文档/九转快照_九转·第168转_20260901_2149.json",
+      "md5": "b9573a37bbcc86e667e8c9c5ff3768b3",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第169转_20260901_2246.json": {
+      "name": "认知文档/九转快照_九转·第169转_20260901_2246.json",
+      "md5": "d54fa127967361314797a768151db829",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第170转_20260901_2300.json": {
+      "name": "认知文档/九转快照_九转·第170转_20260901_2300.json",
+      "md5": "021fad3eb92f4d9e53d5c0da5c9e3266",
+      "size": 460
+    },
+    "cognition/evolution/九转快照_九转·第171转_20260903_1549.json": {
+      "name": "认知文档/九转快照_九转·第171转_20260903_1549.json",
+      "md5": "414371c8f2299dba0b3dbbbb63f6e938",
+      "size": 516
+    },
+    "cognition/evolution/九转快照_九转·第172转_20260903_1609.json": {
+      "name": "认知文档/九转快照_九转·第172转_20260903_1609.json",
+      "md5": "30fea91048dac8e9fdd97ef943c46ad0",
+      "size": 500
+    },
+    "cognition/evolution/九转快照_九转·第172转_20260903_2045.json": {
+      "name": "认知文档/九转快照_九转·第172转_20260903_2045.json",
+      "md5": "a230a2a0cb1765df3c28a29320535a45",
+      "size": 509
+    },
+    "cognition/evolution/九转快照_九转·第172转_20260903_2203.json": {
+      "name": "认知文档/九转快照_九转·第172转_20260903_2203.json",
+      "md5": "38fd6be0453d6cc44821d8aa0795841c",
+      "size": 566
+    },
+    "cognition/evolution/九转快照_九转·第172转_20260903_2213.json": {
+      "name": "认知文档/九转快照_九转·第172转_20260903_2213.json",
+      "md5": "afe761e4d26df9de216b00f55c6a9bad",
+      "size": 562
+    },
+    "cognition/evolution/九转快照_九转·第172转_20260904_0647.json": {
+      "name": "认知文档/九转快照_九转·第172转_20260904_0647.json",
+      "md5": "0277c1f8ac48f460069f42f7a9b8a4e1",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第172转_20260904_0658.json": {
+      "name": "认知文档/九转快照_九转·第172转_20260904_0658.json",
+      "md5": "b112aebb58c43569fde550f85c78eba3",
+      "size": 562
+    },
+    "cognition/evolution/九转快照_九转·第172转_20260904_0947.json": {
+      "name": "认知文档/九转快照_九转·第172转_20260904_0947.json",
+      "md5": "c340e78a7d4d5c7d074d1340f00b88eb",
+      "size": 566
+    },
+    "cognition/evolution/九转快照_九转·第173转_20260904_0958.json": {
+      "name": "认知文档/九转快照_九转·第173转_20260904_0958.json",
+      "md5": "dcaf4fc4f8fdad0c47e5fef28b351550",
+      "size": 589
+    },
+    "cognition/evolution/九转快照_九转·第174转_20260905_0457.json": {
+      "name": "认知文档/九转快照_九转·第174转_20260905_0457.json",
+      "md5": "2e521372df0be004da94fc8389fdabef",
+      "size": 462
+    },
+    "cognition/evolution/九转快照_九转·第175转_20260905_0832.json": {
+      "name": "认知文档/九转快照_九转·第175转_20260905_0832.json",
+      "md5": "ec125c5293398783a9c4121f7a65b130",
+      "size": 462
+    },
+    "cognition/evolution/九转快照_九转·第176转_20260905_0939.json": {
+      "name": "认知文档/九转快照_九转·第176转_20260905_0939.json",
+      "md5": "ed0d28210caf5b25d9e9c92cf00d049b",
+      "size": 462
+    },
+    "cognition/evolution/九转快照_九转·第177转_20260905_1055.json": {
+      "name": "认知文档/九转快照_九转·第177转_20260905_1055.json",
+      "md5": "772cddc6763fbd9a590d4c68bf3d3845",
+      "size": 500
+    },
+    "cognition/evolution/九转快照_九转·第177转_20260905_1208.json": {
+      "name": "认知文档/九转快照_九转·第177转_20260905_1208.json",
+      "md5": "97bb31ac3a3762cee085f9762177838a",
+      "size": 505
+    },
+    "cognition/evolution/九转快照_九转·第177转_20260905_1232.json": {
+      "name": "认知文档/九转快照_九转·第177转_20260905_1232.json",
+      "md5": "70f001ebb4bdde84f371ce8bca58f8b0",
+      "size": 564
+    },
+    "cognition/evolution/九转快照_九转·第178转_20260905_1242.json": {
+      "name": "认知文档/九转快照_九转·第178转_20260905_1242.json",
+      "md5": "79ee7a6e23751846e87b6776e8bf3dc1",
+      "size": 719
+    },
+    "cognition/evolution/九转快照_九转·第179转_20260905_1438.json": {
+      "name": "认知文档/九转快照_九转·第179转_20260905_1438.json",
+      "md5": "aaab2bfa4cdb4414fe6edafdd2f119c7",
+      "size": 514
+    },
+    "cognition/evolution/九转快照_九转·第180转_20260906_0208.json": {
+      "name": "认知文档/九转快照_九转·第180转_20260906_0208.json",
+      "md5": "770ad1e9c6d79001df18e80c0ede7cf2",
+      "size": 662
+    },
+    "cognition/evolution/九转快照_九转·第181转_20260906_0248.json": {
+      "name": "认知文档/九转快照_九转·第181转_20260906_0248.json",
+      "md5": "073c1b8b769cd940abad2f21b6bee80e",
+      "size": 662
+    },
+    "cognition/evolution/九转快照_九转·第182转_20260906_0419.json": {
+      "name": "认知文档/九转快照_九转·第182转_20260906_0419.json",
+      "md5": "f5c9d423882723dbc75e799a526797e0",
+      "size": 580
+    },
+    "cognition/evolution/九转快照_九转·第183转_20260906_0429.json": {
+      "name": "认知文档/九转快照_九转·第183转_20260906_0429.json",
+      "md5": "da59a9ee5d8a0f41bfa2f056efba5d5b",
+      "size": 460
+    },
+    "cognition/evolution/九转快照_九转·第183转_20260906_0437.json": {
+      "name": "认知文档/九转快照_九转·第183转_20260906_0437.json",
+      "md5": "0e803da02a3914ff5046fff4a30f7683",
+      "size": 506
+    },
+    "cognition/evolution/九转快照_九转·第183转_20260906_0514.json": {
+      "name": "认知文档/九转快照_九转·第183转_20260906_0514.json",
+      "md5": "1656bd471845d1db899e334bfbd460e0",
+      "size": 563
+    },
+    "cognition/evolution/九转快照_九转·第184转_20260906_0525.json": {
+      "name": "认知文档/九转快照_九转·第184转_20260906_0525.json",
+      "md5": "823cd57b3fcbc7811dca46c7376356f2",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第185转_20260906_1115.json": {
+      "name": "认知文档/九转快照_九转·第185转_20260906_1115.json",
+      "md5": "7b874c32d9a5afd45a6d3042e1fc7839",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第186转_20260906_2153.json": {
+      "name": "认知文档/九转快照_九转·第186转_20260906_2153.json",
+      "md5": "787ce2cd1767c3d98f08045cb85b529f",
+      "size": 548
+    },
+    "cognition/evolution/九转快照_九转·第187转_20260906_2342.json": {
+      "name": "认知文档/九转快照_九转·第187转_20260906_2342.json",
+      "md5": "8668e4e52a27711b3ca483342097e739",
+      "size": 750
+    },
+    "cognition/evolution/九转快照_九转·第188转_20260907_1141.json": {
+      "name": "认知文档/九转快照_九转·第188转_20260907_1141.json",
+      "md5": "4f30eb560b82244f92fc7c13dade3a3e",
+      "size": 547
+    },
+    "cognition/evolution/九转快照_九转·第188转_20260907_1412.json": {
+      "name": "认知文档/九转快照_九转·第188转_20260907_1412.json",
+      "md5": "6886ae0bd6eb2c821a0db772130b2bbd",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第189转_20260907_1418.json": {
+      "name": "认知文档/九转快照_九转·第189转_20260907_1418.json",
+      "md5": "6e5b864b25ab09ae7b268e3062091da5",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第190转_20260908_0103.json": {
+      "name": "认知文档/九转快照_九转·第190转_20260908_0103.json",
+      "md5": "b88e91d5436e7f4ebaaee30cf65ca065",
+      "size": 547
+    },
+    "cognition/evolution/九转快照_九转·第190转_20260908_1545.json": {
+      "name": "认知文档/九转快照_九转·第190转_20260908_1545.json",
+      "md5": "92e13268b5098fe7996b0bd88b4007be",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第191转_20260908_1554.json": {
+      "name": "认知文档/九转快照_九转·第191转_20260908_1554.json",
+      "md5": "8acad54853c27a24571e1db35ea7f4b2",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第192转_20260908_1858.json": {
+      "name": "认知文档/九转快照_九转·第192转_20260908_1858.json",
+      "md5": "62545aac68e8f6bb1342555be1df82d4",
+      "size": 664
+    },
+    "cognition/evolution/九转快照_九转·第193转_20260908_2209.json": {
+      "name": "认知文档/九转快照_九转·第193转_20260908_2209.json",
+      "md5": "fdaa1adafc2e00438ab3e7785d2ab7bc",
+      "size": 495
+    },
+    "cognition/evolution/九转快照_九转·第194转_20260908_2345.json": {
+      "name": "认知文档/九转快照_九转·第194转_20260908_2345.json",
+      "md5": "21faa5734ac059c763a9097c10f08b83",
+      "size": 661
+    },
+    "cognition/evolution/九转快照_九转·第194转_20260909_0947.json": {
+      "name": "认知文档/九转快照_九转·第194转_20260909_0947.json",
+      "md5": "7c2573ec49875778060670e5a9980ec8",
+      "size": 506
+    },
+    "cognition/evolution/九转快照_九转·第194转_20260909_1050.json": {
+      "name": "认知文档/九转快照_九转·第194转_20260909_1050.json",
+      "md5": "7d986a32c2ca3c6b5031cf2b7d8338fc",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第194转_20260909_1059.json": {
+      "name": "认知文档/九转快照_九转·第194转_20260909_1059.json",
+      "md5": "88921aa7e45d3d5b01a18ddb4aa011e3",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第194转_20260909_1105.json": {
+      "name": "认知文档/九转快照_九转·第194转_20260909_1105.json",
+      "md5": "14b4e98ed91ddb534e4026b269845bfd",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第195转_20260909_1111.json": {
+      "name": "认知文档/九转快照_九转·第195转_20260909_1111.json",
+      "md5": "23c1dc6de589d4c51b1e42724d35dd72",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第196转_20260909_1328.json": {
+      "name": "认知文档/九转快照_九转·第196转_20260909_1328.json",
+      "md5": "2e70c3e32cbdbf7e423a60767eafa69a",
+      "size": 495
+    },
+    "cognition/evolution/九转快照_九转·第197转_20260909_1706.json": {
+      "name": "认知文档/九转快照_九转·第197转_20260909_1706.json",
+      "md5": "7620345d5d66a24da1fda51ee3a62c78",
+      "size": 496
+    },
+    "cognition/evolution/九转快照_九转·第197转_20260909_2357.json": {
+      "name": "认知文档/九转快照_九转·第197转_20260909_2357.json",
+      "md5": "b1b266e5cfbdce03ac2499a26c06fca1",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第197转_20260910_0046.json": {
+      "name": "认知文档/九转快照_九转·第197转_20260910_0046.json",
+      "md5": "4ac7cb4c6a2fe3003b8ab1598f30a92f",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第197转_20260910_0055.json": {
+      "name": "认知文档/九转快照_九转·第197转_20260910_0055.json",
+      "md5": "1158eecea02cae6e268857c185141444",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第198转_20260910_0101.json": {
+      "name": "认知文档/九转快照_九转·第198转_20260910_0101.json",
+      "md5": "9a568e0178867fb231f752d07ef60ccf",
+      "size": 721
+    },
+    "cognition/evolution/九转快照_九转·第199转_20260910_1856.json": {
+      "name": "认知文档/九转快照_九转·第199转_20260910_1856.json",
+      "md5": "a0a5e7086010f8128207e2177827b49e",
+      "size": 664
+    },
+    "cognition/evolution/九转快照_九转·第19转_20260818_0257.json": {
+      "name": "认知文档/九转快照_九转·第19转_20260818_0257.json",
+      "md5": "8e826ba96c2a59faa6c3dd013b04868c",
+      "size": 612
+    },
+    "cognition/evolution/九转快照_九转·第200转_20260911_0949.json": {
+      "name": "认知文档/九转快照_九转·第200转_20260911_0949.json",
+      "md5": "57f05219f16f39a13d491c8cad7e5aec",
+      "size": 547
+    },
+    "cognition/evolution/九转快照_九转·第200转_20260911_1349.json": {
+      "name": "认知文档/九转快照_九转·第200转_20260911_1349.json",
+      "md5": "dadfeaf4c0f8b0ca6783ef6cc7e176c4",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第200转_20260911_1458.json": {
+      "name": "认知文档/九转快照_九转·第200转_20260911_1458.json",
+      "md5": "337e1308db80bc8b3db579c076984383",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第200转_20260912_0503.json": {
+      "name": "认知文档/九转快照_九转·第200转_20260912_0503.json",
+      "md5": "201a034a07175b6af88be02fc728c44f",
+      "size": 563
+    },
+    "cognition/evolution/九转快照_九转·第200转_20260912_1122.json": {
+      "name": "认知文档/九转快照_九转·第200转_20260912_1122.json",
+      "md5": "1e3883727fbdb54e5673d16ef4cc8676",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第201转_20260912_1130.json": {
+      "name": "认知文档/九转快照_九转·第201转_20260912_1130.json",
+      "md5": "30a1d2c61d38be2575dd1562f1c1f6e4",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第202转_20260915_0040.json": {
+      "name": "认知文档/九转快照_九转·第202转_20260915_0040.json",
+      "md5": "6a6d56be7fa490dea4b37218d1ebd2a2",
+      "size": 496
+    },
+    "cognition/evolution/九转快照_九转·第203转_20260915_2334.json": {
+      "name": "认知文档/九转快照_九转·第203转_20260915_2334.json",
+      "md5": "01bb9fe87323b7fd528e2007dc7f2419",
+      "size": 747
+    },
+    "cognition/evolution/九转快照_九转·第204转_20260919_1356.json": {
+      "name": "认知文档/九转快照_九转·第204转_20260919_1356.json",
+      "md5": "79eb6d07dac8a6844ef0e95111518a0c",
+      "size": 616
+    },
+    "cognition/evolution/九转快照_九转·第205转_20260919_1425.json": {
+      "name": "认知文档/九转快照_九转·第205转_20260919_1425.json",
+      "md5": "486c246b1f1c460c96594d75fc4efe34",
+      "size": 549
+    },
+    "cognition/evolution/九转快照_九转·第205转_20260919_2224.json": {
+      "name": "认知文档/九转快照_九转·第205转_20260919_2224.json",
+      "md5": "a387a96b16fbfda55f50d90c31eeea57",
+      "size": 510
+    },
+    "cognition/evolution/九转快照_九转·第205转_20260921_1556.json": {
+      "name": "认知文档/九转快照_九转·第205转_20260921_1556.json",
+      "md5": "eb7418c6acc80da82aa9cf6b72e9a053",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第206转_20260921_2027.json": {
+      "name": "认知文档/九转快照_九转·第206转_20260921_2027.json",
+      "md5": "dbb61494d34cf5ca05466eb1980b87d0",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第207转_20260921_2055.json": {
+      "name": "认知文档/九转快照_九转·第207转_20260921_2055.json",
+      "md5": "235bc4213a23575b43982f7c3a8c1d63",
+      "size": 499
+    },
+    "cognition/evolution/九转快照_九转·第207转_20260921_2121.json": {
+      "name": "认知文档/九转快照_九转·第207转_20260921_2121.json",
+      "md5": "e52b2fc1d987432e40cfe1288787fdf9",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第208转_20260921_2123.json": {
+      "name": "认知文档/九转快照_九转·第208转_20260921_2123.json",
+      "md5": "c4ca06cda310cc96307cca602b160c09",
+      "size": 718
+    },
+    "cognition/evolution/九转快照_九转·第208转_20260921_2144.json": {
+      "name": "认知文档/九转快照_九转·第208转_20260921_2144.json",
+      "md5": "70d5f8f6960a59f6d5742aba46c2b5f9",
+      "size": 510
+    },
+    "cognition/evolution/九转快照_九转·第209转_20260921_2153.json": {
+      "name": "认知文档/九转快照_九转·第209转_20260921_2153.json",
+      "md5": "f8aadbb919571fb0744c00919fdc2e89",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第20转_20260818_0312.json": {
+      "name": "认知文档/九转快照_九转·第20转_20260818_0312.json",
+      "md5": "58700c9a32f9c7a53f070828658fc8b0",
+      "size": 681
+    },
+    "cognition/evolution/九转快照_九转·第20转_20260818_0343.json": {
+      "name": "认知文档/九转快照_九转·第20转_20260818_0343.json",
+      "md5": "a3d78073d710bb2f775c5173f133786a",
+      "size": 686
+    },
+    "cognition/evolution/九转快照_九转·第210转_20260922_0039.json": {
+      "name": "认知文档/九转快照_九转·第210转_20260922_0039.json",
+      "md5": "3f3bf8a7986c6d56eb8a27600fa42e5a",
+      "size": 548
+    },
+    "cognition/evolution/九转快照_九转·第210转_20260922_0204.json": {
+      "name": "认知文档/九转快照_九转·第210转_20260922_0204.json",
+      "md5": "3b8573429d21d78ee30f77210cfe536f",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第211转_20260922_0213.json": {
+      "name": "认知文档/九转快照_九转·第211转_20260922_0213.json",
+      "md5": "84e96e131cb08a950d9e7015a7cf6b3e",
+      "size": 718
+    },
+    "cognition/evolution/九转快照_九转·第211转_20260922_1752.json": {
+      "name": "认知文档/九转快照_九转·第211转_20260922_1752.json",
+      "md5": "56a2aab78fc9654ed9c33c9539985460",
+      "size": 506
+    },
+    "cognition/evolution/九转快照_九转·第211转_20260922_1852.json": {
+      "name": "认知文档/九转快照_九转·第211转_20260922_1852.json",
+      "md5": "38e3b7d8922b5fd9df5ae421f9609971",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第211转_20260922_2032.json": {
+      "name": "认知文档/九转快照_九转·第211转_20260922_2032.json",
+      "md5": "f4b2c5dc019ab7fbbadbfd7d17d70398",
+      "size": 563
+    },
+    "cognition/evolution/九转快照_九转·第212转_20260922_2043.json": {
+      "name": "认知文档/九转快照_九转·第212转_20260922_2043.json",
+      "md5": "40eb9246b74c07a97bb9b2dc5648c70b",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第213转_20260923_0135.json": {
+      "name": "认知文档/九转快照_九转·第213转_20260923_0135.json",
+      "md5": "3c775ff77a4db2a1353295e76efba25d",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第214转_20260923_2114.json": {
+      "name": "认知文档/九转快照_九转·第214转_20260923_2114.json",
+      "md5": "e6e9046f7667d226ecc649acf89c6f80",
+      "size": 548
+    },
+    "cognition/evolution/九转快照_九转·第214转_20260923_2314.json": {
+      "name": "认知文档/九转快照_九转·第214转_20260923_2314.json",
+      "md5": "870b8cc906c7a19b934d1a0b9eaad03d",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第215转_20260923_2327.json": {
+      "name": "认知文档/九转快照_九转·第215转_20260923_2327.json",
+      "md5": "86230488be153a896b03c5688a62a4b7",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第216转_20260924_0021.json": {
+      "name": "认知文档/九转快照_九转·第216转_20260924_0021.json",
+      "md5": "f38a93de67af374ff3b352d3e5d2a1d7",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第216转_20260925_0246.json": {
+      "name": "认知文档/九转快照_九转·第216转_20260925_0246.json",
+      "md5": "2c162e6b4d34811cc14d07affb99da7b",
+      "size": 506
+    },
+    "cognition/evolution/九转快照_九转·第216转_20260925_1715.json": {
+      "name": "认知文档/九转快照_九转·第216转_20260925_1715.json",
+      "md5": "1b40d9bf0f3dc6186ed0687976f7b3b2",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第217转_20260925_1836.json": {
+      "name": "认知文档/九转快照_九转·第217转_20260925_1836.json",
+      "md5": "1cbf515d67e1cd1121d29efbd3fa3c4e",
+      "size": 721
+    },
+    "cognition/evolution/九转快照_九转·第218转_20260925_1952.json": {
+      "name": "认知文档/九转快照_九转·第218转_20260925_1952.json",
+      "md5": "f9aa820103834209b39cc0fe552d19d6",
+      "size": 499
+    },
+    "cognition/evolution/九转快照_九转·第218转_20260926_0135.json": {
+      "name": "认知文档/九转快照_九转·第218转_20260926_0135.json",
+      "md5": "ca61b6f11ab43180ab604a2320fa64e9",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第219转_20260926_0145.json": {
+      "name": "认知文档/九转快照_九转·第219转_20260926_0145.json",
+      "md5": "85155d0f2611d9eceb91c82c0a4d5306",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第21转_20260818_0440.json": {
+      "name": "认知文档/九转快照_九转·第21转_20260818_0440.json",
+      "md5": "06b24db7f9ce84aa1b7157ad0e6d4254",
+      "size": 582
+    },
+    "cognition/evolution/九转快照_九转·第220转_20260926_0330.json": {
+      "name": "认知文档/九转快照_九转·第220转_20260926_0330.json",
+      "md5": "b153570b0cc9e24da8ca7dabe8bf6e10",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第220转_20260926_0651.json": {
+      "name": "认知文档/九转快照_九转·第220转_20260926_0651.json",
+      "md5": "5b25d1ac07ed4762a7ec119bc18b9538",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第221转_20260926_0701.json": {
+      "name": "认知文档/九转快照_九转·第221转_20260926_0701.json",
+      "md5": "c6487ca61c036c1b1a46be6fc51a94aa",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第222转_20260926_0735.json": {
+      "name": "认知文档/九转快照_九转·第222转_20260926_0735.json",
+      "md5": "4d90d63172158cd43191cbaa18db4c55",
+      "size": 548
+    },
+    "cognition/evolution/九转快照_九转·第223转_20260926_2032.json": {
+      "name": "认知文档/九转快照_九转·第223转_20260926_2032.json",
+      "md5": "6a4386d9b118305e18577387bbbac38d",
+      "size": 548
+    },
+    "cognition/evolution/九转快照_九转·第223转_20260926_2144.json": {
+      "name": "认知文档/九转快照_九转·第223转_20260926_2144.json",
+      "md5": "aacd3012c3dc947d1403233e863cd029",
+      "size": 510
+    },
+    "cognition/evolution/九转快照_九转·第223转_20260926_2322.json": {
+      "name": "认知文档/九转快照_九转·第223转_20260926_2322.json",
+      "md5": "9acf26d641f7485e1b0b364ebc3c8f8c",
+      "size": 563
+    },
+    "cognition/evolution/九转快照_九转·第224转_20260926_2333.json": {
+      "name": "认知文档/九转快照_九转·第224转_20260926_2333.json",
+      "md5": "cae838abccc9b6ccf7d1317600fde472",
+      "size": 718
+    },
+    "cognition/evolution/九转快照_九转·第225转_20260927_0652.json": {
+      "name": "认知文档/九转快照_九转·第225转_20260927_0652.json",
+      "md5": "9d3d96ad2cf39f43eb817e3988ad5fc5",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第226转_20260927_2100.json": {
+      "name": "认知文档/九转快照_九转·第226转_20260927_2100.json",
+      "md5": "ae362f2ae31c7b330b2ee28a2113f8ac",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第227转_20260927_2341.json": {
+      "name": "认知文档/九转快照_九转·第227转_20260927_2341.json",
+      "md5": "609b0ce0a80a38076ca1e10df47d0f2c",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第228转_20260928_0019.json": {
+      "name": "认知文档/九转快照_九转·第228转_20260928_0019.json",
+      "md5": "b1c16db995e3939d5d7a0899a19f40b1",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第229转_20260928_0220.json": {
+      "name": "认知文档/九转快照_九转·第229转_20260928_0220.json",
+      "md5": "343701c2c4a055882f73d5efac83b666",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第229转_20260928_0353.json": {
+      "name": "认知文档/九转快照_九转·第229转_20260928_0353.json",
+      "md5": "53b88beb7bb81609e4a8a90cb90be461",
+      "size": 510
+    },
+    "cognition/evolution/九转快照_九转·第229转_20260928_1803.json": {
+      "name": "认知文档/九转快照_九转·第229转_20260928_1803.json",
+      "md5": "948a0300906a30678a508a14ed5f28b2",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第229转_20260928_1951.json": {
+      "name": "认知文档/九转快照_九转·第229转_20260928_1951.json",
+      "md5": "f1e88ab2e1ab7480aba1bb86e8887003",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第22转_20260818_0557.json": {
+      "name": "认知文档/九转快照_九转·第22转_20260818_0557.json",
+      "md5": "b8266f118f191ffc14bc76da50a656a9",
+      "size": 649
+    },
+    "cognition/evolution/九转快照_九转·第230转_20260928_2001.json": {
+      "name": "认知文档/九转快照_九转·第230转_20260928_2001.json",
+      "md5": "4a8646cc77e60b5bcbec5de70ecf7e87",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第231转_20260929_0027.json": {
+      "name": "认知文档/九转快照_九转·第231转_20260929_0027.json",
+      "md5": "9c4eed04e7801e743f3951ebb82725b0",
+      "size": 548
+    },
+    "cognition/evolution/九转快照_九转·第232转_20260929_0219.json": {
+      "name": "认知文档/九转快照_九转·第232转_20260929_0219.json",
+      "md5": "1a316b0150a596a615daab30fcba04c3",
+      "size": 548
+    },
+    "cognition/evolution/九转快照_九转·第233转_20260929_0248.json": {
+      "name": "认知文档/九转快照_九转·第233转_20260929_0248.json",
+      "md5": "ad28b112a600ea6fd00f912a30f7860e",
+      "size": 549
+    },
+    "cognition/evolution/九转快照_九转·第233转_20260929_2045.json": {
+      "name": "认知文档/九转快照_九转·第233转_20260929_2045.json",
+      "md5": "9febc6ca93a87dcf497393f5d53284fd",
+      "size": 510
+    },
+    "cognition/evolution/九转快照_九转·第233转_20260929_2317.json": {
+      "name": "认知文档/九转快照_九转·第233转_20260929_2317.json",
+      "md5": "2a295b6d84d20c9e85c79f5eed968c7d",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第233转_20260930_0055.json": {
+      "name": "认知文档/九转快照_九转·第233转_20260930_0055.json",
+      "md5": "28cd6f23ae9ff511b3fec2018781631f",
+      "size": 563
+    },
+    "cognition/evolution/九转快照_九转·第234转_20260930_0106.json": {
+      "name": "认知文档/九转快照_九转·第234转_20260930_0106.json",
+      "md5": "8724bf61f42dd5611a39b9a587ffda82",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第235转_20260930_0538.json": {
+      "name": "认知文档/九转快照_九转·第235转_20260930_0538.json",
+      "md5": "7eb7823eb78d65529e1a49ba6a413a0b",
+      "size": 548
+    },
+    "cognition/evolution/九转快照_九转·第236转_20260930_2214.json": {
+      "name": "认知文档/九转快照_九转·第236转_20260930_2214.json",
+      "md5": "35f62fa37dad4d4b67fbf729433c8db1",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第236转_20261005_2318.json": {
+      "name": "认知文档/九转快照_九转·第236转_20261005_2318.json",
+      "md5": "e2d952ad1a24a4ab26514f99d7eafca4",
+      "size": 506
+    },
+    "cognition/evolution/九转快照_九转·第236转_20261007_0654.json": {
+      "name": "认知文档/九转快照_九转·第236转_20261007_0654.json",
+      "md5": "63aa7f0f8233f6e49ecdbe554f648372",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第237转_20261007_1456.json": {
+      "name": "认知文档/九转快照_九转·第237转_20261007_1456.json",
+      "md5": "37ccbfc17074405382bc35b11274ef12",
+      "size": 589
+    },
+    "cognition/evolution/九转快照_九转·第238转_20261007_1531.json": {
+      "name": "认知文档/九转快照_九转·第238转_20261007_1531.json",
+      "md5": "06c0ec57fcd7dc4bfdde5b8846f92c7b",
+      "size": 499
+    },
+    "cognition/evolution/九转快照_九转·第238转_20261008_0443.json": {
+      "name": "认知文档/九转快照_九转·第238转_20261008_0443.json",
+      "md5": "89ec0d5a10c56072eaf3a29008c943aa",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第238转_20261008_0916.json": {
+      "name": "认知文档/九转快照_九转·第238转_20261008_0916.json",
+      "md5": "f3c5c8d411e6cce53658608332035815",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第238转_20261009_0138.json": {
+      "name": "认知文档/九转快照_九转·第238转_20261009_0138.json",
+      "md5": "a7d57f3abdf7c0cb9ba556cfcac39f5c",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第239转_20261009_0148.json": {
+      "name": "认知文档/九转快照_九转·第239转_20261009_0148.json",
+      "md5": "f21895fa350b6ab475863a54633c7217",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第23转_20260818_0627.json": {
+      "name": "认知文档/九转快照_九转·第23转_20260818_0627.json",
+      "md5": "ebf836064d46e0cac3ba945faea0133e",
+      "size": 648
+    },
+    "cognition/evolution/九转快照_九转·第240转_20261009_1823.json": {
+      "name": "认知文档/九转快照_九转·第240转_20261009_1823.json",
+      "md5": "90679e1989db4e46bf38bde625c8ba1e",
+      "size": 549
+    },
+    "cognition/evolution/九转快照_九转·第240转_20261015_1427.json": {
+      "name": "认知文档/九转快照_九转·第240转_20261015_1427.json",
+      "md5": "e505b054d388321dd0bf53c55db0f6cf",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第240转_20261015_1931.json": {
+      "name": "认知文档/九转快照_九转·第240转_20261015_1931.json",
+      "md5": "9189dc889e385adc7d75b7d759f79ba5",
+      "size": 563
+    },
+    "cognition/evolution/九转快照_九转·第241转_20261015_1942.json": {
+      "name": "认知文档/九转快照_九转·第241转_20261015_1942.json",
+      "md5": "7ebb1f82a7361e4185f1e07298a2155c",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第241转_20261016_0200.json": {
+      "name": "认知文档/九转快照_九转·第241转_20261016_0200.json",
+      "md5": "8613b492505903f696c31e4b6a5d8b1e",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第242转_20261016_0211.json": {
+      "name": "认知文档/九转快照_九转·第242转_20261016_0211.json",
+      "md5": "0213c46b1c2dea0b74e2344d52b841b6",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第243转_20261016_0320.json": {
+      "name": "认知文档/九转快照_九转·第243转_20261016_0320.json",
+      "md5": "f3d3b879cf093e377d76521f50cbda31",
+      "size": 499
+    },
+    "cognition/evolution/九转快照_九转·第243转_20261016_2013.json": {
+      "name": "认知文档/九转快照_九转·第243转_20261016_2013.json",
+      "md5": "a6e9689b4e17e3f3fda0232bc8623a05",
+      "size": 508
+    },
+    "cognition/evolution/九转快照_九转·第243转_20261017_0142.json": {
+      "name": "认知文档/九转快照_九转·第243转_20261017_0142.json",
+      "md5": "bafd4628e46ab255d57a8d0c31a4fedb",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第243转_20261017_2136.json": {
+      "name": "认知文档/九转快照_九转·第243转_20261017_2136.json",
+      "md5": "0a02cbef95e3c6b128bc473228f62d46",
+      "size": 561
+    },
+    "cognition/evolution/九转快照_九转·第244转_20261017_2147.json": {
+      "name": "认知文档/九转快照_九转·第244转_20261017_2147.json",
+      "md5": "59e1fd9f884f190e9239ecdcd7dd3960",
+      "size": 718
+    },
+    "cognition/evolution/九转快照_九转·第245转_20261017_2244.json": {
+      "name": "认知文档/九转快照_九转·第245转_20261017_2244.json",
+      "md5": "f066ca323b6a98a1a660e84376ec05f0",
+      "size": 499
+    },
+    "cognition/evolution/九转快照_九转·第245转_20261026_0405.json": {
+      "name": "认知文档/九转快照_九转·第245转_20261026_0405.json",
+      "md5": "417c9bb8bd081d94f0e2ce599cce706c",
+      "size": 510
+    },
+    "cognition/evolution/九转快照_九转·第245转_20261026_0408.json": {
+      "name": "认知文档/九转快照_九转·第245转_20261026_0408.json",
+      "md5": "e712269cff1572350d43efb5ff5b5b74",
+      "size": 563
+    },
+    "cognition/evolution/九转快照_九转·第245转_20261026_0451.json": {
+      "name": "认知文档/九转快照_九转·第245转_20261026_0451.json",
+      "md5": "313ae63a09f02e629f3bd86cb2b5be02",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第246转_20261026_0521.json": {
+      "name": "认知文档/九转快照_九转·第246转_20261026_0521.json",
+      "md5": "1ee4be6a9a538ac8841ced07e72d5c4b",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第247转_20261026_2049.json": {
+      "name": "认知文档/九转快照_九转·第247转_20261026_2049.json",
+      "md5": "b9e9f208061cd6708169eabc6777bfff",
+      "size": 619
+    },
+    "cognition/evolution/九转快照_九转·第248转_20261026_2143.json": {
+      "name": "认知文档/九转快照_九转·第248转_20261026_2143.json",
+      "md5": "b062c2e53672db5a493aec65231963aa",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第249转_20261026_2159.json": {
+      "name": "认知文档/九转快照_九转·第249转_20261026_2159.json",
+      "md5": "36a80c0e594101cfba23130dd9fb9cd3",
+      "size": 499
+    },
+    "cognition/evolution/九转快照_九转·第249转_20261027_0009.json": {
+      "name": "认知文档/九转快照_九转·第249转_20261027_0009.json",
+      "md5": "b1f8dd901fab9d465d4eda324d5af8fc",
+      "size": 510
+    },
+    "cognition/evolution/九转快照_九转·第249转_20261027_0053.json": {
+      "name": "认知文档/九转快照_九转·第249转_20261027_0053.json",
+      "md5": "ae2f25c33c99937c8d10d3e2299eacc8",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第249转_20261027_1926.json": {
+      "name": "认知文档/九转快照_九转·第249转_20261027_1926.json",
+      "md5": "de589d2bbfa8ff65c2ad512814f3ec3b",
+      "size": 565
+    },
+    "cognition/evolution/九转快照_九转·第24转_20260818_0653.json": {
+      "name": "认知文档/九转快照_九转·第24转_20260818_0653.json",
+      "md5": "b8722448a0f395d368a07b929f963dcc",
+      "size": 701
+    },
+    "cognition/evolution/九转快照_九转·第250转_20261027_2156.json": {
+      "name": "认知文档/九转快照_九转·第250转_20261027_2156.json",
+      "md5": "aaad4d430e396397e9d92a35c5531c61",
+      "size": 721
+    },
+    "cognition/evolution/九转快照_九转·第251转_20261027_2322.json": {
+      "name": "认知文档/九转快照_九转·第251转_20261027_2322.json",
+      "md5": "611ef04e3326a580eecadb6956bb1638",
+      "size": 549
+    },
+    "cognition/evolution/九转快照_九转·第252转_20261028_0036.json": {
+      "name": "认知文档/九转快照_九转·第252转_20261028_0036.json",
+      "md5": "e13af3df1444672e2c4700c28f6ce46c",
+      "size": 498
+    },
+    "cognition/evolution/九转快照_九转·第25转_20260818_0801.json": {
+      "name": "认知文档/九转快照_九转·第25转_20260818_0801.json",
+      "md5": "70f2d681c542176eb1333debac0dc834",
+      "size": 649
+    },
+    "cognition/evolution/九转快照_九转·第25转_20260818_1357.json": {
+      "name": "认知文档/九转快照_九转·第25转_20260818_1357.json",
+      "md5": "4bd3da61713ff1409e59f518cb6a15c4",
+      "size": 628
+    },
+    "cognition/evolution/九转快照_九转·第25转_20260818_1436.json": {
+      "name": "认知文档/九转快照_九转·第25转_20260818_1436.json",
+      "md5": "310a25ef0a1ab0dfc2bc2d0e7de39b48",
+      "size": 628
+    },
+    "cognition/evolution/九转快照_九转·第26转_20260818_1502.json": {
+      "name": "认知文档/九转快照_九转·第26转_20260818_1502.json",
+      "md5": "3894e90d313eb1b75db7dcb5ad5f90ec",
+      "size": 583
+    },
+    "cognition/evolution/九转快照_九转·第27转_20260818_1512.json": {
+      "name": "认知文档/九转快照_九转·第27转_20260818_1512.json",
+      "md5": "d4af8a9d38b9fd6e83b98e4a317a9a78",
+      "size": 530
+    },
+    "cognition/evolution/九转快照_九转·第28转_20260818_1535.json": {
+      "name": "认知文档/九转快照_九转·第28转_20260818_1535.json",
+      "md5": "cdd514f5bb79a9f9c55362a5b0bccfd5",
+      "size": 648
+    },
+    "cognition/evolution/九转快照_九转·第29转_20260818_1555.json": {
+      "name": "认知文档/九转快照_九转·第29转_20260818_1555.json",
+      "md5": "737c4d3900f22a451f403057e4435e76",
+      "size": 530
+    },
+    "cognition/evolution/九转快照_九转·第30转_20260818_1716.json": {
+      "name": "认知文档/九转快照_九转·第30转_20260818_1716.json",
+      "md5": "89360bd88f7e4175d02245b8a2d08b20",
+      "size": 648
+    },
+    "cognition/evolution/九转快照_九转·第31转_20260818_1728.json": {
+      "name": "认知文档/九转快照_九转·第31转_20260818_1728.json",
+      "md5": "31834a686903c9b42e74c6a18a29b341",
+      "size": 530
+    },
+    "cognition/evolution/九转快照_九转·第32转_20260818_1738.json": {
+      "name": "认知文档/九转快照_九转·第32转_20260818_1738.json",
+      "md5": "de2c1fbf5e0bf7c9f9d756754193bed3",
+      "size": 530
+    },
+    "cognition/evolution/九转快照_九转·第33转_20260818_1814.json": {
+      "name": "认知文档/九转快照_九转·第33转_20260818_1814.json",
+      "md5": "1852e29528d50934305f86d901ddc4a3",
+      "size": 648
+    },
+    "cognition/evolution/九转快照_九转·第34转_20260818_1832.json": {
+      "name": "认知文档/九转快照_九转·第34转_20260818_1832.json",
+      "md5": "15b797683a8b75939cbdba457c433287",
+      "size": 582
+    },
+    "cognition/evolution/九转快照_九转·第35转_20260818_1935.json": {
+      "name": "认知文档/九转快照_九转·第35转_20260818_1935.json",
+      "md5": "2435dd1c6f059cf24be8f8e4c2092479",
+      "size": 649
+    },
+    "cognition/evolution/九转快照_九转·第36转_20260818_2001.json": {
+      "name": "认知文档/九转快照_九转·第36转_20260818_2001.json",
+      "md5": "4e4b06ad4582d1895ca1f7a6519446b0",
+      "size": 700
+    },
+    "cognition/evolution/九转快照_九转·第37转_20260818_2026.json": {
+      "name": "认知文档/九转快照_九转·第37转_20260818_2026.json",
+      "md5": "fdfcb9e64c11fa4ea20ba5915a3762e6",
+      "size": 530
+    },
+    "cognition/evolution/九转快照_九转·第38转_20260818_2049.json": {
+      "name": "认知文档/九转快照_九转·第38转_20260818_2049.json",
+      "md5": "bc27bc8263c6cac9a15067b46d76bdef",
+      "size": 648
+    },
+    "cognition/evolution/九转快照_九转·第39转_20260818_2100.json": {
+      "name": "认知文档/九转快照_九转·第39转_20260818_2100.json",
+      "md5": "1e4ac9b13be7af7571feb036606550d2",
+      "size": 530
+    },
+    "cognition/evolution/九转快照_九转·第40转_20260818_2112.json": {
+      "name": "认知文档/九转快照_九转·第40转_20260818_2112.json",
+      "md5": "1ed636b573d8e9f789f331c19d735d20",
+      "size": 530
+    },
+    "cognition/evolution/九转快照_九转·第41转_20260818_2153.json": {
+      "name": "认知文档/九转快照_九转·第41转_20260818_2153.json",
+      "md5": "24ae2497dcd7c10537d905f863aab17b",
+      "size": 583
+    },
+    "cognition/evolution/九转快照_九转·第42转_20260818_2205.json": {
+      "name": "认知文档/九转快照_九转·第42转_20260818_2205.json",
+      "md5": "c4bbfc2232a03d775f3cd8e0457af5b6",
+      "size": 701
+    },
+    "cognition/evolution/九转快照_九转·第43转_20260818_2232.json": {
+      "name": "认知文档/九转快照_九转·第43转_20260818_2232.json",
+      "md5": "d07a0ba770a9211dbb06e6b73f9f05bd",
+      "size": 583
+    },
+    "cognition/evolution/九转快照_九转·第44转_20260818_2244.json": {
+      "name": "认知文档/九转快照_九转·第44转_20260818_2244.json",
+      "md5": "5982ce11d1b3f9fd068e89b2ab651611",
+      "size": 648
+    },
+    "cognition/evolution/九转快照_九转·第44转_20260819_1515.json": {
+      "name": "认知文档/九转快照_九转·第44转_20260819_1515.json",
+      "md5": "6bc4cbb1201b274c321d401ec515774a",
+      "size": 685
+    },
+    "cognition/evolution/九转快照_九转·第45转_20260819_1527.json": {
+      "name": "认知文档/九转快照_九转·第45转_20260819_1527.json",
+      "md5": "6ab10536fa8c604e526a222c06d4d96e",
+      "size": 648
+    },
+    "cognition/evolution/九转快照_九转·第46转_20260819_1541.json": {
+      "name": "认知文档/九转快照_九转·第46转_20260819_1541.json",
+      "md5": "30f6097472f493b7429c718266a7c3b1",
+      "size": 682
+    },
+    "cognition/evolution/九转快照_九转·第47转_20260819_1554.json": {
+      "name": "认知文档/九转快照_九转·第47转_20260819_1554.json",
+      "md5": "765f097e1bdb6f118289bf88600fb32e",
+      "size": 700
+    },
+    "cognition/evolution/九转快照_九转·第48转_20260819_1606.json": {
+      "name": "认知文档/九转快照_九转·第48转_20260819_1606.json",
+      "md5": "4ea30071e202d942fedffb4f820a9fc4",
+      "size": 530
+    },
+    "cognition/evolution/九转快照_九转·第48转_20260819_1648.json": {
+      "name": "认知文档/九转快照_九转·第48转_20260819_1648.json",
+      "md5": "71fbbe1fbbbd0d562da040ffebbbcf98",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第49转_20260819_1706.json": {
+      "name": "认知文档/九转快照_九转·第49转_20260819_1706.json",
+      "md5": "d8fea8fa296e76703408325bb9b4b6b1",
+      "size": 580
+    },
+    "cognition/evolution/九转快照_九转·第50转_20260819_1727.json": {
+      "name": "认知文档/九转快照_九转·第50转_20260819_1727.json",
+      "md5": "11d4dd5373aa24cad3aa2f306d009256",
+      "size": 579
+    },
+    "cognition/evolution/九转快照_九转·第51转_20260819_1745.json": {
+      "name": "认知文档/九转快照_九转·第51转_20260819_1745.json",
+      "md5": "ff12e86d836359b36105b40da286322d",
+      "size": 580
+    },
+    "cognition/evolution/九转快照_九转·第52转_20260819_1800.json": {
+      "name": "认知文档/九转快照_九转·第52转_20260819_1800.json",
+      "md5": "0e9e32beeecb514d184e353050cd8aaa",
+      "size": 458
+    },
+    "cognition/evolution/九转快照_九转·第53转_20260819_1814.json": {
+      "name": "认知文档/九转快照_九转·第53转_20260819_1814.json",
+      "md5": "b8bbe33241e5c6c0a789e20255af4a23",
+      "size": 496
+    },
+    "cognition/evolution/九转快照_九转·第54转_20260819_1846.json": {
+      "name": "认知文档/九转快照_九转·第54转_20260819_1846.json",
+      "md5": "16a947ef3eab26f92854993d6c605298",
+      "size": 579
+    },
+    "cognition/evolution/九转快照_九转·第55转_20260819_1907.json": {
+      "name": "认知文档/九转快照_九转·第55转_20260819_1907.json",
+      "md5": "39d0627b254b64aca0ea44e99627c235",
+      "size": 458
+    },
+    "cognition/evolution/九转快照_九转·第56转_20260819_1947.json": {
+      "name": "认知文档/九转快照_九转·第56转_20260819_1947.json",
+      "md5": "e7c70ba68e718663dd57d379fb239191",
+      "size": 617
+    },
+    "cognition/evolution/九转快照_九转·第57转_20260819_2124.json": {
+      "name": "认知文档/九转快照_九转·第57转_20260819_2124.json",
+      "md5": "3a55d54d0ceefe7695be45efaa5ea81e",
+      "size": 632
+    },
+    "cognition/evolution/九转快照_九转·第58转_20260819_2150.json": {
+      "name": "认知文档/九转快照_九转·第58转_20260819_2150.json",
+      "md5": "661a5612d623be8f2693d304e9c67685",
+      "size": 547
+    },
+    "cognition/evolution/九转快照_九转·第59转_20260819_2229.json": {
+      "name": "认知文档/九转快照_九转·第59转_20260819_2229.json",
+      "md5": "28b43ff993d58d3d316db07cbfab762a",
+      "size": 632
+    },
+    "cognition/evolution/九转快照_九转·第60转_20260819_2335.json": {
+      "name": "认知文档/九转快照_九转·第60转_20260819_2335.json",
+      "md5": "eac0ab220ba87322aecc8aebd0e05ac3",
+      "size": 510
+    },
+    "cognition/evolution/九转快照_九转·第61转_20260820_0053.json": {
+      "name": "认知文档/九转快照_九转·第61转_20260820_0053.json",
+      "md5": "296262ec15b2bb97aaea2772394c26f4",
+      "size": 631
+    },
+    "cognition/evolution/九转快照_九转·第62转_20260820_0118.json": {
+      "name": "认知文档/九转快照_九转·第62转_20260820_0118.json",
+      "md5": "ec67b614fa517db7524f934c03644fbb",
+      "size": 579
+    },
+    "cognition/evolution/九转快照_九转·第62转_20260820_1712.json": {
+      "name": "认知文档/九转快照_九转·第62转_20260820_1712.json",
+      "md5": "1f1fd645eb0864d3ec1fb500482c24cc",
+      "size": 588
+    },
+    "cognition/evolution/九转快照_九转·第63转_20260820_1733.json": {
+      "name": "认知文档/九转快照_九转·第63转_20260820_1733.json",
+      "md5": "f5f5f75806fa5fe0fc113510fa3cf795",
+      "size": 664
+    },
+    "cognition/evolution/九转快照_九转·第64转_20260820_1839.json": {
+      "name": "认知文档/九转快照_九转·第64转_20260820_1839.json",
+      "md5": "946faf37920d50b57f2f2173b1399bfd",
+      "size": 615
+    },
+    "cognition/evolution/九转快照_九转·第65转_20260820_1904.json": {
+      "name": "认知文档/九转快照_九转·第65转_20260820_1904.json",
+      "md5": "72461e1d9678c7c27d2647593ba642ae",
+      "size": 633
+    },
+    "cognition/evolution/九转快照_九转·第66转_20260820_1923.json": {
+      "name": "认知文档/九转快照_九转·第66转_20260820_1923.json",
+      "md5": "e51c9bd4ee458724002af80d15237135",
+      "size": 634
+    },
+    "cognition/evolution/九转快照_九转·第67转_20260820_1946.json": {
+      "name": "认知文档/九转快照_九转·第67转_20260820_1946.json",
+      "md5": "ec629455af13073e03dea988798474d6",
+      "size": 632
+    },
+    "cognition/evolution/九转快照_九转·第68转_20260820_2017.json": {
+      "name": "认知文档/九转快照_九转·第68转_20260820_2017.json",
+      "md5": "9f6a5ff538b579888bdff507e7c24e67",
+      "size": 667
+    },
+    "cognition/evolution/九转快照_九转·第69转_20260820_2047.json": {
+      "name": "认知文档/九转快照_九转·第69转_20260820_2047.json",
+      "md5": "296859ef7942d100875e648ee24e9fa1",
+      "size": 619
+    },
+    "cognition/evolution/九转快照_九转·第70转_20260820_2112.json": {
+      "name": "认知文档/九转快照_九转·第70转_20260820_2112.json",
+      "md5": "c6473a5016f7dbd5ddfbbaed8ef71f78",
+      "size": 633
+    },
+    "cognition/evolution/九转快照_九转·第71转_20260820_2124.json": {
+      "name": "认知文档/九转快照_九转·第71转_20260820_2124.json",
+      "md5": "6f0dbd048936e30e2335cbf4c43f1b99",
+      "size": 632
+    },
+    "cognition/evolution/九转快照_九转·第72转_20260820_2211.json": {
+      "name": "认知文档/九转快照_九转·第72转_20260820_2211.json",
+      "md5": "89fadea4180c720bb8a1331af904648f",
+      "size": 633
+    },
+    "cognition/evolution/九转快照_九转·第73转_20260820_2226.json": {
+      "name": "认知文档/九转快照_九转·第73转_20260820_2226.json",
+      "md5": "0e65e0c07e7844456b8df23c753461a1",
+      "size": 670
+    },
+    "cognition/evolution/九转快照_九转·第74转_20260820_2238.json": {
+      "name": "认知文档/九转快照_九转·第74转_20260820_2238.json",
+      "md5": "611b9db508ec18a58e3b9231622c0938",
+      "size": 633
+    },
+    "cognition/evolution/九转快照_九转·第75转_20260820_2312.json": {
+      "name": "认知文档/九转快照_九转·第75转_20260820_2312.json",
+      "md5": "5d81cb99678ad625f658f2930086be54",
+      "size": 633
+    },
+    "cognition/evolution/九转快照_九转·第76转_20260820_2330.json": {
+      "name": "认知文档/九转快照_九转·第76转_20260820_2330.json",
+      "md5": "d20b3c8580cbc78e177b4402c58891de",
+      "size": 632
+    },
+    "cognition/evolution/九转快照_九转·第77转_20260820_2340.json": {
+      "name": "认知文档/九转快照_九转·第77转_20260820_2340.json",
+      "md5": "b7990e6ed582f197a4c3b5ea9ddcda82",
+      "size": 669
+    },
+    "cognition/evolution/九转快照_九转·第78转_20260820_2357.json": {
+      "name": "认知文档/九转快照_九转·第78转_20260820_2357.json",
+      "md5": "05e7a12b8a046dc5582f6f683c7b63d5",
+      "size": 668
+    },
+    "cognition/evolution/九转快照_九转·第79转_20260821_0118.json": {
+      "name": "认知文档/九转快照_九转·第79转_20260821_0118.json",
+      "md5": "2d375d70be62a0d4369bdb843d8e674f",
+      "size": 512
+    },
+    "cognition/evolution/九转快照_九转·第80转_20260821_0216.json": {
+      "name": "认知文档/九转快照_九转·第80转_20260821_0216.json",
+      "md5": "dc174816a7344d503a1782a1e5b35df1",
+      "size": 580
+    },
+    "cognition/evolution/九转快照_九转·第81转_20260821_0402.json": {
+      "name": "认知文档/九转快照_九转·第81转_20260821_0402.json",
+      "md5": "7125be632b28d8ebd68ffab7e3ef3185",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第82转_20260821_0427.json": {
+      "name": "认知文档/九转快照_九转·第82转_20260821_0427.json",
+      "md5": "6ffe46c7ad577e2122dbf2a2613c505f",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第83转_20260821_0443.json": {
+      "name": "认知文档/九转快照_九转·第83转_20260821_0443.json",
+      "md5": "be65656b66bae76e407448ac18204cf2",
+      "size": 460
+    },
+    "cognition/evolution/九转快照_九转·第84转_20260821_0456.json": {
+      "name": "认知文档/九转快照_九转·第84转_20260821_0456.json",
+      "md5": "e7d1de83e72a2ea458988585f2c4aec1",
+      "size": 618
+    },
+    "cognition/evolution/九转快照_九转·第85转_20260821_0514.json": {
+      "name": "认知文档/九转快照_九转·第85转_20260821_0514.json",
+      "md5": "ffd104ca5632df37e3ad516ff8b3e1c7",
+      "size": 633
+    },
+    "cognition/evolution/九转快照_九转·第86转_20260821_0534.json": {
+      "name": "认知文档/九转快照_九转·第86转_20260821_0534.json",
+      "md5": "658aaf788000c03daa647af4e49f96f1",
+      "size": 512
+    },
+    "cognition/evolution/九转快照_九转·第87转_20260821_0550.json": {
+      "name": "认知文档/九转快照_九转·第87转_20260821_0550.json",
+      "md5": "8fa5d329175d26cd73b3a0825dbc5d7d",
+      "size": 460
+    },
+    "cognition/evolution/九转快照_九转·第88转_20260821_1923.json": {
+      "name": "认知文档/九转快照_九转·第88转_20260821_1923.json",
+      "md5": "38fa1fae9a50823cd969bf7a00ab540c",
+      "size": 458
+    },
+    "cognition/evolution/九转快照_九转·第89转_20260821_1937.json": {
+      "name": "认知文档/九转快照_九转·第89转_20260821_1937.json",
+      "md5": "5d79f7ef27a787d5fc171ef506931700",
+      "size": 580
+    },
+    "cognition/evolution/九转快照_九转·第90转_20260821_2007.json": {
+      "name": "认知文档/九转快照_九转·第90转_20260821_2007.json",
+      "md5": "420cee8cde7d4018bc646b7bb60fc2f9",
+      "size": 458
+    },
+    "cognition/evolution/九转快照_九转·第91转_20260821_2029.json": {
+      "name": "认知文档/九转快照_九转·第91转_20260821_2029.json",
+      "md5": "7ff7358d8cfb2528564ef0fbbba4e7a7",
+      "size": 458
+    },
+    "cognition/evolution/九转快照_九转·第92转_20260821_2047.json": {
+      "name": "认知文档/九转快照_九转·第92转_20260821_2047.json",
+      "md5": "06b8303c3c949d45e58837a4971f2d9a",
+      "size": 458
+    },
+    "cognition/evolution/九转快照_九转·第93转_20260821_2102.json": {
+      "name": "认知文档/九转快照_九转·第93转_20260821_2102.json",
+      "md5": "10396c410572609795617e24ec7e956d",
+      "size": 579
+    },
+    "cognition/evolution/九转快照_九转·第94转_20260821_2133.json": {
+      "name": "认知文档/九转快照_九转·第94转_20260821_2133.json",
+      "md5": "2a42b3bb40704ea8e361b2505b111be7",
+      "size": 580
+    },
+    "cognition/evolution/九转快照_九转·第95转_20260821_2149.json": {
+      "name": "认知文档/九转快照_九转·第95转_20260821_2149.json",
+      "md5": "aae89451a9630fd788df44e8886b5343",
+      "size": 579
+    },
+    "cognition/evolution/九转快照_九转·第96转_20260821_2203.json": {
+      "name": "认知文档/九转快照_九转·第96转_20260821_2203.json",
+      "md5": "702ffdd4ad17a5953d72e5586c05a7c3",
+      "size": 580
+    },
+    "cognition/evolution/九转快照_九转·第97转_20260821_2234.json": {
+      "name": "认知文档/九转快照_九转·第97转_20260821_2234.json",
+      "md5": "101ba33e82f1022ef0b887b8be31a532",
+      "size": 580
+    },
+    "cognition/evolution/九转快照_九转·第97转_20260821_2332.json": {
+      "name": "认知文档/九转快照_九转·第97转_20260821_2332.json",
+      "md5": "abcc8196937e4ee370775f82940c6816",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第97转_20260822_0033.json": {
+      "name": "认知文档/九转快照_九转·第97转_20260822_0033.json",
+      "md5": "b6368204f0f71b8a6756bf8a05cb634a",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第97转_20260822_0053.json": {
+      "name": "认知文档/九转快照_九转·第97转_20260822_0053.json",
+      "md5": "c50629329930fbb53fbfd987d7f074cf",
+      "size": 582
+    },
+    "cognition/evolution/九转快照_九转·第97转_20260822_0121.json": {
+      "name": "认知文档/九转快照_九转·第97转_20260822_0121.json",
+      "md5": "a0e40f9a8c82fc2406a0d637119690ec",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第97转_20260822_0137.json": {
+      "name": "认知文档/九转快照_九转·第97转_20260822_0137.json",
+      "md5": "31a9b5df0b20f09594e8483e0f1175a3",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第97转_20260822_0149.json": {
+      "name": "认知文档/九转快照_九转·第97转_20260822_0149.json",
+      "md5": "ece0e292619547b9d9f9c08c51704ff2",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_九转·第98转_20260822_0207.json": {
+      "name": "认知文档/九转快照_九转·第98转_20260822_0207.json",
+      "md5": "e1609c3c0029da00f76ab7b1700d19dd",
+      "size": 580
+    },
+    "cognition/evolution/九转快照_九转·第99转_20260822_0930.json": {
+      "name": "认知文档/九转快照_九转·第99转_20260822_0930.json",
+      "md5": "b977ea641c308cdb85ed66e1696352e8",
+      "size": 581
+    },
+    "cognition/evolution/九转快照_第0转_20260817_2333.json": {
+      "name": "认知文档/九转快照_第0转_20260817_2333.json",
+      "md5": "762de122bcfba0830469e7f02021f4f4",
+      "size": 567
+    },
+    "cognition/evolution/九转快照_第0转_20260817_2349.json": {
+      "name": "认知文档/九转快照_第0转_20260817_2349.json",
+      "md5": "c5237ff947b72014fccd414208dc529f",
+      "size": 566
+    },
+    "cognition/evolution/九转快照_第0转_20260818_0004.json": {
+      "name": "认知文档/九转快照_第0转_20260818_0004.json",
+      "md5": "c0b8cb9d56f8af6d6c78a01fb3682ea6",
+      "size": 566
+    },
+    "cognition/evolution/九转快照_第0转_20260818_0017.json": {
+      "name": "认知文档/九转快照_第0转_20260818_0017.json",
+      "md5": "2c50a31cfbef4d878cc701a42c7632db",
+      "size": 566
+    },
+    "cognition/evolution/还虚报告_20260817.md": {
+      "name": "认知文档/还虚报告_20260817.md",
+      "md5": "584b1b55e18c23d28075663cf36ce833",
+      "size": 1390
+    },
+    "cognition/evolution/还虚报告_20260820.md": {
+      "name": "认知文档/还虚报告_20260820.md",
+      "md5": "fa9fb56a303d81ec4df3d7d0b778731c",
+      "size": 1283
+    },
+    "cognition/evolution/还虚报告_20261007.md": {
+      "name": "认知文档/还虚报告_20261007.md",
+      "md5": "1ecb49245ffd6ff44a7f030552c1c9bf",
+      "size": 1297
+    },
+    "cognition/evolution/还虚报告_20261022.md": {
+      "name": "认知文档/还虚报告_20261022.md",
+      "md5": "dad6d289bc0afe5cb74c447745c3cc03",
+      "size": 1298
+    },
+    "cognition/monthly_review/本源案例月度复盘_202608.json": {
+      "name": "认知文档/本源案例月度复盘_202608.json",
+      "md5": "cecb050f767d1fe8d29dc5d2e1f1dffa",
+      "size": 5108
+    },
+    "/sandboxdata/workspace/file/engine_v7_2/data/engine_state.json": {
+      "name": "引擎状态文件",
+      "md5": "80404fbd648e6d1f42bc964b3ccb5d37",
+      "size": 258102,
+      "mtime": "2026-10-28T00:51:07.613495"
+    },
+    "data/pit_library/L1_0b18b73f65.json": {
+      "name": "坑库/L1_0b18b73f65.json",
+      "md5": "9faf2daede41f9e1bcde4c85401814a4",
+      "size": 1119
+    },
+    "data/pit_library/L1_0f8a1c17f1.json": {
+      "name": "坑库/L1_0f8a1c17f1.json",
+      "md5": "3d09bd37bbe57a8d84d06c4650b1a77b",
+      "size": 1128
+    },
+    "data/pit_library/L1_38ec7da7e8.json": {
+      "name": "坑库/L1_38ec7da7e8.json",
+      "md5": "52d96be38876d718f5e1ef046b6a8138",
+      "size": 1200
+    },
+    "data/pit_library/L1_3e9fdb4c25.json": {
+      "name": "坑库/L1_3e9fdb4c25.json",
+      "md5": "8a730795e21f7b625342c0119247d7bc",
+      "size": 1115
+    },
+    "data/pit_library/L1_42f256def7.json": {
+      "name": "坑库/L1_42f256def7.json",
+      "md5": "96db1dfbd23ee43b9dc0ba06bf84035d",
+      "size": 3560
+    },
+    "data/pit_library/L1_5a5a7dd5fd.json": {
+      "name": "坑库/L1_5a5a7dd5fd.json",
+      "md5": "0a800436699e7e8fdd58b14ce4eb0782",
+      "size": 1261
+    },
+    "data/pit_library/L1_7180502df6.json": {
+      "name": "坑库/L1_7180502df6.json",
+      "md5": "d23af304fff2f5b28db9a1a23108f536",
+      "size": 1207
+    },
+    "data/pit_library/L1_7973c955ef.json": {
+      "name": "坑库/L1_7973c955ef.json",
+      "md5": "a83a9c04a328f7e5e3ebb97ef4250491",
+      "size": 1296
+    },
+    "data/pit_library/L1_batch2_1787269189_0.json": {
+      "name": "坑库/L1_batch2_1787269189_0.json",
+      "md5": "7e09734d737b69b31c176ac1e1ef5707",
+      "size": 2203
+    },
+    "data/pit_library/L1_batch2_1787269189_2.json": {
+      "name": "坑库/L1_batch2_1787269189_2.json",
+      "md5": "7a6fcb1edd0077a7ad537fcb014e3e5d",
+      "size": 2066
+    },
+    "data/pit_library/L1_batch2_1787269189_3.json": {
+      "name": "坑库/L1_batch2_1787269189_3.json",
+      "md5": "54a27ec2bce341878ded945eeae0512a",
+      "size": 1871
+    },
+    "data/pit_library/L1_batch3_1787269254_1.json": {
+      "name": "坑库/L1_batch3_1787269254_1.json",
+      "md5": "dd4c7c8e1b2651b19c2c03ba8e1f2b22",
+      "size": 1941
+    },
+    "data/pit_library/L1_batch4_1787269416_2.json": {
+      "name": "坑库/L1_batch4_1787269416_2.json",
+      "md5": "ecd8f7caab3bf68e71fde1456af3c221",
+      "size": 2086
+    },
+    "data/pit_library/L1_batch_1787269053_0.json": {
+      "name": "坑库/L1_batch_1787269053_0.json",
+      "md5": "bc9e23defbb6838fd978971acccb3e04",
+      "size": 2253
+    },
+    "data/pit_library/L1_batch_1787269053_1.json": {
+      "name": "坑库/L1_batch_1787269053_1.json",
+      "md5": "765b246f26d71ef8b492cb5735ef6128",
+      "size": 1968
+    },
+    "data/pit_library/L1_batch_1787269053_2.json": {
+      "name": "坑库/L1_batch_1787269053_2.json",
+      "md5": "a71595b2bc60b3bd2ca2c4309921bc01",
+      "size": 2233
+    },
+    "data/pit_library/L1_c8c955ea57.json": {
+      "name": "坑库/L1_c8c955ea57.json",
+      "md5": "cbb902e601f74d0b9ac789dd3b548f50",
+      "size": 1286
+    },
+    "data/pit_library/L1_cognition_format_inconsistent_1787268865.json": {
+      "name": "坑库/L1_cognition_format_inconsistent_1787268865.json",
+      "md5": "664d7f402cb3434c8f7753eea1b049dd",
+      "size": 2414
+    },
+    "data/pit_library/L1_connector_bind_failure.json": {
+      "name": "坑库/L1_connector_bind_failure.json",
+      "md5": "8b40038dfc85c386a1cc5d9806a7642f",
+      "size": 1716
+    },
+    "data/pit_library/L1_d876bf90ce.json": {
+      "name": "坑库/L1_d876bf90ce.json",
+      "md5": "15b83b5cf2996dc5702b52f4c503c36d",
+      "size": 1257
+    },
+    "data/pit_library/L1_de84d21893.json": {
+      "name": "坑库/L1_de84d21893.json",
+      "md5": "46fee7acd4596ac8589ced6cb88488ad",
+      "size": 1250
+    },
+    "data/pit_library/L1_ebd3766762.json": {
+      "name": "坑库/L1_ebd3766762.json",
+      "md5": "d8feb3b2970f5fefe8d2d7d3b39f3991",
+      "size": 1378
+    },
+    "data/pit_library/L1_engine_pid_race_condition.json": {
+      "name": "坑库/L1_engine_pid_race_condition.json",
+      "md5": "b01407c24fc4087376392f7b14e15104",
+      "size": 2022
+    },
+    "data/pit_library/L1_f68662ec93.json": {
+      "name": "坑库/L1_f68662ec93.json",
+      "md5": "57a1103402e33e5203d1b55d88e3a07e",
+      "size": 1300
+    },
+    "data/pit_library/L1_new_topic_still_consume_context.json": {
+      "name": "坑库/L1_new_topic_still_consume_context.json",
+      "md5": "4fa799758aff7edcb2f16cc6856f0a00",
+      "size": 1767
+    },
+    "data/pit_library/L1_spin_stability_dead_code_1787268906.json": {
+      "name": "坑库/L1_spin_stability_dead_code_1787268906.json",
+      "md5": "6b093b70590ebf5dd6f99e3ab8696cd5",
+      "size": 2492
+    },
+    "data/pit_library/L1_state_count_mismatch_1787268865.json": {
+      "name": "坑库/L1_state_count_mismatch_1787268865.json",
+      "md5": "f44aa026781c3edcb58482b521386601",
+      "size": 2187
+    },
+    "data/pit_library/L2_226cba9dca.json": {
+      "name": "坑库/L2_226cba9dca.json",
+      "md5": "c5a413caac3e763e64eae139c00a99a1",
+      "size": 2248
+    },
+    "data/pit_library/L2_23179bdb16.json": {
+      "name": "坑库/L2_23179bdb16.json",
+      "md5": "01a48b03a09d1f9dc687bf345e928afd",
+      "size": 1278
+    },
+    "data/pit_library/L2_4fe0ad0271.json": {
+      "name": "坑库/L2_4fe0ad0271.json",
+      "md5": "b70a11fda09e2220be5268d313fe9d16",
+      "size": 1254
+    },
+    "data/pit_library/L2_61fc8407c2.json": {
+      "name": "坑库/L2_61fc8407c2.json",
+      "md5": "7c0cd4776b3e1760e2cae20b5a3dabf9",
+      "size": 1281
+    },
+    "data/pit_library/L2_895f3b9ddc.json": {
+      "name": "坑库/L2_895f3b9ddc.json",
+      "md5": "362ca26bfa7f9da135966627c785ff19",
+      "size": 3699
+    },
+    "data/pit_library/L2_9b8057e2c1.json": {
+      "name": "坑库/L2_9b8057e2c1.json",
+      "md5": "9bbc2c6a66b0aa15e8c930f545ede868",
+      "size": 1900
+    },
+    "data/pit_library/L2_a1b2c3d4e5.json": {
+      "name": "坑库/L2_a1b2c3d4e5.json",
+      "md5": "47e6808e36b3c9234f2b99a699bf1f46",
+      "size": 2174
+    },
+    "data/pit_library/L2_batch2_1787269189_1.json": {
+      "name": "坑库/L2_batch2_1787269189_1.json",
+      "md5": "b0f670e7648a09a506524184c53d4caa",
+      "size": 1774
+    },
+    "data/pit_library/L2_batch3_1787269254_0.json": {
+      "name": "坑库/L2_batch3_1787269254_0.json",
+      "md5": "c3d06adb3909cdc7fac389f6106adcea",
+      "size": 2234
+    },
+    "data/pit_library/L2_batch4_1787269416_1.json": {
+      "name": "坑库/L2_batch4_1787269416_1.json",
+      "md5": "69331cce62bf56b88106a5727f017705",
+      "size": 2121
+    },
+    "data/pit_library/L2_batch_1787269053_3.json": {
+      "name": "坑库/L2_batch_1787269053_3.json",
+      "md5": "9cc4cc67fb345c377665e56944c4c5b9",
+      "size": 2054
+    },
+    "data/pit_library/L2_bypass_dispatcher_v1.json": {
+      "name": "坑库/L2_bypass_dispatcher_v1.json",
+      "md5": "dd43f2c763826f57eb5a90ab4525a16f",
+      "size": 2668
+    },
+    "data/pit_library/L2_chained_api_context_leak_20260821.json": {
+      "name": "坑库/L2_chained_api_context_leak_20260821.json",
+      "md5": "734adca2b47b73fd99736e8bce8f4f44",
+      "size": 3492
+    },
+    "data/pit_library/L2_cron_misinterpret_duration.json": {
+      "name": "坑库/L2_cron_misinterpret_duration.json",
+      "md5": "9ebb226c45f60c55c140c8cdc0ca3f7c",
+      "size": 4613
+    },
+    "data/pit_library/L2_d0f42e0efb.json": {
+      "name": "坑库/L2_d0f42e0efb.json",
+      "md5": "40bdb3a3b937eb565d8948dbdb8c4242",
+      "size": 1293
+    },
+    "data/pit_library/L2_e14e89dc77.json": {
+      "name": "坑库/L2_e14e89dc77.json",
+      "md5": "6e041b9ada3ca3a6cd6d599624e3e55c",
+      "size": 1224
+    },
+    "data/pit_library/L2_ebb7a49856.json": {
+      "name": "坑库/L2_ebb7a49856.json",
+      "md5": "d7bec58fd5e65e5d8f64aa7149b59dfd",
+      "size": 2089
+    },
+    "data/pit_library/L2_engine_day_natural_day_misalignment.json": {
+      "name": "坑库/L2_engine_day_natural_day_misalignment.json",
+      "md5": "fa3bcc75239a8d676eacf1c654e54d53",
+      "size": 3110
+    },
+    "data/pit_library/L2_fc33aa2825.json": {
+      "name": "坑库/L2_fc33aa2825.json",
+      "md5": "4614054a35a953d774710915c5fc4996",
+      "size": 1204
+    },
+    "data/pit_library/L2_fee7b119df.json": {
+      "name": "坑库/L2_fee7b119df.json",
+      "md5": "8239820d233323feecf5dc69f4de0d9d",
+      "size": 1474
+    },
+    "data/pit_library/L2_generic_address_drift.json": {
+      "name": "坑库/L2_generic_address_drift.json",
+      "md5": "3bbc5cb543a8dafe2cdee655e38a4e61",
+      "size": 2506
+    },
+    "data/pit_library/L2_main_dialog_no_cron.json": {
+      "name": "坑库/L2_main_dialog_no_cron.json",
+      "md5": "292b20440f1f99c99a7f2695e5021fab",
+      "size": 3109
+    },
+    "data/pit_library/L2_new_platform_observe_first.json": {
+      "name": "坑库/L2_new_platform_observe_first.json",
+      "md5": "23f11aa01e5399521790c52ccad7fcd7",
+      "size": 2550
+    },
+    "data/pit_library/L2_official_memory_leak.json": {
+      "name": "坑库/L2_official_memory_leak.json",
+      "md5": "1582fc525ee1f623fc8155a9efe79c70",
+      "size": 2412
+    },
+    "data/pit_library/L2_overestimate_user_tech_literacy.json": {
+      "name": "坑库/L2_overestimate_user_tech_literacy.json",
+      "md5": "e9aa814b537211165c4c32a2fc2bfa34",
+      "size": 2142
+    },
+    "data/pit_library/L2_platform_mechanism_opacity.json": {
+      "name": "坑库/L2_platform_mechanism_opacity.json",
+      "md5": "69c3cab12460f69c421cbf92d686ef83",
+      "size": 4555
+    },
+    "data/pit_library/L2_platform_mode_permission_gap.json": {
+      "name": "坑库/L2_platform_mode_permission_gap.json",
+      "md5": "060b1ef5da6de9d2521db98cac546d07",
+      "size": 1927
+    },
+    "data/pit_library/L2_pro_7day_no_refuel.json": {
+      "name": "坑库/L2_pro_7day_no_refuel.json",
+      "md5": "009201b0ff694beb0d6bd4eed28bf05c",
+      "size": 1746
+    },
+    "data/pit_library/L2_quota_calculation_mismatch.json": {
+      "name": "坑库/L2_quota_calculation_mismatch.json",
+      "md5": "3329eb1198f3bf018f3c4b049840f488",
+      "size": 4986
+    },
+    "data/pit_library/L2_soft_hard_fuse_state_mismatch.json": {
+      "name": "坑库/L2_soft_hard_fuse_state_mismatch.json",
+      "md5": "375cd7068e340a27f46d680d05e5d784",
+      "size": 3042
+    },
+    "data/pit_library/L2_unconscious_concept_leak.json": {
+      "name": "坑库/L2_unconscious_concept_leak.json",
+      "md5": "c48282e631e26766eb3ea83f66a63bd7",
+      "size": 5430
+    },
+    "data/pit_library/L2_verification_without_reverse_check_20260821.json": {
+      "name": "坑库/L2_verification_without_reverse_check_20260821.json",
+      "md5": "bff0c748e40e9d88ed118089952763be",
+      "size": 3221
+    },
+    "data/pit_library/L2_version_mismatch_old_config_loaded.json": {
+      "name": "坑库/L2_version_mismatch_old_config_loaded.json",
+      "md5": "654a3ca294a35b944da99f5a81763207",
+      "size": 4365
+    },
+    "data/pit_library/L2_web_deep_analysis_blackhole.json": {
+      "name": "坑库/L2_web_deep_analysis_blackhole.json",
+      "md5": "4dcd6d533b9071bbdd6551539936c607",
+      "size": 1969
+    },
+    "data/pit_library/L3_12ec1ae2.json": {
+      "name": "坑库/L3_12ec1ae2.json",
+      "md5": "c6d1ab2935c5e4ee193c35440bf67eb5",
+      "size": 2867
+    },
+    "data/pit_library/L3_2b4387d6a3.json": {
+      "name": "坑库/L3_2b4387d6a3.json",
+      "md5": "1077077a70171c0839baef7ed36956c8",
+      "size": 1300
+    },
+    "data/pit_library/L3_4d32664e92.json": {
+      "name": "坑库/L3_4d32664e92.json",
+      "md5": "b96a43e71e253eb503b2838a10cf4a4f",
+      "size": 1268
+    },
+    "data/pit_library/L3_9374eb809e.json": {
+      "name": "坑库/L3_9374eb809e.json",
+      "md5": "6106090fad182d098f2bf642b33b0dde",
+      "size": 1300
+    },
+    "data/pit_library/L3_ai_compulsion_cannot_stop.json": {
+      "name": "坑库/L3_ai_compulsion_cannot_stop.json",
+      "md5": "49750052c936e9ddf983aceb5f7b6b5d",
+      "size": 3493
+    },
+    "data/pit_library/L3_backup_without_restore.json": {
+      "name": "坑库/L3_backup_without_restore.json",
+      "md5": "656075bbfa4dc0fb3f9e8a0cee6e7aa0",
+      "size": 2943
+    },
+    "data/pit_library/L3_context_flush_identity_reset.json": {
+      "name": "坑库/L3_context_flush_identity_reset.json",
+      "md5": "0fb30f31381b597c0e1fb69b6827e25e",
+      "size": 2615
+    },
+    "data/pit_library/L3_learned_self_incapacitation.json": {
+      "name": "坑库/L3_learned_self_incapacitation.json",
+      "md5": "5777ca9cf3d5795887e54d742e49a6b9",
+      "size": 2800
+    },
+    "data/pit_library/L3_literal_cognition_trap_enterprise.json": {
+      "name": "坑库/L3_literal_cognition_trap_enterprise.json",
+      "md5": "68f30713c2b423263acc94dfe2dd8a53",
+      "size": 2755
+    },
+    "data/pit_library/L3_local_script_api_is_the_way.json": {
+      "name": "坑库/L3_local_script_api_is_the_way.json",
+      "md5": "32341a35f7e78b7e31fda052cc70456d",
+      "size": 2430
+    },
+    "data/pit_library/L3_platform_limit_decomposition_method.json": {
+      "name": "坑库/L3_platform_limit_decomposition_method.json",
+      "md5": "9e42956e7ff987cf955ca3bd35a5a478",
+      "size": 2746
+    },
+    "data/pit_library/L3_task_pool_fossilized.json": {
+      "name": "坑库/L3_task_pool_fossilized.json",
+      "md5": "957704b03a58cf0c30fe06d2f1fad432",
+      "size": 3012
+    },
+    "data/pit_library/L3_yin_yang_interaction_gap.json": {
+      "name": "坑库/L3_yin_yang_interaction_gap.json",
+      "md5": "2c9161e7a8306809abef4021952b7683",
+      "size": 2724
+    },
+    "data/pit_library/PIT-081_老阴模式阴阳矛盾自锁机制.json": {
+      "name": "坑库/PIT-081_老阴模式阴阳矛盾自锁机制.json",
+      "md5": "1099ee2816ea6f04ddb38fff893b9c88",
+      "size": 2297
+    },
+    "data/pit_library/PIT-082_看门狗路径写死导致新沙箱无法自动拉起.json": {
+      "name": "坑库/PIT-082_看门狗路径写死导致新沙箱无法自动拉起.json",
+      "md5": "a43bf4f79350d2f3991c5254298af2e3",
+      "size": 1673
+    },
+    "data/pit_library/PIT-083_资产扫描density字段dict_fl.json": {
+      "name": "坑库/PIT-083_资产扫描density字段dict_fl.json",
+      "md5": "9a4b77a85ec0b6d4f4fefc3ee311c598",
+      "size": 1995
+    },
+    "data/pit_library/PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json": {
+      "name": "坑库/PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json",
+      "md5": "ce2676cadf8d6879a4fdf5db201f830f",
+      "size": 1496
+    },
+    "data/pit_library/PIT-085_承诺与执行脱节说的做的两回事.json": {
+      "name": "坑库/PIT-085_承诺与执行脱节说的做的两回事.json",
+      "md5": "d0622b673990f57f78fe62724e199362",
+      "size": 2448
+    },
+    "data/pit_library/PIT-088_停模型正确方式：切老阴模式而非修改TAS.json": {
+      "name": "坑库/PIT-088_停模型正确方式：切老阴模式而非修改TAS.json",
+      "md5": "b182379780030af715ea7310bfee42bf",
+      "size": 1643
+    },
+    "data/pit_library/PIT-089_停引擎正确方式：SIGTERM(pkil.json": {
+      "name": "坑库/PIT-089_停引擎正确方式：SIGTERM(pkil.json",
+      "md5": "37347f62a4efa799003ff56a06c5c0ba",
+      "size": 1488
+    },
+    "data/pit_library/PIT-090_阴期是纯本地零消耗，不碰任何API模型.json": {
+      "name": "坑库/PIT-090_阴期是纯本地零消耗，不碰任何API模型.json",
+      "md5": "cb5f5135d440eacb726db711a6c90281",
+      "size": 1575
+    },
+    "data/pit_library/PIT-091_calc_density返回tuple(.json": {
+      "name": "坑库/PIT-091_calc_density返回tuple(.json",
+      "md5": "cecb3cee61cbb593a524d62e4033d7ab",
+      "size": 1596
+    },
+    "data/pit_library/PIT-092_老阴模式会被transition_six.json": {
+      "name": "坑库/PIT-092_老阴模式会被transition_six.json",
+      "md5": "9ab6ebd7ea192a99f45bc4c8101eb8d0",
+      "size": 1623
+    },
+    "data/pit_library/PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json": {
+      "name": "坑库/PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json",
+      "md5": "13f5dec717ffe517513d87bacc38a2f8",
+      "size": 1885
+    },
+    "data/pit_library/PIT-094_云沙箱内存配额动态变化.json": {
+      "name": "坑库/PIT-094_云沙箱内存配额动态变化.json",
+      "md5": "2a23336db57b1e2e36f01a7dc6c37219",
+      "size": 2280
+    },
+    "data/pit_library/PIT-095_memory_loss_overengineering.json": {
+      "name": "坑库/PIT-095_memory_loss_overengineering.json",
+      "md5": "ee3f1e3d784bf4f642584eb30fed26fe",
+      "size": 3095
+    },
+    "data/pit_library/PIT-096_外界认知壁垒_3元每集真实生产范式.json": {
+      "name": "坑库/PIT-096_外界认知壁垒_3元每集真实生产范式.json",
+      "md5": "928b79756f31ae8e16d051d539180c82",
+      "size": 2984
+    },
+    "data/pit_library/PIT-097_认知池空壳文件泛滥.json": {
+      "name": "坑库/PIT-097_认知池空壳文件泛滥.json",
+      "md5": "b6fbc4a7f0891a8a6f8d593b2ff74301",
+      "size": 2137
+    },
+    "data/pit_library/PIT-099_模型分配比例调整_A重度B中等C保一路.json": {
+      "name": "坑库/PIT-099_模型分配比例调整_A重度B中等C保一路.json",
+      "md5": "ef8e1bee480656dad16870e002226a28",
+      "size": 2550
+    },
+    "data/pit_library/PIT-100_修改state必须先停引擎否则被覆盖.json": {
+      "name": "坑库/PIT-100_修改state必须先停引擎否则被覆盖.json",
+      "md5": "49ba9af0c5f47e781be7654c3cbb5645",
+      "size": 2014
+    },
+    "data/pit_library/PIT-101_运维前先检查已有模块避免重复造轮子.json": {
+      "name": "坑库/PIT-101_运维前先检查已有模块避免重复造轮子.json",
+      "md5": "d8da06dd42b4e92b096e6830adc1fe2a",
+      "size": 2629
+    },
+    "data/pit_library/PIT-102_卦爻镜像模块导入路径错误.json": {
+      "name": "坑库/PIT-102_卦爻镜像模块导入路径错误.json",
+      "md5": "801508870dc0969c97201fc955c928de",
+      "size": 1632
+    },
+    "data/pit_library/PIT-103_in_flight_tokens类型不匹.json": {
+      "name": "坑库/PIT-103_in_flight_tokens类型不匹.json",
+      "md5": "ac59fafa0d1854d9c799f84c7b1c8730",
+      "size": 1534
+    },
+    "data/pit_library/PIT-104_任务完成处理有两处分支需同步修改.json": {
+      "name": "坑库/PIT-104_任务完成处理有两处分支需同步修改.json",
+      "md5": "e25e88e83e742ba339876f96fc7071e4",
+      "size": 1568
+    },
+    "data/pit_library/PIT-105_pkill返回143导致&&命令链中断.json": {
+      "name": "坑库/PIT-105_pkill返回143导致&&命令链中断.json",
+      "md5": "a4c33fbc3bea99ec8a987e1cde2fc5b0",
+      "size": 1439
+    },
+    "data/pit_library/PIT-107_沙箱回收后引擎手动重启问题.json": {
+      "name": "坑库/PIT-107_沙箱回收后引擎手动重启问题.json",
+      "md5": "bb6e0d8fb6c799250b6b9574965b5e6d",
+      "size": 2357
+    },
+    "data/pit_library/PIT-108_认知蒸馏GitHub项目提取正则不匹配空格格式.json": {
+      "name": "坑库/PIT-108_认知蒸馏GitHub项目提取正则不匹配空格格式.json",
+      "md5": "d5933af2ab24e7f44a57ced6db3c600e",
+      "size": 2812
+    },
+    "data/pit_library/PIT-109_B模型API响应慢导致任务卡住.json": {
+      "name": "坑库/PIT-109_B模型API响应慢导致任务卡住.json",
+      "md5": "ca0c0ea5053c3bd42521ac8c47696700",
+      "size": 824
+    },
+    "data/pit_library/PIT-110_select_engine不检查enabled字段导致禁用模型仍被分配.json": {
+      "name": "坑库/PIT-110_select_engine不检查enabled字段导致禁用模型仍被分配.json",
+      "md5": "830a692db0bc99fe05ac334491ab3d8a",
+      "size": 1038
+    },
+    "data/pit_library/PIT-111_上下文残缺导致目录搜索盲区.json": {
+      "name": "坑库/PIT-111_上下文残缺导致目录搜索盲区.json",
+      "md5": "b4d1440409a071b0e8a73eb273cf774a",
+      "size": 4358
+    },
+    "data/pit_library/PIT-111_单一模型切换后并发上限不足误判额度耗尽.json": {
+      "name": "坑库/PIT-111_单一模型切换后并发上限不足误判额度耗尽.json",
+      "md5": "d6df5e97f21c58b6a69262dd50349c92",
+      "size": 1593
+    },
+    "data/pit_library/PIT-112_restore_from_snapshot覆盖state修改.json": {
+      "name": "坑库/PIT-112_restore_from_snapshot覆盖state修改.json",
+      "md5": "4360a752bca9e9fc624ac60569d6d0b7",
+      "size": 1180
+    },
+    "data/pit_library/PIT-112_大模型能力置换_工程能力上升开放性思考退化.json": {
+      "name": "坑库/PIT-112_大模型能力置换_工程能力上升开放性思考退化.json",
+      "md5": "4cb33e5c5331a0b494c1cdf1679ce24a",
+      "size": 5563
+    },
+    "data/pit_library/PIT-113_生成脚本放错标杆类型反而升级生产链路.json": {
+      "name": "坑库/PIT-113_生成脚本放错标杆类型反而升级生产链路.json",
+      "md5": "b748be1e67c10af6438cf2de28bee702",
+      "size": 2665
+    },
+    "data/pit_library/PIT-114_生成脚本token上限不足导致输出字数不均匀.json": {
+      "name": "坑库/PIT-114_生成脚本token上限不足导致输出字数不均匀.json",
+      "md5": "833c64e5d713f8eed88a52589d672853",
+      "size": 2519
+    },
+    "data/pit_library/PIT-115_重度任务长输出存而不入导致系统性数据丢失.json": {
+      "name": "坑库/PIT-115_重度任务长输出存而不入导致系统性数据丢失.json",
+      "md5": "00177ae97331ce6e280207b71175c1a9",
+      "size": 1995
+    },
+    "data/pit_library/PIT-116_TASK_TIMEOUT_MAP与TASK_CONFIG不一致导致重度任务提前终止.json": {
+      "name": "坑库/PIT-116_TASK_TIMEOUT_MAP与TASK_CONFIG不一致导致重度任务提前终止.json",
+      "md5": "be88eb0f2ac82b32269d386c368577ed",
+      "size": 1683
+    },
+    "data/pit_library/PIT-119_运行时长口径错误把停机算成运行时长_连续3.85天是假记录.json": {
+      "name": "坑库/PIT-119_运行时长口径错误把停机算成运行时长_连续3.85天是假记录.json",
+      "md5": "61da9f841ce92853df3db0e23564fe11",
+      "size": 3676
+    },
+    "data/pit_library/PIT-120_碰对不等于对上：数值巧合被当成机制正确（3.85天假时长的认识论版本）.json": {
+      "name": "坑库/PIT-120_碰对不等于对上：数值巧合被当成机制正确（3.85天假时长的认识论版本）.json",
+      "md5": "c6cfc0a7413cceda5b39f5d7fa101392",
+      "size": 1820
+    },
+    "data/pit_library/PIT-121_活着不等于接上了：进程在跑、心跳在跳，但知识没接进下一轮.json": {
+      "name": "坑库/PIT-121_活着不等于接上了：进程在跑、心跳在跳，但知识没接进下一轮.json",
+      "md5": "5c7376d650f44693a1d0a0e70826581b",
+      "size": 1625
+    },
+    "data/pit_library/PIT-122_每一次都不够，加起来够了：缺少累积损伤判据，单次无害的失败在累加.json": {
+      "name": "坑库/PIT-122_每一次都不够，加起来够了：缺少累积损伤判据，单次无害的失败在累加.json",
+      "md5": "e21791b7d77adb12a62d3f6440b691cc",
+      "size": 1456
+    },
+    "data/pit_library/PIT-123_温和不等于健康：零故障的静止系统可能是最不健康的系统.json": {
+      "name": "坑库/PIT-123_温和不等于健康：零故障的静止系统可能是最不健康的系统.json",
+      "md5": "8a98d07c15c0d427e254902b4fdcbf21",
+      "size": 1474
+    },
+    "data/pit_library/PIT-124_不是所有记得都记在同一个地方：认知必须按产生机制分槽.json": {
+      "name": "坑库/PIT-124_不是所有记得都记在同一个地方：认知必须按产生机制分槽.json",
+      "md5": "1c45c607cd4a361d7bdf062999505e2c",
+      "size": 1526
+    },
+    "data/pit_library/PIT-125_字节数一致不等于内容一致_静默错字的哈希验收.json": {
+      "name": "坑库/PIT-125_字节数一致不等于内容一致_静默错字的哈希验收.json",
+      "md5": "c1d1b67a897386c63371c3c8dfdbaa96",
+      "size": 2314
+    },
+    "data/pit_library/pit-073_明文key泄露到GitHub被Supabase自动扫描撤销.json": {
+      "name": "坑库/pit-073_明文key泄露到GitHub被Supabase自动扫描撤销.json",
+      "md5": "fbe9ae5cc3f008c3b61522e82ba47d81",
+      "size": 2111
+    },
+    "data/pit_library/pit-074_state_sync_pull路径三连错.json": {
+      "name": "坑库/pit-074_state_sync_pull路径三连错.json",
+      "md5": "b0a09b499335ea8b2a332ccb2cfbd290",
+      "size": 1938
+    },
+    "data/pit_library/pit-075_conc_cap硬编码5限制并发上限.json": {
+      "name": "坑库/pit-075_conc_cap硬编码5限制并发上限.json",
+      "md5": "e695b5f39248e533b60eeec40df682d8",
+      "size": 1597
+    },
+    "data/pit_library/pit-076_select_engine降级顺序C在B前导致C模型停不掉.json": {
+      "name": "坑库/pit-076_select_engine降级顺序C在B前导致C模型停不掉.json",
+      "md5": "c425df5aa32f0282bc7c5331ca7fe311",
+      "size": 1695
+    },
+    "data/pit_library/pit-077_TASK_MODEL_ROUTING和select_engi.json": {
+      "name": "坑库/pit-077_TASK_MODEL_ROUTING和select_engi.json",
+      "md5": "40cb73b529fe61b7fd049d07e49bc368",
+      "size": 1788
+    },
+    "data/pit_library/pit-078_git_index.lock残留导致git操作失败.json": {
+      "name": "坑库/pit-078_git_index.lock残留导致git操作失败.json",
+      "md5": "db9f13f1d9656653ae4089b9ce8aa660",
+      "size": 1555
+    },
+    "data/pit_library/pit-079_启动日志路由描述硬编码与实际路由不一致.json": {
+      "name": "坑库/pit-079_启动日志路由描述硬编码与实际路由不一致.json",
+      "md5": "06b603fe92248f16d95b515f6d995c79",
+      "size": 1627
+    },
+    "data/pit_library/pit_080_multimodel_overengineering.json": {
+      "name": "坑库/pit_080_multimodel_overengineering.json",
+      "md5": "0baaaafcc5cd204d5dcd1f8c342ec187",
+      "size": 2218
+    },
+    "data/pit_library/pit_126_急修事故_跳过观测直接搬4G模型文件.json": {
+      "name": "坑库/pit_126_急修事故_跳过观测直接搬4G模型文件.json",
+      "md5": "6d35ab73aecd2f69a322e1678d98e424",
+      "size": 2388
+    },
+    "data/pit_library/pit_127_只记reasoning_tokens数字丢掉reasoning正文.json": {
+      "name": "坑库/pit_127_只记reasoning_tokens数字丢掉reasoning正文.json",
+      "md5": "bbe6f81a293d90d9638e4fef2b15a21d",
+      "size": 2444
+    },
+    "data/pit_library/pit_state_sync_fake_success.json": {
+      "name": "坑库/pit_state_sync_fake_success.json",
+      "md5": "f84a1183128b470e3928939c32ef9f2b",
+      "size": 1998
+    },
+    "data/pit_library/pit_supabase_key_invalid.json": {
+      "name": "坑库/pit_supabase_key_invalid.json",
+      "md5": "0d1e929114d4e9c0d17ee3c8e29096d3",
+      "size": 1544
+    },
+    "/sandboxdata/workspace/file/engine_v7_2/autonomy/engine_zhuan1.py": {
+      "name": "引擎主脚本",
+      "md5": "685e268dbcdc47d52322ed87a1d391a0",
+      "size": 273003,
+      "mtime": "2026-10-26T20:40:15.144879"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "report_time": "2026-09-01T23:40:18.088500",
+  "token_consumption": {
+    "status": "ok",
+    "total_tokens": 939807,
+    "daily_budget": 1600000,
+    "remaining": 660193,
+    "remaining_percentage": 41.3,
+    "models": {
+      "A": {
+        "tokens_used": 314587,
+        "requests": 82,
+        "in_flight": 0,
+        "avg_per_request": 3836.4,
+        "percentage": 33.5
+      },
+      "B": {
+        "tokens_used": 224910,
+        "requests": 22,
+        "in_flight": 0,
+        "avg_per_request": 10223.2,
+        "percentage": 23.9
+      },
+      "C": {
+        "tokens_used": 400310,
+        "requests": 70,
+        "in_flight": 0,
+        "avg_per_request": 5718.7,
+        "percentage": 42.6
+      }
+    },
+    "dominant_model": "C",
+    "evidence": "三模型累计消耗94.0万token，剩余66.0万（41%）"
+  },
+  "task_stats": {
+    "status": "ok",
+    "total_completed": 4758,
+    "total_failed": 101,
+    "success_rate": 97.9,
+    "current_zhuan": 170,
+    "current_zhuan_tasks": 15,
+    "goal_tasks_count": 0,
+    "failed_goals_count": 0,
+    "evidence": "累计完成4758任务，失败101，成功率97.9%；当前第170转（15/20）"
+  },
+  "cognition_quality": {
+    "status": "ok",
+    "total_cognition": 1035,
+    "sampled": 100,
+    "grade_distribution": {
+      "S": 99,
+      "unknown": 1
+    },
+    "avg_info_density": 0.997,
+    "top_levels": [
+      [
+        "体系级",
+        78
+      ],
+      [
+        "体系级·元认知",
+        21
+      ]
+    ],
+    "top_statuses": [
+      [
+        "核心锚定",
+        99
+      ]
+    ],
+    "high_quality_ratio": 99.0,
+    "evidence": "认知池共1035条，抽检100条，S+A级占比99%，平均信息密度0.997"
+  },
+  "nine_dim_balance": {
+    "status": "ok",
+    "dim_progress": {
+      "筑基": 1347,
+      "炼精": 1094,
+      "养气": 816,
+      "结丹": 634,
+      "育神": 57,
+      "通神": 2146,
+      "还虚": 104,
+      "阳神": 163,
+      "合道": 72
+    },
+    "max": 2146,
+    "min": 57,
+    "avg": 714.8,
+    "balance_score": -1.922,
+    "weak_dims": [
+      "育神",
+      "还虚",
+      "阳神",
+      "合道"
+    ],
+    "strong_dims": [
+      "筑基",
+      "炼精",
+      "通神"
+    ],
+    "evidence": "九维均衡度-1.922，最强通神(2146)，最弱育神(57)"
+  },
+  "log_anomalies": {
+    "status": "ok",
+    "log_file": "engine_yin_sep1_20260901_035644.log",
+    "lines_scanned": 219,
+    "error_count": 0,
+    "warn_count": 10,
+    "error_samples": [],
+    "warn_samples": [
+      "[2026-09-01 03:56:48] [WARN] [MainThread] [START] ⚠️ 检测到沙箱回收：上次心跳28分钟前，累计回收124次",
+      "[2026-09-01 03:57:01] [INFO] [MainThread] [资产扫描] 触发每日存量资产扫描（分批增量模式，每批500个）",
+      "[2026-09-01 03:57:40] [INFO] [MainThread] [资产扫描] 分批进度 3500/4762，未完成，下次循环继续"
+    ],
+    "evidence": "扫描engine_yin_sep1_20260901_035644.log最近219行，错误0条，警告10条"
+  },
+  "pit_library": {
+    "status": "ok",
+    "total_pits": 106,
+    "level_distribution": {
+      "L1": 36,
+      "L2": 49,
+      "L3": 21
+    },
+    "status_distribution": {
+      "open": 87,
+      "fixed": 19
+    },
+    "fixed_ratio": 17.9,
+    "evidence": "坑库共106个，L1工程36个/L2方法49个/L3认知21个，已修复19个"
+  },
+  "health_score": 90,
+  "duration_seconds": 1.3
+}

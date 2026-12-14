@@ -1,0 +1,36 @@
+{
+  "cognition_semantic_dedup": [
+    {
+      "file1": "cog_1787263377.json",
+      "file2": "cog_1787263708.json",
+      "model_judgment": "不重复",
+      "raw_output": "不重复",
+      "valid": true
+    }
+  ],
+  "pit_rootcause_classify": [
+    {
+      "file": "L1_0b18b73f65.json",
+      "model_category": "状态不同步",
+      "raw_output": "状态不同步",
+      "valid": true,
+      "existing_level": "L1"
+    },
+    {
+      "file": "L1_0f8a1c17f1.json",
+      "model_category": "状态不同步",
+      "raw_output": "状态不同步",
+      "valid": true,
+      "existing_level": "L1"
+    },
+    {
+      "file": "L1_38ec7da7e8.json",
+      "model_category": "状态不同步",
+      "raw_output": "状态不同步",
+      "valid": true,
+      "existing_level": "L1"
+    }
+  ],
+  "bridge_stats": {},
+  "executed_at": "2026-08-24T18:52:42.269717"
+}

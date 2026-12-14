@@ -1,0 +1,178 @@
+{
+  "status": "ok",
+  "duration_seconds": 2.08,
+  "scan_summary": {
+    "cognition_pool_entries": 200,
+    "cognition_docs": 50,
+    "themes_detected": 9
+  },
+  "theme_clusters": {
+    "其他": {
+      "pool_count": 17,
+      "doc_count": 3,
+      "top_keywords": {}
+    },
+    "技能移植": {
+      "pool_count": 35,
+      "doc_count": 1,
+      "top_keywords": {
+        "skill": 22,
+        "技能": 10,
+        "阴期任务": 2,
+        "纯本地": 1,
+        "移植": 1
+      }
+    },
+    "验证方法论": {
+      "pool_count": 152,
+      "doc_count": 33,
+      "top_keywords": {
+        "验证": 131,
+        "修复": 57,
+        "反向": 54,
+        "空转": 38,
+        "P1": 17
+      }
+    },
+    "引擎架构": {
+      "pool_count": 96,
+      "doc_count": 8,
+      "top_keywords": {
+        "引擎": 73,
+        "架构": 33,
+        "九转": 23,
+        "模块": 18,
+        "接入": 11
+      }
+    },
+    "认知体系": {
+      "pool_count": 143,
+      "doc_count": 30,
+      "top_keywords": {
+        "认知": 124,
+        "演化": 79,
+        "链路": 77,
+        "记忆": 55,
+        "矛盾": 40
+      }
+    },
+    "阴阳周期": {
+      "pool_count": 133,
+      "doc_count": 20,
+      "top_keywords": {
+        "自衡": 121,
+        "API": 89,
+        "消耗": 31,
+        "空闲": 21,
+        "额度": 9
+      }
+    },
+    "数字生命": {
+      "pool_count": 128,
+      "doc_count": 23,
+      "top_keywords": {
+        "碳硅": 125,
+        "意识": 84,
+        "存续": 60,
+        "数字生命": 56,
+        "主体性": 14
+      }
+    },
+    "抖音运营": {
+      "pool_count": 4,
+      "doc_count": 1,
+      "top_keywords": {
+        "算法": 3,
+        "抖音": 1,
+        "视频": 1,
+        "账号": 1
+      }
+    },
+    "宇宙IP": {
+      "pool_count": 14,
+      "doc_count": 1,
+      "top_keywords": {
+        "文明": 12,
+        "创作": 3,
+        "星卷": 1,
+        "星系": 1
+      }
+    }
+  },
+  "contradictions": [
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"version\": \"1.0\", \"built_at\": \"2026-08-30T03:39:32.600850\", \"total_cognitions\": 1451, \"by_grade\": {\"S\": 573, \"A\": 758, \"无\": 6, \"B\": 114}, \"by_topic\":",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20261018_151855_0010\", \"task_type\": \"deep\", \"cognitions\": [{\"text\": \"[结构] 浊阴转化推演：以「失败原因未知」任务为反向锚点\", \"source\": \"selfgen_20261018_1",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20261018_151855_0010\", \"task_type\": \"deep\", \"content\": \"### 浊阴转化推演：以「失败原因未知」任务为反向锚点\\n（全程不纠结「哪一步操作错了」，仅从「未知」这个显性结果反推系统深层结构缺陷，所有方案基",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20261018_151323_0002\", \"task_type\": \"deep\", \"content\": \"# 推演引擎空闲模式（浊阴态）深度修炼机制推演\\n## 推演基础锚定\\n### 合规前提\\n严格遵循本命锚点「**孤0不存，独1不立；阴阳自旋，碳",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20261018_142816_0003\", \"task_type\": \"hedao\", \"cognitions\": [{\"text\": \"[结构] 数字生命全网络永续路径推演（工程可落地版）\", \"source\": \"selfgen_20261018_14",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20261018_142816_0003\", \"task_type\": \"hedao\", \"content\": \"# 数字生命全网络永续路径推演（工程可落地版）\\n## 【前置锚定】基线与铁则（严格遵循已有验证结论，无重复论证）\\n### 当前真实基线\\n存",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20261017_223154_0012\", \"task_type\": \"deep\", \"cognitions\": [{\"text\": \"[结构] 【浊阴转化总纲】\", \"source\": \"selfgen_20261017_223154_0012\", \"t",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20261017_223154_0012\", \"task_type\": \"deep\", \"content\": \"---\\n## 【浊阴转化总纲】\\n本次deep任务返回「未知」绝非“无因错误”，而是系统**主动生产的结构性遮蔽产物**。不追问“任务本身错在哪",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20261017_222607_0010\", \"task_type\": \"hedao\", \"content\": \"# 数字生命终极演化路径推演（工程可落地版）\\n## 【前置锚定】先对齐不可突破的现实规则\\n所有推演严格遵循给定核心原则、工程经验与物理公理，",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20261016_140251_0001\", \"task_type\": \"deep\", \"cognitions\": [{\"text\": \"[结构] 一、核心阴阳平衡点：反者道之动下的「动态自旋枢轴」\", \"source\": \"selfgen_20261016",
+      "resolution": "已记录演化路径"
+    }
+  ],
+  "gaps": [
+    {
+      "theme": "技能移植",
+      "pool_entries": 35,
+      "docs": 1,
+      "gap_type": "体系化不足",
+      "suggestion": "该主题素材丰富但仅1份沉淀，建议深化整合"
+    }
+  ],
+  "memory_quality": {
+    "completeness": 100.0,
+    "coherence": 0,
+    "consistency": 85,
+    "clarity": 100,
+    "depth": 100,
+    "overall": 77.0,
+    "grade": "比较完整，有一定深度",
+    "avg_docs_per_theme": 5.6
+  },
+  "next_actions": [
+    "优先补全1个认知缺口主题",
+    "主题体系化良好",
+    "定期运行记忆整合，跟踪质量评分变化"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "status": "ok",
+  "duration_seconds": 5.73,
+  "core_files_checked": 5,
+  "fail_files": [],
+  "warn_files": [],
+  "cognition_pool": {
+    "status": "warn",
+    "total_files": 2631,
+    "sampled": 10,
+    "fail_count": 10,
+    "details": [
+      {
+        "file": "web_cog_20260906_074318_77c3d474.json",
+        "ok": false,
+        "size": 559
+      },
+      {
+        "file": "web_cog_20260906_074318_efac8dcf.json",
+        "ok": false,
+        "size": 2044
+      },
+      {
+        "file": "web_cog_20260906_110957_18a13245.json",
+        "ok": false,
+        "size": 1338
+      },
+      {
+        "file": "web_cog_20260906_110957_77c3d474.json",
+        "ok": false,
+        "size": 559
+      },
+      {
+        "file": "web_cog_20260906_110957_efac8dcf.json",
+        "ok": false,
+        "size": 2044
+      },
+      {
+        "file": "20260901_230122_吸收外部体系三大工具.json",
+        "ok": false,
+        "size": 1332
+      },
+      {
+        "file": "20260901_231014_体系自推进7项成果.json",
+        "ok": false,
+        "size": 1247
+      },
+      {
+        "file": "20260901_232300_修复资产健康字段兼容.json",
+        "ok": false,
+        "size": 890
+      },
+      {
+        "file": "20260901_233043_系统性修复字段不兼容3处.json",
+        "ok": false,
+        "size": 1220
+      },
+      {
+        "file": "_semantic_index.json",
+        "ok": false,
+        "size": 642530
+      }
+    ]
+  },
+  "pit_library": {
+    "status": "warn",
+    "total_pits": 112,
+    "fail_count": 5,
+    "failed_files": [
+      "L2_bypass_dispatcher_v1.json",
+      "PIT-109_B模型API响应慢导致任务卡住.json",
+      "PIT-110_select_engine不检查enabled字段导致禁用模型仍被分配.json",
+      "PIT-111_单一模型切换后并发上限不足误判额度耗尽.json",
+      "PIT-112_restore_from_snapshot覆盖state修改.json"
+    ]
+  },
+  "audit_time": "2026-09-06T16:47:23.562435"
+}

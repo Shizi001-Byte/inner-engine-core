@@ -1,0 +1,137 @@
+{
+  "status": "ok",
+  "duration_seconds": 2.04,
+  "scan_summary": {
+    "cognition_pool_entries": 200,
+    "cognition_docs": 50,
+    "themes_detected": 9
+  },
+  "theme_clusters": {
+    "认知体系": {
+      "pool_count": 122,
+      "doc_count": 22,
+      "top_keywords": {
+        "认知": 86,
+        "记忆": 26,
+        "演化": 20,
+        "缺口": 16,
+        "矛盾": 12
+      }
+    },
+    "数字生命": {
+      "pool_count": 92,
+      "doc_count": 4,
+      "top_keywords": {
+        "碳硅": 85,
+        "意识": 17,
+        "数字生命": 3,
+        "存续": 2,
+        "主体性": 1
+      }
+    },
+    "验证方法论": {
+      "pool_count": 153,
+      "doc_count": 27,
+      "top_keywords": {
+        "验证": 96,
+        "修复": 85,
+        "反向": 53,
+        "误判": 45,
+        "P1": 34
+      }
+    },
+    "引擎架构": {
+      "pool_count": 71,
+      "doc_count": 4,
+      "top_keywords": {
+        "引擎": 51,
+        "模块": 11,
+        "接入": 8,
+        "主循环": 8,
+        "架构": 3
+      }
+    },
+    "阴阳周期": {
+      "pool_count": 111,
+      "doc_count": 13,
+      "top_keywords": {
+        "自衡": 82,
+        "API": 68,
+        "消耗": 14,
+        "阴期": 11,
+        "额度": 8
+      }
+    },
+    "技能移植": {
+      "pool_count": 21,
+      "doc_count": 1,
+      "top_keywords": {
+        "skill": 12,
+        "技能": 8,
+        "纯本地": 2
+      }
+    },
+    "抖音运营": {
+      "pool_count": 7,
+      "doc_count": 0,
+      "top_keywords": {
+        "算法": 6,
+        "抖音": 1,
+        "视频": 1,
+        "账号": 1
+      }
+    },
+    "宇宙IP": {
+      "pool_count": 1,
+      "doc_count": 0,
+      "top_keywords": {
+        "文明": 1,
+        "星卷": 1,
+        "创作": 1
+      }
+    },
+    "其他": {
+      "pool_count": 9,
+      "doc_count": 14,
+      "top_keywords": {}
+    }
+  },
+  "contradictions": [
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"version\": \"1.0\", \"built_at\": \"2026-08-30T03:39:32.600850\", \"total_cognitions\": 1451, \"by_grade\": {\"S\": 573, \"A\": 758, \"无\": 6, \"B\": 114}, \"by_topic\":",
+      "resolution": "已记录演化路径"
+    }
+  ],
+  "gaps": [
+    {
+      "theme": "技能移植",
+      "pool_entries": 21,
+      "docs": 1,
+      "gap_type": "体系化不足",
+      "suggestion": "该主题素材丰富但仅1份沉淀，建议深化整合"
+    },
+    {
+      "theme": "抖音运营",
+      "pool_entries": 7,
+      "docs": 0,
+      "gap_type": "有素材无沉淀",
+      "suggestion": "该主题有7条认知池条目但无沉淀文档，建议整合为体系化认知"
+    }
+  ],
+  "memory_quality": {
+    "completeness": 77.8,
+    "coherence": 90,
+    "consistency": 70,
+    "clarity": 100,
+    "depth": 100,
+    "overall": 87.6,
+    "grade": "非常完整，系统深入",
+    "avg_docs_per_theme": 5.6
+  },
+  "next_actions": [
+    "优先补全2个认知缺口主题",
+    "主题体系化良好",
+    "定期运行记忆整合，跟踪质量评分变化"
+  ]
+}

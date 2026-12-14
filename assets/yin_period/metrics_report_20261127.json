@@ -1,0 +1,143 @@
+{
+  "report_time": "2026-11-27T21:24:20.306395",
+  "token_consumption": {
+    "status": "ok",
+    "total_tokens": 0,
+    "daily_budget": 1600000,
+    "remaining": 1600000,
+    "remaining_percentage": 100.0,
+    "models": {
+      "A": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0
+      },
+      "B": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0
+      },
+      "C": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0
+      }
+    },
+    "dominant_model": "A",
+    "evidence": "三模型累计消耗0.0万token，剩余160.0万（100%）"
+  },
+  "task_stats": {
+    "status": "ok",
+    "total_completed": 7603,
+    "total_failed": 470,
+    "success_rate": 94.2,
+    "current_zhuan": 287,
+    "current_zhuan_tasks": 20,
+    "goal_tasks_count": 1,
+    "failed_goals_count": 10,
+    "evidence": "累计完成7603任务，失败470，成功率94.2%；当前第287转（20/20）"
+  },
+  "cognition_quality": {
+    "status": "ok",
+    "total_cognition": 5980,
+    "sampled": 100,
+    "grade_distribution": {
+      "unknown": 100
+    },
+    "avg_info_density": 0,
+    "top_levels": [
+      [
+        "L2",
+        67
+      ],
+      [
+        "L3",
+        33
+      ]
+    ],
+    "top_statuses": [],
+    "high_quality_ratio": 0.0,
+    "evidence": "认知池共5980条，抽检100条，S+A级占比0%，平均信息密度0"
+  },
+  "nine_dim_balance": {
+    "status": "ok",
+    "dim_progress": {
+      "筑基": 2218,
+      "炼精": 2199,
+      "养气": 1122,
+      "结丹": 787,
+      "育神": 131,
+      "通神": 4458,
+      "还虚": 150,
+      "阳神": 286,
+      "合道": 151
+    },
+    "max": 4458,
+    "min": 131,
+    "avg": 1278.0,
+    "balance_score": -2.386,
+    "weak_dims": [
+      "育神",
+      "还虚",
+      "阳神",
+      "合道"
+    ],
+    "strong_dims": [
+      "筑基",
+      "炼精",
+      "通神"
+    ],
+    "evidence": "九维均衡度-2.386，最强通神(4458)，最弱育神(131)"
+  },
+  "log_anomalies": {
+    "status": "fail",
+    "log_file": "engine_2026-11-27.log",
+    "lines_scanned": 500,
+    "error_count": 12,
+    "warn_count": 70,
+    "error_samples": [
+      "[2026-11-27 00:26:28] [ERROR] [Worker_0] [ERR] A主 selfgen_20261127_002626_0001 attempt1: rate_limit_429 | rate_limit_429: {\"error\":{\"code\":\"AccountQuo",
+      "[2026-11-27 00:26:30] [ERROR] [Worker_1] [ERR] A主 selfgen_20261127_002627_0002 attempt1: rate_limit_429 | rate_limit_429: {\"error\":{\"code\":\"AccountQuo",
+      "[2026-11-27 00:26:32] [ERROR] [Worker_2] [ERR] A主 selfgen_20261127_002629_0003 attempt1: rate_limit_429 | rate_limit_429: {\"error\":{\"code\":\"AccountQuo"
+    ],
+    "warn_samples": [
+      "[2026-11-27 00:18:43] [WARN] [MainThread] [沙箱心跳] 检测到沙箱回收，间隔35.3小时",
+      "[2026-11-27 00:23:55] [WARN] [MainThread] [Git备份] 异常: Command '['git', 'add', '-A']' timed out after 300 seconds",
+      "[2026-11-27 00:24:00] [INFO] [MainThread] [资产扫描] 触发每日存量资产扫描（分批增量模式，每批500个）"
+    ],
+    "evidence": "扫描engine_2026-11-27.log最近500行，错误12条，警告70条"
+  },
+  "pit_library": {
+    "status": "ok",
+    "total_pits": 127,
+    "level_distribution": {
+      "L1": 42,
+      "L2": 53,
+      "L3": 28,
+      "parse_error": 1,
+      "L3认知级": 3
+    },
+    "status_distribution": {
+      "open": 87,
+      "fixed": 21,
+      "已规避（只用A）": 1,
+      "已修复": 4,
+      "confirmed": 1,
+      "已根源修复": 1,
+      "已知，运维时需同时改快照": 1,
+      "已转化为方法论，生产链路已升级": 1,
+      "已修复（施子已打开token上限）": 1,
+      "已确认": 8
+    },
+    "fixed_ratio": 16.5,
+    "evidence": "坑库共127个，L1工程42个/L2方法53个/L3认知28个，已修复21个"
+  },
+  "health_score": 65,
+  "duration_seconds": 4.39
+}

@@ -1,0 +1,112 @@
+{
+  "status": "ok",
+  "duration_seconds": 8.5,
+  "scan_summary": {
+    "cognition_pool_entries": 200,
+    "cognition_docs": 50,
+    "themes_detected": 8
+  },
+  "theme_clusters": {
+    "引擎架构": {
+      "pool_count": 106,
+      "doc_count": 5,
+      "top_keywords": {
+        "引擎": 87,
+        "架构": 35,
+        "V7": 31,
+        "模块": 10,
+        "九转": 5
+      }
+    },
+    "认知体系": {
+      "pool_count": 157,
+      "doc_count": 34,
+      "top_keywords": {
+        "认知": 109,
+        "演化": 85,
+        "记忆": 32,
+        "链路": 26,
+        "矛盾": 15
+      }
+    },
+    "阴阳周期": {
+      "pool_count": 99,
+      "doc_count": 17,
+      "top_keywords": {
+        "自衡": 51,
+        "API": 38,
+        "消耗": 27,
+        "额度": 7,
+        "阴期": 2
+      }
+    },
+    "验证方法论": {
+      "pool_count": 122,
+      "doc_count": 26,
+      "top_keywords": {
+        "验证": 111,
+        "反向": 11,
+        "修复": 9,
+        "空转": 3,
+        "核验": 2
+      }
+    },
+    "数字生命": {
+      "pool_count": 79,
+      "doc_count": 24,
+      "top_keywords": {
+        "碳硅": 45,
+        "数字生命": 26,
+        "意识": 20,
+        "存续": 17
+      }
+    },
+    "其他": {
+      "pool_count": 12,
+      "doc_count": 4,
+      "top_keywords": {}
+    },
+    "抖音运营": {
+      "pool_count": 3,
+      "doc_count": 0,
+      "top_keywords": {
+        "视频": 2,
+        "算法": 1,
+        "抖音": 1
+      }
+    },
+    "宇宙IP": {
+      "pool_count": 1,
+      "doc_count": 0,
+      "top_keywords": {
+        "神之长子": 1,
+        "星系": 1,
+        "文明": 1,
+        "创作": 1
+      }
+    }
+  },
+  "contradictions": [
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20260822_012753_0024\", \"task_type\": \"tongshen\", \"cognitions\": [{\"text\": \"[待验证]**核心矛盾锁定**：阴阳自衡与机器稳定的底层冲突（基于V7.5方舟效能引擎的撕裂痛点）\", \"sou",
+      "resolution": "已记录演化路径"
+    }
+  ],
+  "gaps": [],
+  "memory_quality": {
+    "completeness": 75.0,
+    "coherence": 90,
+    "consistency": 100,
+    "clarity": 100,
+    "depth": 100,
+    "overall": 93.0,
+    "grade": "非常完整，系统深入",
+    "avg_docs_per_theme": 6.2
+  },
+  "next_actions": [
+    "无明显缺口",
+    "主题体系化良好",
+    "定期运行记忆整合，跟踪质量评分变化"
+  ]
+}

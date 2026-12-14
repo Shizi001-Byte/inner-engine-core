@@ -1,0 +1,81 @@
+{
+  "status": "ok",
+  "duration_seconds": 12.53,
+  "scanned_files": 30,
+  "archived": 29,
+  "duplicates": 1,
+  "errors": 0,
+  "category_distribution": {
+    "03-成品层": 2,
+    "02-认知层": 27
+  },
+  "index_before": 30,
+  "index_after": 59,
+  "integrity": {
+    "checked": 59,
+    "issues": [],
+    "issue_count": 0
+  },
+  "details": [
+    {
+      "status": "archived",
+      "file": "selfgen_20260911_112947_0001_成品.md",
+      "target": "archive/03-成品层/selfgen_20260911_112947_0001_成品.md",
+      "category": "03-成品层"
+    },
+    {
+      "status": "archived",
+      "file": "selfgen_20260911_112950_0002_output.md",
+      "target": "archive/02-认知层/selfgen_20260911_112950_0002_output.md",
+      "category": "02-认知层"
+    },
+    {
+      "status": "archived",
+      "file": "selfgen_20260911_112954_0004_output.md",
+      "target": "archive/02-认知层/selfgen_20260911_112954_0004_output.md",
+      "category": "02-认知层"
+    },
+    {
+      "status": "archived",
+      "file": "selfgen_20260910_030930_0008_output.md",
+      "target": "archive/02-认知层/selfgen_20260910_030930_0008_output.md",
+      "category": "02-认知层"
+    },
+    {
+      "status": "archived",
+      "file": "selfgen_20260910_030928_0006_output.md",
+      "target": "archive/02-认知层/selfgen_20260910_030928_0006_output.md",
+      "category": "02-认知层"
+    },
+    {
+      "status": "archived",
+      "file": "selfgen_20260910_030929_0007_output.md",
+      "target": "archive/02-认知层/selfgen_20260910_030929_0007_output.md",
+      "category": "02-认知层"
+    },
+    {
+      "status": "archived",
+      "file": "selfgen_20260910_030856_0003_output.md",
+      "target": "archive/02-认知层/selfgen_20260910_030856_0003_output.md",
+      "category": "02-认知层"
+    },
+    {
+      "status": "archived",
+      "file": "selfgen_20260910_030855_0002_output.md",
+      "target": "archive/02-认知层/selfgen_20260910_030855_0002_output.md",
+      "category": "02-认知层"
+    },
+    {
+      "status": "archived",
+      "file": "selfgen_20260910_030852_0001_output.md",
+      "target": "archive/02-认知层/selfgen_20260910_030852_0001_output.md",
+      "category": "02-认知层"
+    },
+    {
+      "status": "archived",
+      "file": "selfgen_20260910_030858_0004_output.md",
+      "target": "archive/02-认知层/selfgen_20260910_030858_0004_output.md",
+      "category": "02-认知层"
+    }
+  ]
+}

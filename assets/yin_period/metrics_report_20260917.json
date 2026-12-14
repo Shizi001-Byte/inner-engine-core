@@ -1,0 +1,137 @@
+{
+  "report_time": "2026-09-17T21:47:44.529874",
+  "token_consumption": {
+    "status": "ok",
+    "total_tokens": 0,
+    "daily_budget": 1600000,
+    "remaining": 1600000,
+    "remaining_percentage": 100.0,
+    "models": {
+      "A": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0
+      },
+      "B": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0
+      },
+      "C": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0
+      }
+    },
+    "dominant_model": "A",
+    "evidence": "三模型累计消耗0.0万token，剩余160.0万（100%）"
+  },
+  "task_stats": {
+    "status": "ok",
+    "total_completed": 5557,
+    "total_failed": 115,
+    "success_rate": 98.0,
+    "current_zhuan": 203,
+    "current_zhuan_tasks": 8,
+    "goal_tasks_count": 0,
+    "failed_goals_count": 2,
+    "evidence": "累计完成5557任务，失败115，成功率98.0%；当前第203转（8/20）"
+  },
+  "cognition_quality": {
+    "status": "ok",
+    "total_cognition": 3297,
+    "sampled": 100,
+    "grade_distribution": {
+      "unknown": 100
+    },
+    "avg_info_density": 0,
+    "top_levels": [
+      [
+        "L2",
+        66
+      ],
+      [
+        "L3",
+        34
+      ]
+    ],
+    "top_statuses": [],
+    "high_quality_ratio": 0.0,
+    "evidence": "认知池共3297条，抽检100条，S+A级占比0%，平均信息密度0"
+  },
+  "nine_dim_balance": {
+    "status": "ok",
+    "dim_progress": {
+      "筑基": 1612,
+      "炼精": 1381,
+      "养气": 900,
+      "结丹": 669,
+      "育神": 73,
+      "通神": 2763,
+      "还虚": 120,
+      "阳神": 205,
+      "合道": 103
+    },
+    "max": 2763,
+    "min": 73,
+    "avg": 869.6,
+    "balance_score": -2.093,
+    "weak_dims": [
+      "育神",
+      "还虚",
+      "阳神",
+      "合道"
+    ],
+    "strong_dims": [
+      "筑基",
+      "炼精",
+      "通神"
+    ],
+    "evidence": "九维均衡度-2.093，最强通神(2763)，最弱育神(73)"
+  },
+  "log_anomalies": {
+    "status": "ok",
+    "log_file": "engine_2026-09-17.log",
+    "lines_scanned": 500,
+    "error_count": 0,
+    "warn_count": 30,
+    "error_samples": [],
+    "warn_samples": [
+      "[2026-09-17 01:59:08] [WARN] [MainThread] [沙箱心跳] 检测到沙箱回收，间隔2.8小时",
+      "[2026-09-17 01:59:09] [INFO] [MainThread] [资产扫描] 触发每日存量资产扫描（分批增量模式，每批500个）",
+      "[2026-09-17 01:59:39] [INFO] [MainThread] [资产扫描] 分批进度 7500/9054，未完成，下次循环继续"
+    ],
+    "evidence": "扫描engine_2026-09-17.log最近500行，错误0条，警告30条"
+  },
+  "pit_library": {
+    "status": "ok",
+    "total_pits": 118,
+    "level_distribution": {
+      "L1": 42,
+      "L2": 53,
+      "L3": 22,
+      "parse_error": 1
+    },
+    "status_distribution": {
+      "open": 87,
+      "fixed": 21,
+      "已规避（只用A）": 1,
+      "已修复": 3,
+      "confirmed": 1,
+      "已根源修复": 1,
+      "已知，运维时需同时改快照": 1,
+      "已转化为方法论，生产链路已升级": 1,
+      "已修复（施子已打开token上限）": 1
+    },
+    "fixed_ratio": 17.8,
+    "evidence": "坑库共118个，L1工程42个/L2方法53个/L3认知22个，已修复21个"
+  },
+  "health_score": 80,
+  "duration_seconds": 4.71
+}

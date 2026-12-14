@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "duration_seconds": 3.81,
+  "core_files_checked": 5,
+  "fail_files": [],
+  "warn_files": [],
+  "cognition_pool": {
+    "status": "warn",
+    "total_files": 434,
+    "sampled": 10,
+    "fail_count": 1,
+    "details": [
+      {
+        "file": "core_axiom_08.json",
+        "ok": true,
+        "size": 961
+      },
+      {
+        "file": "core_axiom_09.json",
+        "ok": true,
+        "size": 1078
+      },
+      {
+        "file": "core_axiom_10.json",
+        "ok": true,
+        "size": 1085
+      },
+      {
+        "file": "core_axiom_11.json",
+        "ok": true,
+        "size": 2116
+      },
+      {
+        "file": "index.json",
+        "ok": false,
+        "size": 961
+      },
+      {
+        "file": "cog_1787263377.json",
+        "ok": true,
+        "size": 1994
+      },
+      {
+        "file": "cog_1787263708.json",
+        "ok": true,
+        "size": 2632
+      },
+      {
+        "file": "cog_1787264127.json",
+        "ok": true,
+        "size": 686
+      },
+      {
+        "file": "cog_1787264702.json",
+        "ok": true,
+        "size": 2361
+      },
+      {
+        "file": "cog_1787404974.json",
+        "ok": true,
+        "size": 2533
+      }
+    ]
+  },
+  "pit_library": {
+    "status": "warn",
+    "total_pits": 100,
+    "fail_count": 1,
+    "failed_files": [
+      "L2_bypass_dispatcher_v1.json"
+    ]
+  },
+  "audit_time": "2026-08-29T05:32:29.227423"
+}

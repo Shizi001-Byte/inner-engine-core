@@ -1,0 +1,55 @@
+{
+  "status": "ok",
+  "duration_seconds": 3.1,
+  "scanned_files": 10,
+  "new_docs": 7,
+  "grade_distribution": {
+    "S": 1,
+    "B": 6,
+    "C_filtered": 3
+  },
+  "details": [
+    {
+      "file": "selfgen_20260916_182214_0011_output.md",
+      "grade": "S",
+      "avg": 0.8,
+      "output": "认知沉淀_20260917_0011_output_S.md"
+    },
+    {
+      "file": "selfgen_20260916_181804_0007_output.md",
+      "grade": "B",
+      "avg": 0.404,
+      "output": "认知沉淀_20260917_0007_output_B.md"
+    },
+    {
+      "file": "selfgen_20260916_181803_0006_output.md",
+      "grade": "B",
+      "avg": 0.478,
+      "output": "认知沉淀_20260917_0006_output_B.md"
+    },
+    {
+      "file": "selfgen_20260916_181048_0001_output.md",
+      "grade": "B",
+      "avg": 0.385,
+      "output": "认知沉淀_20260917_0001_output_B.md"
+    },
+    {
+      "file": "selfgen_20260916_181053_0003_output.md",
+      "grade": "B",
+      "avg": 0.326,
+      "output": "认知沉淀_20260917_0003_output_B.md"
+    },
+    {
+      "file": "selfgen_20260916_181052_0002_output.md",
+      "grade": "B",
+      "avg": 0.483,
+      "output": "认知沉淀_20260917_0002_output_B.md"
+    },
+    {
+      "file": "selfgen_20260916_143620_0062_output.md",
+      "grade": "B",
+      "avg": 0.304,
+      "output": "认知沉淀_20260917_0062_output_B.md"
+    }
+  ]
+}

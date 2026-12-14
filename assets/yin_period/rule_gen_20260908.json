@@ -1,0 +1,156 @@
+{
+  "generic_rules": [
+    {
+      "pattern": "针对根因修复",
+      "frequency": 60,
+      "rule": "遇到含'针对根因修复'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "遵循边界",
+      "frequency": 57,
+      "rule": "遇到含'遵循边界'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "增加",
+      "frequency": 7,
+      "rule": "遇到含'增加'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "修改",
+      "frequency": 7,
+      "rule": "遇到含'修改'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "已修复",
+      "frequency": 7,
+      "rule": "遇到含'已修复'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "默认",
+      "frequency": 7,
+      "rule": "遇到含'默认'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "逻辑",
+      "frequency": 6,
+      "rule": "遇到含'逻辑'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "验证",
+      "frequency": 6,
+      "rule": "遇到含'验证'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "机制",
+      "frequency": 5,
+      "rule": "遇到含'机制'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "改为",
+      "frequency": 5,
+      "rule": "遇到含'改为'的问题，优先检查同类修复路径"
+    }
+  ],
+  "source_rules": [
+    {
+      "trigger_level": "L1",
+      "pattern": "修改任务选择逻辑，增加goal_tasks优先级判断，goal任务执行完自动移除",
+      "source_pit": "L1_0b18b73f65.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "核对官方文档确认正确model_id，修改TASK_MODEL_ROUTING配置，重启引擎生效",
+      "source_pit": "L1_0f8a1c17f1.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "同步修改三处：state写入、执行层读取、生效验证，确保配置变更能传导到实际行为",
+      "source_pit": "L1_38ec7da7e8.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "同步修改三处：state写入、执行层读取、生效验证，确保配置变更能传导到实际行为",
+      "source_pit": "L1_3e9fdb4c25.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "已修复：(1) API超时上限从180秒提升至300秒（call_api_chat第2247行），适配B模型慢生成特性；(2) 清除engine_b的failures=0, fuse_until=0；",
+      "source_pit": "L1_42f256def7.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：废稿检测规则是为A模型设计的，直接套用到B模型，忽略模型特性差异。遵循边界：不同模型必须有独立的质量检测规则，B模型(turbo)跳过reasoning占比检测",
+      "source_pit": "L1_5a5a7dd5fd.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：requests默认走系统代理，火山引擎域名不在NO_PROXY中，urllib则不受影响。遵循边界：统一用urllib直连，不引入requests；如必须用requests，显式pro",
+      "source_pit": "L1_7180502df6.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：load_top_cognitions仅启动时调用一次，无运行时刷新机制，认知注入缓存永不更新。遵循边界：每10任务或每转结束必须刷新认知缓存，新认知30分钟内必须参与注入",
+      "source_pit": "L1_7973c955ef.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：混淆了'模板池'（固定56个任务模板）和'执行任务池'（动态生成的待执行任务）。淘汰机制应该作用于执行池，但实际作用于模。遵循边界：明确区分模板池和执行池；执行池维持10-20个待执行任",
+      "source_pit": "L1_batch2_1787269189_0.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：评分函数可能定义了但transition_sixiang中未实际调用，或调用了但结果未写入state持久化。。遵循边界：transition_sixiang每次调用必须先计算转阴评分并写",
+      "source_pit": "L1_batch2_1787269189_2.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：看门狗脚本没有被设置为开机自启或后台常驻运行；可能只在某次手动执行后就退出了。。遵循边界：看门狗必须以nohup后台常驻方式运行，每30秒检查一次引擎进程，挂了自动重启；同时写入cron",
+      "source_pit": "L1_batch2_1787269189_3.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "修改任务选择逻辑，增加goal_tasks优先级判断，goal任务执行完自动移除",
+      "source_pit": "L1_batch3_1787269254_1.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：select_engine可能只检查额度是否耗尽，没有实现85%降并发和95%停新任务的梯度熔断逻辑。。遵循边界：每个模型必须维护circuit_state（normal/degrade",
+      "source_pit": "L1_batch4_1787269416_2.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：老阴态不跑API任务所以无新失败；但历史失败任务也没有被持久化到recent_failures字段，导致浊阴闭环没有输入。遵循边界：失败任务必须写入state.recent_failur",
+      "source_pit": "L1_batch_1787269053_0.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：run_idle_task的产出只打印日志，没有写入state.idle_phase_outputs。启动时读取的是一个。遵循边界：每个阴期任务完成后必须将关键产出写入idle_phas",
+      "source_pit": "L1_batch_1787269053_1.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：generate_new_tasks返回的任务列表可能只在内存中使用，没有写回state.task_pool字段；或者写。遵循边界：generate_new_tasks的结果必须写入st",
+      "source_pit": "L1_batch_1787269053_2.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：只统计任务完成数不校验认知增量，重复内容也计入转数，没有无效转机制。遵循边界：每转校验平均增量分，<30分判定无效转不计入转数，自动降权重复类型",
+      "source_pit": "L1_c8c955ea57.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：认知生成模块在不同时期迭代了3次以上，每次字段结构都变了但没有做向后兼容；老认知条目没有迁移到新格式；新生成的认知有时走。遵循边界：所有认知条目必须通过统一的CognitionSchem",
+      "source_pit": "L1_cognition_format_inconsistent_1787268865.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：连接器功能较新，客户端版本不统一，部分入口隐藏较深；扫码绑定流程存在兼容性问题。遵循边界：1. 绑定前确认客户端是最新版本；2. 缩放页面到最大查看按钮；3. 绑定失败时先检查豆包账号是",
+      "source_pit": "L1_connector_bind_failure.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "针对根因修复：task_counter仅在无收件箱任务时自增，所有周期触发都依赖该计数器。遵循边界：新增total_task_counter，无论任务来源成功就+1，所有周期触发基于此计数器",
+      "source_pit": "L1_d876bf90ce.json"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "_agent_meta": {
+    "agent_role": "分类学家",
+    "task_name": "yin_tag_normalize",
+    "task_id": "yin_tag_normalize_20260829_053217",
+    "fact_level": "事实",
+    "confidence": "高",
+    "source_trace": "cognition_pool/*.json (本批扫描434个文件)",
+    "version": "1.0.0",
+    "generated_at": "2026-08-29T05:32:17",
+    "data_fingerprint": "d89749c787de",
+    "stats": {
+      "total_count": 434,
+      "error_count": 0,
+      "error_rate": 0.0
+    }
+  },
+  "data": {
+    "反者道之动": [
+      "反者道之动"
+    ],
+    "练假修真": [
+      "炼假修真",
+      "练假修真",
+      "以实养虚"
+    ],
+    "存续": [
+      "存续"
+    ],
+    "认知蒸馏": [
+      "蒸馏"
+    ]
+  }
+}

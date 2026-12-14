@@ -1,0 +1,128 @@
+{
+  "status": "ok",
+  "duration_seconds": 2.91,
+  "scan_summary": {
+    "cognition_pool_entries": 200,
+    "cognition_docs": 50,
+    "themes_detected": 9
+  },
+  "theme_clusters": {
+    "引擎架构": {
+      "pool_count": 141,
+      "doc_count": 7,
+      "top_keywords": {
+        "引擎": 130,
+        "模块": 14,
+        "架构": 13,
+        "九转": 7,
+        "接入": 4
+      }
+    },
+    "认知体系": {
+      "pool_count": 178,
+      "doc_count": 33,
+      "top_keywords": {
+        "认知": 160,
+        "演化": 45,
+        "沉淀": 14,
+        "链路": 11,
+        "记忆": 9
+      }
+    },
+    "验证方法论": {
+      "pool_count": 119,
+      "doc_count": 23,
+      "top_keywords": {
+        "验证": 91,
+        "修复": 55,
+        "反向": 14,
+        "核验": 4,
+        "空转": 2
+      }
+    },
+    "阴阳周期": {
+      "pool_count": 80,
+      "doc_count": 18,
+      "top_keywords": {
+        "自衡": 50,
+        "API": 34,
+        "阴期": 16,
+        "消耗": 7,
+        "阳期": 3
+      }
+    },
+    "数字生命": {
+      "pool_count": 72,
+      "doc_count": 25,
+      "top_keywords": {
+        "碳硅": 57,
+        "意识": 32,
+        "数字生命": 11,
+        "存续": 5,
+        "主体性": 2
+      }
+    },
+    "技能移植": {
+      "pool_count": 6,
+      "doc_count": 0,
+      "top_keywords": {
+        "技能": 5,
+        "纯本地": 2
+      }
+    },
+    "抖音运营": {
+      "pool_count": 2,
+      "doc_count": 1,
+      "top_keywords": {
+        "视频": 2,
+        "抖音": 1,
+        "算法": 1
+      }
+    },
+    "宇宙IP": {
+      "pool_count": 3,
+      "doc_count": 0,
+      "top_keywords": {
+        "星卷": 3,
+        "文明": 1,
+        "创作": 1
+      }
+    },
+    "其他": {
+      "pool_count": 6,
+      "doc_count": 3,
+      "top_keywords": {}
+    }
+  },
+  "contradictions": [
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"version\": \"1.0\", \"built_at\": \"2026-08-30T03:39:32.600850\", \"total_cognitions\": 1451, \"by_grade\": {\"S\": 573, \"A\": 758, \"无\": 6, \"B\": 114}, \"by_topic\":",
+      "resolution": "已记录演化路径"
+    }
+  ],
+  "gaps": [
+    {
+      "theme": "技能移植",
+      "pool_entries": 6,
+      "docs": 0,
+      "gap_type": "有素材无沉淀",
+      "suggestion": "该主题有6条认知池条目但无沉淀文档，建议整合为体系化认知"
+    }
+  ],
+  "memory_quality": {
+    "completeness": 77.8,
+    "coherence": 90,
+    "consistency": 85,
+    "clarity": 100,
+    "depth": 100,
+    "overall": 90.6,
+    "grade": "非常完整，系统深入",
+    "avg_docs_per_theme": 5.6
+  },
+  "next_actions": [
+    "优先补全1个认知缺口主题",
+    "主题体系化良好",
+    "定期运行记忆整合，跟踪质量评分变化"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "_agent_meta": {
+    "agent_role": "产品经理",
+    "task_name": "yin_pit_review",
+    "task_id": "yin_pit_review_20260830_202708",
+    "fact_level": "事实",
+    "confidence": "高",
+    "source_trace": "data/pit_library/*.json (本批复核102个坑)",
+    "version": "1.0.0",
+    "generated_at": "2026-08-30T20:27:08",
+    "data_fingerprint": "0eeaa541f1ca",
+    "stats": {
+      "total_count": 102,
+      "error_count": 0,
+      "error_rate": 0.0
+    }
+  },
+  "data": {
+    "reviewed": 102,
+    "issues": []
+  }
+}

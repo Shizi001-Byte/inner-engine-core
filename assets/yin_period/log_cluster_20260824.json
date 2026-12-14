@@ -1,0 +1,35 @@
+{
+  "total_lines": 5491,
+  "top_errors": [
+    [
+      "TimeoutError: The read operation timed out",
+      34
+    ],
+    [
+      "unknown: The read operation timed out",
+      34
+    ],
+    [
+      "",
+      5
+    ],
+    [
+      "waste_permanent: 重试后仍为废稿",
+      4
+    ],
+    [
+      "rate_limit_429: {\"error\":{\"code\":\"ServerOverloaded",
+      1
+    ]
+  ],
+  "top_warnings": [
+    [
+      "",
+      145
+    ],
+    [
+      "rate_limit_429",
+      1
+    ]
+  ]
+}

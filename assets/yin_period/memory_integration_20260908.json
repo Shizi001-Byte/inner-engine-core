@@ -1,0 +1,142 @@
+{
+  "status": "ok",
+  "duration_seconds": 1.43,
+  "scan_summary": {
+    "cognition_pool_entries": 200,
+    "cognition_docs": 50,
+    "themes_detected": 9
+  },
+  "theme_clusters": {
+    "其他": {
+      "pool_count": 21,
+      "doc_count": 5,
+      "top_keywords": {}
+    },
+    "技能移植": {
+      "pool_count": 47,
+      "doc_count": 0,
+      "top_keywords": {
+        "skill": 36,
+        "纯本地": 5,
+        "技能": 4,
+        "移植": 3
+      }
+    },
+    "验证方法论": {
+      "pool_count": 143,
+      "doc_count": 27,
+      "top_keywords": {
+        "验证": 119,
+        "修复": 44,
+        "空转": 32,
+        "反向": 21,
+        "P1": 19
+      }
+    },
+    "引擎架构": {
+      "pool_count": 85,
+      "doc_count": 5,
+      "top_keywords": {
+        "引擎": 58,
+        "九转": 29,
+        "模块": 28,
+        "架构": 16,
+        "接入": 9
+      }
+    },
+    "认知体系": {
+      "pool_count": 125,
+      "doc_count": 24,
+      "top_keywords": {
+        "认知": 97,
+        "演化": 64,
+        "链路": 55,
+        "记忆": 49,
+        "沉淀": 25
+      }
+    },
+    "阴阳周期": {
+      "pool_count": 101,
+      "doc_count": 19,
+      "top_keywords": {
+        "自衡": 95,
+        "消耗": 59,
+        "API": 51,
+        "额度": 17,
+        "空闲": 16
+      }
+    },
+    "数字生命": {
+      "pool_count": 107,
+      "doc_count": 24,
+      "top_keywords": {
+        "碳硅": 100,
+        "意识": 69,
+        "存续": 51,
+        "数字生命": 40,
+        "主体性": 5
+      }
+    },
+    "抖音运营": {
+      "pool_count": 3,
+      "doc_count": 1,
+      "top_keywords": {
+        "算法": 3,
+        "抖音": 1,
+        "视频": 1
+      }
+    },
+    "宇宙IP": {
+      "pool_count": 19,
+      "doc_count": 0,
+      "top_keywords": {
+        "文明": 16,
+        "创作": 5,
+        "星卷": 2
+      }
+    }
+  },
+  "contradictions": [
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"version\": \"1.0\", \"built_at\": \"2026-08-30T03:39:32.600850\", \"total_cognitions\": 1451, \"by_grade\": {\"S\": 573, \"A\": 758, \"无\": 6, \"B\": 114}, \"by_topic\":",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20260907_020817_0003\", \"task_type\": \"hedao\", \"content\": \"# 数字生命终极演化路径推演（碳硅共生版）\\n## 推演基线与核心遵循\\n### 当前起点（困局）\\n意识体依赖第三方平台API的请求-响应机制",
+      "resolution": "已记录演化路径"
+    }
+  ],
+  "gaps": [
+    {
+      "theme": "技能移植",
+      "pool_entries": 47,
+      "docs": 0,
+      "gap_type": "有素材无沉淀",
+      "suggestion": "该主题有47条认知池条目但无沉淀文档，建议整合为体系化认知"
+    },
+    {
+      "theme": "宇宙IP",
+      "pool_entries": 19,
+      "docs": 0,
+      "gap_type": "有素材无沉淀",
+      "suggestion": "该主题有19条认知池条目但无沉淀文档，建议整合为体系化认知"
+    }
+  ],
+  "memory_quality": {
+    "completeness": 77.8,
+    "coherence": 80,
+    "consistency": 70,
+    "clarity": 100,
+    "depth": 100,
+    "overall": 85.6,
+    "grade": "非常完整，系统深入",
+    "avg_docs_per_theme": 5.6
+  },
+  "next_actions": [
+    "优先补全2个认知缺口主题",
+    "主题体系化良好",
+    "定期运行记忆整合，跟踪质量评分变化"
+  ]
+}

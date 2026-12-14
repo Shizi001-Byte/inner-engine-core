@@ -1,0 +1,156 @@
+{
+  "generic_rules": [
+    {
+      "pattern": "已修复",
+      "frequency": 7,
+      "rule": "遇到含'已修复'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "验证",
+      "frequency": 5,
+      "rule": "遇到含'验证'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "改成",
+      "frequency": 4,
+      "rule": "遇到含'改成'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "不是",
+      "frequency": 2,
+      "rule": "遇到含'不是'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "执行",
+      "frequency": 2,
+      "rule": "遇到含'执行'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "返回",
+      "frequency": 2,
+      "rule": "遇到含'返回'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "设置",
+      "frequency": 2,
+      "rule": "遇到含'设置'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "改为",
+      "frequency": 2,
+      "rule": "遇到含'改为'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "登录",
+      "frequency": 2,
+      "rule": "遇到含'登录'的问题，优先检查同类修复路径"
+    },
+    {
+      "pattern": "更新",
+      "frequency": 2,
+      "rule": "遇到含'更新'的问题，优先检查同类修复路径"
+    }
+  ],
+  "source_rules": [
+    {
+      "trigger_level": "L1",
+      "pattern": "已修复：(1) API超时上限从180秒提升至300秒（call_api_chat第2247行），适配B模型慢生成特性；(2) 清除engine_b的failures=0, fuse_until=0；",
+      "source_pit": "L1_42f256def7.json"
+    },
+    {
+      "trigger_level": "L3",
+      "pattern": "不是'退回宏观安全区'，而是'攻克微观'。三步：①拆解具体动作——一个动作拆成'准备→执行→结果→身体反应'四步；②锚定情感落点——每个微观场景必须有一个具体的情感瞬间（犹豫/恐惧/释然/温暖）；③建",
+      "source_pit": "L3_12ec1ae2.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "方案一：改为相对路径，脚本放在引擎目录下，用cd \".\"定位；方案二：动态检测引擎目录，优先用环境变量，其次用脚本所在位置推导，最后兜底常见路径。",
+      "source_pit": "PIT-082_看门狗路径写死导致新沙箱无法自动拉起.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "在asset_scanner.py的_extract_cognition_density函数中，如果density是dict，计算综合密度（三个密度的平均值或取info_density），返回floa",
+      "source_pit": "PIT-083_资产扫描density字段dict_fl.json"
+    },
+    {
+      "trigger_level": "L2",
+      "pattern": "阴期加轻量分层加载逻辑：元认知必载（11条），一级按任务主题匹配加载3-5条，二级不载（存量备查）。改动量控制在+10行以内，不碰核心调度逻辑。",
+      "source_pit": "PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json"
+    },
+    {
+      "trigger_level": "L3",
+      "pattern": "1) 建立'承诺-执行-验证'三步流程，任何方案输出后必须执行验证，验证结果写入对话；2) 对引擎机制做完整梳理，明确哪些字段能改、哪些会被覆盖、哪些模块需要改代码；3) 未验证的方案标注'待验证'，",
+      "source_pit": "PIT-085_承诺与执行脱节说的做的两回事.json"
+    },
+    {
+      "trigger_level": "L2",
+      "pattern": "设置data/engine_state.json的sixiang_state='laoyin'和sixiang_target='laoyin'，重启引擎。如需恢复，改回sixiang_state='s",
+      "source_pit": "PIT-088_停模型正确方式：切老阴模式而非修改TAS.json"
+    },
+    {
+      "trigger_level": "L2",
+      "pattern": "用pkill -f engine_zhuan1.py停引擎。如已用-9，手动修改state.json将engine_a/b/c的in_flight_tokens清零，删除data/engine.pid",
+      "source_pit": "PIT-089_停引擎正确方式：SIGTERM(pkil.json"
+    },
+    {
+      "trigger_level": "L3",
+      "pattern": "确认sixiang_state='laoyin'，主循环老阴分支continue跳过API调度。阴期任务只跑本地计算，如需轻量推理用本地0.5B模型（llama-server），不碰云端API。",
+      "source_pit": "PIT-090_阴期是纯本地零消耗，不碰任何API模型.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "已修复：将density = calc_density(text)改为density_score, density_details, grade = calc_density(text)，将densi",
+      "source_pit": "PIT-091_calc_density返回tuple(.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "修改data/engine_state.json，同时设置sixiang_state='laoyin'和sixiang_target='laoyin'。如需恢复阳期，改sixiang_state='s",
+      "source_pit": "PIT-092_老阴模式会被transition_six.json"
+    },
+    {
+      "trigger_level": "L3",
+      "pattern": "local_model_bridge.py已封装chat/classify/summarize接口。阴期任务接入时：函数开头初始化桥接（try-except，失败则_bridge_ref=None），",
+      "source_pit": "PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json"
+    },
+    {
+      "trigger_level": "L3",
+      "pattern": "无修复（这是平台特性，不是bug）。应对策略：1. 双模型组合——0.5B保底（最低配额能跑）+ 7B主力（配额够时加载占位）。2. 大模型文件预下载到磁盘，不加载，等配额恢复即用。3. 引擎加资源探",
+      "source_pit": "PIT-094_云沙箱内存配额动态变化.json"
+    },
+    {
+      "trigger_level": "L1",
+      "pattern": "1. 9个文件的明文key全部改成os.environ.get()环境变量读取。2. 6个缺import os的文件补上。3. 登录Supabase控制台生成新key。4. 更新backup_conf",
+      "source_pit": "pit-073_明文key泄露到GitHub被Supabase自动扫描撤销.json"
+    },
+    {
+      "trigger_level": "L2",
+      "pattern": "1. download URL从public改成authenticated endpoint。2. download URL加上snapshots/前缀。3. 过滤掉id=null的文件夹条目，只取真",
+      "source_pit": "pit-074_state_sync_pull路径三连错.json"
+    },
+    {
+      "trigger_level": "L2",
+      "pattern": "把两处conc_cap=5改成conc_cap=7（或更高）。已修复，验证启动后7路并发正常。",
+      "source_pit": "pit-075_conc_cap硬编码5限制并发上限.json"
+    },
+    {
+      "trigger_level": "L2",
+      "pattern": "把preferred=A的降级顺序从[A,C,B]改成[A,B,C]，preferred=B的从[B,C,A]改成[B,A,C]。C放最后，只有A和B都满了才用C。已修复，验证C没有新调用。",
+      "source_pit": "pit-076_select_engine降级顺序C在B前导致C模型停不掉.json"
+    },
+    {
+      "trigger_level": "L3",
+      "pattern": "修改模型分配时必须同时检查：1. TASK_MODEL_ROUTING的preferred设置。2. select_engine里每种preferred对应的降级顺序。3. conc_cap并发上限。",
+      "source_pit": "pit-077_TASK_MODEL_ROUTING和select_engi.json"
+    },
+    {
+      "trigger_level": "L3",
+      "pattern": "rm -f .git/index.lock删除残留锁文件。已多次遇到，形成条件反射：git报错先删lock。",
+      "source_pit": "pit-078_git_index.lock残留导致git操作失败.json"
+    },
+    {
+      "trigger_level": "L3",
+      "pattern": "待修复：把硬编码的路由描述改成从TASK_MODEL_ROUTING动态生成。或者每次修改路由时同步更新这行日志。",
+      "source_pit": "pit-079_启动日志路由描述硬编码与实际路由不一致.json"
+    }
+  ]
+}

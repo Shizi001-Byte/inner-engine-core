@@ -1,0 +1,27 @@
+{
+  "total_lines": 1434,
+  "top_errors": [
+    [
+      "server_5xx: upstream connect error or disconnect/r",
+      83
+    ],
+    [
+      "[Errno 1] Operation not permitted: '/sandboxdata/w",
+      1
+    ],
+    [
+      "",
+      1
+    ]
+  ],
+  "top_warnings": [
+    [
+      "",
+      85
+    ],
+    [
+      "server_5xx",
+      83
+    ]
+  ]
+}

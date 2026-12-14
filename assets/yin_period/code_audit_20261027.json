@@ -1,0 +1,59 @@
+{
+  "files_scanned": 63,
+  "issues": [
+    {
+      "file": "deep_eval_3phase.py",
+      "line": 371,
+      "type": "hardcoded_number",
+      "code": "p1_result, p1_usage, p1_time = call_model(p1_prompt, max_tok"
+    },
+    {
+      "file": "deep_eval_3phase.py",
+      "line": 381,
+      "type": "hardcoded_number",
+      "code": "p2_result, p2_usage, p2_time = call_model(p2_prompt, max_tok"
+    },
+    {
+      "file": "deep_eval_3phase.py",
+      "line": 391,
+      "type": "hardcoded_number",
+      "code": "p3_result, p3_usage, p3_time = call_model(p3_prompt, max_tok"
+    },
+    {
+      "file": "engine_v76.py",
+      "line": 9,
+      "type": "hardcoded_number",
+      "code": "- P2: max_tokens调优（deep=20000, eng=16000, cog=8000, exp=1000"
+    },
+    {
+      "file": "engine_zhuan1.py",
+      "line": 674,
+      "type": "hardcoded_number",
+      "code": "state[\"dynamic_tasks\"] = [t for t in SYSTEM_TASKS if t.get(\""
+    },
+    {
+      "file": "engine_zhuan1.py",
+      "line": 2659,
+      "type": "hardcoded_number",
+      "code": "# 沙箱实测可存活30分钟+，设900秒硬上限留足余量（重度任务max_tokens=16000需5-15分钟）"
+    },
+    {
+      "file": "xiwei_scraper.py",
+      "line": 62,
+      "type": "hardcoded_number",
+      "code": "DEFAULT_TIMEOUT = 30000"
+    },
+    {
+      "file": "yin_tasks.py",
+      "line": 371,
+      "type": "todo_marker",
+      "code": "# TODO/FIXME标记"
+    },
+    {
+      "file": "yin_tasks.py",
+      "line": 372,
+      "type": "todo_marker",
+      "code": "if \"TODO\" in stripped or \"FIXME\" in stripped or \"HACK\" in st"
+    }
+  ]
+}

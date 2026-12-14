@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "duration_seconds": 5.91,
+  "core_files_checked": 5,
+  "fail_files": [],
+  "warn_files": [],
+  "cognition_pool": {
+    "status": "warn",
+    "total_files": 2472,
+    "sampled": 10,
+    "fail_count": 10,
+    "details": [
+      {
+        "file": "web_cog_20260905_123456_d46db017.json",
+        "ok": false,
+        "size": 1457
+      },
+      {
+        "file": "web_cog_20260905_123456_efac8dcf.json",
+        "ok": false,
+        "size": 2066
+      },
+      {
+        "file": "web_cog_20260905_132626_4dddcb54.json",
+        "ok": false,
+        "size": 580
+      },
+      {
+        "file": "web_cog_20260905_132626_d46db017.json",
+        "ok": false,
+        "size": 1457
+      },
+      {
+        "file": "web_cog_20260905_132626_efac8dcf.json",
+        "ok": false,
+        "size": 2066
+      },
+      {
+        "file": "20260901_230122_吸收外部体系三大工具.json",
+        "ok": false,
+        "size": 1332
+      },
+      {
+        "file": "20260901_231014_体系自推进7项成果.json",
+        "ok": false,
+        "size": 1247
+      },
+      {
+        "file": "20260901_232300_修复资产健康字段兼容.json",
+        "ok": false,
+        "size": 890
+      },
+      {
+        "file": "20260901_233043_系统性修复字段不兼容3处.json",
+        "ok": false,
+        "size": 1220
+      },
+      {
+        "file": "_semantic_index.json",
+        "ok": false,
+        "size": 642517
+      }
+    ]
+  },
+  "pit_library": {
+    "status": "warn",
+    "total_pits": 108,
+    "fail_count": 1,
+    "failed_files": [
+      "L2_bypass_dispatcher_v1.json"
+    ]
+  },
+  "audit_time": "2026-09-05T13:31:27.595066"
+}

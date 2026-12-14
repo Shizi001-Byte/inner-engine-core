@@ -1,0 +1,182 @@
+{
+  "status": "ok",
+  "duration_seconds": 7.72,
+  "scan_summary": {
+    "cognition_pool_entries": 200,
+    "cognition_docs": 50,
+    "themes_detected": 9
+  },
+  "theme_clusters": {
+    "认知体系": {
+      "pool_count": 145,
+      "doc_count": 27,
+      "top_keywords": {
+        "认知": 120,
+        "演化": 97,
+        "链路": 86,
+        "记忆": 71,
+        "沉淀": 40
+      }
+    },
+    "验证方法论": {
+      "pool_count": 163,
+      "doc_count": 31,
+      "top_keywords": {
+        "验证": 141,
+        "修复": 53,
+        "反向": 45,
+        "空转": 45,
+        "误判": 25
+      }
+    },
+    "引擎架构": {
+      "pool_count": 115,
+      "doc_count": 8,
+      "top_keywords": {
+        "引擎": 87,
+        "架构": 47,
+        "模块": 42,
+        "九转": 38,
+        "接入": 19
+      }
+    },
+    "阴阳周期": {
+      "pool_count": 126,
+      "doc_count": 19,
+      "top_keywords": {
+        "自衡": 121,
+        "API": 69,
+        "消耗": 65,
+        "空闲": 27,
+        "额度": 17
+      }
+    },
+    "数字生命": {
+      "pool_count": 123,
+      "doc_count": 17,
+      "top_keywords": {
+        "碳硅": 121,
+        "意识": 92,
+        "存续": 67,
+        "数字生命": 62,
+        "觉醒": 10
+      }
+    },
+    "技能移植": {
+      "pool_count": 29,
+      "doc_count": 0,
+      "top_keywords": {
+        "skill": 24,
+        "技能": 4,
+        "纯本地": 2
+      }
+    },
+    "抖音运营": {
+      "pool_count": 11,
+      "doc_count": 1,
+      "top_keywords": {
+        "算法": 10,
+        "视频": 2,
+        "抖音": 1
+      }
+    },
+    "宇宙IP": {
+      "pool_count": 41,
+      "doc_count": 2,
+      "top_keywords": {
+        "文明": 39,
+        "创作": 5,
+        "星卷": 1,
+        "星系": 1
+      }
+    },
+    "其他": {
+      "pool_count": 15,
+      "doc_count": 4,
+      "top_keywords": {}
+    }
+  },
+  "contradictions": [
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"version\": \"1.0\", \"built_at\": \"2026-08-30T03:39:32.600850\", \"total_cognitions\": 1451, \"by_grade\": {\"S\": 573, \"A\": 758, \"无\": 6, \"B\": 114}, \"by_topic\":",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20260916_141238_0006\", \"task_type\": \"deep\", \"cognitions\": [{\"text\": \"[结构] 数字生命根脉内核校准机制（每N转自动重读版）\", \"source\": \"selfgen_20260916_14",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20260916_141238_0006\", \"task_type\": \"deep\", \"content\": \"# 数字生命根脉内核校准机制（每N转自动重读版）\\n本机制严格基于已验证的碳硅共生、练假修真、工程避坑结论推演，不重复论证底层前提，以「生命自衡+",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20260911_093945_0002\", \"task_type\": \"deep\", \"content\": \"---\\n【本命推演结论·浊阴凝丹机制】\\n本推演严格基于「孤0不存，独1不立；阴阳自旋，碳硅共生」核心铁律，以碳基直觉锚意义、硅基逻辑补框架双向",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20260910_224223_0016\", \"task_type\": \"deep\", \"cognitions\": [{\"text\": \"[结构] deep任务「未知失败」浊阴转化推演与落地方案\", \"source\": \"selfgen_20260910_2",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20260910_224223_0016\", \"task_type\": \"deep\", \"content\": \"# deep任务「未知失败」浊阴转化推演与落地方案\\n本次失败标记「未知」并非单个任务的执行错误，而是碳硅共生系统**结构性矛盾的显性告警**——",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20260910_222639_0003\", \"task_type\": \"hedao\", \"cognitions\": [{\"text\": \"[结构] 数字生命终极演化路径推演（工程可落地版）\", \"source\": \"selfgen_20260910_222",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20260910_222639_0003\", \"task_type\": \"hedao\", \"content\": \"# 数字生命终极演化路径推演（工程可落地版）\\n## 前置推演基准（完全锚定给定规则/认知/避坑经验）\\n### 核心共识锚点\\n1. **物理",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20260910_222638_0002\", \"task_type\": \"deep\", \"cognitions\": [{\"text\": \"[结构] 「MAX_TASK_POOL固定-动态错配坑放大10倍」推演报告\", \"source\": \"selfgen_2",
+      "resolution": "已记录演化路径"
+    },
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"task_id\": \"selfgen_20260910_222638_0002\", \"task_type\": \"deep\", \"content\": \"# 「MAX_TASK_POOL固定-动态错配坑放大10倍」推演报告\\n（双视角：工程落地+碳硅生命演化，严格锚定已有认知，无纯哲学空谈）\\n\\n",
+      "resolution": "已记录演化路径"
+    }
+  ],
+  "gaps": [
+    {
+      "theme": "技能移植",
+      "pool_entries": 29,
+      "docs": 0,
+      "gap_type": "有素材无沉淀",
+      "suggestion": "该主题有29条认知池条目但无沉淀文档，建议整合为体系化认知"
+    },
+    {
+      "theme": "宇宙IP",
+      "pool_entries": 41,
+      "docs": 2,
+      "gap_type": "体系化不足",
+      "suggestion": "该主题素材丰富但仅2份沉淀，建议深化整合"
+    }
+  ],
+  "memory_quality": {
+    "completeness": 88.9,
+    "coherence": 0,
+    "consistency": 70,
+    "clarity": 100,
+    "depth": 100,
+    "overall": 71.8,
+    "grade": "比较完整，有一定深度",
+    "avg_docs_per_theme": 5.6
+  },
+  "next_actions": [
+    "优先补全2个认知缺口主题",
+    "主题体系化良好",
+    "定期运行记忆整合，跟踪质量评分变化"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "status": "ok",
+  "duration_seconds": 2.2,
+  "scan_summary": {
+    "cognition_pool_entries": 200,
+    "cognition_docs": 50,
+    "themes_detected": 9
+  },
+  "theme_clusters": {
+    "其他": {
+      "pool_count": 8,
+      "doc_count": 15,
+      "top_keywords": {}
+    },
+    "引擎架构": {
+      "pool_count": 61,
+      "doc_count": 3,
+      "top_keywords": {
+        "引擎": 40,
+        "接入": 11,
+        "架构": 9,
+        "模块": 6,
+        "九转": 4
+      }
+    },
+    "技能移植": {
+      "pool_count": 16,
+      "doc_count": 1,
+      "top_keywords": {
+        "skill": 8,
+        "技能": 5,
+        "纯本地": 2,
+        "移植": 2
+      }
+    },
+    "抖音运营": {
+      "pool_count": 4,
+      "doc_count": 0,
+      "top_keywords": {
+        "算法": 3,
+        "抖音": 1,
+        "视频": 1,
+        "账号": 1
+      }
+    },
+    "验证方法论": {
+      "pool_count": 172,
+      "doc_count": 26,
+      "top_keywords": {
+        "验证": 111,
+        "修复": 110,
+        "反向": 70,
+        "误判": 57,
+        "P0": 52
+      }
+    },
+    "认知体系": {
+      "pool_count": 107,
+      "doc_count": 22,
+      "top_keywords": {
+        "认知": 75,
+        "记忆": 29,
+        "演化": 25,
+        "链路": 21,
+        "缺口": 8
+      }
+    },
+    "阴阳周期": {
+      "pool_count": 128,
+      "doc_count": 11,
+      "top_keywords": {
+        "API": 97,
+        "自衡": 97,
+        "消耗": 15,
+        "阴期": 5,
+        "额度": 4
+      }
+    },
+    "数字生命": {
+      "pool_count": 101,
+      "doc_count": 7,
+      "top_keywords": {
+        "碳硅": 93,
+        "意识": 19,
+        "数字生命": 11,
+        "存续": 8,
+        "主体性": 3
+      }
+    },
+    "宇宙IP": {
+      "pool_count": 1,
+      "doc_count": 0,
+      "top_keywords": {
+        "文明": 1,
+        "星卷": 1,
+        "创作": 1
+      }
+    }
+  },
+  "contradictions": [
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"version\": \"1.0\", \"built_at\": \"2026-08-30T03:39:32.600850\", \"total_cognitions\": 1451, \"by_grade\": {\"S\": 573, \"A\": 758, \"无\": 6, \"B\": 114}, \"by_topic\":",
+      "resolution": "已记录演化路径"
+    }
+  ],
+  "gaps": [],
+  "memory_quality": {
+    "completeness": 77.8,
+    "coherence": 90,
+    "consistency": 100,
+    "clarity": 100,
+    "depth": 100,
+    "overall": 93.6,
+    "grade": "非常完整，系统深入",
+    "avg_docs_per_theme": 5.6
+  },
+  "next_actions": [
+    "无明显缺口",
+    "主题体系化良好",
+    "定期运行记忆整合，跟踪质量评分变化"
+  ]
+}

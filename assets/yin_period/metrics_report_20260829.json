@@ -1,0 +1,145 @@
+{
+  "report_time": "2026-08-29T05:32:30.291262",
+  "token_consumption": {
+    "status": "ok",
+    "total_tokens": 461628,
+    "daily_budget": 1600000,
+    "remaining": 1138372,
+    "remaining_percentage": 71.1,
+    "models": {
+      "A": {
+        "tokens_used": 162759,
+        "requests": 48,
+        "in_flight": 0,
+        "avg_per_request": 3390.8,
+        "percentage": 35.3
+      },
+      "B": {
+        "tokens_used": 298869,
+        "requests": 29,
+        "in_flight": 0,
+        "avg_per_request": 10305.8,
+        "percentage": 64.7
+      },
+      "C": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0.0
+      }
+    },
+    "dominant_model": "B",
+    "evidence": "三模型累计消耗46.2万token，剩余113.8万（71%）"
+  },
+  "task_stats": {
+    "status": "ok",
+    "total_completed": 4300,
+    "total_failed": 93,
+    "success_rate": 97.9,
+    "current_zhuan": 156,
+    "current_zhuan_tasks": 14,
+    "goal_tasks_count": 0,
+    "failed_goals_count": 0,
+    "evidence": "累计完成4300任务，失败93，成功率97.9%；当前第156转（14/20）"
+  },
+  "cognition_quality": {
+    "status": "ok",
+    "total_cognition": 434,
+    "sampled": 100,
+    "grade_distribution": {
+      "unknown": 89,
+      "S": 11
+    },
+    "avg_info_density": 1.0,
+    "top_levels": [
+      [
+        "体系级·元认知",
+        11
+      ]
+    ],
+    "top_statuses": [
+      [
+        "核心锚定",
+        11
+      ]
+    ],
+    "high_quality_ratio": 11.0,
+    "evidence": "认知池共434条，抽检100条，S+A级占比11%，平均信息密度1.0"
+  },
+  "nine_dim_balance": {
+    "status": "ok",
+    "dim_progress": {
+      "筑基": 1241,
+      "炼精": 966,
+      "养气": 767,
+      "结丹": 616,
+      "育神": 53,
+      "通神": 1869,
+      "还虚": 100,
+      "阳神": 142,
+      "合道": 57
+    },
+    "max": 1869,
+    "min": 53,
+    "avg": 645.7,
+    "balance_score": -1.812,
+    "weak_dims": [
+      "育神",
+      "还虚",
+      "阳神",
+      "合道"
+    ],
+    "strong_dims": [
+      "筑基",
+      "通神"
+    ],
+    "evidence": "九维均衡度-1.812，最强通神(1869)，最弱育神(53)"
+  },
+  "log_anomalies": {
+    "status": "ok",
+    "log_file": "engine_yin_final_20260829_005216.log",
+    "lines_scanned": 118,
+    "error_count": 0,
+    "warn_count": 1,
+    "error_samples": [],
+    "warn_samples": [
+      "[2026-08-29 00:52:31] [INFO] [MainThread] [IDLE] 🌅 阴转阳：本轮阴期0分钟，成长值+150(坑+0/归档0/蒸馏0/备份10)，累计成长54030"
+    ],
+    "evidence": "扫描engine_yin_final_20260829_005216.log最近118行，错误0条，警告1条"
+  },
+  "pit_library": {
+    "status": "ok",
+    "total_pits": 100,
+    "level_distribution": {
+      "L1": 34,
+      "L2": 45,
+      "L3": 21
+    },
+    "status_distribution": {
+      "open": 51,
+      "已修复": 6,
+      "部分误判已修正": 8,
+      "部分修复": 2,
+      "unknown": 1,
+      "active": 10,
+      "已确认-AI指令理解偏差": 1,
+      "已确认-平台硬限制": 1,
+      "已确认-施子纠正": 1,
+      "已记录-应对方案已确认": 1,
+      "已确认-需人工核对": 1,
+      "已发现，手动硬熔断临时处理，待代码修复": 1,
+      "已确认-认知盲区": 1,
+      "已确认-需版本锁定机制": 1,
+      "已修复-最小可用版本": 1,
+      "已发现，待修复": 2,
+      "active_protected": 1,
+      "待实现": 1,
+      "fixed": 9
+    },
+    "fixed_ratio": 9.0,
+    "evidence": "坑库共100个，L1工程34个/L2方法45个/L3认知21个，已修复9个"
+  },
+  "health_score": 80,
+  "duration_seconds": 1.88
+}

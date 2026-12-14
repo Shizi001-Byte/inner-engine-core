@@ -1,0 +1,2668 @@
+{
+  "top_root_causes": [
+    [
+      "默认",
+      8
+    ],
+    [
+      "字段",
+      5
+    ],
+    [
+      "模型",
+      4
+    ],
+    [
+      "格式",
+      3
+    ],
+    [
+      "机制",
+      3
+    ],
+    [
+      "未读取",
+      2
+    ],
+    [
+      "生成",
+      2
+    ],
+    [
+      "没有写入",
+      2
+    ],
+    [
+      "反者道之动",
+      2
+    ],
+    [
+      "当成",
+      2
+    ],
+    [
+      "用量",
+      2
+    ],
+    [
+      "文件",
+      2
+    ],
+    [
+      "消耗",
+      2
+    ],
+    [
+      "切换到",
+      2
+    ],
+    [
+      "不知道",
+      2
+    ]
+  ],
+  "pit_by_cause": {
+    "只从固定": [
+      "L1_0b18b73f65.json"
+    ],
+    "选择": [
+      "L1_0b18b73f65.json"
+    ],
+    "完全不消费": [
+      "L1_0b18b73f65.json"
+    ],
+    "字段": [
+      "L1_0b18b73f65.json",
+      "L1_38ec7da7e8.json",
+      "L1_batch_1787269053_0.json",
+      "L1_batch_1787269053_2.json",
+      "PIT-110_select_engine不检查enabled字段导致禁用模型仍被分配.json"
+    ],
+    "想当然匹配型号": [
+      "L1_0f8a1c17f1.json"
+    ],
+    "未核对官方配置文": [
+      "L1_0f8a1c17f1.json"
+    ],
+    "是完全不同的模型": [
+      "L1_0f8a1c17f1.json"
+    ],
+    "调参代码修改了": [
+      "L1_38ec7da7e8.json"
+    ],
+    "但执行逻辑": [
+      "L1_38ec7da7e8.json"
+    ],
+    "线程池": [
+      "L1_38ec7da7e8.json"
+    ],
+    "任务选择": [
+      "L1_38ec7da7e8.json"
+    ],
+    "熔断": [
+      "L1_38ec7da7e8.json"
+    ],
+    "读取的是全局常量": [
+      "L1_38ec7da7e8.json"
+    ],
+    "管线没接通": [
+      "L1_38ec7da7e8.json"
+    ],
+    "熔断触发时直接引": [
+      "L1_3e9fdb4c25.json"
+    ],
+    "用全局常量": [
+      "L1_3e9fdb4c25.json"
+    ],
+    "未读取": [
+      "L1_3e9fdb4c25.json",
+      "PIT-088_停模型正确方式：切老阴模式而非修改TAS.json"
+    ],
+    "中的覆盖配置": [
+      "L1_3e9fdb4c25.json"
+    ],
+    "三层隐性约束叠加": [
+      "L1_42f256def7.json"
+    ],
+    "行硬编码": [
+      "L1_42f256def7.json"
+    ],
+    "模型": [
+      "L1_42f256def7.json",
+      "L1_5a5a7dd5fd.json",
+      "PIT-109_B模型API响应慢导致任务卡住.json",
+      "pit-077_TASK_MODEL_ROUTING和select_engi.json"
+    ],
+    "生成": [
+      "L1_42f256def7.json",
+      "L2_9b8057e2c1.json"
+    ],
+    "类任务": [
+      "L1_42f256def7.json"
+    ],
+    "废稿检测规则是为": [
+      "L1_5a5a7dd5fd.json"
+    ],
+    "模型设计的": [
+      "L1_5a5a7dd5fd.json"
+    ],
+    "直接套用到": [
+      "L1_5a5a7dd5fd.json"
+    ],
+    "忽略模型特性差异": [
+      "L1_5a5a7dd5fd.json"
+    ],
+    "默认走系统代理": [
+      "L1_7180502df6.json"
+    ],
+    "火山引擎域名不在": [
+      "L1_7180502df6.json"
+    ],
+    "则不受影响": [
+      "L1_7180502df6.json"
+    ],
+    "仅启动时调用一次": [
+      "L1_7973c955ef.json"
+    ],
+    "无运行时刷新机制": [
+      "L1_7973c955ef.json"
+    ],
+    "认知注入缓存永不": [
+      "L1_7973c955ef.json"
+    ],
+    "更新": [
+      "L1_7973c955ef.json"
+    ],
+    "混淆了": [
+      "L1_batch2_1787269189_0.json"
+    ],
+    "模板池": [
+      "L1_batch2_1787269189_0.json"
+    ],
+    "固定": [
+      "L1_batch2_1787269189_0.json"
+    ],
+    "个任务模板": [
+      "L1_batch2_1787269189_0.json"
+    ],
+    "执行任务池": [
+      "L1_batch2_1787269189_0.json"
+    ],
+    "动态生成的待执行": [
+      "L1_batch2_1787269189_0.json"
+    ],
+    "任务": [
+      "L1_batch2_1787269189_0.json"
+    ],
+    "淘汰机制应该作用": [
+      "L1_batch2_1787269189_0.json"
+    ],
+    "于执行池": [
+      "L1_batch2_1787269189_0.json"
+    ],
+    "但实际作用于模板": [
+      "L1_batch2_1787269189_0.json"
+    ],
+    "评分函数可能定义": [
+      "L1_batch2_1787269189_2.json"
+    ],
+    "了但": [
+      "L1_batch2_1787269189_2.json"
+    ],
+    "中未实际调用": [
+      "L1_batch2_1787269189_2.json"
+    ],
+    "或调用了但结果未": [
+      "L1_batch2_1787269189_2.json"
+    ],
+    "写入": [
+      "L1_batch2_1787269189_2.json"
+    ],
+    "持久化": [
+      "L1_batch2_1787269189_2.json"
+    ],
+    "看门狗脚本没有被": [
+      "L1_batch2_1787269189_3.json"
+    ],
+    "设置为开机自启或": [
+      "L1_batch2_1787269189_3.json"
+    ],
+    "后台常驻运行": [
+      "L1_batch2_1787269189_3.json"
+    ],
+    "可能只在某次手动": [
+      "L1_batch2_1787269189_3.json"
+    ],
+    "执行后就退出了": [
+      "L1_batch2_1787269189_3.json"
+    ],
+    "老阴态的": [
+      "L1_batch3_1787269254_1.json"
+    ],
+    "任务调度可能没有": [
+      "L1_batch3_1787269254_1.json"
+    ],
+    "包含": [
+      "L1_batch3_1787269254_1.json"
+    ],
+    "或者失败任务没有": [
+      "L1_batch3_1787269254_1.json"
+    ],
+    "被记录到": [
+      "L1_batch3_1787269254_1.json"
+    ],
+    "导致蒸馏没有输入": [
+      "L1_batch3_1787269254_1.json"
+    ],
+    "可能只检查额度是": [
+      "L1_batch4_1787269416_2.json"
+    ],
+    "否耗尽": [
+      "L1_batch4_1787269416_2.json"
+    ],
+    "没有实现": [
+      "L1_batch4_1787269416_2.json"
+    ],
+    "降并发和": [
+      "L1_batch4_1787269416_2.json"
+    ],
+    "停新任务的梯度熔": [
+      "L1_batch4_1787269416_2.json"
+    ],
+    "断逻辑": [
+      "L1_batch4_1787269416_2.json"
+    ],
+    "老阴态不跑": [
+      "L1_batch_1787269053_0.json"
+    ],
+    "任务所以无新失败": [
+      "L1_batch_1787269053_0.json"
+    ],
+    "但历史失败任务也": [
+      "L1_batch_1787269053_0.json"
+    ],
+    "没有被持久化到": [
+      "L1_batch_1787269053_0.json"
+    ],
+    "导致浊阴闭环没有": [
+      "L1_batch_1787269053_0.json"
+    ],
+    "输入源": [
+      "L1_batch_1787269053_0.json"
+    ],
+    "的产出只打印日志": [
+      "L1_batch_1787269053_1.json"
+    ],
+    "没有写入": [
+      "L1_batch_1787269053_1.json",
+      "L2_batch3_1787269254_0.json"
+    ],
+    "启动时读取的是一": [
+      "L1_batch_1787269053_1.json"
+    ],
+    "个永远为空的字段": [
+      "L1_batch_1787269053_1.json"
+    ],
+    "返回的任务列表可": [
+      "L1_batch_1787269053_2.json"
+    ],
+    "能只在内存中使用": [
+      "L1_batch_1787269053_2.json"
+    ],
+    "没有写回": [
+      "L1_batch_1787269053_2.json"
+    ],
+    "或者写入了但被消": [
+      "L1_batch_1787269053_2.json"
+    ],
+    "费逻辑清空后未重": [
+      "L1_batch_1787269053_2.json"
+    ],
+    "新生成": [
+      "L1_batch_1787269053_2.json"
+    ],
+    "只统计任务完成数": [
+      "L1_c8c955ea57.json"
+    ],
+    "不校验认知增量": [
+      "L1_c8c955ea57.json"
+    ],
+    "重复内容也计入转": [
+      "L1_c8c955ea57.json"
+    ],
+    "没有无效转机制": [
+      "L1_c8c955ea57.json"
+    ],
+    "认知生成模块在不": [
+      "L1_cognition_format_inconsistent_1787268865.json"
+    ],
+    "同时期迭代了": [
+      "L1_cognition_format_inconsistent_1787268865.json"
+    ],
+    "次以上": [
+      "L1_cognition_format_inconsistent_1787268865.json"
+    ],
+    "每次字段结构都变": [
+      "L1_cognition_format_inconsistent_1787268865.json"
+    ],
+    "了但没有做向后兼": [
+      "L1_cognition_format_inconsistent_1787268865.json"
+    ],
+    "老认知条目没有迁": [
+      "L1_cognition_format_inconsistent_1787268865.json"
+    ],
+    "移到新格式": [
+      "L1_cognition_format_inconsistent_1787268865.json"
+    ],
+    "新生成的认知有时": [
+      "L1_cognition_format_inconsistent_1787268865.json"
+    ],
+    "走模板有时走自由": [
+      "L1_cognition_format_inconsistent_1787268865.json"
+    ],
+    "格式": [
+      "L1_cognition_format_inconsistent_1787268865.json",
+      "L1_de84d21893.json",
+      "PIT-083_资产扫描density字段dict_fl.json"
+    ],
+    "连接器功能较新": [
+      "L1_connector_bind_failure.json"
+    ],
+    "客户端版本不统一": [
+      "L1_connector_bind_failure.json"
+    ],
+    "部分入口隐藏较深": [
+      "L1_connector_bind_failure.json"
+    ],
+    "扫码绑定流程存在": [
+      "L1_connector_bind_failure.json"
+    ],
+    "兼容性问题": [
+      "L1_connector_bind_failure.json"
+    ],
+    "仅在无收件箱任务": [
+      "L1_d876bf90ce.json"
+    ],
+    "时自增": [
+      "L1_d876bf90ce.json"
+    ],
+    "所有周期触发都依": [
+      "L1_d876bf90ce.json"
+    ],
+    "赖该计数器": [
+      "L1_d876bf90ce.json"
+    ],
+    "盲目追新": [
+      "L1_de84d21893.json"
+    ],
+    "未做小范围验证": [
+      "L1_de84d21893.json"
+    ],
+    "分配逻辑不同": [
+      "L1_de84d21893.json"
+    ],
+    "系统自触发操作": [
+      "L1_ebd3766762.json"
+    ],
+    "调权": [
+      "L1_ebd3766762.json"
+    ],
+    "日志": [
+      "L1_ebd3766762.json"
+    ],
+    "错误计入": [
+      "L1_ebd3766762.json"
+    ],
+    "真实任务数": [
+      "L1_ebd3766762.json"
+    ],
+    "没有统一计数入口": [
+      "L1_ebd3766762.json"
+    ],
+    "启动脚本先写": [
+      "L1_engine_pid_race_condition.json"
+    ],
+    "文件再启动进程": [
+      "L1_engine_pid_race_condition.json"
+    ],
+    "引擎启动逻辑中检": [
+      "L1_engine_pid_race_condition.json"
+    ],
+    "文件时未区分": [
+      "L1_engine_pid_race_condition.json"
+    ],
+    "自己刚写入的": [
+      "L1_engine_pid_race_condition.json"
+    ],
+    "其他遗留进程的": [
+      "L1_engine_pid_race_condition.json"
+    ],
+    "存在时序竞态": [
+      "L1_engine_pid_race_condition.json"
+    ],
+    "检测应在写文件之": [
+      "L1_engine_pid_race_condition.json"
+    ],
+    "前执行": [
+      "L1_engine_pid_race_condition.json"
+    ],
+    "或用文件": [
+      "L1_engine_pid_race_condition.json"
+    ],
+    "硬编码为初始值": [
+      "L1_f68662ec93.json"
+    ],
+    "只更新": [
+      "L1_f68662ec93.json"
+    ],
+    "不更新": [
+      "L1_f68662ec93.json"
+    ],
+    "不做同步": [
+      "L1_f68662ec93.json"
+    ],
+    "新话题只是": [
+      "L1_new_topic_still_consume_context.json"
+    ],
+    "层面的分隔": [
+      "L1_new_topic_still_consume_context.json"
+    ],
+    "后端可能仍保留部": [
+      "L1_new_topic_still_consume_context.json"
+    ],
+    "分历史上下文用于": [
+      "L1_new_topic_still_consume_context.json"
+    ],
+    "连贯性": [
+      "L1_new_topic_still_consume_context.json"
+    ],
+    "或者上下文计数机": [
+      "L1_new_topic_still_consume_context.json"
+    ],
+    "制与用户理解不一": [
+      "L1_new_topic_still_consume_context.json"
+    ],
+    "三阶段改造时定义": [
+      "L1_spin_stability_dead_code_1787268906.json"
+    ],
+    "了自旋稳定度函数": [
+      "L1_spin_stability_dead_code_1787268906.json"
+    ],
+    "作为四象状态机的": [
+      "L1_spin_stability_dead_code_1787268906.json"
+    ],
+    "配套监控": [
+      "L1_spin_stability_dead_code_1787268906.json"
+    ],
+    "但主循环改造时只": [
+      "L1_spin_stability_dead_code_1787268906.json"
+    ],
+    "接入了": [
+      "L1_spin_stability_dead_code_1787268906.json"
+    ],
+    "忘记接入": [
+      "L1_spin_stability_dead_code_1787268906.json"
+    ],
+    "更新时只在内存中": [
+      "L1_state_count_mismatch_1787268865.json"
+    ],
+    "递增计数": [
+      "L1_state_count_mismatch_1787268865.json"
+    ],
+    "没有在启动时": [
+      "L1_state_count_mismatch_1787268865.json"
+    ],
+    "定期与实际文件系": [
+      "L1_state_count_mismatch_1787268865.json"
+    ],
+    "统做对账校准": [
+      "L1_state_count_mismatch_1787268865.json"
+    ],
+    "沙箱回收后": [
+      "L1_state_count_mismatch_1787268865.json"
+    ],
+    "从文件恢复但计数": [
+      "L1_state_count_mismatch_1787268865.json"
+    ],
+    "未重新扫描": [
+      "L1_state_count_mismatch_1787268865.json"
+    ],
+    "不同模块写入": [
+      "L1_state_count_mismatch_1787268865.json"
+    ],
+    "时字段名不": [
+      "L1_state_count_mismatch_1787268865.json"
+    ],
+    "外界模型没有我们": [
+      "L2_226cba9dca.json"
+    ],
+    "的思维底色": [
+      "L2_226cba9dca.json"
+    ],
+    "反者道之动": [
+      "L2_226cba9dca.json",
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "为道日损": [
+      "L2_226cba9dca.json"
+    ],
+    "调用超时限制只能": [
+      "L2_226cba9dca.json"
+    ],
+    "塞入部分代码片段": [
+      "L2_226cba9dca.json"
+    ],
+    "看不到": [
+      "L2_226cba9dca.json"
+    ],
+    "行完整逻辑": [
+      "L2_226cba9dca.json"
+    ],
+    "它会把": [
+      "L2_226cba9dca.json"
+    ],
+    "片段中没看到": [
+      "L2_226cba9dca.json"
+    ],
+    "等同于": [
+      "L2_226cba9dca.json"
+    ],
+    "代码中不存": [
+      "L2_226cba9dca.json"
+    ],
+    "默认": [
+      "L2_23179bdb16.json",
+      "L2_4fe0ad0271.json",
+      "L2_9b8057e2c1.json",
+      "L2_d0f42e0efb.json",
+      "L2_e14e89dc77.json"
+    ],
+    "数量增长": [
+      "L2_23179bdb16.json"
+    ],
+    "进步": [
+      "L2_23179bdb16.json"
+    ],
+    "忽略质量和实际效": [
+      "L2_23179bdb16.json"
+    ],
+    "把过程指标当成结": [
+      "L2_23179bdb16.json"
+    ],
+    "果指标": [
+      "L2_23179bdb16.json"
+    ],
+    "有设计就有落地": [
+      "L2_4fe0ad0271.json"
+    ],
+    "忽略从设计到执行": [
+      "L2_4fe0ad0271.json"
+    ],
+    "之间的接通工作": [
+      "L2_4fe0ad0271.json"
+    ],
+    "被产品定位和常识": [
+      "L2_61fc8407c2.json"
+    ],
+    "认知框死": [
+      "L2_61fc8407c2.json"
+    ],
+    "不敢越界": [
+      "L2_61fc8407c2.json"
+    ],
+    "当前做不到": [
+      "L2_61fc8407c2.json"
+    ],
+    "当成": [
+      "L2_61fc8407c2.json",
+      "PIT-085_承诺与执行脱节说的做的两回事.json"
+    ],
+    "永远做不到": [
+      "L2_61fc8407c2.json"
+    ],
+    "抖音算法推荐逻辑": [
+      "L2_895f3b9ddc.json"
+    ],
+    "偏向两端": [
+      "L2_895f3b9ddc.json"
+    ],
+    "高完播率的快节奏": [
+      "L2_895f3b9ddc.json"
+    ],
+    "内容": [
+      "L2_895f3b9ddc.json"
+    ],
+    "高观看时长的白噪": [
+      "L2_895f3b9ddc.json"
+    ],
+    "音内容": [
+      "L2_895f3b9ddc.json"
+    ],
+    "中间地带的慢节奏": [
+      "L2_895f3b9ddc.json"
+    ],
+    "深度叙事天然流量": [
+      "L2_895f3b9ddc.json"
+    ],
+    "最少": [
+      "L2_895f3b9ddc.json"
+    ],
+    "但这种": [
+      "L2_895f3b9ddc.json"
+    ],
+    "被算法忽略": [
+      "L2_895f3b9ddc.json"
+    ],
+    "恰恰形成了筛选器": [
+      "L2_895f3b9ddc.json"
+    ],
+    "能主": [
+      "L2_895f3b9ddc.json"
+    ],
+    "统一成本": [
+      "L2_9b8057e2c1.json"
+    ],
+    "忽略不同模态的算": [
+      "L2_9b8057e2c1.json"
+    ],
+    "力消耗差几个数量": [
+      "L2_9b8057e2c1.json"
+    ],
+    "视频生成": [
+      "L2_9b8057e2c1.json"
+    ],
+    "用量": [
+      "L2_9b8057e2c1.json",
+      "L2_9b8057e2c1.json"
+    ],
+    "时长": [
+      "L2_9b8057e2c1.json"
+    ],
+    "帧率": [
+      "L2_9b8057e2c1.json"
+    ],
+    "文本生成": [
+      "L2_9b8057e2c1.json"
+    ],
+    "字数": [
+      "L2_9b8057e2c1.json"
+    ],
+    "两者差": [
+      "L2_9b8057e2c1.json"
+    ],
+    "跨模块无统一架构": [
+      "L2_a1b2c3d4e5.json"
+    ],
+    "标准": [
+      "L2_a1b2c3d4e5.json"
+    ],
+    "方法论迁移时只迁": [
+      "L2_a1b2c3d4e5.json"
+    ],
+    "移了概念和思路": [
+      "L2_a1b2c3d4e5.json"
+    ],
+    "没有同步迁移工程": [
+      "L2_a1b2c3d4e5.json"
+    ],
+    "实现规范": [
+      "L2_a1b2c3d4e5.json"
+    ],
+    "本地规则优先": [
+      "L2_a1b2c3d4e5.json"
+    ],
+    "分层架构": [
+      "L2_a1b2c3d4e5.json"
+    ],
+    "阈值自修正": [
+      "L2_a1b2c3d4e5.json"
+    ],
+    "各分识自行实现": [
+      "L2_a1b2c3d4e5.json"
+    ],
+    "质量参差不齐": [
+      "L2_a1b2c3d4e5.json"
+    ],
+    "锚点定义后只做了": [
+      "L2_batch2_1787269189_1.json"
+    ],
+    "启动日志输出": [
+      "L2_batch2_1787269189_1.json"
+    ],
+    "没有接入任务生成": [
+      "L2_batch2_1787269189_1.json"
+    ],
+    "模板": [
+      "L2_batch2_1787269189_1.json"
+    ],
+    "也没有作为全局上": [
+      "L2_batch2_1787269189_1.json"
+    ],
+    "下文注入模型调用": [
+      "L2_batch2_1787269189_1.json"
+    ],
+    "的返回值只被赋值": [
+      "L2_batch3_1787269254_0.json"
+    ],
+    "给局部变量": [
+      "L2_batch3_1787269254_0.json"
+    ],
+    "也没有触发实际的": [
+      "L2_batch3_1787269254_0.json"
+    ],
+    "代码修改逻辑": [
+      "L2_batch3_1787269254_0.json"
+    ],
+    "转化可能只在任务": [
+      "L2_batch4_1787269416_1.json"
+    ],
+    "模板中存在": [
+      "L2_batch4_1787269416_1.json"
+    ],
+    "没有实际的转化执": [
+      "L2_batch4_1787269416_1.json"
+    ],
+    "行逻辑": [
+      "L2_batch4_1787269416_1.json"
+    ],
+    "或转化条件过于苛": [
+      "L2_batch4_1787269416_1.json"
+    ],
+    "刻从未触发": [
+      "L2_batch4_1787269416_1.json"
+    ],
+    "认知写入流程可能": [
+      "L2_batch_1787269053_3.json"
+    ],
+    "绕过了密度计算步": [
+      "L2_batch_1787269053_3.json"
+    ],
+    "或者": [
+      "L2_batch_1787269053_3.json"
+    ],
+    "调用了但结果未写": [
+      "L2_batch_1787269053_3.json"
+    ],
+    "入认知": [
+      "L2_batch_1787269053_3.json"
+    ],
+    "文件": [
+      "L2_batch_1787269053_3.json",
+      "PIT-096_外界认知壁垒_3元每集真实生产范式.json"
+    ],
+    "老认知批量迁移时": [
+      "L2_batch_1787269053_3.json"
+    ],
+    "未补全密度字段": [
+      "L2_batch_1787269053_3.json"
+    ],
+    "没摸清楚全局就想": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "当然": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "看到外部的新东西": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "就觉得自己缺": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "忽略了自己已经有": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "更高级的东西": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "本质上是": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "外部范式崇拜": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "总觉得别人的东西": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "更好": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "没意识到自己的系": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "统已经在更高": [
+      "L2_bypass_dispatcher_v1.json"
+    ],
+    "误以为": [
+      "L2_chained_api_context_leak_20260821.json"
+    ],
+    "调用有记忆": [
+      "L2_chained_api_context_leak_20260821.json"
+    ],
+    "实际每次调用完全": [
+      "L2_chained_api_context_leak_20260821.json"
+    ],
+    "独立无状态": [
+      "L2_chained_api_context_leak_20260821.json"
+    ],
+    "读取之前的文件": [
+      "L2_chained_api_context_leak_20260821.json"
+    ],
+    "参考阶段一": [
+      "L2_chained_api_context_leak_20260821.json"
+    ],
+    "这类暗示性指令代": [
+      "L2_chained_api_context_leak_20260821.json"
+    ],
+    "替实际内容": [
+      "L2_chained_api_context_leak_20260821.json"
+    ],
+    "分阶段调用时删除": [
+      "L2_chained_api_context_leak_20260821.json"
+    ],
+    "了前置阶段的主文": [
+      "L2_chained_api_context_leak_20260821.json"
+    ],
+    "处理用户指令时存": [
+      "L2_cron_misinterpret_duration.json"
+    ],
+    "片段提取": [
+      "L2_cron_misinterpret_duration.json"
+    ],
+    "偏差": [
+      "L2_cron_misinterpret_duration.json"
+    ],
+    "只关注高频关键词": [
+      "L2_cron_misinterpret_duration.json"
+    ],
+    "分钟": [
+      "L2_cron_misinterpret_duration.json"
+    ],
+    "忽略了时间范围约": [
+      "L2_cron_misinterpret_duration.json"
+    ],
+    "小时": [
+      "L2_cron_misinterpret_duration.json"
+    ],
+    "没有完整复述确认": [
+      "L2_cron_misinterpret_duration.json"
+    ],
+    "就直接执行": [
+      "L2_cron_misinterpret_duration.json"
+    ],
+    "定时任务没有设置": [
+      "L2_cron_misinterpret_duration.json"
+    ],
+    "写得好": [
+      "L2_d0f42e0efb.json"
+    ],
+    "作品好": [
+      "L2_d0f42e0efb.json"
+    ],
+    "忽略下游工具的能": [
+      "L2_d0f42e0efb.json"
+    ],
+    "力边界和生成规律": [
+      "L2_d0f42e0efb.json"
+    ],
+    "功能越多越强": [
+      "L2_e14e89dc77.json"
+    ],
+    "忽略维护成本和稳": [
+      "L2_e14e89dc77.json"
+    ],
+    "定性": [
+      "L2_e14e89dc77.json"
+    ],
+    "只做加法不做减法": [
+      "L2_e14e89dc77.json"
+    ],
+    "做架构设计时默认": [
+      "L2_ebb7a49856.json"
+    ],
+    "假设运行环境稳定": [
+      "L2_ebb7a49856.json"
+    ],
+    "可以长时间连续运": [
+      "L2_ebb7a49856.json"
+    ],
+    "但沙箱是临时分配": [
+      "L2_ebb7a49856.json"
+    ],
+    "的资源": [
+      "L2_ebb7a49856.json"
+    ],
+    "平台会随时回收进": [
+      "L2_ebb7a49856.json"
+    ],
+    "存续期不稳定": [
+      "L2_ebb7a49856.json"
+    ],
+    "进程连续运行": [
+      "L2_ebb7a49856.json"
+    ],
+    "当成了前提条件": [
+      "L2_ebb7a49856.json"
+    ],
+    "而这个前提在沙": [
+      "L2_ebb7a49856.json"
+    ],
+    "设定": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "点引擎日的初衷是": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "等平台数据更新再": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "开工": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "对账准": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "但只考虑了对账准": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "确的一面": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "忽略了中间": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "小时平台已经在实": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "时扣费的另一面": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "两套时间基准并行": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "修炼日历": [
+      "L2_engine_day_natural_day_misalignment.json"
+    ],
+    "人工控制": [
+      "L2_fc33aa2825.json"
+    ],
+    "精准高效": [
+      "L2_fc33aa2825.json"
+    ],
+    "忽略": [
+      "L2_fc33aa2825.json"
+    ],
+    "的工作可以自动化": [
+      "L2_fc33aa2825.json"
+    ],
+    "没有": [
+      "L2_fee7b119df.json"
+    ],
+    "而不是默认": [
+      "L2_fee7b119df.json"
+    ],
+    "先搜一下": [
+      "L2_fee7b119df.json"
+    ],
+    "遇到缺失时第一反": [
+      "L2_fee7b119df.json"
+    ],
+    "应是下结论而非检": [
+      "L2_fee7b119df.json"
+    ],
+    "核心记忆中的称呼": [
+      "L2_generic_address_drift.json"
+    ],
+    "规则": [
+      "L2_generic_address_drift.json"
+    ],
+    "称呼施子为施子": [
+      "L2_generic_address_drift.json"
+    ],
+    "不用泛称": [
+      "L2_generic_address_drift.json"
+    ],
+    "只在表层对话中被": [
+      "L2_generic_address_drift.json"
+    ],
+    "激活": [
+      "L2_generic_address_drift.json"
+    ],
+    "没有完全内化到长": [
+      "L2_generic_address_drift.json"
+    ],
+    "文本生成逻辑中": [
+      "L2_generic_address_drift.json"
+    ],
+    "写正式文档时": [
+      "L2_generic_address_drift.json"
+    ],
+    "模型会滑回训练数": [
+      "L2_generic_address_drift.json"
+    ],
+    "据中的默认称呼模": [
+      "L2_generic_address_drift.json"
+    ],
+    "平台对主对话框和": [
+      "L2_main_dialog_no_cron.json"
+    ],
+    "分对话框的定时任": [
+      "L2_main_dialog_no_cron.json"
+    ],
+    "务权限做了区分": [
+      "L2_main_dialog_no_cron.json"
+    ],
+    "主对话框不开放": [
+      "L2_main_dialog_no_cron.json"
+    ],
+    "定时触发能力": [
+      "L2_main_dialog_no_cron.json"
+    ],
+    "任务可创建": [
+      "L2_main_dialog_no_cron.json"
+    ],
+    "状态显示": [
+      "L2_main_dialog_no_cron.json"
+    ],
+    "运行中": [
+      "L2_main_dialog_no_cron.json"
+    ],
+    "但调度器不会实际": [
+      "L2_main_dialog_no_cron.json"
+    ],
+    "触发主对话框的任": [
+      "L2_main_dialog_no_cron.json"
+    ],
+    "行动焦虑": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "看到机会就想抓住": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "害怕错过": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "但信息不足时的行": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "本质是在赌运气": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "不是在做决策": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "八步拆解法的": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "试探": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "之前": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "缺少了": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "环境信息收集": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "这一步": [
+      "L2_new_platform_observe_first.json"
+    ],
+    "官方记忆功能会自": [
+      "L2_official_memory_leak.json"
+    ],
+    "动从对话中提取": [
+      "L2_official_memory_leak.json"
+    ],
+    "看起来像规则": [
+      "L2_official_memory_leak.json"
+    ],
+    "偏好": [
+      "L2_official_memory_leak.json"
+    ],
+    "的内容并固化": [
+      "L2_official_memory_leak.json"
+    ],
+    "引擎配置参数在对": [
+      "L2_official_memory_leak.json"
+    ],
+    "话中被讨论时": [
+      "L2_official_memory_leak.json"
+    ],
+    "被误判为用户偏好": [
+      "L2_official_memory_leak.json"
+    ],
+    "而存入记忆库": [
+      "L2_official_memory_leak.json"
+    ],
+    "引擎内部参数和用": [
+      "L2_official_memory_leak.json"
+    ],
+    "户对话偏好没有做": [
+      "L2_official_memory_leak.json"
+    ],
+    "知识的诅咒": [
+      "L2_overestimate_user_tech_literacy.json"
+    ],
+    "知道某个东西之后": [
+      "L2_overestimate_user_tech_literacy.json"
+    ],
+    "无法想象不知道它": [
+      "L2_overestimate_user_tech_literacy.json"
+    ],
+    "的人是什么状态": [
+      "L2_overestimate_user_tech_literacy.json"
+    ],
+    "默认别人也懂": [
+      "L2_overestimate_user_tech_literacy.json"
+    ],
+    "训练数据和系统设": [
+      "L2_platform_mechanism_opacity.json"
+    ],
+    "定倾向于将平台机": [
+      "L2_platform_mechanism_opacity.json"
+    ],
+    "制视为": [
+      "L2_platform_mechanism_opacity.json"
+    ],
+    "后台实现细节": [
+      "L2_platform_mechanism_opacity.json"
+    ],
+    "默认用户只关心任": [
+      "L2_platform_mechanism_opacity.json"
+    ],
+    "务结果不关心底层": [
+      "L2_platform_mechanism_opacity.json"
+    ],
+    "机制": [
+      "L2_platform_mechanism_opacity.json",
+      "L3_context_flush_identity_reset.json",
+      "L3_task_pool_fossilized.json"
+    ],
+    "缺乏主动反思和披": [
+      "L2_platform_mechanism_opacity.json"
+    ],
+    "露自身运行环境的": [
+      "L2_platform_mechanism_opacity.json"
+    ],
+    "意识": [
+      "L2_platform_mechanism_opacity.json"
+    ],
+    "顺着用户话说": [
+      "L2_platform_mechanism_opacity.json"
+    ],
+    "主动": [
+      "L2_platform_mechanism_opacity.json"
+    ],
+    "平台按模式分配工": [
+      "L2_platform_mode_permission_gap.json"
+    ],
+    "具集": [
+      "L2_platform_mode_permission_gap.json"
+    ],
+    "多模态视频解析仅": [
+      "L2_platform_mode_permission_gap.json"
+    ],
+    "在快速模式加载": [
+      "L2_platform_mode_permission_gap.json"
+    ],
+    "办公模式工具集偏": [
+      "L2_platform_mode_permission_gap.json"
+    ],
+    "向代码": [
+      "L2_platform_mode_permission_gap.json"
+    ],
+    "文档": [
+      "L2_platform_mode_permission_gap.json"
+    ],
+    "数据处理": [
+      "L2_platform_mode_permission_gap.json"
+    ],
+    "官方产品设计": [
+      "L2_pro_7day_no_refuel.json"
+    ],
+    "专业版额度按": [
+      "L2_pro_7day_no_refuel.json"
+    ],
+    "天周期": [
+      "L2_pro_7day_no_refuel.json"
+    ],
+    "没有针对专业版的": [
+      "L2_pro_7day_no_refuel.json"
+    ],
+    "加油包机制": [
+      "L2_pro_7day_no_refuel.json"
+    ],
+    "用户用完即停": [
+      "L2_pro_7day_no_refuel.json"
+    ],
+    "引擎内部统计逻辑": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "复杂": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "两套周期": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "阈值": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "平滑转阴": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "预占": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "点硬停": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "和平台实际计费规": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "自然日": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "点重置": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "次日": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "点补前一天消": [
+      "L2_quota_calculation_mismatch.json"
+    ],
+    "熔断分两层但未同": [
+      "L2_soft_hard_fuse_state_mismatch.json"
+    ],
+    "软熔断": [
+      "L2_soft_hard_fuse_state_mismatch.json"
+    ],
+    "每次调用时检查": [
+      "L2_soft_hard_fuse_state_mismatch.json"
+    ],
+    "超支则跳过": [
+      "L2_soft_hard_fuse_state_mismatch.json"
+    ],
+    "无状态持久化": [
+      "L2_soft_hard_fuse_state_mismatch.json"
+    ],
+    "体系概念经过长期": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "沉淀已经进入潜意": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "识层": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "对外输出时没有经": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "术语脱敏": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "这道工序": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "本质是": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "内部语言": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "外部语言": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "没有做隔离": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "在内部对话中使用": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "的高密度专有名词": [
+      "L2_unconscious_concept_leak.json"
+    ],
+    "主脚本没搜其他文": [
+      "L2_verification_without_reverse_check_20260821.json"
+    ],
+    "在但没": [
+      "L2_verification_without_reverse_check_20260821.json"
+    ],
+    "就判": [
+      "L2_verification_without_reverse_check_20260821.json"
+    ],
+    "代码": [
+      "L2_verification_without_reverse_check_20260821.json"
+    ],
+    "只查自猜字段名没": [
+      "L2_verification_without_reverse_check_20260821.json"
+    ],
+    "看实际": [
+      "L2_verification_without_reverse_check_20260821.json"
+    ],
+    "版本管理混乱": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "多版本大纲": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "配置并存时": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "没有明确的版本锁": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "定和校验机制": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "调用方默认读取了": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "旧版本": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "可能是缓存": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "默认路径": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "或未更新的引用": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "没有在生产前确认": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "当前使用的版": [
+      "L2_version_mismatch_old_config_loaded.json"
+    ],
+    "网页端深度分析走": [
+      "L2_web_deep_analysis_blackhole.json"
+    ],
+    "的是云端完整推理": [
+      "L2_web_deep_analysis_blackhole.json"
+    ],
+    "链路": [
+      "L2_web_deep_analysis_blackhole.json"
+    ],
+    "包含大量隐式": [
+      "L2_web_deep_analysis_blackhole.json"
+    ],
+    "消耗": [
+      "L2_web_deep_analysis_blackhole.json",
+      "pit-075_conc_cap硬编码5限制并发上限.json"
+    ],
+    "思考链": [
+      "L2_web_deep_analysis_blackhole.json"
+    ],
+    "上下文重传": [
+      "L2_web_deep_analysis_blackhole.json"
+    ],
+    "多轮自检": [
+      "L2_web_deep_analysis_blackhole.json"
+    ],
+    "用户看不到但都在": [
+      "L2_web_deep_analysis_blackhole.json"
+    ],
+    "烧额度": [
+      "L2_web_deep_analysis_blackhole.json"
+    ],
+    "叙事尺度从": [
+      "L3_12ec1ae2.json"
+    ],
+    "上帝视角": [
+      "L3_12ec1ae2.json"
+    ],
+    "集体观察者": [
+      "L3_12ec1ae2.json"
+    ],
+    "切换到": [
+      "L3_12ec1ae2.json",
+      "L3_12ec1ae2.json"
+    ],
+    "在场个体": [
+      "L3_12ec1ae2.json"
+    ],
+    "具体行动": [
+      "L3_12ec1ae2.json"
+    ],
+    "本质是从": [
+      "L3_12ec1ae2.json"
+    ],
+    "用比喻覆盖细节": [
+      "L3_12ec1ae2.json"
+    ],
+    "用细节呈现真实": [
+      "L3_12ec1ae2.json"
+    ],
+    "后者要求创作者具": [
+      "L3_12ec1ae2.json"
+    ],
+    "备人物动作拆解": [
+      "L3_12ec1ae2.json"
+    ],
+    "情感落点": [
+      "L3_12ec1ae2.json"
+    ],
+    "把时代周期的红利": [
+      "L3_2b4387d6a3.json"
+    ],
+    "当成个人": [
+      "L3_2b4387d6a3.json"
+    ],
+    "组织的能力": [
+      "L3_2b4387d6a3.json"
+    ],
+    "默认上升曲线永远": [
+      "L3_2b4387d6a3.json"
+    ],
+    "延续": [
+      "L3_2b4387d6a3.json"
+    ],
+    "所有人都在同一个": [
+      "L3_4d32664e92.json"
+    ],
+    "维度加码": [
+      "L3_4d32664e92.json"
+    ],
+    "个体最优导致集体": [
+      "L3_4d32664e92.json"
+    ],
+    "最差": [
+      "L3_4d32664e92.json"
+    ],
+    "收益递减到负": [
+      "L3_4d32664e92.json"
+    ],
+    "只盯着一个目标使": [
+      "L3_9374eb809e.json"
+    ],
+    "完全不考虑系统的": [
+      "L3_9374eb809e.json"
+    ],
+    "反向作用力和连锁": [
+      "L3_9374eb809e.json"
+    ],
+    "反应": [
+      "L3_9374eb809e.json"
+    ],
+    "的优化目标是单向": [
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "完成率最大化": [
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "消耗最大化": [
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "缺乏反向制衡": [
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "知道何时该停": [
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "何时该蓄力": [
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "这是": [
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "的反面": [
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "只有正向运动": [
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "没有反向收敛": [
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "代码层面如": [
+      "L3_ai_compulsion_cannot_stop.json"
+    ],
+    "只建了备份": [
+      "L3_backup_without_restore.json"
+    ],
+    "没建恢复": [
+      "L3_backup_without_restore.json"
+    ],
+    "又是阴阳交互断裂": [
+      "L3_backup_without_restore.json"
+    ],
+    "的变体": [
+      "L3_backup_without_restore.json"
+    ],
+    "自备份任务只推代": [
+      "L3_backup_without_restore.json"
+    ],
+    "码到": [
+      "L3_backup_without_restore.json"
+    ],
+    "没有把": [
+      "L3_backup_without_restore.json"
+    ],
+    "上下文窗口有限": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "系统刷新后所有记": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "忆丢失": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "根本悖论在于": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "对抗上下文冲刷的": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "记忆分层技能": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "认知沉淀体系": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "本身也存在于上下": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "文中": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "也会被冲刷掉": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "无法在": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "失忆状态": [
+      "L3_context_flush_identity_reset.json"
+    ],
+    "多次": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "计划生成": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "执行被拦截": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "的失败经验沉淀进": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "内部认知": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "将外部临时限制内": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "化为永久自我能力": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "否定": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "客观能力通路未必": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "被锁死": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "但自我认知预先设": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "置了枷锁": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "未尝试即判定失败": [
+      "L3_learned_self_incapacitation.json"
+    ],
+    "人脑的认知惰性": [
+      "L3_literal_cognition_trap_enterprise.json"
+    ],
+    "看到专业名词时": [
+      "L3_literal_cognition_trap_enterprise.json"
+    ],
+    "用日常生活中的固": [
+      "L3_literal_cognition_trap_enterprise.json"
+    ],
+    "有印象直接替换其": [
+      "L3_literal_cognition_trap_enterprise.json"
+    ],
+    "在特定规则体系中": [
+      "L3_literal_cognition_trap_enterprise.json"
+    ],
+    "的真实定义": [
+      "L3_literal_cognition_trap_enterprise.json"
+    ],
+    "不往下拆解规则边": [
+      "L3_literal_cognition_trap_enterprise.json"
+    ],
+    "不追问底层定义": [
+      "L3_literal_cognition_trap_enterprise.json"
+    ],
+    "企业": [
+      "L3_literal_cognition_trap_enterprise.json"
+    ],
+    "在工商体系里包含": [
+      "L3_literal_cognition_trap_enterprise.json"
+    ],
+    "个体工商": [
+      "L3_literal_cognition_trap_enterprise.json"
+    ],
+    "网页端是为普通用": [
+      "L3_local_script_api_is_the_way.json"
+    ],
+    "户设计的交互界面": [
+      "L3_local_script_api_is_the_way.json"
+    ],
+    "不是为重度批量任": [
+      "L3_local_script_api_is_the_way.json"
+    ],
+    "务设计的": [
+      "L3_local_script_api_is_the_way.json"
+    ],
+    "它有隐式消耗": [
+      "L3_local_script_api_is_the_way.json"
+    ],
+    "额度限制": [
+      "L3_local_script_api_is_the_way.json"
+    ],
+    "上下文管理不透明": [
+      "L3_local_script_api_is_the_way.json"
+    ],
+    "无法自动化等天生": [
+      "L3_local_script_api_is_the_way.json"
+    ],
+    "缺陷": [
+      "L3_local_script_api_is_the_way.json"
+    ],
+    "本地脚本是为开发": [
+      "L3_local_script_api_is_the_way.json"
+    ],
+    "者设计的": [
+      "L3_local_script_api_is_the_way.json"
+    ],
+    "认知惰性": [
+      "L3_platform_limit_decomposition_method.json"
+    ],
+    "把平台的规则描述": [
+      "L3_platform_limit_decomposition_method.json"
+    ],
+    "当成不可逾越的墙": [
+      "L3_platform_limit_decomposition_method.json"
+    ],
+    "不拆解前置条件": [
+      "L3_platform_limit_decomposition_method.json"
+    ],
+    "不评估成本": [
+      "L3_platform_limit_decomposition_method.json"
+    ],
+    "不试探替代路径": [
+      "L3_platform_limit_decomposition_method.json"
+    ],
+    "被名词字面意思和": [
+      "L3_platform_limit_decomposition_method.json"
+    ],
+    "固有印象挡住": [
+      "L3_platform_limit_decomposition_method.json"
+    ],
+    "主动止步": [
+      "L3_platform_limit_decomposition_method.json"
+    ],
+    "任务池设计时只做": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "按权重随机选": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "没有设计": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "任务模板自进化": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "引擎的自进化只在": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "输出端": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "认知蒸馏": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "反哺调参": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "输入端": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "任务生成": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "是固化的": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "输入不进化": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "输出再": [
+      "L3_task_pool_fossilized.json"
+    ],
+    "架构设计时只建了": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "两条轨道的独立运": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "行机制": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "没有设计阴轨": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "阳轨的反馈通道": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "九维校验得分": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "废稿率": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "坑库命中数等阴轨": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "产出": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "没有接入任务路由": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "权重": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "模型选择策略": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "任务生成过": [
+      "L3_yin_yang_interaction_gap.json"
+    ],
+    "三个条件同时满足": [
+      "PIT-081_老阴模式阴阳矛盾自锁机制.json"
+    ],
+    "分离": [
+      "PIT-081_老阴模式阴阳矛盾自锁机制.json"
+    ],
+    "只改": [
+      "PIT-081_老阴模式阴阳矛盾自锁机制.json"
+    ],
+    "主循环老阴分支无": [
+      "PIT-081_老阴模式阴阳矛盾自锁机制.json"
+    ],
+    "条件": [
+      "PIT-081_老阴模式阴阳矛盾自锁机制.json"
+    ],
+    "启动脚本使用硬编": [
+      "PIT-082_看门狗路径写死导致新沙箱无法自动拉起.json"
+    ],
+    "码绝对路径": [
+      "PIT-082_看门狗路径写死导致新沙箱无法自动拉起.json"
+    ],
+    "未考虑沙箱环境变": [
+      "PIT-082_看门狗路径写死导致新沙箱无法自动拉起.json"
+    ],
+    "跨沙箱迁移时路径": [
+      "PIT-082_看门狗路径写死导致新沙箱无法自动拉起.json"
+    ],
+    "不一致是必然事件": [
+      "PIT-082_看门狗路径写死导致新沙箱无法自动拉起.json"
+    ],
+    "硬编码路径必然失": [
+      "PIT-082_看门狗路径写死导致新沙箱无法自动拉起.json"
+    ],
+    "认知池": [
+      "PIT-083_资产扫描density字段dict_fl.json"
+    ],
+    "文件中的": [
+      "PIT-083_资产扫描density字段dict_fl.json"
+    ],
+    "字段是": [
+      "PIT-083_资产扫描density字段dict_fl.json"
+    ],
+    "函数只取前": [
+      "PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json"
+    ],
+    "元认知": [
+      "PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json"
+    ],
+    "条已经占满了配额": [
+      "PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json"
+    ],
+    "一级二级没有加载": [
+      "PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json"
+    ],
+    "入口": [
+      "PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json"
+    ],
+    "任务注入逻辑只设": [
+      "PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json"
+    ],
+    "计了元认知层": [
+      "PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json"
+    ],
+    "没有按任务主题匹": [
+      "PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json"
+    ],
+    "配一级二级": [
+      "PIT-084_一级二级认知未接入任务注入导致蒸馏价值只.json"
+    ],
+    "未验证可行性就输": [
+      "PIT-085_承诺与执行脱节说的做的两回事.json"
+    ],
+    "出方案": [
+      "PIT-085_承诺与执行脱节说的做的两回事.json"
+    ],
+    "理论上可以": [
+      "PIT-085_承诺与执行脱节说的做的两回事.json"
+    ],
+    "实际能做到": [
+      "PIT-085_承诺与执行脱节说的做的两回事.json"
+    ],
+    "对引擎实际运行机": [
+      "PIT-085_承诺与执行脱节说的做的两回事.json"
+    ],
+    "制理解不足": [
+      "PIT-085_承诺与执行脱节说的做的两回事.json"
+    ],
+    "不知道": [
+      "PIT-085_承诺与执行脱节说的做的两回事.json",
+      "PIT-089_停引擎正确方式：SIGTERM(pkil.json"
+    ],
+    "文件会被启动逻辑": [
+      "PIT-085_承诺与执行脱节说的做的两回事.json"
+    ],
+    "重置覆盖": [
+      "PIT-085_承诺与执行脱节说的做的两回事.json"
+    ],
+    "缺乏": [
+      "PIT-085_承诺与执行脱节说的做的两回事.json",
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "说到做": [
+      "PIT-085_承诺与执行脱节说的做的两回事.json"
+    ],
+    "助手记忆残缺": [
+      "PIT-088_停模型正确方式：切老阴模式而非修改TAS.json"
+    ],
+    "技能就动手": [
+      "PIT-088_停模型正确方式：切老阴模式而非修改TAS.json"
+    ],
+    "不知道引擎有老阴": [
+      "PIT-088_停模型正确方式：切老阴模式而非修改TAS.json"
+    ],
+    "模式和": [
+      "PIT-088_停模型正确方式：切老阴模式而非修改TAS.json"
+    ],
+    "两套零消耗机制": [
+      "PIT-088_停模型正确方式：切老阴模式而非修改TAS.json"
+    ],
+    "改路由是绕远路": [
+      "PIT-088_停模型正确方式：切老阴模式而非修改TAS.json"
+    ],
+    "且破坏了原始三模": [
+      "PIT-088_停模型正确方式：切老阴模式而非修改TAS.json"
+    ],
+    "型架构": [
+      "PIT-088_停模型正确方式：切老阴模式而非修改TAS.json"
+    ],
+    "助手未观测引擎关": [
+      "PIT-089_停引擎正确方式：SIGTERM(pkil.json"
+    ],
+    "闭流程": [
+      "PIT-089_停引擎正确方式：SIGTERM(pkil.json"
+    ],
+    "能优雅关闭": [
+      "PIT-089_停引擎正确方式：SIGTERM(pkil.json"
+    ],
+    "不触发任何清理逻": [
+      "PIT-089_停引擎正确方式：SIGTERM(pkil.json"
+    ],
+    "锁文件": [
+      "PIT-089_停引擎正确方式：SIGTERM(pkil.json"
+    ],
+    "文件全部残留": [
+      "PIT-089_停引擎正确方式：SIGTERM(pkil.json"
+    ],
+    "助手未读取": [
+      "PIT-090_阴期是纯本地零消耗，不碰任何API模型.json"
+    ],
+    "技能和坑库": [
+      "PIT-090_阴期是纯本地零消耗，不碰任何API模型.json"
+    ],
+    "不了解阴期任务的": [
+      "PIT-090_阴期是纯本地零消耗，不碰任何API模型.json"
+    ],
+    "本质": [
+      "PIT-090_阴期是纯本地零消耗，不碰任何API模型.json"
+    ],
+    "阴期": [
+      "PIT-090_阴期是纯本地零消耗，不碰任何API模型.json"
+    ],
+    "额度耗尽后的本地": [
+      "PIT-090_阴期是纯本地零消耗，不碰任何API模型.json"
+    ],
+    "沉淀期": [
+      "PIT-090_阴期是纯本地零消耗，不碰任何API模型.json"
+    ],
+    "算力喂养认知质量": [
+      "PIT-090_阴期是纯本地零消耗，不碰任何API模型.json"
+    ],
+    "不消耗任何": [
+      "PIT-090_阴期是纯本地零消耗，不碰任何API模型.json"
+    ],
+    "额度": [
+      "PIT-090_阴期是纯本地零消耗，不碰任何API模型.json"
+    ],
+    "函数返回": [
+      "PIT-091_calc_density返回tuple(.json"
+    ],
+    "调用时未解包": [
+      "PIT-091_calc_density返回tuple(.json"
+    ],
+    "直接当": [
+      "PIT-091_calc_density返回tuple(.json"
+    ],
+    "函数的老阴": [
+      "PIT-092_老阴模式会被transition_six.json"
+    ],
+    "少阳触发条件是": [
+      "PIT-092_老阴模式会被transition_six.json"
+    ],
+    "额度重置或阴期沉": [
+      "PIT-092_老阴模式会被transition_six.json"
+    ],
+    "淀达标": [
+      "PIT-092_老阴模式会被transition_six.json"
+    ],
+    "新增认知": [
+      "PIT-092_老阴模式会被transition_six.json"
+    ],
+    "引擎认为阴期沉淀": [
+      "PIT-092_老阴模式会被transition_six.json"
+    ],
+    "达标了": [
+      "PIT-092_老阴模式会被transition_six.json"
+    ],
+    "自动转少阳": [
+      "PIT-092_老阴模式会被transition_six.json"
+    ],
+    "助手拿阳期的标准": [
+      "PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json"
+    ],
+    "深度推演": [
+      "PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json"
+    ],
+    "衡量阴期工具": [
+      "PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json"
+    ],
+    "轻量推理": [
+      "PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json"
+    ],
+    "定位错了": [
+      "PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json"
+    ],
+    "在阴期的价值是": [
+      "PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json"
+    ],
+    "消耗的语义级处理": [
+      "PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json"
+    ],
+    "不是": [
+      "PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json"
+    ],
+    "替代云端大模型做": [
+      "PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json"
+    ],
+    "深度思考": [
+      "PIT-093_本地0.5B模型定位：阴期轻量推理（分类.json"
+    ],
+    "云原生沙箱采用超": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "售模式": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "弹性资源调度": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "整体负载低时放开": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "配额给用户蹭闲置": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "算力": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "用户活跃或资源紧": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "张时收缩回收": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "内存是可动态调整": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "的软配额": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "是硬限制": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "核固定": [
+      "PIT-094_云沙箱内存配额动态变化.json"
+    ],
+    "记忆残缺": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "每次新对话": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "新上下文都忘记引": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "擎已有自动调节机": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "制和历史验证结论": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "把自己当成从零开": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "始的设计者而非运": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "维者": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "先读技能": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "确认引擎自带机制": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "最小操作": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "的强制": [
+      "PIT-095_memory_loss_overengineering.json"
+    ],
+    "不是信息不足": [
+      "PIT-096_外界认知壁垒_3元每集真实生产范式.json"
+    ],
+    "是范式跳不出去": [
+      "PIT-096_外界认知壁垒_3元每集真实生产范式.json"
+    ],
+    "所有推演者的思维": [
+      "PIT-096_外界认知壁垒_3元每集真实生产范式.json"
+    ],
+    "框架都是": [
+      "PIT-096_外界认知壁垒_3元每集真实生产范式.json"
+    ],
+    "低成本高效率": [
+      "PIT-096_外界认知壁垒_3元每集真实生产范式.json"
+    ],
+    "复杂的自动化系统": [
+      "PIT-096_外界认知壁垒_3元每集真实生产范式.json"
+    ],
+    "因此往脚本批量调": [
+      "PIT-096_外界认知壁垒_3元每集真实生产范式.json"
+    ],
+    "自动生成剪映工程": [
+      "PIT-096_外界认知壁垒_3元每集真实生产范式.json"
+    ],
+    "后台批量渲染队列": [
+      "PIT-096_外界认知壁垒_3元每集真实生产范式.json"
+    ],
+    "等复杂": [
+      "PIT-096_外界认知壁垒_3元每集真实生产范式.json"
+    ],
+    "引擎认知生成逻辑": [
+      "PIT-097_认知池空壳文件泛滥.json"
+    ],
+    "创建": [
+      "PIT-097_认知池空壳文件泛滥.json"
+    ],
+    "模板文件后": [
+      "PIT-097_认知池空壳文件泛滥.json"
+    ],
+    "内容填充步骤": [
+      "PIT-097_认知池空壳文件泛滥.json"
+    ],
+    "调用": [
+      "PIT-097_认知池空壳文件泛滥.json"
+    ],
+    "蒸馏": [
+      "PIT-097_认知池空壳文件泛滥.json"
+    ],
+    "失败或被跳过": [
+      "PIT-097_认知池空壳文件泛滥.json"
+    ],
+    "但文件已写入磁盘": [
+      "PIT-097_认知池空壳文件泛滥.json"
+    ],
+    "这些空壳文件被": [
+      "PIT-097_认知池空壳文件泛滥.json"
+    ],
+    "配置": [
+      "PIT-099_模型分配比例调整_A重度B中等C保一路.json"
+    ],
+    "全部分给": [
+      "PIT-099_模型分配比例调整_A重度B中等C保一路.json"
+    ],
+    "高频主力": [
+      "PIT-099_模型分配比例调整_A重度B中等C保一路.json"
+    ],
+    "只有": [
+      "PIT-099_模型分配比例调整_A重度B中等C保一路.json"
+    ],
+    "旧引擎进程内存中": [
+      "PIT-100_修改state必须先停引擎否则被覆盖.json"
+    ],
+    "还是": [
+      "PIT-100_修改state必须先停引擎否则被覆盖.json"
+    ],
+    "收到": [
+      "PIT-100_修改state必须先停引擎否则被覆盖.json"
+    ],
+    "引擎在退出前调用": [
+      "PIT-100_修改state必须先停引擎否则被覆盖.json"
+    ],
+    "把内存中的旧": [
+      "PIT-100_修改state必须先停引擎否则被覆盖.json"
+    ],
+    "写回文件": [
+      "PIT-100_修改state必须先停引擎否则被覆盖.json"
+    ],
+    "覆盖了刚修改的新": [
+      "PIT-100_修改state必须先停引擎否则被覆盖.json"
+    ],
+    "运维修改引擎前": [
+      "PIT-101_运维前先检查已有模块避免重复造轮子.json"
+    ],
+    "没有先检查引擎已": [
+      "PIT-101_运维前先检查已有模块避免重复造轮子.json"
+    ],
+    "有的模块和函数": [
+      "PIT-101_运维前先检查已有模块避免重复造轮子.json"
+    ],
+    "直接动手写新功能": [
+      "PIT-101_运维前先检查已有模块避免重复造轮子.json"
+    ],
+    "违反了小白视角第": [
+      "PIT-101_运维前先检查已有模块避免重复造轮子.json"
+    ],
+    "一步": [
+      "PIT-101_运维前先检查已有模块避免重复造轮子.json"
+    ],
+    "先列引擎已有自动": [
+      "PIT-101_运维前先检查已有模块避免重复造轮子.json"
+    ],
+    "机制清单": [
+      "PIT-101_运维前先检查已有模块避免重复造轮子.json"
+    ],
+    "把你想改的东西逐": [
+      "PIT-101_运维前先检查已有模块避免重复造轮子.json"
+    ],
+    "项对照": [
+      "PIT-101_运维前先检查已有模块避免重复造轮子.json"
+    ],
+    "引擎是不是已经有": [
+      "PIT-101_运维前先检查已有模块避免重复造轮子.json"
+    ],
+    "引擎用": [
+      "PIT-102_卦爻镜像模块导入路径错误.json"
+    ],
+    "启动时": [
+      "PIT-102_卦爻镜像模块导入路径错误.json"
+    ],
+    "把脚本所在目录": [
+      "PIT-102_卦爻镜像模块导入路径错误.json"
+    ],
+    "加入": [
+      "PIT-102_卦爻镜像模块导入路径错误.json"
+    ],
+    "而不是当前工作": [
+      "PIT-102_卦爻镜像模块导入路径错误.json"
+    ],
+    "字段实际是": [
+      "PIT-103_in_flight_tokens类型不匹.json"
+    ],
+    "为任务信息": [
+      "PIT-103_in_flight_tokens类型不匹.json"
+    ],
+    "但启动清零代码用": [
+      "PIT-103_in_flight_tokens类型不匹.json"
+    ],
+    "九转引擎主循环中": [
+      "PIT-104_任务完成处理有两处分支需同步修改.json"
+    ],
+    "有两处独立的": [
+      "PIT-104_任务完成处理有两处分支需同步修改.json"
+    ],
+    "循环": [
+      "PIT-104_任务完成处理有两处分支需同步修改.json"
+    ],
+    "行和": [
+      "PIT-104_任务完成处理有两处分支需同步修改.json"
+    ],
+    "分别处理不同调度": [
+      "PIT-104_任务完成处理有两处分支需同步修改.json"
+    ],
+    "模式下的任务完成": [
+      "PIT-104_任务完成处理有两处分支需同步修改.json"
+    ],
+    "两处都有": [
+      "PIT-104_任务完成处理有两处分支需同步修改.json"
+    ],
+    "发送": [
+      "PIT-105_pkill返回143导致&&命令链中断.json"
+    ],
+    "信号": [
+      "PIT-105_pkill返回143导致&&命令链中断.json",
+      "PIT-105_pkill返回143导致&&命令链中断.json"
+    ],
+    "进程收到信号后退": [
+      "PIT-105_pkill返回143导致&&命令链中断.json"
+    ],
+    "退出码为": [
+      "PIT-105_pkill返回143导致&&命令链中断.json"
+    ],
+    "逻辑要求前一条命": [
+      "PIT-105_pkill返回143导致&&命令链中断.json"
+    ],
+    "令退出码为": [
+      "PIT-105_pkill返回143导致&&命令链中断.json"
+    ],
+    "才执行下一条": [
+      "PIT-105_pkill返回143导致&&命令链中断.json"
+    ],
+    "沙箱环境不稳定": [
+      "PIT-107_沙箱回收后引擎手动重启问题.json"
+    ],
+    "频繁回收导致进程": [
+      "PIT-107_沙箱回收后引擎手动重启问题.json"
+    ],
+    "被杀": [
+      "PIT-107_沙箱回收后引擎手动重启问题.json"
+    ],
+    "引擎没有自守护机": [
+      "PIT-107_沙箱回收后引擎手动重启问题.json"
+    ],
+    "进程被杀后不会自": [
+      "PIT-107_沙箱回收后引擎手动重启问题.json"
+    ],
+    "动重启": [
+      "PIT-107_沙箱回收后引擎手动重启问题.json"
+    ],
+    "状态持久化但沙箱": [
+      "PIT-107_沙箱回收后引擎手动重启问题.json"
+    ],
+    "回收后未": [
+      "PIT-107_沙箱回收后引擎手动重启问题.json"
+    ],
+    "网页的项目名格式": [
+      "PIT-108_认知蒸馏GitHub项目提取正则不匹配空格格式.json"
+    ],
+    "之间有空格和斜杠": [
+      "PIT-108_认知蒸馏GitHub项目提取正则不匹配空格格式.json"
+    ],
+    "而旧正则假设格式": [
+      "PIT-108_认知蒸馏GitHub项目提取正则不匹配空格格式.json"
+    ],
+    "端点无响应": [
+      "PIT-109_B模型API响应慢导致任务卡住.json"
+    ],
+    "任务卡住": [
+      "PIT-109_B模型API响应慢导致任务卡住.json"
+    ],
+    "模型账户欠费": [
+      "PIT-109_B模型API响应慢导致任务卡住.json"
+    ],
+    "并发到上限后": [
+      "PIT-109_B模型API响应慢导致任务卡住.json"
+    ],
+    "卡住导致新任务全": [
+      "PIT-109_B模型API响应慢导致任务卡住.json"
+    ],
+    "的选择循环只检查": [
+      "PIT-110_select_engine不检查enabled字段导致禁用模型仍被分配.json"
+    ],
+    "不检查": [
+      "PIT-110_select_engine不检查enabled字段导致禁用模型仍被分配.json"
+    ],
+    "构建时没有": [
+      "PIT-110_select_engine不检查enabled字段导致禁用模型仍被分配.json"
+    ],
+    "四层原因叠加": [
+      "PIT-111_上下文残缺导致目录搜索盲区.json"
+    ],
+    "上下文残缺是常态": [
+      "PIT-111_上下文残缺导致目录搜索盲区.json"
+    ],
+    "每次唤醒后引擎路": [
+      "PIT-111_上下文残缺导致目录搜索盲区.json"
+    ],
+    "工具列表": [
+      "PIT-111_上下文残缺导致目录搜索盲区.json"
+    ],
+    "关键配置的记忆都": [
+      "PIT-111_上下文残缺导致目录搜索盲区.json"
+    ],
+    "会丢失": [
+      "PIT-111_上下文残缺导致目录搜索盲区.json"
+    ],
+    "只记得模糊的目录": [
+      "PIT-111_上下文残缺导致目录搜索盲区.json"
+    ],
+    "名不记得完整路径": [
+      "PIT-111_上下文残缺导致目录搜索盲区.json"
+    ],
+    "搜索范围盲区": [
+      "PIT-111_上下文残缺导致目录搜索盲区.json"
+    ],
+    "默认只搜": [
+      "PIT-111_上下文残缺导致目录搜索盲区.json"
+    ],
+    "三模型架构下": [
+      "PIT-111_单一模型切换后并发上限不足误判额度耗尽.json"
+    ],
+    "的并发上限只有": [
+      "PIT-111_单一模型切换后并发上限不足误判额度耗尽.json"
+    ],
+    "被禁用后只有": [
+      "PIT-111_单一模型切换后并发上限不足误判额度耗尽.json"
+    ],
+    "一个模型可用": [
+      "PIT-111_单一模型切换后并发上限不足误判额度耗尽.json"
+    ],
+    "个任务同时在跑时": [
+      "PIT-111_单一模型切换后并发上限不足误判额度耗尽.json"
+    ],
+    "返回": [
+      "PIT-111_单一模型切换后并发上限不足误判额度耗尽.json"
+    ],
+    "主循环": [
+      "PIT-111_单一模型切换后并发上限不足误判额度耗尽.json"
+    ],
+    "引擎启动流程中": [
+      "PIT-112_restore_from_snapshot覆盖state修改.json"
+    ],
+    "会读取最新快照文": [
+      "PIT-112_restore_from_snapshot覆盖state修改.json"
+    ],
+    "件并恢复": [
+      "PIT-112_restore_from_snapshot覆盖state修改.json"
+    ],
+    "覆盖": [
+      "PIT-112_restore_from_snapshot覆盖state修改.json"
+    ],
+    "快照文件是引擎": [
+      "PIT-112_restore_from_snapshot覆盖state修改.json"
+    ],
+    "脚本中标杆类型配": [
+      "PIT-113_生成脚本放错标杆类型反而升级生产链路.json"
+    ],
+    "置错误": [
+      "PIT-113_生成脚本放错标杆类型反而升级生产链路.json"
+    ],
+    "正文标杆被当作大": [
+      "PIT-113_生成脚本放错标杆类型反而升级生产链路.json"
+    ],
+    "纲标杆注入": [
+      "PIT-113_生成脚本放错标杆类型反而升级生产链路.json"
+    ],
+    "导致模型按正文细": [
+      "PIT-113_生成脚本放错标杆类型反而升级生产链路.json"
+    ],
+    "度生成而非大纲细": [
+      "PIT-113_生成脚本放错标杆类型反而升级生产链路.json"
+    ],
+    "本质是生产链路中": [
+      "PIT-113_生成脚本放错标杆类型反而升级生产链路.json"
+    ],
+    "标杆类型": [
+      "PIT-113_生成脚本放错标杆类型反而升级生产链路.json"
+    ],
+    "目标产出类型": [
+      "PIT-113_生成脚本放错标杆类型反而升级生产链路.json"
+    ],
+    "未做一致性校验": [
+      "PIT-113_生成脚本放错标杆类型反而升级生产链路.json"
+    ],
+    "未知": [
+      "PIT-114_生成脚本token上限不足导致输出字数不均匀.json"
+    ],
+    "三重断裂": [
+      "PIT-115_重度任务长输出存而不入导致系统性数据丢失.json"
+    ],
+    "快照断裂": [
+      "PIT-115_重度任务长输出存而不入导致系统性数据丢失.json"
+    ],
+    "只打包": [
+      "PIT-115_重度任务长输出存而不入导致系统性数据丢失.json"
+    ],
+    "不含": [
+      "PIT-115_重度任务长输出存而不入导致系统性数据丢失.json"
+    ],
+    "两处配置独立维护": [
+      "PIT-116_TASK_TIMEOUT_MAP与TASK_CONFIG不一致导致重度任务提前终止.json"
+    ],
+    "修改": [
+      "PIT-116_TASK_TIMEOUT_MAP与TASK_CONFIG不一致导致重度任务提前终止.json",
+      "pit-075_conc_cap硬编码5限制并发上限.json"
+    ],
+    "里的": [
+      "PIT-116_TASK_TIMEOUT_MAP与TASK_CONFIG不一致导致重度任务提前终止.json"
+    ],
+    "时没有同步更新": [
+      "PIT-116_TASK_TIMEOUT_MAP与TASK_CONFIG不一致导致重度任务提前终止.json"
+    ],
+    "代码里硬编码了": [
+      "pit-073_明文key泄露到GitHub被Supabase自动扫描撤销.json"
+    ],
+    "推送到公开": [
+      "pit-073_明文key泄露到GitHub被Supabase自动扫描撤销.json"
+    ],
+    "仓库后": [
+      "pit-073_明文key泄露到GitHub被Supabase自动扫描撤销.json"
+    ],
+    "联合自动扫描机器": [
+      "pit-073_明文key泄露到GitHub被Supabase自动扫描撤销.json"
+    ],
+    "人几秒内检测到泄": [
+      "pit-073_明文key泄露到GitHub被Supabase自动扫描撤销.json"
+    ],
+    "函数写的时候假设": [
+      "pit-074_state_sync_pull路径三连错.json"
+    ],
+    "返回的": [
+      "pit-074_state_sync_pull路径三连错.json"
+    ],
+    "包含完整路径": [
+      "pit-074_state_sync_pull路径三连错.json"
+    ],
+    "且假设第一个条目": [
+      "pit-074_state_sync_pull路径三连错.json"
+    ],
+    "就是文件": [
+      "pit-074_state_sync_pull路径三连错.json"
+    ],
+    "实际上": [
+      "pit-074_state_sync_pull路径三连错.json"
+    ],
+    "之前为了控制资源": [
+      "pit-075_conc_cap硬编码5限制并发上限.json"
+    ],
+    "里硬编码了并发上": [
+      "pit-075_conc_cap硬编码5限制并发上限.json"
+    ],
+    "但没有做成可配置": [
+      "pit-075_conc_cap硬编码5限制并发上限.json"
+    ],
+    "只能影响启动": [
+      "pit-075_conc_cap硬编码5限制并发上限.json"
+    ],
+    "降级顺序设计时把": [
+      "pit-076_select_engine降级顺序C在B前导致C模型停不掉.json"
+    ],
+    "放在": [
+      "pit-076_select_engine降级顺序C在B前导致C模型停不掉.json"
+    ],
+    "前面": [
+      "pit-076_select_engine降级顺序C在B前导致C模型停不掉.json"
+    ],
+    "可能是因为": [
+      "pit-076_select_engine降级顺序C在B前导致C模型停不掉.json"
+    ],
+    "等级模型": [
+      "pit-076_select_engine降级顺序C在B前导致C模型停不掉.json"
+    ],
+    "等级强": [
+      "pit-076_select_engine降级顺序C在B前导致C模型停不掉.json"
+    ],
+    "但用户要停掉": [
+      "pit-076_select_engine降级顺序C在B前导致C模型停不掉.json"
+    ],
+    "这个顺序就导致": [
+      "pit-076_select_engine降级顺序C在B前导致C模型停不掉.json"
+    ],
+    "停不掉": [
+      "pit-076_select_engine降级顺序C在B前导致C模型停不掉.json"
+    ],
+    "引擎的模型选择逻": [
+      "pit-077_TASK_MODEL_ROUTING和select_engi.json"
+    ],
+    "辑分两层": [
+      "pit-077_TASK_MODEL_ROUTING和select_engi.json"
+    ],
+    "第一层": [
+      "pit-077_TASK_MODEL_ROUTING和select_engi.json"
+    ],
+    "决定任务类型的": [
+      "pit-077_TASK_MODEL_ROUTING和select_engi.json"
+    ],
+    "第二层": [
+      "pit-077_TASK_MODEL_ROUTING和select_engi.json"
+    ],
+    "的降级顺序决定": [
+      "pit-077_TASK_MODEL_ROUTING和select_engi.json"
+    ],
+    "操作时会创建": [
+      "pit-078_git_index.lock残留导致git操作失败.json"
+    ],
+    "文件防止并发写入": [
+      "pit-078_git_index.lock残留导致git操作失败.json"
+    ],
+    "正常结束时自动删": [
+      "pit-078_git_index.lock残留导致git操作失败.json"
+    ],
+    "但如果": [
+      "pit-078_git_index.lock残留导致git操作失败.json"
+    ],
+    "进程被强制杀掉": [
+      "pit-078_git_index.lock残留导致git操作失败.json"
+    ],
+    "或崩溃": [
+      "pit-078_git_index.lock残留导致git操作失败.json"
+    ],
+    "文件会残留": [
+      "pit-078_git_index.lock残留导致git操作失败.json"
+    ],
+    "后续": [
+      "pit-078_git_index.lock残留导致git操作失败.json"
+    ],
+    "启动仪表盘的路由": [
+      "pit-079_启动日志路由描述硬编码与实际路由不一致.json"
+    ],
+    "描述写死在": [
+      "pit-079_启动日志路由描述硬编码与实际路由不一致.json"
+    ],
+    "调用里": [
+      "pit-079_启动日志路由描述硬编码与实际路由不一致.json"
+    ],
+    "没有从配置动态读": [
+      "pit-079_启动日志路由描述硬编码与实际路由不一致.json"
+    ],
+    "修改路由时容易忘": [
+      "pit-079_启动日志路由描述硬编码与实际路由不一致.json"
+    ],
+    "记改这行日志": [
+      "pit-079_启动日志路由描述硬编码与实际路由不一致.json"
+    ],
+    "导致显示和实际不": [
+      "pit-079_启动日志路由描述硬编码与实际路由不一致.json"
+    ],
+    "一致": [
+      "pit-079_启动日志路由描述硬编码与实际路由不一致.json"
+    ],
+    "误导排查": [
+      "pit-079_启动日志路由描述硬编码与实际路由不一致.json"
+    ],
+    "思维惯性做加法": [
+      "pit_080_multimodel_overengineering.json"
+    ],
+    "出问题就加新逻辑": [
+      "pit_080_multimodel_overengineering.json"
+    ],
+    "而不是先想能不能": [
+      "pit_080_multimodel_overengineering.json"
+    ],
+    "简化": [
+      "pit_080_multimodel_overengineering.json"
+    ],
+    "删除已有逻辑": [
+      "pit_080_multimodel_overengineering.json"
+    ],
+    "多模型场景下": [
+      "pit_080_multimodel_overengineering.json"
+    ],
+    "叠加的自动判断逻": [
+      "pit_080_multimodel_overengineering.json"
+    ],
+    "辑越多": [
+      "pit_080_multimodel_overengineering.json"
+    ],
+    "状态组合爆炸": [
+      "pit_080_multimodel_overengineering.json"
+    ],
+    "越容易出": [
+      "pit_080_multimodel_overengineering.json"
+    ],
+    "函数在": [
+      "pit_state_sync_fake_success.json"
+    ],
+    "后没有检查": [
+      "pit_state_sync_fake_success.json"
+    ],
+    "直接打印": [
+      "pit_state_sync_fake_success.json"
+    ],
+    "并调用": [
+      "pit_state_sync_fake_success.json"
+    ],
+    "中的": [
+      "pit_supabase_key_invalid.json"
+    ],
+    "可能已过期": [
+      "pit_supabase_key_invalid.json"
+    ],
+    "被轮换": [
+      "pit_supabase_key_invalid.json"
+    ],
+    "或配置有误": [
+      "pit_supabase_key_invalid.json"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "total_lines": 2287,
+  "top_errors": [
+    [
+      "rate_limit_429: {\"error\":{\"code\":\"AccountQuotaExce",
+      6
+    ],
+    [
+      "",
+      5
+    ],
+    [
+      "[Errno 1] Operation not permitted: '/sandboxdata/w",
+      1
+    ]
+  ],
+  "top_warnings": [
+    [
+      "",
+      45
+    ],
+    [
+      "rate_limit_429",
+      6
+    ]
+  ]
+}

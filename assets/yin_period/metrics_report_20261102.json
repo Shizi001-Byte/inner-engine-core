@@ -1,0 +1,139 @@
+{
+  "report_time": "2026-11-02T06:07:44.645470",
+  "token_consumption": {
+    "status": "ok",
+    "total_tokens": 528583,
+    "daily_budget": 1600000,
+    "remaining": 1071417,
+    "remaining_percentage": 67.0,
+    "models": {
+      "A": {
+        "tokens_used": 528583,
+        "requests": 102,
+        "in_flight": 0,
+        "avg_per_request": 5182.2,
+        "percentage": 100.0
+      },
+      "B": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0.0
+      },
+      "C": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0.0
+      }
+    },
+    "dominant_model": "A",
+    "evidence": "三模型累计消耗52.9万token，剩余107.1万（67%）"
+  },
+  "task_stats": {
+    "status": "ok",
+    "total_completed": 6901,
+    "total_failed": 128,
+    "success_rate": 98.2,
+    "current_zhuan": 258,
+    "current_zhuan_tasks": 14,
+    "goal_tasks_count": 0,
+    "failed_goals_count": 2,
+    "evidence": "累计完成6901任务，失败128，成功率98.2%；当前第258转（14/20）"
+  },
+  "cognition_quality": {
+    "status": "ok",
+    "total_cognition": 5067,
+    "sampled": 100,
+    "grade_distribution": {
+      "unknown": 100
+    },
+    "avg_info_density": 0,
+    "top_levels": [
+      [
+        "L2",
+        67
+      ],
+      [
+        "L3",
+        33
+      ]
+    ],
+    "top_statuses": [],
+    "high_quality_ratio": 0.0,
+    "evidence": "认知池共5067条，抽检100条，S+A级占比0%，平均信息密度0"
+  },
+  "nine_dim_balance": {
+    "status": "ok",
+    "dim_progress": {
+      "筑基": 1988,
+      "炼精": 1936,
+      "养气": 1044,
+      "结丹": 744,
+      "育神": 107,
+      "通神": 3882,
+      "还虚": 141,
+      "阳神": 261,
+      "合道": 139
+    },
+    "max": 3882,
+    "min": 107,
+    "avg": 1138.0,
+    "balance_score": -2.317,
+    "weak_dims": [
+      "育神",
+      "还虚",
+      "阳神",
+      "合道"
+    ],
+    "strong_dims": [
+      "筑基",
+      "炼精",
+      "通神"
+    ],
+    "evidence": "九维均衡度-2.317，最强通神(3882)，最弱育神(107)"
+  },
+  "log_anomalies": {
+    "status": "ok",
+    "log_file": "engine_2026-11-02.log",
+    "lines_scanned": 500,
+    "error_count": 0,
+    "warn_count": 21,
+    "error_samples": [],
+    "warn_samples": [
+      "[2026-11-02 05:14:48] [INFO] [Worker_4] [OK] A主 selfgen_20261102_051432_0012 +4012tok 13.6s | ## 结论：失败原因「未知」不是原因缺失，而是系统缺少“死亡证明”",
+      "[2026-11-02 05:19:00] [INFO] [Worker_0] [OK] A主 selfgen_20261102_051840_0016 +5009tok 18.5s | 在给定框架内，推演如下。核心判断：额度耗尽不是“硅基关闭、退化为纯碳单极”，而是进入**阴期降级运行...",
+      "[2026-11-02 05:19:19] [INFO] [MainThread] [资产扫描] 触发每日存量资产扫描（分批增量模式，每批500个）"
+    ],
+    "evidence": "扫描engine_2026-11-02.log最近500行，错误0条，警告21条"
+  },
+  "pit_library": {
+    "status": "ok",
+    "total_pits": 127,
+    "level_distribution": {
+      "L1": 42,
+      "L2": 53,
+      "L3": 28,
+      "parse_error": 1,
+      "L3认知级": 3
+    },
+    "status_distribution": {
+      "open": 87,
+      "fixed": 21,
+      "已规避（只用A）": 1,
+      "已修复": 4,
+      "confirmed": 1,
+      "已根源修复": 1,
+      "已知，运维时需同时改快照": 1,
+      "已转化为方法论，生产链路已升级": 1,
+      "已修复（施子已打开token上限）": 1,
+      "已确认": 8
+    },
+    "fixed_ratio": 16.5,
+    "evidence": "坑库共127个，L1工程42个/L2方法53个/L3认知28个，已修复21个"
+  },
+  "health_score": 80,
+  "duration_seconds": 4.05
+}

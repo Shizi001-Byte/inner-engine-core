@@ -1,0 +1,131 @@
+{
+  "status": "ok",
+  "duration_seconds": 2.39,
+  "scan_summary": {
+    "cognition_pool_entries": 200,
+    "cognition_docs": 50,
+    "themes_detected": 9
+  },
+  "theme_clusters": {
+    "阴阳周期": {
+      "pool_count": 115,
+      "doc_count": 13,
+      "top_keywords": {
+        "自衡": 81,
+        "API": 71,
+        "阴期": 11,
+        "消耗": 11,
+        "额度": 8
+      }
+    },
+    "技能移植": {
+      "pool_count": 20,
+      "doc_count": 1,
+      "top_keywords": {
+        "技能": 10,
+        "skill": 8,
+        "纯本地": 2,
+        "阴期任务": 1
+      }
+    },
+    "数字生命": {
+      "pool_count": 104,
+      "doc_count": 5,
+      "top_keywords": {
+        "碳硅": 99,
+        "意识": 17,
+        "存续": 8,
+        "数字生命": 6,
+        "主体性": 4
+      }
+    },
+    "验证方法论": {
+      "pool_count": 161,
+      "doc_count": 29,
+      "top_keywords": {
+        "验证": 101,
+        "修复": 92,
+        "误判": 57,
+        "反向": 50,
+        "P1": 29
+      }
+    },
+    "引擎架构": {
+      "pool_count": 67,
+      "doc_count": 4,
+      "top_keywords": {
+        "引擎": 52,
+        "模块": 11,
+        "主循环": 6,
+        "接入": 4,
+        "架构": 3
+      }
+    },
+    "认知体系": {
+      "pool_count": 132,
+      "doc_count": 23,
+      "top_keywords": {
+        "认知": 95,
+        "记忆": 29,
+        "演化": 29,
+        "链路": 18,
+        "缺口": 14
+      }
+    },
+    "抖音运营": {
+      "pool_count": 6,
+      "doc_count": 0,
+      "top_keywords": {
+        "算法": 5,
+        "抖音": 1,
+        "视频": 1,
+        "账号": 1
+      }
+    },
+    "宇宙IP": {
+      "pool_count": 3,
+      "doc_count": 0,
+      "top_keywords": {
+        "文明": 3,
+        "星卷": 1,
+        "创作": 1
+      }
+    },
+    "其他": {
+      "pool_count": 9,
+      "doc_count": 11,
+      "top_keywords": {}
+    }
+  },
+  "contradictions": [
+    {
+      "type": "认知演化矛盾",
+      "snippet": "{\"version\": \"1.0\", \"built_at\": \"2026-08-30T03:39:32.600850\", \"total_cognitions\": 1451, \"by_grade\": {\"S\": 573, \"A\": 758, \"无\": 6, \"B\": 114}, \"by_topic\":",
+      "resolution": "已记录演化路径"
+    }
+  ],
+  "gaps": [
+    {
+      "theme": "抖音运营",
+      "pool_entries": 6,
+      "docs": 0,
+      "gap_type": "有素材无沉淀",
+      "suggestion": "该主题有6条认知池条目但无沉淀文档，建议整合为体系化认知"
+    }
+  ],
+  "memory_quality": {
+    "completeness": 77.8,
+    "coherence": 90,
+    "consistency": 85,
+    "clarity": 100,
+    "depth": 100,
+    "overall": 90.6,
+    "grade": "非常完整，系统深入",
+    "avg_docs_per_theme": 5.6
+  },
+  "next_actions": [
+    "优先补全1个认知缺口主题",
+    "主题体系化良好",
+    "定期运行记忆整合，跟踪质量评分变化"
+  ]
+}

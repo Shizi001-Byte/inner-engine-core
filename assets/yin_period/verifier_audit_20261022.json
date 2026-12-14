@@ -1,0 +1,83 @@
+{
+  "status": "ok",
+  "duration_seconds": 8.57,
+  "core_files_checked": 5,
+  "fail_files": [],
+  "warn_files": [],
+  "cognition_pool": {
+    "status": "warn",
+    "total_files": 4645,
+    "sampled": 10,
+    "fail_count": 10,
+    "details": [
+      {
+        "file": "web_cog_20261022_114146_42a0a907.json",
+        "ok": false,
+        "size": 2145
+      },
+      {
+        "file": "web_cog_20261022_114146_508e8dd4.json",
+        "ok": false,
+        "size": 617
+      },
+      {
+        "file": "web_cog_20261022_195823_b177b020.json",
+        "ok": false,
+        "size": 1442
+      },
+      {
+        "file": "web_cog_20261022_195823_c5948862.json",
+        "ok": false,
+        "size": 559
+      },
+      {
+        "file": "web_cog_20261022_195823_e9b3af2e.json",
+        "ok": false,
+        "size": 1368
+      },
+      {
+        "file": "20260901_230122_吸收外部体系三大工具.json",
+        "ok": false,
+        "size": 1332
+      },
+      {
+        "file": "20260901_231014_体系自推进7项成果.json",
+        "ok": false,
+        "size": 1247
+      },
+      {
+        "file": "20260901_232300_修复资产健康字段兼容.json",
+        "ok": false,
+        "size": 890
+      },
+      {
+        "file": "20260901_233043_系统性修复字段不兼容3处.json",
+        "ok": false,
+        "size": 1220
+      },
+      {
+        "file": "_semantic_index.json",
+        "ok": false,
+        "size": 642645
+      }
+    ]
+  },
+  "pit_library": {
+    "status": "warn",
+    "total_pits": 118,
+    "fail_count": 10,
+    "failed_files": [
+      "L2_bypass_dispatcher_v1.json",
+      "PIT-109_B模型API响应慢导致任务卡住.json",
+      "PIT-110_select_engine不检查enabled字段导致禁用模型仍被分配.json",
+      "PIT-111_单一模型切换后并发上限不足误判额度耗尽.json",
+      "PIT-112_restore_from_snapshot覆盖state修改.json",
+      "PIT-112_大模型能力置换_工程能力上升开放性思考退化.json",
+      "PIT-113_生成脚本放错标杆类型反而升级生产链路.json",
+      "PIT-114_生成脚本token上限不足导致输出字数不均匀.json",
+      "PIT-115_重度任务长输出存而不入导致系统性数据丢失.json",
+      "PIT-116_TASK_TIMEOUT_MAP与TASK_CONFIG不一致导致重度任务提前终止.json"
+    ]
+  },
+  "audit_time": "2026-10-22T23:50:15.230478"
+}

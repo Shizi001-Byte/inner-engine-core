@@ -1,0 +1,59 @@
+{
+  "_agent_meta": {
+    "agent_role": "产品经理",
+    "task_name": "yin_pit_review",
+    "task_id": "yin_pit_review_20260917_214733",
+    "fact_level": "事实",
+    "confidence": "高",
+    "source_trace": "data/pit_library/*.json (本批复核118个坑)",
+    "version": "1.0.0",
+    "generated_at": "2026-09-17T21:47:33",
+    "data_fingerprint": "5519d999bbce",
+    "stats": {
+      "total_count": 118,
+      "error_count": 1,
+      "error_rate": 0.0085
+    }
+  },
+  "data": {
+    "reviewed": 117,
+    "issues": [
+      {
+        "file": "PIT-109_B模型API响应慢导致任务卡住.json",
+        "issue": "缺修复/验证方法"
+      },
+      {
+        "file": "PIT-110_select_engine不检查enabled字段导致禁用模型仍被分配.json",
+        "issue": "缺修复/验证方法"
+      },
+      {
+        "file": "PIT-111_单一模型切换后并发上限不足误判额度耗尽.json",
+        "issue": "缺修复/验证方法"
+      },
+      {
+        "file": "PIT-112_restore_from_snapshot覆盖state修改.json",
+        "issue": "缺修复/验证方法"
+      },
+      {
+        "file": "PIT-113_生成脚本放错标杆类型反而升级生产链路.json",
+        "issue": "缺修复/验证方法"
+      },
+      {
+        "file": "PIT-114_生成脚本token上限不足导致输出字数不均匀.json",
+        "issue": "缺根因/现象"
+      },
+      {
+        "file": "PIT-114_生成脚本token上限不足导致输出字数不均匀.json",
+        "issue": "缺修复/验证方法"
+      },
+      {
+        "file": "PIT-115_重度任务长输出存而不入导致系统性数据丢失.json",
+        "issue": "缺修复/验证方法"
+      },
+      {
+        "file": "PIT-116_TASK_TIMEOUT_MAP与TASK_CONFIG不一致导致重度任务提前终止.json",
+        "issue": "缺修复/验证方法"
+      }
+    ]
+  }
+}

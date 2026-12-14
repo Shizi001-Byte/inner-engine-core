@@ -1,0 +1,135 @@
+{
+  "report_time": "2026-09-12T23:30:07.761108",
+  "token_consumption": {
+    "status": "ok",
+    "total_tokens": 88394,
+    "daily_budget": 1600000,
+    "remaining": 1511606,
+    "remaining_percentage": 94.5,
+    "models": {
+      "A": {
+        "tokens_used": 88394,
+        "requests": 19,
+        "in_flight": 0,
+        "avg_per_request": 4652.3,
+        "percentage": 100.0
+      },
+      "B": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0.0
+      },
+      "C": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0.0
+      }
+    },
+    "dominant_model": "A",
+    "evidence": "三模型累计消耗8.8万token，剩余151.2万（94%）"
+  },
+  "task_stats": {
+    "status": "ok",
+    "total_completed": 5453,
+    "total_failed": 109,
+    "success_rate": 98.0,
+    "current_zhuan": 201,
+    "current_zhuan_tasks": 11,
+    "goal_tasks_count": 0,
+    "failed_goals_count": 2,
+    "evidence": "累计完成5453任务，失败109，成功率98.0%；当前第201转（11/20）"
+  },
+  "cognition_quality": {
+    "status": "ok",
+    "total_cognition": 3229,
+    "sampled": 100,
+    "grade_distribution": {
+      "unknown": 100
+    },
+    "avg_info_density": 0,
+    "top_levels": [
+      [
+        "L2",
+        66
+      ],
+      [
+        "L3",
+        34
+      ]
+    ],
+    "top_statuses": [],
+    "high_quality_ratio": 0.0,
+    "evidence": "认知池共3229条，抽检100条，S+A级占比0%，平均信息密度0"
+  },
+  "nine_dim_balance": {
+    "status": "ok",
+    "dim_progress": {
+      "筑基": 1598,
+      "炼精": 1370,
+      "养气": 895,
+      "结丹": 663,
+      "育神": 68,
+      "通神": 2728,
+      "还虚": 118,
+      "阳神": 203,
+      "合道": 102
+    },
+    "max": 2728,
+    "min": 68,
+    "avg": 860.6,
+    "balance_score": -2.091,
+    "weak_dims": [
+      "育神",
+      "还虚",
+      "阳神",
+      "合道"
+    ],
+    "strong_dims": [
+      "筑基",
+      "炼精",
+      "通神"
+    ],
+    "evidence": "九维均衡度-2.091，最强通神(2728)，最弱育神(68)"
+  },
+  "log_anomalies": {
+    "status": "ok",
+    "log_file": "engine_2026-09-12.log",
+    "lines_scanned": 500,
+    "error_count": 0,
+    "warn_count": 33,
+    "error_samples": [],
+    "warn_samples": [
+      "[2026-09-12 12:07:12] [INFO] [Worker_1] [OK] A主 selfgen_20260912_120646_0011 +2500tok 24.4s | ## 碳硅双向对冲推演：看门狗失效放大10倍的崩坏形态与自衡边界",
+      "[2026-09-12 12:07:17] [INFO] [MainThread] [资产扫描] 触发每日存量资产扫描（分批增量模式，每批500个）",
+      "[2026-09-12 12:07:38] [INFO] [MainThread] [资产扫描] 分批进度 2500/7870，未完成，下次循环继续"
+    ],
+    "evidence": "扫描engine_2026-09-12.log最近500行，错误0条，警告33条"
+  },
+  "pit_library": {
+    "status": "ok",
+    "total_pits": 116,
+    "level_distribution": {
+      "L1": 42,
+      "L2": 53,
+      "L3": 21
+    },
+    "status_distribution": {
+      "open": 87,
+      "fixed": 21,
+      "已规避（只用A）": 1,
+      "已修复": 3,
+      "已根源修复": 1,
+      "已知，运维时需同时改快照": 1,
+      "已转化为方法论，生产链路已升级": 1,
+      "已修复（施子已打开token上限）": 1
+    },
+    "fixed_ratio": 18.1,
+    "evidence": "坑库共116个，L1工程42个/L2方法53个/L3认知21个，已修复21个"
+  },
+  "health_score": 80,
+  "duration_seconds": 3.77
+}

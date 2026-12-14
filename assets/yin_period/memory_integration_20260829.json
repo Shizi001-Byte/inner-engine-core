@@ -1,0 +1,94 @@
+{
+  "status": "ok",
+  "duration_seconds": 2.47,
+  "scan_summary": {
+    "cognition_pool_entries": 200,
+    "cognition_docs": 50,
+    "themes_detected": 7
+  },
+  "theme_clusters": {
+    "认知体系": {
+      "pool_count": 127,
+      "doc_count": 27,
+      "top_keywords": {
+        "认知": 101,
+        "演化": 57,
+        "沉淀": 28,
+        "记忆": 5,
+        "链路": 2
+      }
+    },
+    "数字生命": {
+      "pool_count": 107,
+      "doc_count": 24,
+      "top_keywords": {
+        "碳硅": 95,
+        "意识": 36,
+        "数字生命": 3
+      }
+    },
+    "验证方法论": {
+      "pool_count": 116,
+      "doc_count": 22,
+      "top_keywords": {
+        "验证": 75,
+        "修复": 60,
+        "反向": 20,
+        "bug": 5,
+        "空转": 3
+      }
+    },
+    "阴阳周期": {
+      "pool_count": 88,
+      "doc_count": 22,
+      "top_keywords": {
+        "自衡": 53,
+        "API": 37,
+        "阴期": 21,
+        "消耗": 7,
+        "额度": 3
+      }
+    },
+    "引擎架构": {
+      "pool_count": 44,
+      "doc_count": 6,
+      "top_keywords": {
+        "架构": 22,
+        "引擎": 20,
+        "接入": 3,
+        "九转": 1,
+        "模块": 1
+      }
+    },
+    "其他": {
+      "pool_count": 20,
+      "doc_count": 4,
+      "top_keywords": {}
+    },
+    "技能移植": {
+      "pool_count": 4,
+      "doc_count": 2,
+      "top_keywords": {
+        "纯本地": 3,
+        "技能": 1
+      }
+    }
+  },
+  "contradictions": [],
+  "gaps": [],
+  "memory_quality": {
+    "completeness": 100.0,
+    "coherence": 100,
+    "consistency": 100,
+    "clarity": 100,
+    "depth": 100,
+    "overall": 100.0,
+    "grade": "非常完整，系统深入",
+    "avg_docs_per_theme": 7.1
+  },
+  "next_actions": [
+    "无明显缺口",
+    "主题体系化良好",
+    "定期运行记忆整合，跟踪质量评分变化"
+  ]
+}

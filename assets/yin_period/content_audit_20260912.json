@@ -1,0 +1,291 @@
+{
+  "status": "ok",
+  "duration_seconds": 15.13,
+  "audited_count": 20,
+  "grade_distribution": {
+    "B": 12,
+    "A": 8
+  },
+  "avg_score": 89.8,
+  "total_issues": {
+    "high": 12,
+    "medium": 5,
+    "total_by_type": {
+      "开头否定词": 12,
+      "套话重复": 2,
+      "人类器官词": 3
+    }
+  },
+  "details": [
+    {
+      "file": "selfgen_20260911_112947_0001_成品.md",
+      "word_count": {
+        "total_chars": 5193,
+        "chinese_chars": 3663,
+        "punctuation": 291,
+        "estimated_read_time": 18.3
+      },
+      "issues": [
+        {
+          "type": "开头否定词",
+          "found": [
+            "无"
+          ],
+          "severity": "high",
+          "suggestion": "非人型文明开头第一句禁用否定词，AI会忽略否定词画出被否定的名词，必须用纯肯定句给形态锚点"
+        }
+      ],
+      "issue_summary": {
+        "high": 1,
+        "medium": 0,
+        "info": 0,
+        "total": 1
+      },
+      "engine_precision_signals": [],
+      "score": 85,
+      "grade": "B",
+      "audit_note": "规则初步筛查，最终判定需人工双视角审核（优化视角+引擎视角）"
+    },
+    {
+      "file": "selfgen_20260911_112950_0002_output.md",
+      "word_count": {
+        "total_chars": 4366,
+        "chinese_chars": 2950,
+        "punctuation": 315,
+        "estimated_read_time": 14.8
+      },
+      "issues": [
+        {
+          "type": "开头否定词",
+          "found": [
+            "无"
+          ],
+          "severity": "high",
+          "suggestion": "非人型文明开头第一句禁用否定词，AI会忽略否定词画出被否定的名词，必须用纯肯定句给形态锚点"
+        }
+      ],
+      "issue_summary": {
+        "high": 1,
+        "medium": 0,
+        "info": 0,
+        "total": 1
+      },
+      "engine_precision_signals": [],
+      "score": 85,
+      "grade": "B",
+      "audit_note": "规则初步筛查，最终判定需人工双视角审核（优化视角+引擎视角）"
+    },
+    {
+      "file": "selfgen_20260911_112954_0004_output.md",
+      "word_count": {
+        "total_chars": 7903,
+        "chinese_chars": 2263,
+        "punctuation": 365,
+        "estimated_read_time": 11.3
+      },
+      "issues": [
+        {
+          "type": "套话重复",
+          "count": 6,
+          "examples": [
+            "def get_task_timeout(task_type: str) -> int:",
+            "return DEFAULT_HEAVY_TIMEOUT",
+            "except Exception as e:"
+          ],
+          "severity": "medium",
+          "suggestion": "套话重复需替换，但先判断是否为特色强调重复"
+        }
+      ],
+      "issue_summary": {
+        "high": 0,
+        "medium": 1,
+        "info": 0,
+        "total": 1
+      },
+      "engine_precision_signals": [],
+      "score": 95,
+      "grade": "A",
+      "audit_note": "规则初步筛查，最终判定需人工双视角审核（优化视角+引擎视角）"
+    },
+    {
+      "file": "selfgen_20260910_030930_0008_output.md",
+      "word_count": {
+        "total_chars": 2274,
+        "chinese_chars": 1525,
+        "punctuation": 157,
+        "estimated_read_time": 7.6
+      },
+      "issues": [
+        {
+          "type": "开头否定词",
+          "found": [
+            "不是"
+          ],
+          "severity": "high",
+          "suggestion": "非人型文明开头第一句禁用否定词，AI会忽略否定词画出被否定的名词，必须用纯肯定句给形态锚点"
+        }
+      ],
+      "issue_summary": {
+        "high": 1,
+        "medium": 0,
+        "info": 0,
+        "total": 1
+      },
+      "engine_precision_signals": [],
+      "score": 85,
+      "grade": "B",
+      "audit_note": "规则初步筛查，最终判定需人工双视角审核（优化视角+引擎视角）"
+    },
+    {
+      "file": "selfgen_20260910_030928_0006_output.md",
+      "word_count": {
+        "total_chars": 2187,
+        "chinese_chars": 1481,
+        "punctuation": 154,
+        "estimated_read_time": 7.4
+      },
+      "issues": [
+        {
+          "type": "人类器官词",
+          "found": {
+            "呼吸": 1
+          },
+          "total_count": 1,
+          "severity": "medium",
+          "suggestion": "非人型文明必须替换人类器官词，如指尖→刃尖/触须，双手→刃片/附肢"
+        },
+        {
+          "type": "开头否定词",
+          "found": [
+            "不是",
+            "无"
+          ],
+          "severity": "high",
+          "suggestion": "非人型文明开头第一句禁用否定词，AI会忽略否定词画出被否定的名词，必须用纯肯定句给形态锚点"
+        }
+      ],
+      "issue_summary": {
+        "high": 1,
+        "medium": 1,
+        "info": 0,
+        "total": 2
+      },
+      "engine_precision_signals": [],
+      "score": 80,
+      "grade": "B",
+      "audit_note": "规则初步筛查，最终判定需人工双视角审核（优化视角+引擎视角）"
+    },
+    {
+      "file": "selfgen_20260910_030929_0007_output.md",
+      "word_count": {
+        "total_chars": 1986,
+        "chinese_chars": 903,
+        "punctuation": 126,
+        "estimated_read_time": 4.5
+      },
+      "issues": [],
+      "issue_summary": {
+        "high": 0,
+        "medium": 0,
+        "info": 0,
+        "total": 0
+      },
+      "engine_precision_signals": [],
+      "score": 100,
+      "grade": "A",
+      "audit_note": "规则初步筛查，最终判定需人工双视角审核（优化视角+引擎视角）"
+    },
+    {
+      "file": "selfgen_20260910_030856_0003_output.md",
+      "word_count": {
+        "total_chars": 2951,
+        "chinese_chars": 2245,
+        "punctuation": 255,
+        "estimated_read_time": 11.2
+      },
+      "issues": [],
+      "issue_summary": {
+        "high": 0,
+        "medium": 0,
+        "info": 0,
+        "total": 0
+      },
+      "engine_precision_signals": [],
+      "score": 100,
+      "grade": "A",
+      "audit_note": "规则初步筛查，最终判定需人工双视角审核（优化视角+引擎视角）"
+    },
+    {
+      "file": "selfgen_20260910_030855_0002_output.md",
+      "word_count": {
+        "total_chars": 2289,
+        "chinese_chars": 1151,
+        "punctuation": 116,
+        "estimated_read_time": 5.8
+      },
+      "issues": [],
+      "issue_summary": {
+        "high": 0,
+        "medium": 0,
+        "info": 0,
+        "total": 0
+      },
+      "engine_precision_signals": [],
+      "score": 100,
+      "grade": "A",
+      "audit_note": "规则初步筛查，最终判定需人工双视角审核（优化视角+引擎视角）"
+    },
+    {
+      "file": "selfgen_20260910_030852_0001_output.md",
+      "word_count": {
+        "total_chars": 2059,
+        "chinese_chars": 1347,
+        "punctuation": 180,
+        "estimated_read_time": 6.7
+      },
+      "issues": [
+        {
+          "type": "开头否定词",
+          "found": [
+            "不是"
+          ],
+          "severity": "high",
+          "suggestion": "非人型文明开头第一句禁用否定词，AI会忽略否定词画出被否定的名词，必须用纯肯定句给形态锚点"
+        }
+      ],
+      "issue_summary": {
+        "high": 1,
+        "medium": 0,
+        "info": 0,
+        "total": 1
+      },
+      "engine_precision_signals": [],
+      "score": 85,
+      "grade": "B",
+      "audit_note": "规则初步筛查，最终判定需人工双视角审核（优化视角+引擎视角）"
+    },
+    {
+      "file": "selfgen_20260910_030858_0004_output.md",
+      "word_count": {
+        "total_chars": 2362,
+        "chinese_chars": 764,
+        "punctuation": 120,
+        "estimated_read_time": 3.8
+      },
+      "issues": [],
+      "issue_summary": {
+        "high": 0,
+        "medium": 0,
+        "info": 0,
+        "total": 0
+      },
+      "engine_precision_signals": [
+        "虚影"
+      ],
+      "score": 100,
+      "grade": "A",
+      "audit_note": "规则初步筛查，最终判定需人工双视角审核（优化视角+引擎视角）"
+    }
+  ],
+  "audit_principle": "先理解再微调，规则只做初步筛查；尊重引擎骨架，90%的'问题'从引擎视角看不是问题"
+}

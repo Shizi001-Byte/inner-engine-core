@@ -1,0 +1,143 @@
+{
+  "report_time": "2026-11-14T09:58:48.888833",
+  "token_consumption": {
+    "status": "ok",
+    "total_tokens": 173802,
+    "daily_budget": 1600000,
+    "remaining": 1426198,
+    "remaining_percentage": 89.1,
+    "models": {
+      "A": {
+        "tokens_used": 173802,
+        "requests": 42,
+        "in_flight": 0,
+        "avg_per_request": 4138.1,
+        "percentage": 100.0
+      },
+      "B": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0.0
+      },
+      "C": {
+        "tokens_used": 0,
+        "requests": 0,
+        "in_flight": 0,
+        "avg_per_request": 0,
+        "percentage": 0.0
+      }
+    },
+    "dominant_model": "A",
+    "evidence": "三模型累计消耗17.4万token，剩余142.6万（89%）"
+  },
+  "task_stats": {
+    "status": "ok",
+    "total_completed": 7532,
+    "total_failed": 344,
+    "success_rate": 95.6,
+    "current_zhuan": 284,
+    "current_zhuan_tasks": 21,
+    "goal_tasks_count": 1,
+    "failed_goals_count": 7,
+    "evidence": "累计完成7532任务，失败344，成功率95.6%；当前第284转（21/20）"
+  },
+  "cognition_quality": {
+    "status": "ok",
+    "total_cognition": 5864,
+    "sampled": 100,
+    "grade_distribution": {
+      "unknown": 100
+    },
+    "avg_info_density": 0,
+    "top_levels": [
+      [
+        "L2",
+        67
+      ],
+      [
+        "L3",
+        33
+      ]
+    ],
+    "top_statuses": [],
+    "high_quality_ratio": 0.0,
+    "evidence": "认知池共5864条，抽检100条，S+A级占比0%，平均信息密度0"
+  },
+  "nine_dim_balance": {
+    "status": "ok",
+    "dim_progress": {
+      "筑基": 2200,
+      "炼精": 2170,
+      "养气": 1113,
+      "结丹": 779,
+      "育神": 119,
+      "通神": 4397,
+      "还虚": 149,
+      "阳神": 285,
+      "合道": 151
+    },
+    "max": 4397,
+    "min": 119,
+    "avg": 1262.6,
+    "balance_score": -2.388,
+    "weak_dims": [
+      "育神",
+      "还虚",
+      "阳神",
+      "合道"
+    ],
+    "strong_dims": [
+      "筑基",
+      "炼精",
+      "通神"
+    ],
+    "evidence": "九维均衡度-2.388，最强通神(4397)，最弱育神(119)"
+  },
+  "log_anomalies": {
+    "status": "fail",
+    "log_file": "engine_2026-11-14.log",
+    "lines_scanned": 500,
+    "error_count": 18,
+    "warn_count": 58,
+    "error_samples": [
+      "[2026-11-14 05:45:03] [ERROR] [Worker_4] [ERR] A主 selfgen_20261114_054429_0044 attempt1: server_5xx | server_5xx: upstream connect error or disconnect",
+      "[2026-11-14 05:46:15] [ERROR] [Worker_0] [ERR] A主 selfgen_20261114_054542_0045 attempt1: server_5xx | server_5xx: upstream connect error or disconnect",
+      "[2026-11-14 05:46:25] [ERROR] [Worker_1] [ERR] A主 selfgen_20261114_054550_0048 attempt1: server_5xx | server_5xx: upstream connect error or disconnect"
+    ],
+    "warn_samples": [
+      "[2026-11-14 05:45:02] [WARN] [Worker_4] [API] HTTP 503 | server_5xx | req_id: | upstream connect error or disconnect/reset before headers. reset reaso",
+      "[2026-11-14 05:45:03] [WARN] [Worker_4] [重试] 5xx服务端错误，指数退避6秒",
+      "[2026-11-14 05:46:13] [WARN] [Worker_0] [API] HTTP 503 | server_5xx | req_id: | upstream connect error or disconnect/reset before headers. reset reaso"
+    ],
+    "evidence": "扫描engine_2026-11-14.log最近500行，错误18条，警告58条"
+  },
+  "pit_library": {
+    "status": "ok",
+    "total_pits": 127,
+    "level_distribution": {
+      "L1": 42,
+      "L2": 53,
+      "L3": 28,
+      "parse_error": 1,
+      "L3认知级": 3
+    },
+    "status_distribution": {
+      "open": 87,
+      "fixed": 21,
+      "已规避（只用A）": 1,
+      "已修复": 4,
+      "confirmed": 1,
+      "已根源修复": 1,
+      "已知，运维时需同时改快照": 1,
+      "已转化为方法论，生产链路已升级": 1,
+      "已修复（施子已打开token上限）": 1,
+      "已确认": 8
+    },
+    "fixed_ratio": 16.5,
+    "evidence": "坑库共127个，L1工程42个/L2方法53个/L3认知28个，已修复21个"
+  },
+  "health_score": 65,
+  "duration_seconds": 3.63
+}
