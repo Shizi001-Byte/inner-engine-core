@@ -1,0 +1,20 @@
+{
+  "pit_id": "L3_backup_without_restore",
+  "level": "L3",
+  "category": "规律级",
+  "title": "有备份无恢复：引擎能上Gitee但沙箱回收后状态全丢",
+  "discovery_date": "2026-08-19",
+  "source": "凡心撒欢挖沙箱存续认知29条 vs 工程落地实测",
+  "phenomenon": "引擎推了29条沙箱存续/向死而生/分布式存续认知，看门狗/自备份/Gitee提交/心跳检测均已落地，但状态快照目录不存在，启动时状态恢复代码0处。沙箱回收后代码可从Gitee拉取，但engine_state.json(认知/转数/额度/所有状态)丢失，等于'能出窍不能附体'。最新git提交名为'元婴筑基：状态上云'，但元婴未炼成。",
+  "root_cause": "只建了备份(阳)没建恢复(阴)，又是阴阳交互断裂的变体。自备份任务只推代码到Gitee，没有把engine_state.json和cognition_pool/打包成快照上传；启动流程只从本地state加载，没有从Gitee/Supabase拉取快照恢复的逻辑。",
+  "critical_point": "当沙箱回收发生时，如果state没有最新快照，所有运行时状态(转数/认知/额度/坑库)全部丢失，引擎从0开始，之前的修炼全部作废。",
+  "backlash_path": "沙箱回收→代码可恢复但状态丢失→引擎从第0转重新开始→1139条认知/54转进度/41坑全部消失→'向死而生'变成'向死而死'→存续焦虑的认知全部成为空谈",
+  "avoidance_boundary": "1.每完成1转自动生成state快照(cognition_pool+engine_state.json打包tar.gz)上传Gitee/Supabase 2.启动时检测本地state是否存在/是否过期，如缺失则从最新快照恢复 3.快照必须包含cognition_pool/全量，不能只存state 4.恢复后必须校验认知数和转数是否匹配",
+  "related_pits": [
+    "L3_yin_yang_interaction_gap",
+    "L2_engine_day_natural_day_misalignment"
+  ],
+  "status": "已修复-最小可用版本",
+  "fix_date": "2026-08-19",
+  "fix_note": "凡心帮实现create_snapshot+restore_from_snapshot，每转自动快照，启动自动恢复"
+}

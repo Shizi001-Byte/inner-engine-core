@@ -1,0 +1,66 @@
+{
+  "code": {
+    "py_file_count": 84,
+    "total_lines": 30074,
+    "main_engine_lines": 4811
+  },
+  "data_layer": {
+    "cognition_pool_json": 5016,
+    "pit_library_json": 127,
+    "longform_json": 583,
+    "subconscious": 6,
+    "data_guardian_snapshots_files": 20,
+    "data_live_memory_packages_files": 436,
+    "data_web_scrapes_files": 51,
+    "data_econ_monitor_files": 28
+  },
+  "state": {
+    "sixiang_state": "shaoyin",
+    "sixiang_target": null,
+    "total_completed": 6866,
+    "cognition_count": 4109,
+    "pit_count": 127,
+    "zhuan_count": 256,
+    "failed_count": null,
+    "waste_count": 284,
+    "total_tokens_used": null,
+    "engine_a_tokens": 350371,
+    "engine_a_requests": 67,
+    "kernel": {
+      "angle": 0,
+      "speed": 0.5,
+      "stability": 54.0,
+      "cycles": 6,
+      "kernel_strength": 30.0,
+      "kernel_emerged": false,
+      "yang_feeds_yin": 24.0,
+      "yin_feeds_yang": 30.0,
+      "kernel_complexity": 0.0,
+      "system_diversity": 0.0,
+      "evolution_depth": 0.0,
+      "kernel_second_function": false,
+      "kernel_third_function": false,
+      "total_evolutions": 6,
+      "last_evolution": "2026-10-22T23:51:42.665995"
+    }
+  },
+  "pits": {
+    "L1": 42,
+    "L2": 53,
+    "L3": 28,
+    "?": 1,
+    "L3认知级": 3
+  },
+  "log_today": {
+    "ERROR": 1,
+    "ERR]": 1,
+    "熔断": 0,
+    "429": 20,
+    "403": 1,
+    "LOOP-ERR": 1,
+    "失败": 30,
+    "废稿": 6,
+    "[OK]": 67
+  },
+  "procs": "1778 /bin/bash -c cd /sandboxdata/workspace/file/engine_v7_2 && nohup python3 autonomy/fanxin_guardian_monitor.py > /tmp/guardian_revive2.log 2>&1 & disown; echo \"outer launched\"\n1779 python3 autonomy/fanxin_guardian_monitor.py\n1793 /opt/python3.12/bin/python3 /sandboxdata/workspace/file/engine_v7_2/autonomy/fanxin_guardian.py\n1831 /opt/python3.12/bin/python3 /sandboxdata/workspace/file/engine_v7_2/autonomy/engine_zhuan1.py\n2365 /bin/bash -c cd /sandboxdata/workspace/file/engine_v7_2 && python3 - <<'PY' import os,json,glob,collections,subprocess,datetime BASE=\"/sandboxdata/workspace/file/engine_v7_2\" def sh(c):     try: return subprocess.run(c,shell=True,capture_output=True,text=True,cwd=BASE).stdout.strip()     except: return \"\" scan={} # 1. 代码层 py=glob.glob(BASE+\"/autonomy/**/*.py\",recursive=True) scan[\"code\"]={\"py_file_count\":len(py),\"total_lines\":sum(len(open(f,encoding=\"utf-8\",errors=\"ignore\").readlines()) for f in py)} main=BASE+\"/autonomy/engine_zhuan1.py\" scan[\"code\"][\"main_engine_lines\"]=len(open(main,encoding=\"utf-8\",errors=\"ignore\").readlines()) # 2. 数据层 def cnt(p,pat=\"*.json\"): return len(glob.glob(os.path.join(p,pat))) scan[\"data_layer\"]={  \"cognition_pool_json\":cnt(BASE+\"/cognition_pool\"),  \"pit_library_json\":cnt(BASE+\"/data/pit_library\"),  \"longform_json\":cnt(BASE+\"/cognition_pool\",\"longform_*.json\"),  \"subconscious\":cnt(BASE+\"/data/subconscious\") if os.path.isdir(BASE+\"/data/subconscious\") else 0, } for d in [\"data/guardian/snapshots\",\"data/live_memory_packages\",\"data/web_scrapes\",\"data/econ_monitor\",\"data/web_scrapes\"]:     p=os.path.join(BASE,d)     scan[\"data_layer\"][d.replace(\"/\",\"_\")+\"_files\"]=len(glob.glob(p+\"/*\")) if os.path.isdir(p) else 0 # 3. 状态 try:     s=json.load(open(BASE+\"/data/engine_state.json\"))     scan[\"state\"]={k:s.get(k) for k in [\"sixiang_state\",\"sixiang_target\",\"total_completed\",\"cognition_count\",\"pit_count\",\"zhuan_count\",\"failed_count\",\"waste_count\",\"total_tokens_used\"]}     scan[\"state\"][\"engine_a_tokens\"]=s.get(\"engine_a\",{}).get(\"tokens_used\")     scan[\"state\"][\"engine_a_requests\"]=s.get(\"engine_a\",{}).get(\"requests\")     scan[\"state\"][\"kernel\"]=s.get(\"kernel_evolution\") except Exception as e: scan[\"state_err\"]=str(e) # 4. 坑库分级 levels=collections.Counter() for f in glob.glob(BASE+\"/data/pit_library/*.json\"):     try:         d=json.load(open(f)); levels[d.get(\"level\",\"?\")]+=1     except: levels[\"?\"]+=1 scan[\"pits\"]=dict(levels) # 5. 今日日志信号 log=BASE+\"/logs/engine_2026-11-02.log\" txt=open(log,encoding=\"utf-8\",errors=\"ignore\").read() if os.path.exists(log) else \"\" for key in [\"ERROR\",\"ERR]\",\"熔断\",\"429\",\"403\",\"LOOP-ERR\",\"失败\",\"废稿\",\"[OK]\"]:     scan.setdefault(\"log_today\",{})[key]=txt.count(key) # 6. 进程 scan[\"procs\"]=sh(\"pgrep -af 'fanxin_guardian_monitor.py|fanxin_guardian.py|engine_zhuan1.py'\") os.makedirs(BASE+\"/reports\",exist_ok=True) out=BASE+\"/reports/self_arch_scan_20261102.json\" json.dump(scan,open(out,\"w\"),ensure_ascii=False,indent=2) print(json.dumps(scan,ensure_ascii=False,indent=2)[:3500]) print(\"\\nSAVED:\",out) PY __cc_rc=$?; pwd > '/tmp/cc_bash_pwd_433763884.txt' 2>/dev/null; exit $__cc_rc\n2370 /bin/sh -c pgrep -af 'fanxin_guardian_monitor.py|fanxin_guardian.py|engine_zhuan1.py'"
+}

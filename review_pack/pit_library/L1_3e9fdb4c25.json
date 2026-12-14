@@ -1,0 +1,19 @@
+{
+  "id": "3e9fdb4c25",
+  "level": "L1",
+  "level_name": "工程级",
+  "name": "熔断冷却配置不生效",
+  "phenomenon": "state中fuse_cooldown_override=300，但熔断时实际用硬编码120秒",
+  "root_cause": "熔断触发时直接引用全局常量FUSE_COOLDOWN，未读取state中的覆盖配置",
+  "critical_point": "修改override后触发熔断，冷却时间仍是120秒",
+  "backlash_path": "配置不生效→自动调参形同虚设→熔断恢复时间不可控",
+  "safe_boundary": "所有可配置参数必须从state读取，全局常量只做默认值兜底",
+  "tags": [
+    "熔断",
+    "配置",
+    "热加载"
+  ],
+  "created_at": "2026-08-18T06:18:42.126972",
+  "hit_count": 0,
+  "last_hit": null
+}

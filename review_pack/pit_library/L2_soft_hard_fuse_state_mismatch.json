@@ -1,0 +1,18 @@
+{
+  "pit_id": "L2_soft_hard_fuse_state_mismatch",
+  "level": "L2",
+  "category": "方法级",
+  "title": "软熔断硬熔断状态不一致：模型超支后select_engine自动跳过但fuse_until未设，状态显示运行中造成误判",
+  "discovery_date": "2026-08-19",
+  "source": "凡心撒欢检查C模型超支时发现",
+  "phenomenon": "C模型用到162.5万(101.6%)，select_engine中c_full=True会自动跳过该模型(软熔断)，实际不再分配任务。但fuse_until=0未设置硬熔断，状态显示为'运行中'。运维者看到状态会误以为模型还在跑，实际已被跳过。手动设置fuse_until后才显示'已熔断'。",
+  "root_cause": "熔断分两层但未同步：1.软熔断——select_engine每次调用时检查tokens_used>=DAILY_BUDGET，超支则跳过(无状态持久化)；2.硬熔断——设置fuse_until时间戳，一段时间内不可用(有状态持久化)。模型超支只触发了软熔断的c_full检查，没有同时设置fuse_until硬熔断，导致状态不一致。",
+  "critical_point": "模型用量在100%-110%区间时，软熔断生效但状态显示'运行中'，最容易造成误判。高并发下软熔断存在竞态：多个worker同时检查c_full都通过，导致超支后仍有少量任务分配给已超支模型。",
+  "backlash_path": "运维者看到状态'运行中'以为模型正常→实际已被跳过→误判引擎负载→可能错误重启或调整；软熔断竞态导致超支模型仍接到任务→API返回429/欠费→任务失败→in_flight_tokens僵尸值→P0-5类问题复发。",
+  "avoidance_boundary": "1.模型超支时同时设置fuse_until硬熔断(至下个额度重置点)，不能只靠软熔断 2.状态显示区分三态：运行中/软熔断(超支跳过)/硬熔断(fuse_until内) 3.软熔断检查必须在state_lock内完成，防并发竞态 4.熔断触发时输出明确日志，不能静默跳过",
+  "related_pits": [
+    "P0-2额度检查非原子",
+    "P0-5 in_flight僵尸值"
+  ],
+  "status": "已发现，手动硬熔断临时处理，待代码修复"
+}

@@ -881,6 +881,38 @@ def yin_reference_audit(state):
 
 
 # 任务注册表：名称 -> (函数, 内存等级, 调度等级, 描述, 等级)
+
+# ===== 7B本地模型语义索引（2026-09-28新增）=====
+def yin_7b_semantic_index(state):
+    """7B本地模型语义索引：用本地7B对认知文件做批量语义索引，把死库存变活记忆【L2·每日】"""
+    import subprocess
+    import sys
+    
+    script_path = str(BASE_DIR / "tools" / "7b_auto_index.py")
+    if not os.path.exists(script_path):
+        return f"7B自动索引脚本不存在: {script_path}"
+    
+    try:
+        result = subprocess.run(
+            [sys.executable, script_path],
+            capture_output=True, text=True, timeout=600,
+            cwd=str(BASE_DIR)
+        )
+        output = result.stdout.strip()
+        if result.returncode == 0:
+            # 提取关键信息
+            for line in output.split("\n"):
+                if "完成" in line or "累计" in line:
+                    return line.strip()
+            return "7B语义索引执行完成"
+        else:
+            return f"7B索引失败: {result.stderr[:200]}"
+    except subprocess.TimeoutExpired:
+        return "7B索引超时(10分钟)"
+    except Exception as e:
+        return f"7B索引异常: {str(e)[:200]}"
+
+
 YIN_TASK_REGISTRY = {
     # 一级轻量
     "yin_tag_normalize":    (yin_tag_normalize,    "low", "light",  "认知标签归一化", "L1"),
@@ -912,6 +944,7 @@ YIN_TASK_REGISTRY = {
     "yin_critical_reading": (yin_critical_reading, "medium", "weekly","认知深度解读(论证链+隐藏前提+替代解释)", "L2"),
     "yin_visualization": (yin_visualization, "low", "daily","运行状态可视化(HTML仪表盘)", "L1"),
     "yin_reference_audit": (yin_reference_audit, "medium", "weekly","认知引用审查(无证据断言+置信度+逻辑一致性)", "L2"),
+    "yin_7b_semantic_index": (yin_7b_semantic_index, "high", "daily", "7B本地模型语义索引(认知文件批量索引)", "L2"),
 }
 
 YIN_TASK_ORDER = list(YIN_TASK_REGISTRY.keys())

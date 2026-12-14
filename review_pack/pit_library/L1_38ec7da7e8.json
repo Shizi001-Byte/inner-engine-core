@@ -1,0 +1,19 @@
+{
+  "id": "38ec7da7e8",
+  "level": "L1",
+  "level_name": "工程级",
+  "name": "自动调参全链路失效",
+  "phenomenon": "认知反哺生成了调参建议，但并发/权重/冷却三项配置实际从未变化",
+  "root_cause": "调参代码修改了state字段，但执行逻辑(线程池/任务选择/熔断)读取的是全局常量，管线没接通",
+  "critical_point": "state中有concurrency_override但线程池max_workers永远是3",
+  "backlash_path": "建议生成→状态修改→执行不读取→行为不变→20转空转",
+  "safe_boundary": "新增可配置参数必须同步修改三个点：状态写入、执行读取、生效验证，缺一不可",
+  "tags": [
+    "调参",
+    "热加载",
+    "闭环"
+  ],
+  "created_at": "2026-08-18T06:18:42.172048",
+  "hit_count": 0,
+  "last_hit": null
+}

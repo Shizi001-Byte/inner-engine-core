@@ -1,0 +1,19 @@
+{
+  "id": "0f8a1c17f1",
+  "level": "L1",
+  "level_name": "工程级",
+  "name": "B模型型号错配",
+  "phenomenon": "把doubao-seed-2-1-pro当成turbo用，推理慢162秒/任务，reasoning占比80%+",
+  "root_cause": "想当然匹配型号，未核对官方配置文档，pro和turbo是完全不同的模型",
+  "critical_point": "连续3个任务耗时>120秒，B副tokens增长异常缓慢",
+  "backlash_path": "型号错配→推理慢→任务积压→吞吐量骤降80%→误以为引擎卡住",
+  "safe_boundary": "接入新模型前必须核对官方文档的完整model_id，pro/turbo/light不可混用",
+  "tags": [
+    "模型",
+    "配置",
+    "型号"
+  ],
+  "created_at": "2026-08-18T06:18:41.892108",
+  "hit_count": 0,
+  "last_hit": null
+}

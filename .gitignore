@@ -23,6 +23,10 @@ logs/
 __pycache__/
 *.pyc
 *.bak
+*.bak_*
+*.bak.*
 *.tmp
 *.lock
 idle_mode_*.py
+# 本地模型运行环境整体不入仓（权重/源码/编译产物/依赖/日志）
+local_model/

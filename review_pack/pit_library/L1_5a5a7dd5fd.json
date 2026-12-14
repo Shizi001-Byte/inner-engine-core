@@ -1,0 +1,19 @@
+{
+  "id": "5a5a7dd5fd",
+  "level": "L1",
+  "level_name": "工程级",
+  "name": "废稿检测误杀B模型",
+  "phenomenon": "B模型reasoning占比70-82%被判定为废稿，自动重试，实际是B模型正常特性",
+  "root_cause": "废稿检测规则是为A模型设计的，直接套用到B模型，忽略模型特性差异",
+  "critical_point": "B模型任务完成后waste_count+1，任务被重试",
+  "backlash_path": "误判废稿→重试→再误判→无限循环→tokens浪费+任务积压",
+  "safe_boundary": "不同模型必须有独立的质量检测规则，B模型(turbo)跳过reasoning占比检测",
+  "tags": [
+    "废稿",
+    "模型差异",
+    "检测"
+  ],
+  "created_at": "2026-08-18T06:18:41.987439",
+  "hit_count": 0,
+  "last_hit": null
+}

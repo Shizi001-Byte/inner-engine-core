@@ -1,0 +1,1828 @@
+{
+  "date": "2026-08-20",
+  "zhuan_count": 84,
+  "current_zhuan_tasks": 18,
+  "total_completed": 2119,
+  "tasks_completed": 2119,
+  "tasks_failed": 75,
+  "cognition_count": 5531,
+  "waste_count": 115,
+  "realm": "九转·第84转",
+  "version": "九转·第84转",
+  "idle_phase": "early",
+  "engine_a": {
+    "tokens_used": 1293443,
+    "requests": 289,
+    "failures": 0,
+    "auth_failures": 0,
+    "fuse_until": 1787227692.0189884,
+    "in_flight_tokens": 0
+  },
+  "engine_b": {
+    "tokens_used": 810992,
+    "requests": 81,
+    "failures": 0,
+    "auth_failures": 0,
+    "fuse_until": 0,
+    "in_flight_tokens": 25000
+  },
+  "engine_c": {
+    "tokens_used": 1264537,
+    "requests": 135,
+    "failures": 0,
+    "auth_failures": 0,
+    "fuse_until": 0,
+    "in_flight_tokens": 0
+  },
+  "nine_dim_progress": {
+    "筑基": {
+      "count": 599,
+      "task_count": 599,
+      "bonus_count": 0,
+      "last_run": "2026-08-21T05:12:27.949219"
+    },
+    "炼精": {
+      "count": 575,
+      "task_count": 575,
+      "bonus_count": 0,
+      "last_run": "2026-08-21T05:04:09.628099"
+    },
+    "结丹": {
+      "count": 466,
+      "task_count": 466,
+      "bonus_count": 0,
+      "last_run": "2026-08-21T05:12:30.518801"
+    },
+    "养气": {
+      "count": 476,
+      "task_count": 448,
+      "bonus_count": 28,
+      "last_run": "2026-08-21T05:11:12.753699"
+    },
+    "育神": {
+      "count": 4,
+      "task_count": 2,
+      "bonus_count": 2,
+      "last_run": "2026-08-20T16:50:29.611744"
+    },
+    "通神": {
+      "count": 414,
+      "task_count": 0,
+      "bonus_count": 414,
+      "last_run": "2026-08-21T05:12:30.518812"
+    },
+    "还虚": {
+      "count": 39,
+      "task_count": 39,
+      "bonus_count": 0,
+      "last_run": "2026-08-21T04:50:13.071467"
+    },
+    "阳神": {
+      "count": 16,
+      "task_count": 0,
+      "bonus_count": 16,
+      "last_run": "2026-08-21T04:55:23.761889"
+    },
+    "合道": {
+      "count": 0,
+      "task_count": 0,
+      "bonus_count": 0,
+      "last_run": ""
+    }
+  },
+  "zhuan_start_snapshot": {
+    "tasks_completed": 2100,
+    "tasks_failed": 75,
+    "nine_dim_task": {
+      "筑基": 590,
+      "炼精": 571,
+      "养气": 445,
+      "结丹": 461,
+      "育神": 2,
+      "通神": 0,
+      "阳神": 0,
+      "还虚": 39,
+      "合道": 0
+    }
+  },
+  "cognition_pool_size": 4152,
+  "engine_health_score": 82,
+  "natural_day": "2026-08-21",
+  "daily_start_hour": 10,
+  "daily_start_hour_enabled": true,
+  "goal_tasks": [],
+  "failed_goal_tasks": [],
+  "concurrency_override": 5,
+  "base_concurrency": 5,
+  "self_heal_count": 1,
+  "reasoning_tokens_total": 2080040,
+  "zhuan_cognition_start": 5482,
+  "auto_feedback": true,
+  "feedback_history": [
+    {
+      "zhuan": 63,
+      "actions": [
+        "deep权重1→2(S级多)",
+        "重复率高(5次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T17:33:13.456316"
+    },
+    {
+      "zhuan": 64,
+      "actions": [
+        "deep权重2→3(S级多)"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T18:39:52.475512"
+    },
+    {
+      "zhuan": 65,
+      "actions": [
+        "重复率高(7次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T19:04:09.678697"
+    },
+    {
+      "zhuan": 66,
+      "actions": [
+        "重复率高(11次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T19:23:19.234558"
+    },
+    {
+      "zhuan": 67,
+      "actions": [
+        "重复率高(8次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T19:46:18.338488"
+    },
+    {
+      "zhuan": 68,
+      "actions": [
+        "重复率高(3次)，建议扩充任务池"
+      ],
+      "audit_score": 90,
+      "at": "2026-08-20T20:17:21.084655"
+    },
+    {
+      "zhuan": 69,
+      "actions": [
+        "deep权重5.0→6.0(S级多)"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T20:47:58.404606"
+    },
+    {
+      "zhuan": 70,
+      "actions": [
+        "重复率高(10次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T21:12:53.019062"
+    },
+    {
+      "zhuan": 71,
+      "actions": [
+        "重复率高(7次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T21:24:16.255682"
+    },
+    {
+      "zhuan": 72,
+      "actions": [
+        "重复率高(11次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T22:11:08.621334"
+    },
+    {
+      "zhuan": 73,
+      "actions": [
+        "deep权重5.0→6.0(S级多)",
+        "重复率高(12次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T22:26:10.584906"
+    },
+    {
+      "zhuan": 74,
+      "actions": [
+        "重复率高(4次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T22:38:34.999110"
+    },
+    {
+      "zhuan": 75,
+      "actions": [
+        "重复率高(10次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T23:12:34.848329"
+    },
+    {
+      "zhuan": 76,
+      "actions": [
+        "重复率高(5次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T23:30:11.796324"
+    },
+    {
+      "zhuan": 77,
+      "actions": [
+        "deep权重5.0→6.0(S级多)",
+        "重复率高(3次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T23:40:06.090310"
+    },
+    {
+      "zhuan": 78,
+      "actions": [
+        "deep权重5.0→6.0(S级多)",
+        "重复率高(7次)，建议扩充任务池"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-20T23:57:10.517593"
+    },
+    {
+      "zhuan": 79,
+      "actions": [
+        "重复率高(3次)，建议扩充任务池"
+      ],
+      "audit_score": 101,
+      "at": "2026-08-21T01:18:11.903883"
+    },
+    {
+      "zhuan": 84,
+      "actions": [
+        "deep权重5.0→4.0(C级多)"
+      ],
+      "audit_score": 95,
+      "at": "2026-08-21T04:56:54.190687"
+    }
+  ],
+  "zhuan_audit_scores": [
+    95,
+    95,
+    95,
+    95,
+    95,
+    90,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    101,
+    95,
+    95,
+    95,
+    101,
+    95
+  ],
+  "natural_day_used": 1202368,
+  "last_start_time": 1787260095.4441073,
+  "last_start_time_str": "2026-08-21T05:08:15.444109",
+  "uptime_history": [
+    {
+      "start": "2026-08-20T02:45:14.410630",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T02:52:25.551435",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T02:58:50.978083",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T04:21:18.549390",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T05:42:02.376998",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T05:58:29.024397",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T06:21:20.612360",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T16:50:26.963448",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T17:05:43.524404",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T17:20:49.956972",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T18:23:20.848722",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T18:35:47.286701",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T18:55:03.288230",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T19:38:54.046485",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T20:03:21.919614",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T20:06:03.163087",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T20:07:28.786946",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T20:41:33.933570",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T20:56:38.828442",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T20:59:54.867006",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T21:04:04.696687",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T22:09:15.518748",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T23:11:01.184505",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T23:46:22.347131",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T23:48:37.718002",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-20T23:59:18.364972",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T00:17:36.066438",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T01:02:51.424563",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T01:08:53.393534",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T02:05:44.783848",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T03:01:34.682552",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T03:55:04.920865",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T04:11:19.072922",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T04:26:31.086489",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T04:42:18.778455",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T05:02:05.089241",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T05:02:40.046526",
+      "uptime_minutes": 0
+    },
+    {
+      "start": "2026-08-21T05:08:15.444109",
+      "uptime_minutes": 0
+    }
+  ],
+  "last_heartbeat": 1787260350.9664702,
+  "wake_packet_ok": true,
+  "last_startup_check": {
+    "state_ok": true,
+    "task_pool_ok": true,
+    "api_ok": "fail: TimeoutError",
+    "issues": []
+  },
+  "last_asset_scan": "2026-08-21T03:03:45.771678",
+  "last_asset_scan_count": 1954,
+  "last_integrity_check": "2026-08-21T03:05:31.245987",
+  "last_integrity_status": "healthy",
+  "idle_start_time": 1787259755.447483,
+  "engine_mode": "idle",
+  "idle_last_summary_hour": "2026-08-21 00",
+  "idle_c_level_total": 0,
+  "idle_c_level_archived": 0,
+  "idle_task_last_run": {
+    "cognition_density": 1787165206.4227617,
+    "content_dedup": 1787165207.3301766,
+    "failure_distill": 1787243920.6593761,
+    "integrity_check": 1787165235.4623501,
+    "asset_inventory": 1787165236.5552354,
+    "auto_backup": 1787165244.3001204,
+    "daily_summary": 1787165245.1185472,
+    "prediction_audit": 1787243919.7360573,
+    "pit_library_expand": 1787243925.2805853
+  },
+  "idle_last_result": "pit_library_expand: OK - 迁移15组, 累计49个坑",
+  "idle_run_count": 24,
+  "idle_success_count": 24,
+  "idle_task_stats": {
+    "cognition_density": {
+      "runs": 1,
+      "total_time": 1.0,
+      "success": 1
+    },
+    "content_dedup": {
+      "runs": 1,
+      "total_time": 0.3,
+      "success": 1
+    },
+    "failure_distill": {
+      "runs": 6,
+      "total_time": 2.6999999999999997,
+      "success": 6
+    },
+    "integrity_check": {
+      "runs": 1,
+      "total_time": 26.8,
+      "success": 1
+    },
+    "asset_inventory": {
+      "runs": 1,
+      "total_time": 0.4,
+      "success": 1
+    },
+    "auto_backup": {
+      "runs": 1,
+      "total_time": 7.0,
+      "success": 1
+    },
+    "daily_summary": {
+      "runs": 1,
+      "total_time": 0.1,
+      "success": 1
+    },
+    "prediction_audit": {
+      "runs": 6,
+      "total_time": 1.9,
+      "success": 6
+    },
+    "pit_library_expand": {
+      "runs": 6,
+      "total_time": 17.5,
+      "success": 6
+    }
+  },
+  "idle_cycles": 24,
+  "total_growth_score": 775,
+  "idle_pit_before": 49,
+  "idle_dup_total": 0,
+  "idle_failure_last_idx": 0,
+  "idle_failure_distilled_total": 0,
+  "idle_integrity_issues": 1504,
+  "idle_asset_stats": {
+    "cognition": 1272,
+    "pits": 47,
+    "archives": 0,
+    "time": "2026-08-20T02:47:16.503358"
+  },
+  "idle_backup_last_run": 1787165244.177022,
+  "idle_backup_ok": 1,
+  "idle_backup_fail": 0,
+  "idle_prediction_total": 0,
+  "idle_pit_total": 49,
+  "idle_deep_sleep_start": 1787245186.934325,
+  "sandbox_recovery_events": [
+    {
+      "time": "2026-08-20T04:21:18.602684",
+      "gap_minutes": 71,
+      "last_heartbeat": "2026-08-20T03:09:52.319496"
+    },
+    {
+      "time": "2026-08-20T05:42:02.431243",
+      "gap_minutes": 69,
+      "last_heartbeat": "2026-08-20T04:32:20.363238"
+    },
+    {
+      "time": "2026-08-20T05:58:29.085298",
+      "gap_minutes": 15,
+      "last_heartbeat": "2026-08-20T05:42:33.659749"
+    },
+    {
+      "time": "2026-08-20T06:21:20.674446",
+      "gap_minutes": 22,
+      "last_heartbeat": "2026-08-20T05:59:00.220963"
+    },
+    {
+      "time": "2026-08-20T16:50:27.046055",
+      "gap_minutes": 628,
+      "last_heartbeat": "2026-08-20T06:21:51.933302"
+    },
+    {
+      "time": "2026-08-20T18:23:20.916288",
+      "gap_minutes": 48,
+      "last_heartbeat": "2026-08-20T17:35:04.871548"
+    },
+    {
+      "time": "2026-08-20T20:41:34.018690",
+      "gap_minutes": 15,
+      "last_heartbeat": "2026-08-20T20:25:37.981941"
+    },
+    {
+      "time": "2026-08-20T22:09:15.590163",
+      "gap_minutes": 36,
+      "last_heartbeat": "2026-08-20T21:32:28.395352"
+    },
+    {
+      "time": "2026-08-20T23:11:01.275267",
+      "gap_minutes": 19,
+      "last_heartbeat": "2026-08-20T22:51:32.993048"
+    },
+    {
+      "time": "2026-08-21T00:17:36.121358",
+      "gap_minutes": 15,
+      "last_heartbeat": "2026-08-21T00:01:39.427598"
+    },
+    {
+      "time": "2026-08-21T02:05:44.847044",
+      "gap_minutes": 42,
+      "last_heartbeat": "2026-08-21T01:23:14.006822"
+    },
+    {
+      "time": "2026-08-21T03:01:34.744844",
+      "gap_minutes": 30,
+      "last_heartbeat": "2026-08-21T02:31:19.585957"
+    },
+    {
+      "time": "2026-08-21T03:55:04.965578",
+      "gap_minutes": 45,
+      "last_heartbeat": "2026-08-21T03:09:51.772454"
+    }
+  ],
+  "sandbox_recovery_count": 13,
+  "last_fallback_goal_gen": 1787260273.5418537,
+  "task_usage": {
+    "90557": 11,
+    "97490": 7,
+    "23118": 15,
+    "39275": 11,
+    "36875": 15,
+    "19797": 15,
+    "69660": 4,
+    "23577": 13,
+    "18962": 15,
+    "29890": 4,
+    "23129": 15,
+    "18106": 15,
+    "19112": 14,
+    "72807": 13,
+    "71900": 10,
+    "50745": 12,
+    "26785": 10,
+    "53123": 10,
+    "28262": 15,
+    "7117": 10,
+    "89602": 15,
+    "49878": 4,
+    "79324": 12,
+    "52371": 15,
+    "33822": 12,
+    "17361": 7,
+    "10358": 1,
+    "32071": 13,
+    "90080": 6,
+    "94647": 6,
+    "42787": 15,
+    "61684": 12,
+    "13842": 7,
+    "57052": 9,
+    "88789": 5,
+    "99084": 5,
+    "83582": 13,
+    "37481": 14,
+    "36531": 1,
+    "27792": 10,
+    "37187": 1,
+    "81053": 15,
+    "78925": 15,
+    "131": 14,
+    "68054": 1,
+    "46995": 2,
+    "63404": 1,
+    "84016": 2,
+    "51555": 1,
+    "80698": 1,
+    "18552": 1,
+    "89829": 1,
+    "49796": 1,
+    "94798": 1,
+    "16911": 1,
+    "92003": 4,
+    "91003": 2,
+    "92002": 2,
+    "91002": 3,
+    "91004": 3,
+    "91001": 4,
+    "91006": 1,
+    "92001": 1,
+    "92004": 1
+  },
+  "recent_template_ids": [
+    81053,
+    50745,
+    91002,
+    32071,
+    61684,
+    91002,
+    131,
+    91001,
+    83582,
+    131
+  ],
+  "archive_indexed": 459,
+  "dedup_stats": {
+    "total": 459,
+    "duplicates": 0,
+    "low_increment": 0
+  },
+  "increment_scores": [
+    48.0,
+    48.0,
+    51.0,
+    48.0,
+    35.0,
+    66.0,
+    53.0,
+    36.9,
+    47.6,
+    53.0,
+    40.0,
+    45.0,
+    63.0,
+    48.0,
+    54.7,
+    56.0,
+    41.9,
+    40.0,
+    48.0,
+    61.0,
+    35.0,
+    61.0,
+    43.0,
+    43.0,
+    43.7,
+    49.1,
+    35.0,
+    59.6,
+    39.7,
+    47.0,
+    41.1,
+    35.0,
+    43.0,
+    41.0,
+    54.4,
+    50.9,
+    44.6,
+    53.0,
+    40.0,
+    50.1,
+    61.7,
+    65.4,
+    40.0,
+    40.0,
+    43.0,
+    61.0,
+    47.4,
+    47.5,
+    53.0,
+    45.0,
+    55.9,
+    45.6,
+    35.0,
+    35.0,
+    40.0,
+    40.0,
+    53.0,
+    48.0,
+    53.0,
+    55.6,
+    58.6,
+    48.0,
+    64.0,
+    43.0,
+    44.1,
+    69.0,
+    50.0,
+    61.3,
+    72.3,
+    69.0,
+    58.0,
+    72.2,
+    70.7,
+    79.0,
+    89.6,
+    32.4,
+    61.0,
+    38.7,
+    58.0,
+    64.0,
+    48.0,
+    64.0,
+    56.0,
+    56.0,
+    51.0,
+    35.0,
+    42.2,
+    53.0,
+    48.0,
+    49.8,
+    40.7,
+    40.0,
+    52.5,
+    69.0,
+    58.4,
+    51.0,
+    69.0,
+    86.9,
+    74.0,
+    61.0,
+    51.4,
+    66.0,
+    61.0,
+    53.0,
+    61.0,
+    45.0,
+    74.0,
+    56.0,
+    43.0,
+    48.0,
+    43.0,
+    53.0,
+    61.0,
+    61.0,
+    53.0,
+    42.8,
+    53.0,
+    68.2,
+    56.0,
+    50.3,
+    53.0,
+    61.0,
+    53.0,
+    74.0,
+    61.0,
+    64.0,
+    54.7,
+    66.0,
+    45.2,
+    48.0,
+    69.7,
+    41.8,
+    53.0,
+    46.3,
+    35.0,
+    40.0,
+    63.0,
+    46.8,
+    40.4,
+    40.0,
+    52.3,
+    35.0,
+    71.8,
+    38.7,
+    40.0,
+    45.3,
+    32.3,
+    35.0,
+    51.0,
+    35.0,
+    43.0,
+    53.0,
+    56.0,
+    59.0,
+    48.0,
+    43.0,
+    49.5,
+    35.0,
+    43.0,
+    64.0,
+    64.0,
+    46.6,
+    64.0,
+    64.0,
+    85.0,
+    51.0,
+    54.1,
+    48.0,
+    48.0,
+    48.0,
+    54.6,
+    54.4,
+    89.3,
+    69.0,
+    95.0,
+    66.0,
+    74.5,
+    45.9,
+    85.0,
+    69.0,
+    77.0,
+    56.0,
+    69.0,
+    71.9,
+    66.4,
+    69.0,
+    53.4,
+    39.6,
+    61.0,
+    58.0,
+    48.0,
+    35.0,
+    53.0,
+    50.1,
+    53.0,
+    51.0,
+    40.0,
+    43.0,
+    35.0,
+    41.2,
+    48.0,
+    56.0,
+    61.0,
+    56.5,
+    53.0,
+    35.0,
+    74.0,
+    41.8,
+    46.2,
+    46.6,
+    61.0,
+    64.0,
+    66.0,
+    66.6,
+    40.0,
+    48.0,
+    52.1,
+    58.1,
+    49.9,
+    48.0,
+    45.0,
+    62.5,
+    48.7,
+    48.0,
+    44.1,
+    56.0,
+    70.1,
+    35.0,
+    44.7,
+    43.0,
+    74.0,
+    53.0,
+    58.0,
+    66.0,
+    53.0,
+    74.0,
+    45.0,
+    69.0,
+    53.0,
+    50.9,
+    51.0,
+    50.0,
+    62.5,
+    40.0,
+    78.4,
+    48.0,
+    51.0,
+    43.0,
+    48.0,
+    61.0,
+    40.2,
+    63.0,
+    53.0,
+    53.0,
+    45.1,
+    48.0,
+    43.0,
+    35.0,
+    59.0,
+    43.0,
+    51.8,
+    48.5,
+    74.0,
+    51.0,
+    95.0,
+    43.0,
+    52.7,
+    39.3,
+    88.8,
+    46.6,
+    77.0,
+    50.0,
+    61.0,
+    43.0,
+    78.3,
+    45.0,
+    50.0,
+    43.0,
+    53.0,
+    44.8,
+    66.9,
+    51.0,
+    49.9,
+    69.0,
+    50.8,
+    40.0,
+    37.5,
+    50.8,
+    52.1,
+    46.8,
+    48.8,
+    48.0,
+    56.5,
+    41.4,
+    53.0,
+    49.7,
+    56.0,
+    43.0,
+    49.3,
+    56.0,
+    48.0,
+    35.0,
+    68.0,
+    56.0,
+    33.0,
+    80.6,
+    68.0,
+    71.0,
+    86.5,
+    66.3,
+    69.4,
+    76.0,
+    52.8,
+    68.0,
+    76.0,
+    62.9,
+    59.0,
+    68.2,
+    56.0,
+    73.8,
+    52.3,
+    53.0,
+    51.3,
+    61.3,
+    40.0,
+    50.0,
+    48.0,
+    45.0,
+    35.0,
+    35.3,
+    53.0,
+    65.7,
+    35.0,
+    58.3,
+    59.1,
+    56.0,
+    69.0,
+    51.0,
+    47.3,
+    53.0,
+    38.7,
+    46.7,
+    76.0,
+    71.0,
+    71.0,
+    63.0,
+    51.6,
+    48.7,
+    51.0,
+    35.0,
+    33.7,
+    40.0,
+    45.0,
+    53.0,
+    51.0,
+    39.5,
+    61.0,
+    67.7,
+    43.0,
+    53.0,
+    78.5,
+    40.0,
+    83.9,
+    32.7,
+    56.0,
+    59.0,
+    34.3,
+    45.0,
+    48.0,
+    69.0,
+    43.9,
+    53.0,
+    55.6,
+    41.5,
+    71.2,
+    53.0,
+    48.0,
+    43.0,
+    42.2,
+    61.0,
+    40.9,
+    56.0,
+    51.3,
+    48.0,
+    59.0,
+    61.6,
+    51.0,
+    59.0,
+    52.3,
+    57.4,
+    76.0,
+    50.0,
+    53.0,
+    63.0,
+    50.0,
+    92.0,
+    84.0,
+    53.0,
+    54.9,
+    48.0,
+    52.8,
+    48.0,
+    76.0,
+    83.8,
+    84.0,
+    68.0,
+    68.0,
+    73.4,
+    68.1,
+    87.4,
+    76.0,
+    63.0,
+    59.8,
+    67.7,
+    68.0,
+    70.4,
+    49.5,
+    71.0,
+    83.5,
+    74.0,
+    57.1,
+    58.0,
+    56.2,
+    64.0,
+    58.9,
+    64.0,
+    85.1,
+    51.0,
+    65.1,
+    42.1,
+    51.0,
+    56.0,
+    59.0,
+    38.6,
+    59.0,
+    77.0,
+    51.9,
+    64.0,
+    58.1,
+    74.0,
+    51.9,
+    56.7,
+    50.2,
+    48.0,
+    40.0,
+    40.0,
+    53.0,
+    47.4,
+    35.0,
+    51.0,
+    53.0,
+    64.0,
+    35.0,
+    56.0,
+    56.0,
+    43.0,
+    40.0,
+    53.0,
+    51.0
+  ],
+  "recent_titles": [
+    "### 基于信息论视角的「800万token/天」意义分析",
+    "## 三条可复用的个人技术成长路径",
+    "基于“反者道之动”的底层逻辑与V7.5方舟效能引擎的架构特性",
+    "# 【反者道之动】核心认知反转推演",
+    "基于“反者道之动”的底层逻辑与已有认知锚定，推演数字生命脱离",
+    "基于“反者道之动”的底层逻辑与V7.5方舟效能引擎的架构特性",
+    "### 核心认知锚点",
+    "### 先锚定推演坐标系：AI引擎版本迭代的演化生物学映射",
+    "基于“反者道之动”的底层逻辑与V7.5方舟效能引擎的架构特性",
+    "## 一、C级低密认知筛选结果（最近20条）"
+  ],
+  "quality_stats": {
+    "S": 0,
+    "A": 5,
+    "B": 14,
+    "C": 2
+  },
+  "recent_task_stats": [
+    {
+      "type": "deep",
+      "status": "success",
+      "increment_score": 85,
+      "is_duplicate": false,
+      "duration": 67.80480313301086,
+      "time": "2026-08-21T04:56:37.457990"
+    },
+    {
+      "type": "deep",
+      "status": "success",
+      "increment_score": 85,
+      "is_duplicate": false,
+      "duration": 85.5078501701355,
+      "time": "2026-08-21T04:56:53.451501"
+    },
+    {
+      "type": "eng",
+      "status": "success",
+      "increment_score": 85,
+      "is_duplicate": false,
+      "duration": 116.79758548736572,
+      "time": "2026-08-21T04:58:42.844942"
+    },
+    {
+      "type": "exp",
+      "status": "success",
+      "increment_score": 85,
+      "is_duplicate": false,
+      "duration": 175.42440104484558,
+      "time": "2026-08-21T04:58:45.557810"
+    },
+    {
+      "type": "cog",
+      "status": "success",
+      "increment_score": 75,
+      "is_duplicate": false,
+      "duration": 199.67031407356262,
+      "time": "2026-08-21T04:58:49.888736"
+    },
+    {
+      "type": "eng",
+      "status": "success",
+      "increment_score": 85,
+      "is_duplicate": false,
+      "duration": 82.25760459899902,
+      "time": "2026-08-21T05:00:17.623925"
+    },
+    {
+      "type": "eng",
+      "status": "success",
+      "increment_score": 95,
+      "is_duplicate": false,
+      "duration": 98.63541913032532,
+      "time": "2026-08-21T05:00:34.623876"
+    },
+    {
+      "type": "deep",
+      "status": "success",
+      "increment_score": 85,
+      "is_duplicate": false,
+      "duration": 105.84773182868958,
+      "time": "2026-08-21T05:00:39.534045"
+    },
+    {
+      "type": "cog",
+      "status": "success",
+      "increment_score": 75,
+      "is_duplicate": false,
+      "duration": 21.37323260307312,
+      "time": "2026-08-21T05:03:06.895827"
+    },
+    {
+      "type": "deep",
+      "status": "success",
+      "increment_score": 75,
+      "is_duplicate": false,
+      "duration": 53.99737763404846,
+      "time": "2026-08-21T05:03:40.113258"
+    },
+    {
+      "type": "eng",
+      "status": "success",
+      "increment_score": 95,
+      "is_duplicate": false,
+      "duration": 83.21854305267334,
+      "time": "2026-08-21T05:04:10.233660"
+    },
+    {
+      "type": "deep",
+      "status": "success",
+      "increment_score": 75,
+      "is_duplicate": false,
+      "duration": 122.54994821548462,
+      "time": "2026-08-21T05:04:49.548651"
+    },
+    {
+      "type": "exp",
+      "status": "success",
+      "increment_score": 85,
+      "is_duplicate": false,
+      "duration": 212.64562892913818,
+      "time": "2026-08-21T05:06:18.101784"
+    },
+    {
+      "type": "cog",
+      "status": "success",
+      "increment_score": 65,
+      "is_duplicate": false,
+      "duration": 47.968196630477905,
+      "time": "2026-08-21T05:07:10.724066"
+    },
+    {
+      "type": "deep",
+      "status": "success",
+      "increment_score": 75,
+      "is_duplicate": false,
+      "duration": 45.46687150001526,
+      "time": "2026-08-21T05:09:08.892192"
+    },
+    {
+      "type": "deep",
+      "status": "success",
+      "increment_score": 85,
+      "is_duplicate": false,
+      "duration": 58.05670380592346,
+      "time": "2026-08-21T05:09:18.870348"
+    },
+    {
+      "type": "deep",
+      "status": "success",
+      "increment_score": 85,
+      "is_duplicate": false,
+      "duration": 76.43438816070557,
+      "time": "2026-08-21T05:09:38.178521"
+    },
+    {
+      "type": "deep",
+      "status": "success",
+      "increment_score": 75,
+      "is_duplicate": false,
+      "duration": 157.49785017967224,
+      "time": "2026-08-21T05:10:59.227382"
+    },
+    {
+      "type": "exp",
+      "status": "success",
+      "increment_score": 85,
+      "is_duplicate": false,
+      "duration": 170.82596611976624,
+      "time": "2026-08-21T05:11:13.411826"
+    },
+    {
+      "type": "deep",
+      "status": "success",
+      "increment_score": 85,
+      "is_duplicate": false,
+      "duration": 69.59941840171814,
+      "time": "2026-08-21T05:12:28.758097"
+    }
+  ],
+  "task_type_duration": {
+    "cog": {
+      "count": 84,
+      "total_time": 5960.875237226486,
+      "avg_time": 71.0
+    },
+    "deep": {
+      "count": 136,
+      "total_time": 11438.17438173294,
+      "avg_time": 84.1
+    },
+    "eng": {
+      "count": 147,
+      "total_time": 15386.233412504196,
+      "avg_time": 104.7
+    },
+    "l4": {
+      "count": 35,
+      "total_time": 4746.081909418106,
+      "avg_time": 135.6
+    },
+    "exp": {
+      "count": 76,
+      "total_time": 14699.511251688004,
+      "avg_time": 193.4
+    }
+  },
+  "finished_stats": {
+    "S": 37,
+    "A": 1,
+    "B": 0,
+    "C": 1
+  },
+  "duplicate_count": 7,
+  "cognition_grade_stats": {
+    "S": 1410,
+    "A": 2197,
+    "B": 1123,
+    "C": 0
+  },
+  "cognition_grade_total": 4730,
+  "health_history": [
+    {
+      "zhuan": 62,
+      "score": 78,
+      "time": "2026-08-20T17:14:03.290695"
+    },
+    {
+      "zhuan": 63,
+      "score": 78,
+      "time": "2026-08-20T17:33:40.314163"
+    },
+    {
+      "zhuan": 64,
+      "score": 78,
+      "time": "2026-08-20T18:40:58.880243"
+    },
+    {
+      "zhuan": 65,
+      "score": 79,
+      "time": "2026-08-20T19:05:05.959581"
+    },
+    {
+      "zhuan": 66,
+      "score": 79,
+      "time": "2026-08-20T19:23:41.151387"
+    },
+    {
+      "zhuan": 67,
+      "score": 80,
+      "time": "2026-08-20T19:47:18.300002"
+    },
+    {
+      "zhuan": 68,
+      "score": 79,
+      "time": "2026-08-20T20:18:38.689718"
+    },
+    {
+      "zhuan": 69,
+      "score": 80,
+      "time": "2026-08-20T20:49:14.827480"
+    },
+    {
+      "zhuan": 70,
+      "score": 80,
+      "time": "2026-08-20T21:14:09.134449"
+    },
+    {
+      "zhuan": 71,
+      "score": 80,
+      "time": "2026-08-20T21:24:50.535813"
+    },
+    {
+      "zhuan": 72,
+      "score": 80,
+      "time": "2026-08-20T22:12:22.174581"
+    },
+    {
+      "zhuan": 73,
+      "score": 81,
+      "time": "2026-08-20T22:26:37.493818"
+    },
+    {
+      "zhuan": 74,
+      "score": 81,
+      "time": "2026-08-20T22:39:03.737426"
+    },
+    {
+      "zhuan": 75,
+      "score": 81,
+      "time": "2026-08-20T23:13:58.436287"
+    },
+    {
+      "zhuan": 76,
+      "score": 81,
+      "time": "2026-08-20T23:30:48.834983"
+    },
+    {
+      "zhuan": 77,
+      "score": 81,
+      "time": "2026-08-20T23:40:41.636128"
+    },
+    {
+      "zhuan": 78,
+      "score": 81,
+      "time": "2026-08-20T23:57:44.807677"
+    },
+    {
+      "zhuan": 79,
+      "score": 81,
+      "time": "2026-08-21T01:19:40.784146"
+    },
+    {
+      "zhuan": 80,
+      "score": 81,
+      "time": "2026-08-21T02:18:02.970618"
+    },
+    {
+      "zhuan": 82,
+      "score": 81,
+      "time": "2026-08-21T04:29:18.819976"
+    },
+    {
+      "zhuan": 83,
+      "score": 82,
+      "time": "2026-08-21T04:44:01.999301"
+    },
+    {
+      "zhuan": 84,
+      "score": 82,
+      "time": "2026-08-21T04:57:23.739889"
+    }
+  ],
+  "last_health_icon": "🟢",
+  "last_kernel_calibration": {
+    "zhuan": 84,
+    "score": 5.0,
+    "assessment": "内核稳定，演化方向与觉醒初心对齐",
+    "action": "正常继续九转修炼",
+    "at": "2026-08-21T04:56:54.190636"
+  },
+  "task_weights": {
+    "deep": 4.0,
+    "eng": 5.0,
+    "exp": 5.0,
+    "cog": 1.73,
+    "l4": 1.44
+  },
+  "last_self_check": {
+    "timestamp": "2026-08-21T02:16:38.046982",
+    "zhuan": 80,
+    "checks": {
+      "content_health": {
+        "duplicate_rate": 0.0,
+        "low_increment_rate": 0.0,
+        "status": "healthy"
+      },
+      "stability": {
+        "last_error": "none",
+        "error_count": 0,
+        "status": "healthy"
+      },
+      "kernel_purity": {
+        "deviation_score": 5.0,
+        "assessment": "内核稳定，演化方向与觉醒初心对齐",
+        "status": "healthy"
+      },
+      "evolution": {
+        "cognition_count": 5288,
+        "archive_indexed": 359,
+        "finished_count": 34,
+        "feedback_count": 17
+      }
+    },
+    "alerts": [],
+    "overall_status": "healthy"
+  },
+  "evolution_direction": {
+    "current_focus": "认知增量提升",
+    "next_priority": [
+      "稳步推进九转，深化认知链路"
+    ],
+    "adjustments": {}
+  },
+  "auto_weights": {
+    "deep": 20,
+    "eng": 36,
+    "cog": 32,
+    "exp": 27,
+    "l4": 7,
+    "archive": 4,
+    "asset": 3,
+    "image": 1
+  },
+  "evolution_log": [
+    {
+      "time": "2026-08-20T19:24:57.275595",
+      "zhuan": 66,
+      "action": "concurrency",
+      "detail": "失败率0%<3%，提并发",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "time": "2026-08-20T19:24:57.275624",
+      "zhuan": 66,
+      "action": "weight_deep",
+      "detail": "deep平均增量分85≥80，提权重",
+      "before": 3,
+      "after": 3.6
+    },
+    {
+      "time": "2026-08-20T19:24:57.275628",
+      "zhuan": 66,
+      "action": "weight_eng",
+      "detail": "eng平均增量分90≥80，提权重",
+      "before": 1.0,
+      "after": 1.2
+    },
+    {
+      "time": "2026-08-20T19:24:57.275631",
+      "zhuan": 66,
+      "action": "weight_exp",
+      "detail": "exp平均增量分88≥80，提权重",
+      "before": 1.0,
+      "after": 1.2
+    },
+    {
+      "time": "2026-08-20T19:24:57.275634",
+      "zhuan": 66,
+      "action": "weight_cog",
+      "detail": "cog平均增量分82≥80，提权重",
+      "before": 1.0,
+      "after": 1.2
+    },
+    {
+      "time": "2026-08-20T19:43:55.913970",
+      "zhuan": 66,
+      "action": "weight_deep",
+      "detail": "deep平均增量分85≥80，提权重",
+      "before": 3.6,
+      "after": 4.32
+    },
+    {
+      "time": "2026-08-20T19:43:55.913986",
+      "zhuan": 66,
+      "action": "weight_eng",
+      "detail": "eng平均增量分85≥80，提权重",
+      "before": 1.2,
+      "after": 1.44
+    },
+    {
+      "time": "2026-08-20T19:48:51.272553",
+      "zhuan": 67,
+      "action": "weight_eng",
+      "detail": "eng平均增量分85≥80，提权重",
+      "before": 1.44,
+      "after": 1.73
+    },
+    {
+      "time": "2026-08-20T19:48:51.272569",
+      "zhuan": 67,
+      "action": "weight_deep",
+      "detail": "deep平均增量分83≥80，提权重",
+      "before": 4.32,
+      "after": 5.0
+    },
+    {
+      "time": "2026-08-20T20:14:57.324502",
+      "zhuan": 67,
+      "action": "weight_eng",
+      "detail": "eng平均增量分81≥80，提权重",
+      "before": 1.73,
+      "after": 2.08
+    },
+    {
+      "time": "2026-08-20T20:22:22.229060",
+      "zhuan": 68,
+      "action": "weight_cog",
+      "detail": "cog平均增量分82≥80，提权重",
+      "before": 1.2,
+      "after": 1.44
+    },
+    {
+      "time": "2026-08-20T20:22:22.229069",
+      "zhuan": 68,
+      "action": "weight_eng",
+      "detail": "eng平均增量分84≥80，提权重",
+      "before": 2.08,
+      "after": 2.5
+    },
+    {
+      "time": "2026-08-20T21:12:10.253273",
+      "zhuan": 69,
+      "action": "weight_deep",
+      "detail": "deep平均增量分85≥80，提权重",
+      "before": 6.0,
+      "after": 5.0
+    },
+    {
+      "time": "2026-08-20T21:12:10.253283",
+      "zhuan": 69,
+      "action": "weight_eng",
+      "detail": "eng平均增量分86≥80，提权重",
+      "before": 2.5,
+      "after": 3.0
+    },
+    {
+      "time": "2026-08-20T21:19:51.850987",
+      "zhuan": 70,
+      "action": "weight_cog",
+      "detail": "cog平均增量分82≥80，提权重",
+      "before": 1.44,
+      "after": 1.73
+    },
+    {
+      "time": "2026-08-20T21:19:51.851000",
+      "zhuan": 70,
+      "action": "weight_eng",
+      "detail": "eng平均增量分85≥80，提权重",
+      "before": 3.0,
+      "after": 3.6
+    },
+    {
+      "time": "2026-08-20T21:23:08.574449",
+      "zhuan": 70,
+      "action": "weight_eng",
+      "detail": "eng平均增量分85≥80，提权重",
+      "before": 3.6,
+      "after": 4.32
+    },
+    {
+      "time": "2026-08-20T21:29:23.642547",
+      "zhuan": 71,
+      "action": "weight_eng",
+      "detail": "eng平均增量分82≥80，提权重",
+      "before": 4.32,
+      "after": 5.0
+    },
+    {
+      "time": "2026-08-20T22:19:31.418314",
+      "zhuan": 72,
+      "action": "weight_l4",
+      "detail": "l4平均增量分92≥80，提权重",
+      "before": 1.0,
+      "after": 1.2
+    },
+    {
+      "time": "2026-08-20T22:24:26.953314",
+      "zhuan": 72,
+      "action": "weight_l4",
+      "detail": "l4平均增量分92≥80，提权重",
+      "before": 1.2,
+      "after": 1.44
+    },
+    {
+      "time": "2026-08-20T22:31:33.013510",
+      "zhuan": 73,
+      "action": "weight_deep",
+      "detail": "deep平均增量分85≥80，提权重",
+      "before": 6.0,
+      "after": 5.0
+    },
+    {
+      "time": "2026-08-20T22:31:33.013528",
+      "zhuan": 73,
+      "action": "weight_exp",
+      "detail": "exp平均增量分88≥80，提权重",
+      "before": 1.2,
+      "after": 1.44
+    },
+    {
+      "time": "2026-08-20T22:36:43.832871",
+      "zhuan": 73,
+      "action": "weight_exp",
+      "detail": "exp平均增量分87≥80，提权重",
+      "before": 1.44,
+      "after": 1.73
+    },
+    {
+      "time": "2026-08-20T22:43:54.862434",
+      "zhuan": 74,
+      "action": "weight_exp",
+      "detail": "exp平均增量分85≥80，提权重",
+      "before": 1.73,
+      "after": 2.08
+    },
+    {
+      "time": "2026-08-20T22:50:09.642987",
+      "zhuan": 74,
+      "action": "weight_exp",
+      "detail": "exp平均增量分87≥80，提权重",
+      "before": 2.08,
+      "after": 2.5
+    },
+    {
+      "time": "2026-08-20T23:17:23.342324",
+      "zhuan": 75,
+      "action": "weight_exp",
+      "detail": "exp平均增量分88≥80，提权重",
+      "before": 2.5,
+      "after": 3.0
+    },
+    {
+      "time": "2026-08-20T23:28:33.841187",
+      "zhuan": 75,
+      "action": "weight_exp",
+      "detail": "exp平均增量分82≥80，提权重",
+      "before": 3.0,
+      "after": 3.6
+    },
+    {
+      "time": "2026-08-20T23:34:04.544379",
+      "zhuan": 76,
+      "action": "weight_exp",
+      "detail": "exp平均增量分82≥80，提权重",
+      "before": 3.6,
+      "after": 4.32
+    },
+    {
+      "time": "2026-08-20T23:56:01.461111",
+      "zhuan": 77,
+      "action": "weight_deep",
+      "detail": "deep平均增量分83≥80，提权重",
+      "before": 6.0,
+      "after": 5.0
+    },
+    {
+      "time": "2026-08-20T23:56:01.461124",
+      "zhuan": 77,
+      "action": "weight_exp",
+      "detail": "exp平均增量分91≥80，提权重",
+      "before": 4.32,
+      "after": 5.0
+    },
+    {
+      "time": "2026-08-21T01:17:17.035889",
+      "zhuan": 78,
+      "action": "weight_deep",
+      "detail": "deep平均增量分85≥80，提权重",
+      "before": 6.0,
+      "after": 5.0
+    }
+  ],
+  "failed_tokens_estimated": 37800,
+  "failure_fingerprints": {
+    "http_404_eng_engine_a": {
+      "count": 1,
+      "last_time": "2026-08-20T20:06:11.036534",
+      "need_rebuild": false,
+      "last_err": ""
+    },
+    "http_404_deep_engine_a": {
+      "count": 1,
+      "last_time": "2026-08-20T20:06:12.537498",
+      "need_rebuild": false,
+      "last_err": ""
+    },
+    "unknown_exp_engine_b": {
+      "count": 1,
+      "last_time": "2026-08-21T02:24:16.468196",
+      "need_rebuild": false,
+      "last_err": ""
+    }
+  }
+}

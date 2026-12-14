@@ -1,0 +1,18 @@
+{
+  "id": "0b18b73f65",
+  "level": "L1",
+  "level_name": "工程级",
+  "name": "目标任务不进调度池",
+  "phenomenon": "自进化生成了5个核心目标任务，但从未被执行，一直堆在state里",
+  "root_cause": "pick_system_task只从固定SYSTEM_TASKS选择，完全不消费goal_tasks字段",
+  "critical_point": "goal_tasks列表有内容但任务日志全是selfgen系统任务",
+  "backlash_path": "目标任务堆积→自进化方向无法落地→引擎偏离核心目标",
+  "safe_boundary": "任务选择优先级：goal_tasks > SYSTEM_TASKS，goal任务执行完自动从列表移除",
+  "tags": [
+    "调度",
+    "目标任务"
+  ],
+  "created_at": "2026-08-18T06:18:42.260969",
+  "hit_count": 0,
+  "last_hit": null
+}

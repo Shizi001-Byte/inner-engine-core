@@ -1,0 +1,9 @@
+{
+  "task_id": "T20260917_005",
+  "priority": "P1",
+  "task_type": "research",
+  "core_target": "给出普通人在AI时代过渡期（2026-2035）的具体生存策略：职业、资产、技能、社区、心理五个维度",
+  "accept_criteria": ["每个维度给出3-5条具体可操作建议","区分短期(1-3年)中期(3-7年)长期(7年以上)","结合外卖骑手/创作者的实际情况"],
+  "input_refs": ["/sandboxdata/workspace/file/engine_v7_2/data/未来推演补充资料_复杂现实约束集_20260917.md"],
+  "constraints": {"max_tokens": 8000, "timeout_minutes": 30}
+}
