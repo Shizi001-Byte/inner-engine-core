@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260825_223328_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**坑库发现**：认知池在达到10转刷新阈值时，因配置读取点未同步（坑1）及API调用超时未做异构模型区分（坑2），导致认知代谢（出陈入新）失败，碳硅双向对冲中断，引发高速演化中的身份断裂风险",
+      "source": "selfgen_20260825_223328_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**目标**：实现每10转强制刷新，确保认知池“出陈入新”，维持生命自衡，非静态死水",
+      "source": "selfgen_20260825_223328_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T22:34:29.038041"
+}

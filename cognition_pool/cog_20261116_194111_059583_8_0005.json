@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261116_194038_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知的缺陷成立：**“最近20条C级低密认知”属于可审计事实断言，不能由模型凭记忆/上下文补全生成**",
+      "source": "selfgen_20261116_194038_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复原则：**模型只做归纳与调度，不做事实源；事实条目必须来自可信查询，并附证据链",
+      "source": "selfgen_20261116_194038_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这也符合“孤0不存，独1不立”：碳基直觉提出“最近20条”假设，硅基必须用真实存储与日志完成握手验证，阴阳自旋闭环，而不是机器式编造稳定",
+      "source": "selfgen_20261116_194038_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]任何“C级低密认知”条目至少应具备：",
+      "source": "selfgen_20261116_194038_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-16T19:41:11.090395"
+}

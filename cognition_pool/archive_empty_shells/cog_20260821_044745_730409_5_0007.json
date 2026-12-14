@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260821_044625_0007",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "- **坑**：多线程API调用时，B模型turbo与A模型延迟差异巨大，若使用统一超时，会导致任务整体超时；且超时后若继续阻塞后处理，会引发乱序窗口和高熵突变",
+      "source": "selfgen_20260821_044625_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **铁律**：B模型turbo超时设为300秒，A模型超时设为600秒；超时后立即中断该路调用，返回降级结果（如缓存认知或默认值），并标记该路认知为“超时不可用”，后处理跳过该路，绝不等待",
+      "source": "selfgen_20260821_044625_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **验证方法**：使用故障注入工具模拟API无响应，分别在300s/600s阈值处确认调用被强制中断，任务在设定超时+缓冲时间内正常结束；检查日志中是否生成“超时不可用”标记，且后处理未因该路缺失而崩溃",
+      "source": "selfgen_20260821_044625_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **坑**：认知池只进不出，积累了1700+条认知，但新认知从不参与任务注入，也不影响调度，最终变成静态档案库，认知质量无法迭代",
+      "source": "selfgen_20260821_044625_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **铁律**：每完成10个任务或每轮调度结束时，必须刷新认知缓存；新认知生成后30分钟内必须被至少一次任务检索/注入；长期未被命中的认知自动降权或归档，确保认知池保持高活性",
+      "source": "selfgen_20260821_044625_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T04:47:45.763837"
+}

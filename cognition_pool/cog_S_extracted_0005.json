@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0005",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "[待验证]② 新认知入池后30分钟内必须绑定至少1个`goal_tasks`调度池的关联任务，每10",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "[待验证]② 新认知入池后30分钟内必须绑定至少1个`goal_tasks`调度池的关联任务，每10转周期末必须刷新认知缓存，清退连续3个周期无调用的冗余认知",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260826_170534_306512_2_0009.json中提取的S级认知，原任务类型=cog",
+    "original_source": "selfgen_20260826_170252_0009"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260826_170534_306512_2_0009.json",
+  "original_hash": "2d1636bfd597"
+}

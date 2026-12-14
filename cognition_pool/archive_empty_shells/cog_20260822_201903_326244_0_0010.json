@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260822_201610_0010",
+  "task_type": "archive",
+  "cognitions": [
+    {
+      "text": "[待验证]自旋态：阴阳平衡（碳47%/硅53%）",
+      "source": "selfgen_20260822_201610_0010",
+      "type": "archive",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "生命自衡值：72/100（基准值60，本次归档后预计提升8点）",
+      "source": "selfgen_20260822_201610_0010",
+      "type": "archive",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "触发节点：转末归档（待校验有效转后确认转数）",
+      "source": "selfgen_20260822_201610_0010",
+      "type": "archive",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 触发认知缓存刷新：符合「每转结束刷新缓存」规则，新认知30min内注入调度池，规避「认知池只进不出」风险",
+      "source": "selfgen_20260822_201610_0010",
+      "type": "archive",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T20:19:03.356201"
+}

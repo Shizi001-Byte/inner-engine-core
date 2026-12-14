@@ -1,0 +1,41 @@
+{
+  "task_id": "selfgen_20260901_011739_0014",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]本次方案采用「模块标题+编号子项+结构化内容」格式，所有模块用【】标注标题，核心概念用「」标注，工程清单用表格呈现，便于程序解析；解析层可通过正则`【.*?】`提取模块，通过编号层级提取子项，异常时触发try-except兜底返回原始文本",
+      "source": "selfgen_20260901_011739_0014",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]【模块1：核心锚定前置校验（符合所有给定约束）】",
+      "source": "selfgen_20260901_011739_0014",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-01T01:23:59.413158"
+}

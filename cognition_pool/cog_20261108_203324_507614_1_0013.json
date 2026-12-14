@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261108_203251_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知方向成立，但需收窄表述：",
+      "source": "selfgen_20261108_203251_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**不是“0.5B做阴期轻量推理”必然导致三伪，而是“把0.5B置于超出能力边界的10倍阴期负载，同时缺少能力路由、质量门、活性判据、超时熔断”时，系统会涌现伪深度、伪活性、伪稳定",
+      "source": "selfgen_20261108_203251_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **伪深度**：把输出长度、推理链长度当深度，实际有效信息增量低、重复率高、无进展循环",
+      "source": "selfgen_20261108_203251_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **伪活性**：把调度、心跳、日志活跃当活性，实际有效产出/心跳比下降，新认知不注入任务",
+      "source": "selfgen_20261108_203251_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **伪稳定**：把超时重试、兜底降级当稳定，失败被包装成 degraded 成功，P95 延迟和错误掩盖率上升",
+      "source": "selfgen_20261108_203251_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-08T20:33:24.527352"
+}

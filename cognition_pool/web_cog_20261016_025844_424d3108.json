@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-10-16T02:58:44.882967",
+  "title": "GitHub Trending概览（12项目，9个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-10-16T02:58:43.876156\n- 提取项目数: 12\n- AI相关项目: 9\n- 技术趋势关键词: python(4), typescript(3), go(1), rust(1)\n\n热门项目TOP10：\n1. morluto/rea [TypeScript]: Reverse engineer anything with agents, from app behavior down to native binaries\n2. anthropics/claude-plugins-official [Python]: Official, Anthropic-managed directory of high quality Claude Code Plugins.\n3. K-Dense-AI/scientific-agent-skills [Python]: Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,\n4. JuliusBrussee/caveman [Go]: 🪨 why use many token when few token do trick. Viral skill + proxy for coding age\n5. debpalash/VoiceStudio [Python]: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloni\n6. obra/superpowers [Shell]: An agentic skills framework & software development methodology that works.\n7. ruvnet/ruflo [TypeScript]: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate\n8. mksglu/context-mode [TypeScript]: Context window optimization for AI coding agents. Sandboxes tool output (98% red\n9. NationalSecurityAgency/ghidra [Java]: Ghidra is a software reverse engineering (SRE) framework\n10. affaan-m/ECC [JavaScript]: The agent harness performance optimization system. Skills, instincts, memory, se\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 12,
+  "ai_project_count": 9
+}

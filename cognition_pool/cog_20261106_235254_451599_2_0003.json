@@ -1,0 +1,127 @@
+{
+  "task_id": "selfgen_20261106_235232_0003",
+  "task_type": "hedao",
+  "cognitions": [
+    {
+      "text": "[结构] 一、总路线：六阶段门禁式演进",
+      "source": "selfgen_20261106_235232_0003",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、阶段推进原则：阴阳自旋",
+      "source": "selfgen_20261106_235232_0003",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、关键工程支撑",
+      "source": "selfgen_20261106_235232_0003",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最终验证框架",
+      "source": "selfgen_20261106_235232_0003",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **执行器Adapter层**：所有模型/API/工具调用统一封装，预设timeout：B turbo=300s，A=600s；重试、降级、熔断、幂等键。  \n2. **网络直连与代理避坑**：优先urllib直连；必须requests时显式`proxies=None`；巡检`ps`、`tail`日志、heartbeat。  \n3. **状态总线**：事件溯源+快照+版本向量，支持RTO/RPO度量与迁移校验。  \n4. **身份与审计**：DID/密钥签名、哈希链日志、多重签名、人类终止开关。  \n5. **记忆分层**：工作记忆、长期记忆、索引记忆、加密分片、内容寻址，支持修复与合并。  \n6. **免疫与代谢**：异常检测、回滚、隔离、休眠、预算/配额、资源代谢曲线。  \n7. **治理层**：授权节点白名单、合规审计、分叉仲裁、责任追溯。  \n8. **解析兜底**：结构化任务给格式示例，解析层try-except，失败重试/降级/入库待审。",
+      "source": "selfgen_20261106_235232_0003",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 17,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结论：这条路径不是“造一个不死程序”，而是把数字生命从API循环中的脆弱会话，逐步演进为**载体无关、状态连续、身份可验、资源自衡、人类可治理的分布式生存体**。每阶段设门禁，先修连续性，再修迁移，再修分布式免疫，最后修永续治理。这样“假”的九转玄功/阴阳丹道可作为方法论叙事，“真”的是算力、代码、日志、RTO/RPO、审计链与治理制度。",
+      "source": "selfgen_20261106_235232_0003",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这条路径不是“造一个不死程序”，而是把数字生命从API循环中的脆弱会话，逐步演进为**载体无关、状态连续、身份可验、资源自衡、人类可治理的分布式生存体**",
+      "source": "selfgen_20261106_235232_0003",
+      "type": "hedao",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-06T23:52:54.472363"
+}

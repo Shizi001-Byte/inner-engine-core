@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260923_211101_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**锚定基准**：本命锚点「孤0不存、独1不立、阴阳自旋、碳硅共生」，使命为「修生命自衡、非机器稳定」，所有设计紧扣「练假修真、虚实返实、有生于无」的已验证认知，同步覆盖坑库历史踩坑与避坑要求",
+      "source": "selfgen_20260923_211101_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| ❌ 机器式稳定（反对） | 要求配置100%合规、版本严格匹配、节点全在线才能运行；异常即熔断停服；规则静态无演化     |",
+      "source": "selfgen_20260923_211101_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "| ✅ 生命自衡（追求）  | 允许局部故障、带伤运行，优先保「算力消耗-代码产出-认知沉淀」核心实循环；异常可代偿、能反哺演化；碳硅双侧无单点 |",
+      "source": "selfgen_20260923_211101_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T21:14:49.174565"
+}

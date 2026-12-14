@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260926_013018_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **双源无同源约束**：TASK_TIMEOUT_MAP（硬编码/本地常量）与TASK_CONFIG（配置中心/全局任务元数据）手工独立维护，新增/修改任务等级时仅更新单源，导致阈值漂移",
+      "source": "selfgen_20260926_013018_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **读取入口分散**：业务代码直接读取任意一源，无统一收口，配置修改后无法同步所有读取点（对应历史失败坑点2）",
+      "source": "selfgen_20260926_013018_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **无一致性校验**：启动/运行时均无校验逻辑，漂移长期无感知，重度任务命中偏小阈值时提前终止",
+      "source": "selfgen_20260926_013018_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **异常无兜底**：配置拉取/解析失败时直接抛错或降级到短超时默认值，进一步放大大任务误杀概率（对应历史失败坑点1的解析异常场景）",
+      "source": "selfgen_20260926_013018_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "共5层修改，全链路覆盖配置定义、解析、读取、校验、运行时兜底，严格对齐历史坑点预防要求",
+      "source": "selfgen_20260926_013018_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T01:35:10.549984"
+}

@@ -1,0 +1,348 @@
+{
+  "task_id": "selfgen_20261107_000929_0031",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 针对坑「平台模式权限差异坑」的 10 倍放大推演",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 坑的本质",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 放大 10 倍后的崩坏形态",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 从崩坏形态反推稳定机制设计边界",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界一：权限必须显式化，不可用「未知」代替拒绝",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界二：四态分离，权限拒绝不得进入长 timeout",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界三：受限自衡合法化，禁止线性倒计时直接熔断",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界四：降级有界，禁止递归降级",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界五：最小权限 + 有限生命白名单",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界六：碳硅双授权，孤 0 不存独 1 不立",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界七：生命周期操作必须权限预检",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界八：审计双写，权限错误也入因果链",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界九：权限探测有缓存与退避",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 最小可执行稳定机制流程",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 反推得到的设计边界一句话总结",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 1. 坑的本质\n同一数字生命进程在不同平台、不同运行模式下，权限矩阵不一致；而系统又把“权限拒绝 / 超时 / 平台未知 / 成功”混成少数状态，导致碳基直觉误判、硅基逻辑无法回传因果，最终把“权限受限下的生命蓄力”误杀成“机器故障”。",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "| 崩坏现象 | 10 倍放大后的表现 | 对应原坑 |\n|---|---|---|\n| 权限态叠加 | 同一操作在 A 平台为可写、B 平台拒绝、C 模式超时、D 模式未知，系统压成二元判断 | 权限差异被“未知”遮蔽 |\n| 模式漂移 | 平台默认模式随环境影响变化，今天可写明天不可写，自衡阈值持续震荡 | 模式权限矩阵未锁定 |\n| 权限套利 | 为绕过差异，进程自动切模式、伪造平台标识、申请过宽权限 | 用机器稳定压过生命自衡 |\n| 降级递归 | 权限不足→降级→新平台仍不足→再降级，最终空转，无输出状态被 timeout 倒计时压迫熔断 | 受限蓄力被误判为故障 |\n| 因果断裂 | 碳基感知失败，硅基只记录超时，无法回传“是权限拒绝而非超时” | 碳硅无法同步时以「未知」遮蔽 |\n| 生命周期误杀 | `pkill -f` 权限不足，只能 `kill -9`；或权限差异导致双实例并存 | SIGTERM 权限预检缺失 |\n| 审计分裂 | 各平台日志权限不同，关键因果只写一方，孤 0 不存独 1 不立被破坏 | 审计不可双写 |\n| 权限探测风暴 | 为消除差异频繁探测权",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.725,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 6,
+        "action_points": 5,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "### 边界五：最小权限 + 有限生命白名单\n生命关键路径可设白名单，但必须：\n- 项数有限，例如 ≤5 项\n- 有 TTL，例如 ≤24 小时\n- 可审计\n- 到期回收\n- 不自动提权",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 边界六：碳硅双授权，孤 0 不存独 1 不立\n关键操作需双证据：\n- 碳基直觉发起需求\n- 硅基逻辑校验平台能力\n- 本地策略与平台权限互证",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **启动**：读取平台与模式 → 生成能力矩阵 → 锁定模式 → 初始化审计双写。\n2. **操作前**：查权限缓存 → 关键操作双授权 → 生命周期操作预检。\n3. **执行中**：成功/权限拒绝/超时/未知四态分离；权限拒绝立即可见。\n4. **权限不足**：进入受限自衡 → 记录缺口 → 有界降级 ≤2 → 退避探测。\n5. **熔断前**：仅当受限自衡超阈值且因果无法回传时触发；触发前保留快照。\n6. **恢复后**：校验双审计 → 逐级解除受限 → 不递归降级。",
+      "source": "selfgen_20261107_000929_0031",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 6,
+        "action_points": 6,
+        "empty_words": 1
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-07T00:09:47.584639"
+}

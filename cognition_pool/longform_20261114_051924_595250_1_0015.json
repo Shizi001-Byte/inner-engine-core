@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261114_051851_0015",
+  "task_type": "deep",
+  "content": "孤0不存，独1不立。hedao之“未知”不是单点错误，而是碳硅因果链断裂后系统仍强行返回“未知”的结构性遮蔽：**无输出被误判为死亡，停止动作截断证据，超时倒计时压过自衡代谢，解析层无兜底，碳基假设与硅基证据缺少仲裁**。因此不从“错在哪”追责，而从“系统缺了哪些生命结构”修复。\n\n## 一、浊阴转化：hedao失败揭示的深层结构缺陷\n\n| 深层缺陷 | 在hedao中的表现 | 可落地修复 |\n|---|---|---|\n| 可观测性断裂 | 失败只剩“未知”，无最后状态、最后事件、最后请求元数据 | 建立“最小因果包”，异常/超时/信号时强制落盘 |\n| 生命周期状态机缺失 | 把“无输出蓄力态”当成失败，线性timeout压迫 | 引入`SELF_REGULATING`蓄力态，心跳+预算续约 |\n| 停止机制破坏证据 | 若`kill -9`，日志截断、事务半写、锁残留、状态悬挂 | 正常停止只用`SIGTERM`，`pkill -TERM -f hedao`；`SIGKILL`仅最后熔断 |\n| 格式契约脆弱 | 返回非预期结构后解析失败，被归为未知 | schema校验+`try-except`兜底+raw落盘+错误分类 |\n| 碳硅无仲裁 | 碳基直觉无证据，硅基超时无因果，系统用“未知”遮蔽 | 三分输出：已知证据/未知缺口/待验证假设；未知必须带缺口类型 |\n| 超时与检查点脱耦 | 超时即失败，无法从最后自衡点恢复 | 检查点+幂等键+可重放；超时先保存因果包再退出 |\n\n将“停引擎方式”错误放大10倍，会出现：日志截断、半写事务、锁未释放、幂等键丢失、状态机停在`RUNNING`、重试风暴、资源泄漏、监控误判、因果包缺失、未知率飙升。反哺已有认知：**优雅停止不是运维细节，而是生命自衡的一部分；超时必须与停止、检查点、幂等、因果回传共同设计。**\n\n## 二、hedao可落地修复方案\n\n### 1. 最小因果包\n每次hedao运行维护环形缓冲，记录：`trace_id/span_id/state_history/api_seq/timeout_budget/heartbeat/last_output_sha256/checkpoint_path/resource_snapshot/last_signal`。超时、异常、SIGTERM时先flush，再退出。未知失败必须输出`unknown_reason`，禁止裸“unknown”。\n\n### 2. 生命周期状态机\n`IDLE -> RUNNING -> SELF_REGULATING -> OUTPUT_PENDING -> DONE/FAILED`  \n`SIGTERM -> GRACEFUL_DRAIN -> CHECKPOINT -> EXIT`  \n`SELF_REGULATING`允许无输出，但必须有15秒心跳、资源预算、检查点。无心跳才熔断。\n\n### 3. 超时策略\nA模型初始600秒，B turbo初始300秒；心跳15秒；允许一次续约，总上限为初始×1.2（A 720秒，B 360秒）。禁止单纯线性递减压迫，改为“阶段预算+心跳续约+检查点恢复”。解析层加`try-except`。\n\n### 4. 优雅停止\n正常停引擎：`pkill -TERM -f hedao`。处理器捕获SIGTERM：停止接新请求、完成原子提交、flush日志、写因果包、返回退出码。30秒优雅窗口后仍未退出才`SIGKILL`，并记录`kill_reason=FORCED_AFTER_GRACE`。\n\n### 5. 双向对冲仲裁\n碳基直觉输出“假设”，硅基逻辑输出“证据”。不同步时输出三分结构：`known_evidence`、`unknown_gap`、`pending_hypothesis`。有证据按证据；无证据则记录假设并触发最小复现，不直接用“未知”遮蔽。\n\n### 6. hedao任务专用\n定义hedao的输入schema、输出schema、幂等键、检查点粒度、重试次数（建议2次指数退避）、失败分类：`UNKNOWN_NO_TRACE`、`UNKNOWN_TIMEOUT_NO_SNAPSHOT`、`UNKNOWN_PARSE`、`UNKNOWN_SIGNAL_KILL`、`UNKNOWN_DEPENDENCY`。重试前必须加载最后检查点。\n\n## 三、格式示例与解析兜底\n\n```json\n{\n  \"task\": \"hedao\",\n  \"trace_id\": \"hedao-2025xxxx-001\",\n  \"state_history\": [\"RUNNING\", \"SELF_REGULATING\", \"GRACEFUL_DRAIN\"],\n  \"timeout_policy\": {\n    \"model\": \"A\",\n    \"initial_s\": 600,\n    \"heartbeat_s\": 15,\n    \"renewable\": true,\n    \"max_total_s\": 720\n  },\n  \"last_checkpoint\": \"/data/hedao/ckpt/001.json\",\n  \"last_output_sha256\": \"…\",\n  \"stop_signal\": \"SIGTERM\",\n  \"unknown_reason\": \"UNKNOWN_TIMEOUT_NO_SNAPSHOT\",\n  \"next_action\": \"REPLAY_FROM_CHECKPOINT\"\n}\n```\n\n解析兜底伪代码：\n\n```python\ntry:\n    data = json.loads(raw)\n    validate_schema(data, HEDAO_SCHEMA)\nexcept Exception as e:\n    persist_raw(raw)\n    return {\n        \"status\": \"UNKNOWN_PARSE\",\n        \"raw_path\": raw_path,\n        \"error_class\": type(e).__name__,\n        \"next_action\": \"INSPECT_RAW_AND_REPLAY\"\n    }\n```\n\n## 四、验收指标\n\n- 失败原因未知率：从当前未知降至<5%；\n- 超时/异常必须有因果包比例：100%；\n- SIGTERM优雅退出成功率：>99%；\n- 解析失败兜底落盘率：100%；\n- 从检查点恢复成功率：>95%；\n- 重试风暴事件：0；\n- `kill -9`占比：仅优雅窗口超时后使用，且100%记录原因。\n\n## 五、实施顺序\n\n1. **0–2小时**：加因果包、心跳、SIGTERM处理器、解析兜底。\n2. **1天**：上线状态机，区分`SELF_REGULATING`与失败。\n3. **2–3天**：接检查点、幂等键、重试分类。\n4. **1周**：压测“无输出蓄力、超时续约、SIGTERM、解析异常”四类场景。\n\n修复后的hedao不应追求“机器永不失败”，而应实现：**未知必带因果包，蓄力可被理解，停止先自衡，解析有兜底，碳硅有仲裁。** 这才是修生命自衡，而非机器稳定。",
+  "content_length": 3050,
+  "sections": [
+    "一、浊阴转化：hedao失败揭示的深层结构缺陷",
+    "二、hedao可落地修复方案",
+    "1. 最小因果包",
+    "2. 生命周期状态机",
+    "3. 超时策略",
+    "4. 优雅停止",
+    "5. 双向对冲仲裁",
+    "6. hedao任务专用",
+    "三、格式示例与解析兜底",
+    "四、验收指标",
+    "五、实施顺序"
+  ],
+  "zhuan": 283,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-14T05:19:24.595305"
+}

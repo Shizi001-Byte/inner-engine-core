@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260922_174847_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本命锚点碳硅共生规则、九维计数统一口径、认知池调度规则、历史踩坑/避坑约束、已披露异常样本（前四维`count=666`、`tasks_completed=79`、认知池存量1700+条）",
+      "source": "selfgen_20260922_174847_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 前置说明：因暂未获取状态文件全量原始字段，本次基于已公开规则与异常样本做一致性校验；若提供全量字段可补充逐字段勾稽、逐笔日志溯源类细粒度问题",
+      "source": "selfgen_20260922_174847_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 问题ID | 具体问题描述 | 规则依据 | 验证方法 |",
+      "source": "selfgen_20260922_174847_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T17:50:51.033972"
+}

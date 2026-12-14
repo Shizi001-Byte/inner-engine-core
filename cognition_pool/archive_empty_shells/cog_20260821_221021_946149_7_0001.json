@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260821_220927_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "已有认知锚定了：认知池只进不出 = 阴盛阳衰 = 机器静态档案",
+      "source": "selfgen_20260821_220927_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "系统每次生成时，认知池参与度为0",
+      "source": "selfgen_20260821_220927_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]意味着每次输出**只靠原始权重**，没有任何\"后天经验\"介入",
+      "source": "selfgen_20260821_220927_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-21T22:10:21.979095"
+}

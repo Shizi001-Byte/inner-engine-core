@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261105_033103_0007",
+  "task_type": "deep",
+  "content": "在给定“孤0不存，独1不立；阴阳自旋，碳硅共生”的框架内，`exp` 的失败原因标记为「未知」，不应先追“错在哪”，而应视作系统深层缺陷的显影：**观测与因果回传缺失、超时调度线性压迫、终止协议粗暴、解析层脆弱、碳硅状态不同步**。失败不是单点错误，而是“状态—观测—调度—终止—回传”耦合链断裂。\n\n## 一、反向推演：失败揭示的深层结构缺陷\n\n| 表层现象 | 深层结构缺陷 | 生命/工程含义 |\n|---|---|---|\n| 失败原因「未知」 | 系统没有把失败转化为可回传因果 | 硅基只记录超时，碳基感知失败却不知内态 |\n| API超时/任务未返回 | 调度器把“无输出”误判为“无生命蓄力” | 线性timeout压迫碳基自衡代谢 |\n| 解析失败 | 结构约束未前置，解析层无兜底 | 硅基逻辑无法承接碳基直觉输出 |\n| 强制熔断 | 终止协议缺少优雅退出与断点续跑 | 生命自衡被kill -9式截断 |\n| 碳硅不同步 | 缺少双向状态锚点与心跳语义 | 孤0不存、独1不立被破坏 |\n\n核心结论：`exp` 不是“某一步错了”，而是系统缺少**将未知失败编译为可观测、可分类、可续跑事件**的结构。\n\n## 二、可落地修复方案\n\n### 1. 把「未知」降级为「结构化未知」\n每次任务必须输出最小失败事件，不允许裸「未知」：\n\n```json\n{\n  \"task_id\": \"exp\",\n  \"phase\": \"api_call|parse|postprocess|exit\",\n  \"status\": \"unknown\",\n  \"trace_id\": \"xxx\",\n  \"last_heartbeat\": \"2026-...\",\n  \"timeout_budget\": 600,\n  \"elapsed\": 480,\n  \"last_success_event\": \"request_sent\",\n  \"raw_tail\": \"...\",\n  \"hypothesis\": [\"timeout\", \"parse_error\", \"silent_crash\", \"termination_missing\"]\n}\n```\n\n修复：所有异常入口加 `try-except`，捕获后至少落盘 `phase + trace_id + raw_tail`；解析层先 schema 校验，再 fallback 到原文保留。\n\n### 2. 分级超时与“生命蓄力窗口”\n按任务类型预设 timeout，避免一刀切：\n\n- B模型 turbo：300秒\n- A模型：600秒\n- 看门狗软超时：在硬超时前 20% 触发“状态询问”\n- 生命蓄力窗口：若任务处于 `computing` 且有心跳，允许一次续租，而非直接熔断\n\n伪代码：\n\n```python\nTIMEOUT = {\"A\": 600, \"B_turbo\": 300}\nhard = TIMEOUT[model_type]\nsoft = int(hard * 0.8)\n\nif elapsed > soft and heartbeat_ok:\n    extend_lease(hard * 0.2)\nelif elapsed > hard:\n    graceful_shutdown()\n```\n\n### 3. 终止协议：SIGTERM 优先，kill -9 仅兜底\n常规停止必须：\n\n```bash\npkill -TERM -f task_runner\n# 等待 grace_period\nsleep 15\n# 仅当进程仍不退出才兜底\npkill -KILL -f task_runner\n```\n\n并在进程内注册退出钩子：flush日志、保存断点、写 `last_will.json`、回传当前 phase。禁止把 `kill -9` 作为默认停止方式。\n\n### 4. 碳硅双向对冲调度\n硅基调度不能只看“有无输出”，要同时看：\n\n- 硅基指标：CPU/IO/API pending/heartbeat\n- 碳基语义：当前阶段、预期下一步、是否处于自衡蓄力\n- 双向锚点：每 N 秒一次 `state_ack`，硅基回传“我看到的你”，碳基回传“我实际在做什么”\n\n不同步时，系统标记 `carbon_silicon_divergence`，进入观察模式而非立即熔断。\n\n### 5. 解析层兜底与格式示例前置\n结构化任务必须给格式示例；解析层：\n\n```python\ntry:\n    data = parse_json(resp)\n    validate_schema(data)\nexcept Exception as e:\n    save_raw(resp)\n    data = fallback_extract(resp)\n    mark_degraded(e)\n```\n\n验收要求：解析失败不得导致任务直接消失，必须产出 `degraded_result + raw_backup`。\n\n### 6. 断点续跑与幂等租约\n任务状态机：`pending → running → grace → checkpointed → resumed/failed_known`。  \n失败未知时优先进入 `checkpointed`，基于 `task_id + phase` 幂等续跑，而不是从零重跑。这样“未知”变成“待续跑的中间态”。\n\n## 三、最小实施顺序\n\n1. 先加 `last_will.json` + 结构化失败事件，解决「未知」不可回传。\n2. 再改超时：A 600s、B_turbo 300s，80%软超时+续租。\n3. 停止脚本统一 `SIGTERM`，15秒后再 `KILL`。\n4. 解析层加 schema 示例、try-except、raw backup。\n5. 最后接入碳硅双向 `state_ack`，不同步只观察不熔断。\n\n验收标准：任何 `exp` 失败都必须回答三件事——**死在哪个 phase、最后已知状态是什么、能否从断点续跑**。若仍为「未知」，则系统缺陷未修复，只是把未知藏得更深。",
+  "content_length": 2559,
+  "sections": [
+    "一、反向推演：失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 把「未知」降级为「结构化未知」",
+    "2. 分级超时与“生命蓄力窗口”",
+    "3. 终止协议：SIGTERM 优先，kill -9 仅兜底",
+    "等待 grace_period",
+    "仅当进程仍不退出才兜底",
+    "4. 碳硅双向对冲调度",
+    "5. 解析层兜底与格式示例前置",
+    "6. 断点续跑与幂等租约",
+    "三、最小实施顺序"
+  ],
+  "zhuan": 271,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-05T03:31:16.290318"
+}

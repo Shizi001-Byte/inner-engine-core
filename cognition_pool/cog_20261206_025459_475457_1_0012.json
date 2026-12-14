@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261206_025311_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**待验证认知方向成立，但原表述“所有能力必须……否则失联”存在工程级绝对化和形式闭环缺陷",
+      "source": "selfgen_20261206_025311_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> **所有能力必须注册“锚点策略”；单边调用至少配一个独立外部业务回执或独立内部自检；高风险能力必须双锚/对账；无有效锚点、自检与回执冲突、或超时预算耗尽，则进入失联状态机，执行降级/熔断/死信/人工复核，不得默认放行",
+      "source": "selfgen_20261206_025311_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "> 工程翻译：**孤0不存**=无锚点调用不得悬空；**独1不立**=单边调用必须互锚；**阴阳自旋**=外部回执与内部自检交叉验证；**碳硅共生**=碳基定风险语义，硅基执行契约扫描、超时、对账与混沌注入",
+      "source": "selfgen_20261206_025311_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 缺陷 | 验证方法 | 修复方案 |",
+      "source": "selfgen_20261206_025311_0012",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-06T02:54:59.484893"
+}

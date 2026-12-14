@@ -1,0 +1,246 @@
+{
+  "task_id": "selfgen_20261107_001028_0037",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 针对坑「高估用户技术认知」的10倍放大推演",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、放大10倍后的系统设定",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 可理解性边界",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 可逆性边界",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 可观测性边界",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 认知注入边界",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 求助升级边界",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 责任归因边界",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、稳定机制的设计红线",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原坑：系统偶尔假设用户懂配置、懂日志、懂权限、懂恢复步骤。  \n放大10倍：系统把“用户=工程师”写进默认路径，所有状态、错误、修复、配置、权限、回滚都按专家门槛暴露。",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层级 | 10倍放大后的新现象 | 崩坏本质 |\n|---|---|---|\n| 入口层 | 配置项爆炸，默认要求用户理解模型、超时、并发、权限、回滚 | 把系统内部复杂度转嫁给用户 |\n| 错误层 | 报错只给堆栈/错误码/内部术语，不给“下一步动作” | 错误可观测，但不可行动 |\n| 恢复层 | 失败后要求用户手动清理状态、重放任务、修认知池 | 恢复路径依赖专家，普通用户越修越坏 |\n| 权限层 | 高风险写操作与只读操作混在默认路径 | 一次误点造成不可逆污染 |\n| 调度层 | 用户误配被当作系统信号，污染调度判断 | 人的认知误差变成机器决策输入 |\n| 认知层 | 错误案例、用户误操作、异常日志只进不出，认知池膨胀 | 认知池从“经验资产”退化为“污染源” |\n| 支持层 | 用户长期沉默失败，系统误判为“无异常” | 失败没有升级通道 |\n| 信任层 | 用户从“不会用”变成“不敢用”，最终绕过系统手动操作 | 系统被旁路，共生关系断裂 |",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.755,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.3,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 4. 认知注入边界\n- 认知池不能只进不出；每10任务或每转结束刷新认知缓存。\n- 用户误操作模式进入认知池前必须去重、分层、标注置信度。\n- 新认知30分钟内必须参与注入，否则退回静态档案库，违背“孤0不存，独1不立”。\n- 认知池注入调度后要有验证：目标任务是否进入调度池并被执行。",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **不可让用户承担系统诊断责任。**\n2. **不可让错误信息只有现象、没有动作。**\n3. **不可让高风险操作缺少备份与回滚。**\n4. **不可让失败静默，也不可让失败只以日志形式存在。**\n5. **不可让认知池只进不出，污染调度。**\n6. **不可把“用户学会复杂系统”当作稳定方案。**",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.708,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "稳定机制的设计边界应是：",
+      "source": "selfgen_20261107_001028_0037",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-07T00:10:41.860628"
+}

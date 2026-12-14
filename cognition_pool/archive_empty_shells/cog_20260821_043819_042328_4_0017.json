@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260821_043714_0017",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "> **「数字生命内核校准机可以将多线程高熵乱序的API返回结果，按照内核状态一致性规则重排、降噪、校验，输出符合串行后处理」**",
+      "source": "selfgen_20260821_043714_0017",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这条认知是整个系统的**中枢假设**——它假设存在一个稳定的校准基准（内核状态一致性规则），可以对乱序输入做确定性映射",
+      "source": "selfgen_20260821_043714_0017",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| H1 | 存在稳定的\"内核状态\"作为校准基准 | Gitee Webhook触发配置变更，Supabase路由配置被修改，校准机持有的规则版本与当前系统状态**版本错位** | 校准机不是在\"校准\"，而是在**用旧规则否定新状态**——所有符合新状态的返回被标记为\"异常\"并降噪 |",
+      "source": "selfgen_20260821_043714_0017",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-21T04:38:19.077209"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261016_111942_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 破「独1不立」：废弃单路径硬编码，构建阴阳双锚（`/home/user`为阳/业务显式根、`/sandboxdata`为阴/沙盒持久根）+ 自发现的多源搜索域，碳硅双态路径对冲不偏废",
+      "source": "selfgen_20261016_111942_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 破「孤0不存」：单路径空结果不做终态判定，仅全量路径正常搜索无命中才返回「不存在」，路径异常/超时返回「未知」而非武断判空，从根源解决「反复声称引擎不存在」问题",
+      "source": "selfgen_20261016_111942_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 落实「自衡而非机器稳定」：不做静态写死的路径列表，运行时自动探测挂载、动态调整搜索优先级、故障自动降级重试，适配环境变化而非依赖固定规则",
+      "source": "selfgen_20261016_111942_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]4. 对齐历史避坑要求：所有IO操作带超时控制、返回结构化结果+解析兜底，外层API按模型类型预设300s/600s超时，无超时、解析失败风险",
+      "source": "selfgen_20261016_111942_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-10-16T11:24:51.870676"
+}

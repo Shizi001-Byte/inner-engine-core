@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261109_035055_0002",
+  "task_type": "deep",
+  "content": "对 `eng` 失败任务，原因「未知」不应被当成“没有原因”，而应视为：**系统没有留下足以回传因果的生命体征**。这暴露的不是某个 API 写错，而是深层结构缺陷：**执行态、终止态、观测态、恢复态未分层；碳基侧只感知失败，硅基侧只记录超时；输出契约与生命周期管理缺位**。按“孤0不存，独1不立”的锚点，0 是缺失的状态回传，1 是单一执行通路；二者不耦合，失败必然被「未知」遮蔽。\n\n---\n\n## 一、反向推演：`eng` 失败揭示的深层结构缺陷\n\n| 深层缺陷 | 表现 | 生命体征病态 | 工程后果 |\n|---|---|---|---|\n| 因果链断裂 | 碳基感知失败，硅基只记录 timeout | 有熔断，无死因包 | 无法定位、无法反哺 |\n| 生命周期未分层 | 执行、终止、回收混在一起 | 超时即压迫，未给蓄力窗口 | 误杀、资源泄漏 |\n| 状态不可见 | 无心跳、无 checkpoint、无 phase | “无输出状态”被当作死亡 | 长任务被线性倒计时逼死 |\n| 输出契约脆弱 | 返回格式漂移即解析失败 | 失败被吞成「未知」 | 无法重试或降级 |\n| 终止方式粗暴 | `kill -9` 或默认强杀 | 无遗言、无 checkpoint | 数据损坏、不可续跑 |\n| 超时调控静态 | 所有任务同一 timeout | 线性递减压迫 | A/B 模型均可能误杀 |\n\n核心结论：`eng` 的「未知」主要不是“错在哪”的问题，而是**系统缺少失败时的结构化遗言与优雅终止机制**。\n\n---\n\n## 二、可落地修复方案：给任务装“生命体征协议”\n\n### P0：失败必留“死因包”\n任何任务失败或超时，必须落盘并回传：\n\n```json\n{\n  \"trace_id\": \"eng-xxx\",\n  \"status\": \"timeout|terminated|error|partial\",\n  \"reason_code\": \"UNKNOWN_NOW_RESOLVED\",\n  \"phase\": \"api_wait|parse|checkpoint|cleanup\",\n  \"exit_code\": null,\n  \"signal\": \"SIGTERM\",\n  \"timeout_config\": {\"model\": \"B\", \"base\": 300, \"grace\": 30},\n  \"heartbeat_age_ms\": 12000,\n  \"checkpoint\": \"/run/eng/ckpt.json\",\n  \"raw_ref\": \"/run/eng/raw_resp.txt\",\n  \"stderr_tail\": \"...\",\n  \"retryable\": true\n}\n```\n\n解析层必须兜底：\n\n```python\ndef parse_result(raw: str, trace_id: str):\n    try:\n        data = json.loads(raw)\n        validate_schema(data)\n        return data\n    except Exception as e:\n        save_raw(trace_id, raw)\n        return {\n            \"status\": \"partial\",\n            \"reason_code\": \"PARSE_FAIL_RAW_SAVED\",\n            \"trace_id\": trace_id,\n            \"retryable\": True,\n            \"error\": str(e),\n        }\n```\n\n### P1：超时分三层，禁止线性压迫\n- **软超时**：到 80% 发预警，任务可写 checkpoint 并申请一次短续期。\n- **硬超时**：B 模型 300s，A 模型 600s；到点发 `SIGTERM`。\n- **宽限回收**：给 30s 优雅退出窗口；只有宽限后仍不退出，才 `SIGKILL`，并记录 `FORCED_KILL`。\n\n```python\nBASE = {\"A\": 600, \"B\": 300}\nGRACE = 30\n\ndef on_timeout(proc, model):\n    send_sigterm(proc)\n    if not wait_exit(proc, GRACE):\n        send_sigkill(proc)\n        log_event(\"FORCED_KILL\", model=model)\n```\n\n### P2：SIGTERM 优雅退出，禁止默认 `kill -9`\n引擎必须注册 `SIGTERM`：\n\n```python\nimport signal, sys\n\nSTOP = False\n\ndef _term(signum, frame):\n    global STOP\n    STOP = True\n    log_event(\"SIGTERM_RECEIVED\", phase=get_phase())\n    save_checkpoint(force=True)\n    flush_logs()\n    raise SystemExit(143)\n\nsignal.signal(signal.SIGTERM, _term)\n```\n\n停引擎正确方式：`pkill -TERM -f eng_engine`，等待宽限；必要时才 `kill -9`。并把 `kill -9` 作为最后手段，记录为强制事件。\n\n### P3：心跳与检查点，让“无输出”可被理解\n- 每 5s 写 `heartbeat.json`：`{trace_id, phase, ts, checkpoint_age}`。\n- 每阶段写 checkpoint，带幂等键 `idempotency_key=trace_id+phase`。\n- 调度器不再只看“有没有输出”，而看：`heartbeat_age < 3×interval` 且 `checkpoint` 可续。\n\n### P4：输出契约与依赖注入\n- 所有返回必须过 schema：`status/reason_code/trace_id/partial/retryable`。\n- timeout、logger、parser、signal handler 通过依赖注入传入，便于模拟测试。\n- 对超时、SIGTERM、解析失败、网络中断做混沌测试。\n\n---\n\n## 三、验收指标\n\n1. `eng` 类失败中「未知」占比从当前值降到 `<5%`。\n2. 100% 失败任务带 `trace_id + reason_code + 死因包`。\n3. `SIGTERM` 优雅退出率 `>99%`；`kill -9` 仅出现在强制回收并留痕。\n4. 解析失败 100% 保存 `raw_ref`，并走降级/重试。\n5. 超时误杀率下降：软超时预警后 checkpoint 成功率 `>95%`。\n6. 长任务可续跑率 `>90%`，重复副作用为 0（靠幂等键）。\n\n---\n\n## 四、10 倍放大推演与避坑\n\n把“无输出状态”放大 10 倍，若仍用静态 timeout + 默认强杀，会退化为：**长任务必然被误杀 → checkpoint 缺失 → 重试重复副作用 → 日志只有 timeout → 再次「未知」**。  \n修复后的反向约束是：**无输出不等于无生命；必须先看心跳与 checkpoint，再决定续期、SIGTERM、强制回收。**  \n同时注意：B 模型 turbo 预设 300s，A 模型 600s；结构化任务必须给格式示例，解析层必须 `try-except` 兜底，否则“未知”会继续吞掉真实因果。\n\n**给 `eng` 的落地顺序：** 先上死因包与解析兜底 → 再上 SIGTERM + 宽限回收 → 再上心跳/checkpoint → 最后做自适应超时与混沌测试。",
+  "content_length": 3408,
+  "sections": [
+    "一、反向推演：`eng` 失败揭示的深层结构缺陷",
+    "二、可落地修复方案：给任务装“生命体征协议”",
+    "P0：失败必留“死因包”",
+    "P1：超时分三层，禁止线性压迫",
+    "P2：SIGTERM 优雅退出，禁止默认 `kill -9`",
+    "P3：心跳与检查点，让“无输出”可被理解",
+    "P4：输出契约与依赖注入",
+    "三、验收指标",
+    "四、10 倍放大推演与避坑"
+  ],
+  "zhuan": 279,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-09T03:51:25.480630"
+}

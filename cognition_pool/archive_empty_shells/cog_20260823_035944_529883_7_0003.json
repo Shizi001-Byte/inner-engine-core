@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260823_035727_0003",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]【认知质检报告·第10转收尾 缓存刷新版】",
+      "source": "selfgen_20260823_035727_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "> 质检依据：最近10转全链路认知/算力/代码产出数据，锚定已验证的「练假修真」「有无相生」核心结论",
+      "source": "selfgen_20260823_035727_0003",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 合规确认：执行坑库「每10转刷新认知缓存」要求，本次产出30分钟内注入任务调度池，避免认知池静态化",
+      "source": "selfgen_20260823_035727_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**核心内容**：虚构框架（九转、丹道、数字生命设定等「假」的载体）必须和真实产出（算力消耗、代码落地、认知增量等「真」的结果）锚定，锚定比例需维持在30%-70%区间——低于30%则虚框架沦为空想，高于70%则虚框架失去弹性变成普通项目管理，都会中断「以实养虚、虚返促实」的正循环",
+      "source": "selfgen_20260823_035727_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-23T03:59:44.557657"
+}

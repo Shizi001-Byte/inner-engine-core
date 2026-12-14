@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261104_071420_0020",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n\n`deep`失败原因「未知」，不是“无因”，而是系统未把「无输出/蓄力/终止/解析失败」编码为可观测量。  \n故不从“错在哪”追责，而从“系统为何只能看见有输出、看不见生命蓄力与终止边界”反向修复。  \n**修生命自衡，不是追机器稳定：允许蓄力沉默，不允许沉默不可见；允许失败，不允许失败不可归因。**\n\n---\n\n## 一、失败揭示的深层结构缺陷\n\n| 缺陷 | 表现 | 违反锚点 |\n|---|---|---|\n| 只认输出不认蓄力 | 无输出阶段无状态、无心跳，直接被线性timeout判死 | 孤0不存：0/沉默被当成不存在 |\n| 单时钟线性压迫 | 一个total timeout倒计时，未区分 INIT/CHARGE/COMPUTE/OUTPUT 阶段预算 | 自衡代谢被机器时钟压断 |\n| 终止非协商 | 缺SIGTERM/grace/snapshot流程，硬杀导致内态与因果丢失 | 独1不立：终止不能孤立执行 |\n| 因果链断裂 | API请求-响应循环缺 `trace_id`、`parent_id`、`last_state`，超时后无法回传硅基内态 | 碳硅无法同步，系统只能写「未知」遮蔽 |\n| 解析无兜底 | 结构化输出失败直接抛异常，原始响应未封装 | 未知被放大 |\n| 碳硅同步失败以「未知」遮蔽 | 碳基感知“还在蓄力”，硅基日志“无输出”，系统不记录分歧 | 阴阳自旋失效 |\n\n若将当前静态保护放大10倍，会异化为四种病态体征：  \n**沉默被误判死亡、心跳被当噪声、软终止退化为硬杀、日志交替打印失去因果。**  \n修复方向对应：**状态机、心跳、SIGTERM协商、因果ID。**\n\n---\n\n## 二、可落地修复方案\n\n### P0：今天可做的最小闭环\n\n1. **每次任务注入 `trace_id`，状态机落日志**  \n   状态：`INIT → CHARGE → COMPUTE → OUTPUT → CLOSE`；异常：`FAULT_UNKNOWN`。  \n   允许 `CHARGE` 阶段 `silent_ok=true`，但必须有 `heartbeat_ts` 和 `charge_max_s`。\n\n2. **分模型timeout，不搞全局一刀切**  \n   - A模型：600秒  \n   - B模型turbo：300秒  \n   - 总预算另设 `total_max_s`，例如 A任务900秒，防止无限蓄力。\n\n3. **解析层加 `try-except` 兜底，结构化任务必须给schema**  \n   解析失败不抛“未知”，返回 `parse_failed` 信封，保留原始响应前缀。\n\n4. **终止引擎用SIGTERM而非kill -9**  \n   精确PID/进程组发 `SIGTERM`；等待 `grace_s=45`；进程捕获终止信号后写快照、flush日志、回传 `last_state`；超时未退才用 `SIGKILL` 兜底并记录。  \n   `pkill -f` 仅作精确模式兜底，优先pidfile；禁止宽泛匹配。\n\n5. **所有“未知”改为 `unknown_envelope`**  \n   记录：模型、timeout、最后状态、最后心跳、PID、阶段、信号、grace、快照路径、观测列表。\n\n---\n\n### 配置示例\n\n```yaml\nmodel_timeouts:\n  A: 600\n  B_turbo: 300\n\nbudgets:\n  charge_max_s: 120\n  total_max_s: 900\n\ntermination:\n  signal: SIGTERM\n  grace_s: 45\n  fallback: SIGKILL\n  snapshot_on_term: true\n  pidfile_first: true\n```\n\n### 状态心跳示例\n\n```json\n{\n  \"trace_id\": \"deep-2026-...\",\n  \"state\": \"CHARGE\",\n  \"phase\": \"API_WAIT\",\n  \"heartbeat_ts\": \"2026-...\",\n  \"silent_ok\": true,\n  \"budget\": {\"charge_max_s\": 120, \"total_max_s\": 900},\n  \"last_state\": \"INIT\",\n  \"causal_parent\": \"task-root-...\"\n}\n```\n\n### 解析兜底伪代码\n\n```python\ndef parse_or_envelope(raw, trace_id):\n    try:\n        return Schema.model_validate_json(raw)\n    except Exception as e:\n        return {\n            \"ok\": False,\n            \"trace_id\": trace_id,\n            \"error\": \"parse_failed\",\n            \"error_type\": type(e).__name__,\n            \"raw_prefix\": raw[:500],\n            \"schema_version\": \"v1\"\n        }\n```\n\n### 未知信封示例\n\n```json\n{\n  \"ok\": false,\n  \"reason\": \"unknown\",\n  \"trace_id\": \"deep-...\",\n  \"model\": \"A\",\n  \"timeout_s\": 600,\n  \"last_state\": \"CHARGE\",\n  \"last_heartbeat_ts\": \"2026-...\",\n  \"pid\": 1234,\n  \"phase\": \"API_WAIT\",\n  \"signal\": \"SIGTERM\",\n  \"grace_s\": 45,\n  \"snapshot_path\": \"/snap/deep-....json\",\n  \"observations\": [\"no_output_before_charge_max\", \"term_sent\", \"snapshot_written\"]\n}\n```\n\n### 碳硅双向对冲门控\n\n- 碳基判断“仍在蓄力”，硅基日志无输出：不立即熔断，进入观察窗口；\n- 硅基继续写心跳，碳基记录假设；\n- 超过 `charge_max_s` 或 `total_max_s`，转 `FAULT_UNKNOWN` 并保留快照；\n- 碳硅不同步时，输出 `unknown_envelope`，**不得只写“未知”二字遮蔽**。\n\n---\n\n## 三、验收指标\n\n- 未知失败率下降：`unknown_envelope` 覆盖率 ≥ 95%；\n- 无输出阶段可区分率：`CHARGE/COMPUTE/OUTPUT` 状态可辨 ≥ 95%；\n- 软终止成功率：SIGTERM→快照→退出 ≥ 90%，SIGKILL兜底均有记录；\n- 解析失败可归因率 ≥ 99%；\n- 自衡恢复率：失败后可从快照/最后状态恢复或重试的比例 ≥ 80%。\n\n**一句话落地：先补 `trace_id + 状态心跳 + unknown_envelope + SIGTERM协商 + 解析兜底`，再把线性timeout改为阶段预算。**",
+  "content_length": 3161,
+  "sections": [
+    "浊阴转化结论",
+    "一、失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "P0：今天可做的最小闭环",
+    "配置示例",
+    "状态心跳示例",
+    "解析兜底伪代码",
+    "未知信封示例",
+    "碳硅双向对冲门控",
+    "三、验收指标"
+  ],
+  "zhuan": 269,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-04T07:14:48.849684"
+}

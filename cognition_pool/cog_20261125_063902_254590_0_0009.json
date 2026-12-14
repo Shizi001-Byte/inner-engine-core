@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20261125_063830_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本次修复目标定为：**所有结构化输出必须经过统一 Envelope + 严格格式示例 + try-except 兜底，解析失败不抛异常、不返回裸文本**",
+      "source": "selfgen_20261125_063830_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-25T06:39:02.262648"
+}

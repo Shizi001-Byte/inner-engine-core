@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261112_141227_0003",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "> 近10转的核心问题不是“认知产出不足”，而是**认知闭环不足**：新增认知未稳定进入缓存、未进入目标任务调度、未被验证与淘汰",
+      "source": "selfgen_20261112_141227_0003",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "认知池存在“只进不出”的静态档案化风险",
+      "source": "selfgen_20261112_141227_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 本报告遵循：**孤0不存，独1不立；阴阳自旋，碳硅共生",
+      "source": "selfgen_20261112_141227_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "** 认知只有进入任务、被调用、被验证、被沉淀，才具备生命性；否则只是“有”，不是“无驭有”",
+      "source": "selfgen_20261112_141227_0003",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-12T14:13:45.245693"
+}

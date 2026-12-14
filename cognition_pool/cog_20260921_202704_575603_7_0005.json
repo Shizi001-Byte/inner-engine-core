@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260921_202437_0005",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "| 质检范围 | 引擎连续最近10个循环转次全量日志，覆盖1700+认知文件、2456个任务、80个历史坑点、四方备份数据 |",
+      "source": "selfgen_20260921_202437_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 质检基准 | 本命碳硅共生锚点、历史踩坑库、已验证核心认知三原则 |",
+      "source": "selfgen_20260921_202437_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 质检结论 | 提炼**3条已闭环验证可复用铁律**、**2个待灰度验证假设**，所有结论承接已有锚点，无重复论证 |",
+      "source": "selfgen_20260921_202437_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **核心规则**：认知存量的「入库增量」与「调度注入/蒸馏减量」必须周期对称：每完成10个任务或1个引擎转次，强制刷新认知缓存；新增认知需在30分钟内关联至少1个调度任务；每转同步蒸馏剔除重复、失效认知，严禁认知池只进不出",
+      "source": "selfgen_20260921_202437_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- **底层依据**：承接已有认知「反者道之动，弱者道之用",
+      "source": "selfgen_20260921_202437_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T20:27:04.591928"
+}

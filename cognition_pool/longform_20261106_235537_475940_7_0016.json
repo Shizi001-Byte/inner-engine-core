@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261106_235517_0016",
+  "task_type": "deep",
+  "content": "**结论：** `eng` 的“未知失败”不应继续追问“哪条命令错了”，而应视为系统深层缺口：**停止意图未建模、生命周期状态机缺失、碳硅状态不同步、超时预算与排空代谢竞争、异常因果未落盘**。修复目标不是“机器永不失败”，而是让停止过程成为可观测、可恢复、可自衡的代谢收束。`SIGTERM(pkill -f)` 是优雅入口，`kill -9` 只能是监督者在硬超时后的最后手段。\n\n---\n\n## 一、反向推演：失败揭示的结构缺陷\n\n1. **停止语义缺口**：系统把“停引擎”实现为投掷信号，而非 `RUNNING → DRAINING → PERSISTING → RELEASING → STOPPED` 的生命周期迁移。  \n2. **碳硅同步缺口**：碳基感知“失败”，硅基只记录超时；日志无 `intent_id`，无法把停止请求、进程、信号、队列、锁、端口、退出码串成因果链。  \n3. **超时预算缺口**：线性递减 timeout 与排空任务竞争，未完成持久化就被熔断，留下半写状态、孤儿进程或端口占用。  \n4. **观测遮蔽缺口**：“未知”不是原因，是观测失败；缺少停止快照、心跳状态、队列深度、锁持有、子进程树。  \n5. **解析兜底缺口**：结构化返回未给格式示例、未做 `try-except`，导致失败时二次解析失败，真实原因被吞掉。\n\n---\n\n## 二、10倍放大后的四种病态生命体征\n\n1. **假死—假活交替**：零 API 调用下日志交替打印被放大，健康检查误判“仍在蓄力”，实际已停止排空。  \n2. **信号自锁**：捕获 `SIGTERM` 后等待自身退出、锁未释放，优雅停止永不完成，最终被迫 `SIGKILL`。  \n3. **倒计时压迫**：timeout 与 checkpoint/事务提交竞争，未完成自衡即熔断，形成隐性半写病灶。  \n4. **因果遮蔽**：碳基只知失败，硅基只记超时；孤儿进程、端口冲突、队列积压无法回传为可修复因果。\n\n---\n\n## 三、可落地修复方案\n\n### 1. 定义停止契约\n每次停止必须带：`intent_id`、作用域、精确匹配模式、`grace=60s`、`hard=90s`、允许信号、排空顺序、checkpoint 路径、退出码表。  \n**规则：** `SIGTERM` 进入优雅排空；`SIGKILL` 仅由监督者在硬超时后发出，并先落盘快照。\n\n### 2. 生命周期状态机\n`RUNNING → DRAINING → PERSISTING → RELEASING → STOPPED`，每态独立超时。任何态失败转 `FAILED_<STATE>`，记录因果后由监督者决定是否硬终止，禁止业务代码直接自杀。\n\n### 3. 监督者与停止脚本\n优先用 systemd 统管：\n\n```ini\n[Service]\nExecStart=/opt/eng/bin/engine --config /etc/eng/main.yaml\nKillSignal=SIGTERM\nTimeoutStopSec=60\nSendSIGKILL=yes\nKillMode=mixed\n```\n\n兜底脚本必须精确匹配，避免 `pkill -f` 误杀父进程：\n\n```bash\npattern='^/opt/eng/bin/engine( |$)'\npkill -TERM -f \"$pattern\" || true\nfor i in $(seq 1 \"${ENG_GRACE:-60}\"); do\n  pgrep -f \"$pattern\" >/dev/null || exit 0\n  sleep 1\ndone\n# 先落盘 stop-unknown 快照：ps/pstree/ss/lsof/日志尾\n# 再由监督者执行硬终止，不在常规流程直接 kill -9\n```\n\n### 4. 超时与 API 调用策略\n- 停止总预算：`drain 15s + persist 20s + release 10s + buffer 15s = 60s`，硬上限 `90s`。  \n- B 模型 turbo 调用 `timeout=300s`，A 模型 `timeout=600s`。  \n- **停止流程不得被长 API 阻塞**；必须异步或使用独立预算，否则超时熔断会压迫生命代谢收束。\n\n### 5. 可观测与“未知”归因\n每次停止写 JSONL 双通道：`intent_id, pid, pgid, signal, state, queue_depth, lock_held, children, port, checkpoint, exit_code, stderr_tail`。  \n“未知原因”落盘为 `stop-unknown-<ts>.json`，至少含 `ps/pstree/ss/lsof + 最近 200 行日志`，把未知转为可归因。\n\n### 6. 解析层兜底\n结构化任务必须给格式示例，解析层加兜底：\n\n```python\ndef parse_structured(raw: str):\n    try:\n        data = json.loads(raw)\n        assert data.get(\"task_id\") == \"eng\"\n        return {\"ok\": True, \"data\": data}\n    except Exception as e:\n        return {\n            \"ok\": False,\n            \"fallback\": True,\n            \"error\": repr(e),\n            \"raw_tail\": raw[-2000:],\n        }\n```\n\n---\n\n## 四、结构化返回示例\n\n```json\n{\n  \"task_id\": \"eng\",\n  \"failure_cause\": \"unknown\",\n  \"reverse_diagnosis\": {\n    \"stop_semantics_missing\": true,\n    \"lifecycle_state_machine_missing\": true,\n    \"carbon_silicon_sync_missing\": true,\n    \"timeout_budget_conflict\": true,\n    \"unknown_is_observation_gap\": true\n  },\n  \"fix_plan\": [\n    {\"id\": \"F1\", \"action\": \"定义停止契约与状态机\", \"timeout_s\": 0},\n    {\"id\": \"F2\", \"action\": \"systemd KillSignal=SIGTERM, TimeoutStopSec=60\", \"timeout_s\": 60},\n    {\"id\": \"F3\", \"action\": \"精确 pattern 的 pkill -TERM 兜底，硬超时后快照再 KILL\", \"timeout_s\": 90},\n    {\"id\": \"F4\", \"action\": \"JSONL 双通道日志与 stop-unknown 快照\", \"timeout_s\": 0},\n    {\"id\": \"F5\", \"action\": \"解析 try-except 兜底\", \"timeout_s\": 0}\n  ],\n  \"timeout_policy\": {\n    \"B_model_turbo_s\": 300,\n    \"A_model_s\": 600,\n    \"stop_grace_s\": 60,\n    \"hard_kill_after_s\": 90\n  },\n  \"acceptance\": [\n    \"SIGTERM 后 60s 内优雅退出率 ≥99%\",\n    \"孤儿进程 0，端口占用 0\",\n    \"checkpoint 可恢复通过\",\n    \"未知原因率 <0.5%\",\n    \"解析失败兜底 100% 不抛未捕获异常\",\n    \"kill -9 仅出现在硬超时后且必须带因果快照\"\n  ]\n}\n```\n\n**反哺已有认知：** “停引擎正确方式：`SIGTERM(pkill -f)` 而非 `kill -9`”应升级为：**`SIGTERM` 是优雅代谢入口，精确匹配是安全边界，`kill -9` 是监督者硬超时后的最后手段；系统必须记录为什么走到硬超时。**",
+  "content_length": 3606,
+  "sections": [
+    "一、反向推演：失败揭示的结构缺陷",
+    "二、10倍放大后的四种病态生命体征",
+    "三、可落地修复方案",
+    "1. 定义停止契约",
+    "2. 生命周期状态机",
+    "3. 监督者与停止脚本",
+    "先落盘 stop-unknown 快照：ps/pstree/ss/lsof/日志尾",
+    "再由监督者执行硬终止，不在常规流程直接 kill -9",
+    "4. 超时与 API 调用策略",
+    "5. 可观测与“未知”归因",
+    "6. 解析层兜底",
+    "四、结构化返回示例"
+  ],
+  "zhuan": 273,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-06T23:55:37.475984"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261028_042419_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知应修订为“**接口出口与任务边界统一结构化返回，遗留裸 `''` 由适配层归一化，异常/超时/解析失败也必须结构化，并通过契约测试和运行时探针证明裸 `''` 为 0",
+      "source": "selfgen_20261028_042419_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T04:24:41.433683"
+}

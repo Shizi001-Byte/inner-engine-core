@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260906_214645_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次问题本质是**拓扑切换后的容量错配+调度逻辑无容错**，具体拆解：",
+      "source": "selfgen_20260906_214645_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **容量硬编码耦合模型数量**：原单实例并发阈值硬编码为3，三模型部署时总容量为`3*3=9`可承载常态流量；切换单模型后总容量骤降为3，未随部署拓扑同步调整",
+      "source": "selfgen_20260906_214645_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **调度逻辑无兜底**：`select_engine`遍历不到「健康+并发未满」的引擎时直接返回`None`，上层无空值容错，直接触发调度失败",
+      "source": "selfgen_20260906_214645_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **配置管理不规范**：并发阈值散落在业务代码中，无统一配置入口，切换模型时易漏改；且未绑定模型规格校验，易出现pro/turbo型号错配导致容量配置不合理",
+      "source": "selfgen_20260906_214645_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T21:53:24.642518"
+}

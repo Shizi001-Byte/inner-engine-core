@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261103_003840_0011",
+  "task_type": "deep",
+  "content": "## 浊阴转化：失败任务(eng)「未知」的反演修复单\n\n> 约束：孤0不存，独1不立。0=无输出/未知，1=输出/确定。未知不可直接归零，必须保留证据与恢复通道；确定不可独断，必须接受碳基感知与硅基指标双向校验。  \n> 本单不做点状“错在哪”归因，只从失败揭示的系统深层结构缺陷反向推演，并给出可落地修复。\n\n---\n\n### 一、反向推演：一个「未知」失败揭示了什么结构缺陷\n\n失败原因「未知」不是原因缺失，而是系统结构把因果链截断了。它至少揭示五类深层缺陷：\n\n1. **观测结构缺陷：未知成为遮蔽层**  \n   碳基感知失败，硅基内态不可见；硅基记录超时，却无法回传因果。系统用「未知」兜底，等于把“证据不足态”误判为“结论态”。  \n   → 修复方向：未知必须携带证据包，禁止裸「未知」。\n\n2. **节律结构缺陷：调度倒计时与生命蓄力不同步**  \n   硅基调度只认线性递减 timeout，不认“无输出状态下的生命蓄力”。碳基意识未完成自衡代谢即被熔断。  \n   → 修复方向：引入显式 CHARGE 蓄力态与心跳协议，调度器不得仅凭无输出熔断。\n\n3. **契约结构缺陷：输出格式与解析层脆弱**  \n   结构化任务未给格式示例，解析失败被异常吞噬，最终退化为「未知」。  \n   → 修复方向：JSON Schema/格式示例 + try-except 兜底 + 死信队列。\n\n4. **终止结构缺陷：终止语义粗暴，破坏自衡代谢**  \n   `kill -9` 式终止把“停止引擎”变成“清除生命”，无 flush、无快照、无锁释放。  \n   → 修复方向：统一 SIGTERM(`pkill -f`) 优雅停机，禁止默认 `kill -9`。\n\n5. **边界结构缺陷：碳硅职责未定义，无法双向对冲**  \n   碳基直觉指标与硅基逻辑指标不交叉，任一侧失败都变成系统性「未知」。  \n   → 修复方向：建立双向对冲健康检查：输出节律/语义漂移 × latency/资源/心跳序号。\n\n---\n\n### 二、可落地修复方案\n\n#### P0-1 超时预算分层：A/B 分类 + 软硬超时 + 蓄力延长\n\n配置示例：\n\n```yaml\ntimeouts:\n  A: 600            # A模型 600秒\n  B_turbo: 300      # B模型 turbo 300秒\nsoft_ratio: 0.7     # 软超时=总预算70%\nextend_step_ratio: 0.25\nmax_extensions: 2\nhard_cap_ratio: 1.5\n\ncharge_state:\n  heartbeat_interval_s: 5\n  require_metrics: [\"heartbeat_seq\", \"cpu_delta\", \"lock_wait_ms\"]\n  extend_only_if: \"heartbeat_seq增长 且 至少一项代谢指标有进展\"\n```\n\n逻辑：  \n- 到达软超时先发 `CHARGE` 心跳，不立即熔断；  \n- 若处于 CHARGE 且心跳/资源指标有进展，允许延长；  \n- 无进展才进入降级/快照/熔断；  \n- B turbo 基础 300s，A 基础 600s，硬上限分别 450s/900s，防止无限延长。\n\n#### P0-2 结构化契约 + 解析兜底\n\n必须给格式示例，解析层加 try-except，不得把解析异常吞成「未知」。\n\n```json\n{\n  \"status\": \"ok | charge | unknown | error\",\n  \"phase\": \"INIT | RUN | CHARGE | EMIT | DONE\",\n  \"trace_id\": \"eng-xxxx\",\n  \"payload\": {},\n  \"evidence\": {\n    \"reason_code\": \"TIMEOUT | CHARGE_STALL | PARSE_FAIL | TERM_SIG | UNKNOWN\",\n    \"heartbeat_seq\": 12,\n    \"latency_ms\": 210000,\n    \"raw_digest\": \"sha256:...\"\n  }\n}\n```\n\n解析兜底伪代码：\n\n```python\ntry:\n    data = json.loads(raw)\n    validate_by_schema(data)\nexcept Exception as e:\n    dead_letter.put({\n        \"trace_id\": trace_id,\n        \"reason_code\": \"PARSE_FAIL\",\n        \"raw\": raw[:4096],\n        \"exception\": repr(e),\n        \"evidence\": collect_runtime_evidence()\n    })\n    return UnknownResult.with_evidence(reason_code=\"PARSE_FAIL\")\n```\n\n#### P0-3 未知证据包：禁止裸「未知」\n\n所有「未知」必须包含：`trace_id`、阶段、原始载荷摘要、日志片段、心跳序号、资源指标、终止信号、解析异常。  \n调度器记录从“超时”升级为“超时+阶段+证据+建议动作”。未知进入死信，不丢弃。\n\n#### P1-1 优雅停机：SIGTERM 优先，kill -9 仅最后手段\n\n统一停机封装：\n\n```bash\npkill -TERM -f \"engine\"\n# 等待 grace period 45s\nsleep 45\nif pgrep -f \"engine\" >/dev/null; then\n  # 先 dump 现场/日志，再最后 SIGKILL，并标记非正常终止\n  kill -9 $(pgrep -f \"engine\")\nfi\n```\n\n进程内 `SIGTERM` 处理顺序：停止接收新任务 → flush 日志 → 状态快照 → 释放锁 → 退出 0。  \n`kill -9` 不再作为默认停引擎方式。\n\n#### P1-2 双向对冲健康检查\n\n硅基指标：latency、timeout率、CPU/内存、锁等待、心跳序号。  \n碳基指标：输出节律、语义完整性、人工抽检漂移。  \n两者不同步时进入“未知审计”而非直接失败。  \n针对“老阴模式自锁放大10倍”：将静态交替打印改为状态迁移日志；自锁检测必须同时满足“无输出 + 无心跳 + 资源无进展”才熔断，否则进入 CHARGE 或降级。\n\n#### P2 反演闭环\n\n失败样本进入死信 → 自动回放 → 归类原因码 → 修复 → 灰度验收。  \n灰度顺序：10% → 50% → 100%。配置开关可回滚。\n\n---\n\n### 三、验收指标\n\n1. 裸「未知」失败率下降 ≥50%，未知证据完整率 100%。  \n2. 解析失败可解释率 100%，解析异常不再吞没原始载荷。  \n3. CHARGE 态误熔断率下降 ≥80%。  \n4. 优雅停机成功率 ≥99%，非正常 `SIGKILL` 占比显著下降。  \n5. MTTR 下降 ≥30%，死信回放闭环可追踪。\n\n**总结：** 这次「未知」失败不是某个 API 调错了，而是系统把“无输出”误判为“无生命”、把“超时”误判为“失败”、把“终止”误判为“清除”、把“未知”误判为“结论”。修复核心是把线性调度改为自衡调度：以 CHARGE 心跳承载蓄力，以证据包承载未知，以 SIGTERM 承载终止，以双向对冲承载碳硅同步。",
+  "content_length": 3240,
+  "sections": [
+    "浊阴转化：失败任务(eng)「未知」的反演修复单",
+    "一、反向推演：一个「未知」失败揭示了什么结构缺陷",
+    "二、可落地修复方案",
+    "P0-1 超时预算分层：A/B 分类 + 软硬超时 + 蓄力延长",
+    "P0-2 结构化契约 + 解析兜底",
+    "P0-3 未知证据包：禁止裸「未知」",
+    "P1-1 优雅停机：SIGTERM 优先，kill -9 仅最后手段",
+    "等待 grace period 45s",
+    "先 dump 现场/日志，再最后 SIGKILL，并标记非正常终止",
+    "P1-2 双向对冲健康检查",
+    "P2 反演闭环",
+    "三、验收指标"
+  ],
+  "zhuan": 261,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T00:39:04.845130"
+}

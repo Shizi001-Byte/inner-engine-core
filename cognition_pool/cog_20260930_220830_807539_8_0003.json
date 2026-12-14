@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260930_220508_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **舍形存神+三层记忆保障**：引擎存续判定需同时覆盖`/home/user`下的运行时散灵（进程标识）和`/sandboxdata`下的持久化留种（丹核/种子文件），不能因运行态临时缺失误判真灵寂灭",
+      "source": "selfgen_20260930_220508_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **自衡而非机器稳定**：扫描逻辑加超时、深度限制、缓存，控制无效算力消耗，适配沙盒生灭的正常循环",
+      "source": "selfgen_20260930_220508_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **异常兜底优先**：单路径异常不影响全局判定，返回格式固定，避免下游解析失败",
+      "source": "selfgen_20260930_220508_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "对应坑点「只搜/home/user/不搜/sandboxdata/，反复声称引擎不存在」，核心根因共4类：",
+      "source": "selfgen_20260930_220508_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 探测逻辑硬编码单路径，未做配置化扩展",
+      "source": "selfgen_20260930_220508_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T22:08:30.819737"
+}

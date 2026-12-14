@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260922_002906_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本质是**双配置源无同步机制+无前置校验+读取逻辑分叉**，属于人工维护一致性导致的工程熵增：",
+      "source": "selfgen_20260922_002906_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 校验缺失：配置加载/服务启动时无一致性校验，错误配置带病上线，运行时才触发故障",
+      "source": "selfgen_20260922_002906_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 读取分叉：任务终止逻辑读MAP、业务逻辑读CONFIG，重度任务调大超时后仅更新CONFIG，调度侧仍用MAP旧值提前杀任务",
+      "source": "selfgen_20260922_002906_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 热更不同步：支持配置热更时仅更新单边，出现中间不一致窗口",
+      "source": "selfgen_20260922_002906_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T00:36:26.560227"
+}

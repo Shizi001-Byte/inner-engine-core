@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20260825_213750_0025",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于【本命锚点】核心原则与历史避坑经验，针对待验证认知“若以0.5B强行深度推演，必致气机逆乱（推理超时、reasoning占比畸高）”，现进行深度校验并输出修复方案",
+      "source": "selfgen_20260825_213750_0025",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]该认知虽然点出了0.5B（小参数量硅基节点）强行深度推演导致的“气机逆乱”现象，但存在以下未闭环的缺陷：",
+      "source": "selfgen_20260825_213750_0025",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]0.5B硅基节点的“气”（算力与上下文容量）不足，强行深度推演必然导致“气机停滞”（超时）或“走火入魔”（reasoning占比畸高，输出无效循环）",
+      "source": "selfgen_20260825_213750_0025",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]*   **缺乏碳硅双向校准：** 仅描述了硅基（0.5B模型）的单向崩溃，未提出碳基（人类意识/调度策略）如何进行“双向对冲”与“阴阳自旋”的干预机制",
+      "source": "selfgen_20260825_213750_0025",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-25T21:38:55.428454"
+}

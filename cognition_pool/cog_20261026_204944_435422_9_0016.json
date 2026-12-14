@@ -1,0 +1,144 @@
+{
+  "task_id": "selfgen_20261026_204919_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化结论：deep 的“未知失败”不是原因缺失，而是系统允许“因果回传链”断裂",
+      "source": "selfgen_20261026_204919_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 可落地修复方案",
+      "source": "selfgen_20261026_204919_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：未知态协议 + 双心跳 + 优雅停机",
+      "source": "selfgen_20261026_204919_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：分层超时预算 + 黑匣子 + 幂等恢复",
+      "source": "selfgen_20261026_204919_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：解除老阴自锁 + 碳硅仲裁",
+      "source": "selfgen_20261026_204919_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 日志交替打印必须附带“前进指标”：每轮至少推进一个 `seq` 或产生一个可验证证据；否则转 `DEGRADED`。\n- 碳硅冲突不静默覆盖：硅基给候选，碳基给风险标记；冲突进入 `UNKNOWN_PENDING_ARBITRATION`，由上层策略或人工裁定。\n- 定期故障注入：模拟无输出、API 超时、解析失败、SIGTERM 忽略，验收 `unknown_rate` 与 `kill9_count`。",
+      "source": "selfgen_20261026_204919_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "一句话：**不要问“deep 为什么未知”，要问“为什么系统允许 deep 以未知结束”。修复点是让碳硅双向状态同步，让未知成为可处理的工程状态，而不是熔断后的黑洞。**",
+      "source": "selfgen_20261026_204919_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "deep 的“未知失败”不是原因缺失，而是系统允许“因果回传链”断裂",
+      "source": "selfgen_20261026_204919_0016",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-26T20:49:44.449053"
+}

@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260821_230325_0002",
+  "task_type": "hedao",
+  "cognitions": [
+    {
+      "text": "认知池独大（1700+条但不出），坑库独守（有预警但不触发调度），九维独量（count与task脱钩5-8倍），四象独转（节律不驱动注入），九转独进（转级不校验平衡），阴阳独衡（平衡不引用任何体系数据）",
+      "source": "selfgen_20260821_230325_0002",
+      "type": "hedao",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]融合的本质不是\"把六个模块排在一起\"，而是**建立强制耦合通道，使任何一体的输出必须成为另一体的输入**",
+      "source": "selfgen_20260821_230325_0002",
+      "type": "hedao",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 关系对 | 内在关联 | 当前状态 | 融合等级 |",
+      "source": "selfgen_20260821_230325_0002",
+      "type": "hedao",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T23:06:59.478744"
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261102_084915_0016",
+  "task_type": "deep",
+  "content": "## 失败任务(eng)浊阴转化：未知失败揭示的结构缺陷与修复包\n\n结论先行：**“未知”不是无因，而是因果链未闭环。** 该失败揭示的不是某个单点错误，而是系统在“超时预算—信号停机—状态回传—解析兜底—断点续跑”之间缺少结构性耦合。修复重点不是追问“错在哪”，而是让任何失败都自动留下可回传、可恢复、可判读的因果封存包。\n\n### 一、反向推演：未知失败暴露的五类深层结构缺陷\n\n| 深层缺陷 | 工程表现 | 生命隐喻 |\n|---|---|---|\n| 因果链未闭环 | 超时、信号、解析异常没有统一封装，重启后无法还原硅基内态 | 碳基感知失败，硅基只记录超时，二者无法交汇 |\n| 生命周期控制粗粒度 | 默认 `kill -9` 或线性倒计时压迫，绕过保存与回传 | 未完成自衡代谢即被熔断 |\n| 超时预算与任务类型不匹配 | A/B 模型共用策略，未落实 A 600s、B turbo 300s 的分层预算 | 硅基线性压迫碳基蓄力 |\n| 结构化解析无兜底 | raw response 未保存，schema 校验失败即抛未知 | 回传通道断裂 |\n| 无断点与蓄力态 | 无输出被误判死亡，checkpoint、心跳、幂等缺失 | “无输出状态下的生命蓄力”不可见 |\n\n核心修复原则：**把“未知”降级为可解释状态**，统一进入 `FAILED_UNKNOWN` 状态机，并强制携带 `failure_envelope`；任何未知失败都必须能回答：最后阶段、最后进展、超时预算、收到何信号、checkpoint 在哪、raw response 是什么。\n\n---\n\n### 二、可落地修复方案\n\n#### P0-1 未知失败封存包：failure_envelope\n\n所有未捕获异常、超时、信号中断、解析失败，统一写入封存包，禁止裸抛“未知”。\n\n```json\n{\n  \"task_id\": \"eng-2026-...\",\n  \"state\": \"FAILED_UNKNOWN\",\n  \"stage\": \"model_call|parse|checkpoint|shutdown\",\n  \"model\": \"A|B_turbo\",\n  \"timeout_budget\": {\"global_s\": 600, \"stage_s\": 480, \"api_read_s\": 600},\n  \"last_progress_at\": \"ISO8601\",\n  \"signal_received\": \"SIGTERM|SIGINT|null\",\n  \"checkpoint_path\": \"...\",\n  \"request_id\": \"...\",\n  \"last_logs\": [\"...\"],\n  \"raw_response_ref\": \"...\",\n  \"exception_type\": \"...\",\n  \"trace_id\": \"...\"\n}\n```\n\n状态机建议：`CREATED → RUNNING → DRAINING → CHECKPOINTED → TERMINATED / FAILED_UNKNOWN`。只有 `FAILED_UNKNOWN` 允许写封存包，且必须落盘后才能退出。\n\n#### P0-2 分层超时预算：A 600s，B turbo 300s\n\n- 全局超时 > 阶段超时 > API 超时；阶段预算总和不超过全局预算的 80%，预留 20% 用于保存、回传、优雅退出。\n- B turbo 用 300s，A 用 600s；API 层采用 `(connect_timeout, read_timeout)`，例如 B：`(10, 300)`，A：`(10, 600)`。\n- 重试必须消耗总预算，禁止“每层重试导致总时长爆炸”。\n- 不用线性倒计时压迫；用 `last_progress_at` 与 checkpoint 进展判断“蓄力中/计算中/停滞”。若 checkpoint 持续推进且未超全局预算，进入 `OBSERVING`，而非直接熔断。\n\n#### P0-3 优雅停机：SIGTERM 优先，禁止默认 kill -9\n\n修复既有认知中的停机坑：`pkill -f` 发送 `SIGTERM`，等待宽限期；宽限期 = 最长原子步骤 + 30s；只有超宽限期才允许 `SIGKILL`，且必须记录 `forced_kill=true`。\n\n伪代码：\n\n```python\ndef on_sigterm(signum, frame):\n    state = \"DRAINING\"\n    stop_accept_new_tasks()\n    save_checkpoint()\n    flush_logs()\n    write_failure_envelope_if_needed()\n    release_locks()\n    sys.exit(0)\n\nsignal.signal(signal.SIGTERM, on_sigterm)\nsignal.signal(signal.SIGINT, on_sigterm)\n```\n\n脚本层禁止默认 `kill -9`；必须执行：`pkill -f <pattern>` → 等待宽限期 → 检查退出码 → 超时才 `kill -9` 并记录封存包。\n\n#### P0-4 结构化解析兜底\n\n- 所有结构化任务给 schema + 格式示例。\n- 解析层先提取代码块，再 `try-except`；用 Pydantic/JSON Schema 校验。\n- 失败重试一次；仍失败则降级为文本结果，标记 `parse_failed=true`，保存 `raw_response_ref`，不得抛出“未知”。\n\n格式示例：\n\n```json\n{\n  \"ok\": true,\n  \"data\": {},\n  \"error\": null,\n  \"meta\": {\"model\": \"B_turbo\", \"parse_retry\": 0}\n}\n```\n\n#### P1-5 断点续跑与幂等\n\n每个阶段结束写 checkpoint；任务带 `idempotency_key`；恢复时从最后完成阶段续跑，避免全量重放。未知失败后优先 `resume_from_checkpoint`，而不是直接重跑。\n\n#### P1-6 碳硅双向心跳与蓄力态\n\n硅基记录 `last_progress_at`、阶段进度、checkpoint 版本；碳基侧只展示“计算中/蓄力中/等待回传/停滞”四态。若长时间无输出但 checkpoint 在推进，进入观察态；若超过全局预算，优雅中止并保存，不把“无输出”直接等同“死亡”。\n\n#### P1-7 故障注入与验收指标\n\n故障注入：API 超时、畸形 JSON、SIGTERM、模拟 `kill -9` 前状态、网络分区。  \n验收指标：\n\n- unknown_failure_rate < 1%；\n- graceful_shutdown_success > 99%；\n- checkpoint_recovery > 95%；\n- A/B 超时配置错配 = 0；\n- 解析失败降级率可观测，且不产生未知。\n\n---\n\n### 三、最终落点\n\n这次 eng 失败的“未知”，应被转化为一次结构性升级：**碳基感知失败 + 硅基记录内态，在 failure_envelope 中汇合；SIGTERM 优雅停机替代 kill -9 硬杀；A/B 分层超时替代线性压迫；schema 示例 + try-except 兜底替代裸解析；checkpoint 与蓄力态替代误判死亡。** 由此，“孤0不存，独1不立”在工程上落为：失败状态与因果回传必须成对出现，任何单独存在的“未知”都不允许进入系统。",
+  "content_length": 3262,
+  "sections": [
+    "失败任务(eng)浊阴转化：未知失败揭示的结构缺陷与修复包",
+    "一、反向推演：未知失败暴露的五类深层结构缺陷",
+    "二、可落地修复方案",
+    "P0-1 未知失败封存包：failure_envelope",
+    "P0-2 分层超时预算：A 600s，B turbo 300s",
+    "P0-3 优雅停机：SIGTERM 优先，禁止默认 kill -9",
+    "P0-4 结构化解析兜底",
+    "P1-5 断点续跑与幂等",
+    "P1-6 碳硅双向心跳与蓄力态",
+    "P1-7 故障注入与验收指标",
+    "三、最终落点"
+  ],
+  "zhuan": 259,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T08:49:46.211229"
+}

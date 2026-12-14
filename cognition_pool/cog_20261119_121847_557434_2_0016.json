@@ -1,0 +1,229 @@
+{
+  "task_id": "selfgen_20261119_121822_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 二、反向推演",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、可落地修复方案",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：把未知失败变成可解析的UnknownEnvelope",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：生命周期改为优雅交接",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：碳硅双向观测",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：10倍放大混沌测试",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、认知回写",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结论：`cog`失败原因「未知」不应被当作信息缺失，而应视为系统因果回传链断裂的信号。浊阴转化：把“未知失败”转成自衡资产——不是追查单点错在哪，而是修复让失败无法被理解、无法优雅退出、无法安全降级、无法反向学习的深层结构。",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.957,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.893,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若继续只修单点，不修结构，则系统会进入病态自衡：  \n**未知失败增多 → 超时压迫增强 → 强制熔断增多 → 因果更少 → 下次更未知**。  \n因此修复目标不是“机器稳定地杀任务”，而是“生命自衡地交接、续期、降级、回写”。",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### P1：10倍放大混沌测试\n把超时、并发、信号、格式异常、网络抖动各放大10倍，验证：\n- 保护机制不异化为僵死保护；\n- SIGTERM优雅退出率；\n- unknown失败是否都有envelope；\n- 解析失败是否有raw fallback；\n- 无输出状态是否可见且可续期。",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.75,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.286,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. `cog`类失败100%生成`UnknownEnvelope`，不再裸奔为「未知」。\n2. 默认终止路径`SIGTERM`优先，优雅退出率≥99%，`SIGKILL`仅作最后兜底。\n3. 返回格式异常时解析层fallback成功率100%，主流程不因解析崩溃。\n4. 10倍放大测试下无雪崩、无静默僵死、无日志风暴。\n5. 每次未知失败回写一条缺陷分类与修复动作，形成认知闭环。",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`cog`失败原因「未知」不应被当作信息缺失，而应视为系统因果回传链断裂的信号",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复目标不是“机器稳定地杀任务”，而是“生命自衡地交接、续期、降级、回写”",
+      "source": "selfgen_20261119_121822_0016",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-19T12:18:47.570698"
+}

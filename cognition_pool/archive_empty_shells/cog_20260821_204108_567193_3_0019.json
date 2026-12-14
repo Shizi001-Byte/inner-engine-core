@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260821_203953_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次为外部触发的真实认知任务，计入 `task_count`；后续自校准/认知刷新另计 `bonus_count`",
+      "source": "selfgen_20260821_203953_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "只有当“该高的不高、该低的不低”时，才是“独偏失冲”——要么路由失冲，要么任务缺位，要么能力错配",
+      "source": "selfgen_20260821_203953_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T20:41:08.599418"
+}

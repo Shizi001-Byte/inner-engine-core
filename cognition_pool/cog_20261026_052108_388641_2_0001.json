@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261026_052052_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前会话未提供引擎状态文件内容、路径或附件，**无法进行实际数值级一致性核对**",
+      "source": "selfgen_20261026_052052_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **A. 基于坑库已可判定的高风险问题**（若当前状态命中同类现象，即应判P0）",
+      "source": "selfgen_20261026_052052_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **B. 必须读取状态文件后才能确认的具体校验项**",
+      "source": "selfgen_20261026_052052_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **C. 建议的最小校验规则与输出格式**",
+      "source": "selfgen_20261026_052052_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T05:21:08.407220"
+}

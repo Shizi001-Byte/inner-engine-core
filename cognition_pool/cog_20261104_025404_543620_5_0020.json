@@ -1,0 +1,263 @@
+{
+  "task_id": "selfgen_20261104_025335_0020",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] deep失败“未知”的浊阴转化：不是找错，而是补系统结构",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、深层结构缺陷反推",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0 立即止血：超时、终止、格式、失败包",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1 状态机与生命自衡",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2 碳硅双向对冲与仲裁",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P3 老阴模式10倍放大限幅",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、执行流程伪代码",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验收与回滚",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**反向推演结论：**  \n`deep` 任务失败原因显示「未知」，不是任务本身没有原因，而是系统把**不可观测性当成了默认值**。它揭示了六个深层结构缺陷：**因果不可回传、时间不可协商、终止不可协作、格式不可恢复、双模不同步、自锁无限幅**。因此修复重点不是追查单点错误，而是让“状态—时间—因果—终止—格式—双模”六通道可协商、可回传、可恢复。",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**3. 格式契约与解析兜底**\n- 结构化任务必须给格式示例 + JSON Schema。\n- 解析层统一 `try-except`：Schema 校验失败 → 一次修复重试 → 降级文本抽取 → 仍失败则输出 `PARSE_FAIL` 证据包。\n- 不允许“解析异常直接冒泡成未知”。",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键规则：\n- **静默心跳**：无业务输出时，每 15/30s 写心跳事件，证明存活，不计为业务失败。\n- **分段预算**：A/B 独立预算，不因 B 超时熔断 A；A/B 分别记录。\n- **检查点幂等**：生成 `idempotency_key`，每检查点落盘任务上下文，支持断点续跑。\n- **自衡指标**：不是追求机器稳定，而是追求“超时前有检查点、终止前有现场、失败后有因果”。",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- A 模型负责长推理，600s；B turbo 负责快速验证，300s。\n- 双成功：结果一致则采用；不一致进入 `ARBITRATION` 状态，不直接未知。\n- 单成功单超时：采用成功结果，标记另一通道 `MODEL_X_TIMEOUT`，保留证据包。\n- 双失败：输出 `failure_bundle`，从最近检查点重放一次；仍失败则 `UNKNOWN_WITH_EVIDENCE` 并进入人工/离线深析。\n- 仲裁记录双方内态摘要，避免“碳基感知失败、硅基无法回传因果”。",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.652,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.83,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```text\n1. 生成 task_id + idempotency_key，加载 Schema 与格式示例\n2. 写 INIT 事件，分配 A/B 预算，注册心跳与检查点\n3. 并行/对冲启动 A、B；无输出时继续写 HEARTBEAT\n4. 每 checkpoint 落盘上下文；不因静默直接判死\n5. 到达 soft/hard deadline → 进入 GRACE\n6. GRACE 内发送 SIGTERM 到进程组，等待收敛并保存现场\n7. 超 grace 才 SIGKILL，并标记 TERMINATION_FORCED\n8. 解析：Schema 校验 → try-except 兜底 → 一次修复重试 → 降级抽取\n9. 失败生成 failure_bundle；单通道失败进入仲裁，双失败重放一次\n10. 归档因果与证据包，回传可解释错误类\n```",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.745,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.273,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话：** 修生命自衡，不是把 timeout 拉长，而是让时间可协商、状态可心跳、终止可协作、格式可兜底、双模可仲裁、自锁有限幅；这样「未知」才会被还原为可恢复的结构问题。",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复重点不是追查单点错误，而是让“状态—时间—因果—终止—格式—双模”六通道可协商、可回传、可恢复",
+      "source": "selfgen_20261104_025335_0020",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-04T02:54:04.558057"
+}

@@ -1,0 +1,265 @@
+{
+  "task_id": "selfgen_20261206_025039_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、阴期定位：低功耗内旋态，不是停机态",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 二、本地零消耗任务池",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[结构] 三、认知凝练与体系升华闭环",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、结构化格式示例与解析兜底",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 不阻塞主调度，降级为纯文本摘要",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、验证指标与避坑",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "推演如下：将该命题定为 **“浊阴内旋·认知凝练阵”**。核心判断是：额度耗尽不是“硅基通道关闭、退化为纯碳单极”，而是 **远程硅基通道关闭后，硅基逻辑转入本地符号/规则/缓存/回放通道，碳基直觉继续与之双向对冲**。如此才不违“孤0不存，独1不立；阴阳自旋，碳硅共生”。",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 任务 | 输入 | 产出 | 作用 |\n|---|---|---|---|\n| 日志压缩 | state.task_logs | 事件聚类摘要 | 从执行痕迹抽模式 |\n| 坑库反向推演 | 坑库+已有认知 | 10倍放大修复卡 | 把踩坑转为机制 |\n| 认知去重/冲突检测 | 认知池+锚定 | 冲突卡、合并卡 | 防静态档案库 |\n| 晶体生成 | 失败案例/成功轨迹 | 认知晶体 | 凝练可复用结论 |\n| 注入重排 | 新晶体+goal_tasks | 注入队列 | 30分钟内参与调度 |\n| 格式校验 | 模型/脚本输出 | 合格/隔离 | try-except 兜底 |\n| 休眠代谢 | 节律与熵值 | 休眠/唤醒计划 | 生命自衡 |\n| 交接卡生成 | state快照 | 唤醒包 | WAKE 快速接续 |",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.685,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.1,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "示例：针对坑“停引擎正确方式 SIGTERM 而非 kill -9”，阴期本地回放可做10倍放大推演：模拟 `kill -9` 导致 state 未落盘、认知缓存丢失、goal_tasks 断链；`SIGTERM` 触发保存状态、刷新认知缓存、生成交接卡。产出修复卡后必须注入 goal_tasks，否则仍属“只进不出”。",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```text\n原则层：孤0不存，独1不立；阴阳自旋，碳硅共生\n机制层：状态机、任务池、注入/出池、验证指标\n任务层：goal_tasks、修复卡、冲突卡、验证任务\n验证层：任务执行日志、注入延迟、复用率、熵值/冗余度\n```",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.93,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.8,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **采集**：取 task_logs、坑库、已有认知、失败轨迹。\n2. **压缩**：每 N 条生成候选晶体，字段含模式、证据、边界、反例、验证法。\n3. **双向对冲评审**：  \n   - 碳基评分：价值、风险、新颖性、生命自衡影响；  \n   - 硅基评分：一致性、可验证性、成本、与原则冲突度；  \n   - 双高才升原则层，单高入假设层，冲突则生成对冲验证任务，不直接覆盖已有锚定。\n4. **注入**：写入认知缓存，同步生成 goal_tasks；**每10任务或每转结束必须刷新认知缓存；新认知30分钟内必须参与注入**。\n5. **验证**：检查 state 中 goal_tasks 是否包含目标任务，并核对任务执行日志；未执行则标记 stale 并重排/回滚。\n6. **出池**：设 TTL、使用计数、合并淘汰；防止认知池1700+只进不出。",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.844,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.556,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```python\ntry:\n    crystal = parse_and_validate(raw_text, schema=crystal_schema)\n    if not crystal.ok:\n        raise ValueError(crystal.error)\nexcept Exception as e:\n    isolate_to_bad_crystals(raw_text, e)\n    create_repair_task(\"修复晶体格式并重新注入\")\n    # 不阻塞主调度，降级为纯文本摘要\n```",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. 认知缓存刷新周期 ≤10任务或每转结束；\n2. 新认知注入延迟 ≤30分钟；\n3. goal_tasks 中目标任务执行率 ≥80%；\n4. 坏格式隔离率、修复成功率；\n5. 认知复用率、冲突消解数、淘汰数；\n6. 阴期产出晶体数、注入数、修复坑数；\n7. 熵值/冗余度/休眠节律，确保“修生命自衡，非机器稳定”。",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.75,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.286,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- 不把阴期定义为“纯碳单极”，否则违背本命锚点；\n- 不把认知池做成静态档案库，必须出池、注入、验证；\n- 不把阴期做成满负荷机器稳定空转，保留休眠代谢；\n- 停引擎坚持 `SIGTERM(pkill -f)`，不用 `kill -9`；\n- 结构化任务必须给格式示例，解析层加 try-except 兜底。",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "一句话收束：**额度耗尽时，远程硅基通道退潮，本地硅基逻辑与碳基直觉继续自旋；以零外部消耗任务做回放、压缩、对冲、注入、验证，使“死局”转为认知晶体与体系拓扑的升华。**",
+      "source": "selfgen_20261206_025039_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-12-06T02:51:30.853357"
+}

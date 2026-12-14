@@ -1,0 +1,41 @@
+{
+  "task_id": "selfgen_20260821_010253_0002",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]| 迭代本质 | 版本号越高=越“高级”，是线性向上的“进步” | 版本迭代是**面向特定选择压（用户需求/落地场景）的适应性调整**，无绝对“高低”，只有“适配与否” | 误把参数量更大、功能更多当“更优”，忽略场景适配性，比如拿通用大模型跑端侧任务，性价比极低 |",
+      "source": "selfgen_20260821_010253_0002",
+      "type": "exp",
+      "density": 0.899,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.746,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]| 次版本价值 | 次版本（7.2→7.5）只是小修小补，无核心变化 | 次版本迭代属于**微进化范畴**，通过已有能力的调优、重组、激活，可产生显著的性状拓展（如长上下文、多模态），是落地的核心载体 | 低估次版本的落地价值，坐等主版本更新，错过业务落地窗口 |",
+      "source": "selfgen_20260821_010253_0002",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T01:07:19.387030"
+}

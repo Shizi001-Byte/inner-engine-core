@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261028_042422_0015",
+  "task_type": "deep",
+  "content": "## 结论：这次“deep 失败/原因未知”不是单点错误，而是系统把“过程不可观测”折叠成了“未知”。  \n修复重点不是追问“错在哪”，而是把未知失败改造成**可解释、可暂停、可回传、可重放、可自衡**的失败。\n\n---\n\n### 一、失败揭示的深层结构缺陷\n\n1. **因果链断裂**  \n   系统只记录“成功/超时/异常”，没有记录阶段、最后心跳、预算消耗、终止信号、原始输出。未知不是原因，是**观测层缺失**。\n\n2. **单边超时治理**  \n   硅基调度只认“输出”，不认“静默蓄力”；线性 timeout 会把合法的深度推演误判为死亡。  \n   对应修复：wall timeout 与 idle heartbeat 分离，不能只靠倒计时压迫。\n\n3. **终止语义污染**  \n   默认强杀或 `kill -9` 会绕过收尾，导致 checkpoint、日志、因果包无法回传，失败必然变“未知”。  \n   应先 `SIGTERM`，给 grace window，再强制终止。\n\n4. **格式契约不闭环**  \n   结构化任务缺少 schema、示例、解析兜底，解析失败被吞成未知。  \n   必须保留 raw_output，并分类为 `schema_mismatch / parse_error / empty_output`。\n\n5. **无幂等重放**  \n   未知失败无法安全复现，只能重跑；偶发失败和结构失败混在一起。\n\n---\n\n### 二、可落地修复方案\n\n#### P0：先让“未知”留下证据包\n\n为每次 deep 任务生成 `trace_id`，失败对象必须包含：\n\n```json\n{\n  \"trace_id\": \"...\",\n  \"task_type\": \"deep\",\n  \"cause_code\": \"UNKNOWN\",\n  \"stage\": \"model_call|parse|shutdown|deliver\",\n  \"last_heartbeat_at\": \"...\",\n  \"budget\": {\"wall\": 600, \"idle\": 45, \"used\": 543},\n  \"signal\": \"SIGTERM|SIGKILL|NONE\",\n  \"exit_code\": 143,\n  \"raw_ref\": \"s3://.../raw.txt\",\n  \"prompt_hash\": \"...\",\n  \"model\": \"...\",\n  \"schema_version\": \"deep_result.v1\"\n}\n```\n\n落地动作：\n- 结构化日志 schema 固定；\n- 捕获 `SIGTERM`，flush 日志与 checkpoint；\n- 解析层 `try-except`，失败也保存 raw artifact；\n- 禁止默认 `kill -9`，统一 `pkill -TERM -f`，30 秒后再强杀。\n\n#### P1：双层超时 + 生命心跳续租\n\n配置建议：\n\n```yaml\ndeep:\n  wall_timeout: 600        # A 模型 600s\n  idle_timeout: 45\n  heartbeat_interval: 10\n  grace_shutdown: 30\n  on_idle_timeout: checkpoint_then_degrade\n\nturbo:\n  wall_timeout: 300        # B turbo 300s\n  idle_timeout: 30\n  heartbeat_interval: 10\n```\n\n规则：\n- `wall_timeout` 是总预算；\n- `idle_timeout` 只在无心跳时生效；\n- 每 10 秒上报 `stage/progress/lease`；\n- 有心跳的静默蓄力不判死，只按预算降级输出；\n- 无心跳超过 idle 才熔断，并回传最后阶段。\n\n#### P2：失败分类器替代“未知”\n\n把 `UNKNOWN` 拆成可行动分类：\n\n```text\nTIMEOUT_NO_HEARTBEAT\nTIMEOUT_BUDGET\nPARSE_ERROR\nSCHEMA_MISMATCH\nEMPTY_OUTPUT\nAPI_ERROR\nTERMINATED_BY_SIGNAL\nMODEL_REFUSAL\nUNKNOWN_WITH_EVIDENCE\n```\n\n其中 `UNKNOWN_WITH_EVIDENCE` 保留，但必须附证据包，不允许裸未知。\n\n#### P3：幂等重放沙箱\n\n对 deep 任务记录：\n- prompt hash；\n- 模型参数；\n- 随机种子；\n- 超时配置；\n- schema 版本。\n\n未知失败进入 replay queue，先在沙箱同输入重放一次：\n- 可复现 → 结构缺陷；\n- 不可复现 → 偶发/资源问题；\n- 连续两次失败 → 升级为已知分类。\n\n#### P4：解析契约与兜底\n\n给模型明确输出示例：\n\n```json\n{\n  \"status\": \"ok\",\n  \"result\": {},\n  \"warnings\": []\n}\n```\n\n解析层：\n```python\ntry:\n    data = json.loads(raw)\n    validate(data, schema)\nexcept Exception as e:\n    save_raw(raw)\n    classify(\"PARSE_ERROR|SCHEMA_MISMATCH\", evidence=e)\n    return fallback_or_degraded_result()\n```\n\n---\n\n### 三、验收指标\n\n- `UNKNOWN` 裸失败率 < 1%；\n- 超时失败中带 `last_heartbeat/stage/raw_ref` 比例 = 100%；\n- `SIGTERM` 优雅退出率 > 99%；\n- 解析失败 raw artifact 保存率 = 100%；\n- deep 任务在无输出但有心跳时不被误杀；\n- 未知失败沙箱重放后分类率 > 90%。\n\n---\n\n### 四、最小落地顺序\n\n1. **今天**：SIGTERM wrapper + raw artifact + 失败证据包字段；\n2. **1–2 天**：wall/idle 双超时 + 10s 心跳续租 + 解析兜底；\n3. **3 天**：失败分类器 + replay 沙箱 + 看板；\n4. **灰度**：先对 deep 和 turbo 分别跑 300/600 秒预算，观察误杀率与未知率。\n\n核心一句话：**把“未知失败”从遮蔽态改成证据态；让碳基静默蓄力有心跳，让硅基调度有租约，让终止先礼后兵，让格式失败可回放。**",
+  "content_length": 2866,
+  "sections": [
+    "结论：这次“deep 失败/原因未知”不是单点错误，而是系统把“过程不可观测”折叠成了“未知”。",
+    "一、失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "P0：先让“未知”留下证据包",
+    "P1：双层超时 + 生命心跳续租",
+    "P2：失败分类器替代“未知”",
+    "P3：幂等重放沙箱",
+    "P4：解析契约与兜底",
+    "三、验收指标",
+    "四、最小落地顺序"
+  ],
+  "zhuan": 253,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-28T04:24:46.545767"
+}

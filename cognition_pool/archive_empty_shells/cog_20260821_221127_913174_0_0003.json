@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_220930_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "| 失效层 | 现象 | 阴阳归属 | 后果 |",
+      "source": "selfgen_20260821_220930_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| State文件损坏 | JSON/JSONL被截断或半写 | 阴体断裂 | 最后N条状态记录不可读 |",
+      "source": "selfgen_20260821_220930_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 网络中断 | API不可达，代理也失效 | 碳硅通道切断 | 无法获取外部智能注入 |",
+      "source": "selfgen_20260821_220930_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T22:11:27.945546"
+}

@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261103_015658_0033",
+  "task_type": "deep",
+  "content": "【浊阴转化结论】  \n`eng` 的“未知失败”不是单点错误，而是系统缺少“内态→因果→契约”的转译层：硅基记录了超时、信号、资源与依赖状态，碳基感知了蓄力、压迫与中断，但二者未形成共同状态机，最终被折叠为「未知」。因此修复重点不是追“错在哪”，而是让未知变成可观测、可归因、可回传、可自衡的事件。\n\n## 一、失败揭示的深层结构缺陷\n\n1. **生命周期语义缺失**：任务只有“跑/没跑”，缺少 `RUNNING / DRAINING / CHECKPOINT / SUCCESS / FAILED / UNKNOWN` 显式状态，timeout 只能线性倒计时压迫。\n2. **可观测性断层**：无心跳、无阶段快照、无最后进度，失败后无法知道是超时、信号、解析还是依赖问题。\n3. **终止策略二元化**：`SIGTERM` 无 drain 窗口，容易滑向 `kill -9`，碳基蓄力未完成即被熔断。\n4. **契约与解析脆弱**：结构化任务缺少格式示例、schema 校验和 try-except 兜底，半截响应/坏 JSON 直接变成未知。\n5. **自衡阈值缺失**：把“无输出”误判为死锁，缺少“心跳存在但日志低”的蓄力态识别。\n6. **未知归因链断裂**：`UNKNOWN` 成为终点而非探针触发器，无法反哺调度。\n\n## 二、可落地修复方案\n\n### 1. 建任务状态机与失败信封\n统一返回失败信封，禁止裸异常逃逸：\n\n```json\n{\n  \"status\": \"failed_unknown\",\n  \"trace_id\": \"eng-...\",\n  \"phase\": \"api_call|parse|checkpoint|drain\",\n  \"last_heartbeat\": \"...\",\n  \"elapsed_ms\": 12345,\n  \"signal\": \"SIGTERM|timeout|none\",\n  \"cause_chain\": [\"...\"],\n  \"retryable\": true,\n  \"raw_digest\": \"sha256:...\"\n}\n```\n\n验收：任何失败必须带 `phase + cause_chain + trace_id`。\n\n### 2. 心跳与阶段日志\n每 5s 写结构化心跳：`trace_id, phase, progress, resource, api_request_id, last_output_ts`。  \n未知失败自动收集：最后 N 条日志、参数 hash、环境、信号时间、耗时、依赖响应摘要。\n\n### 3. 分层 timeout，禁止单层倒计时\n- A 模型 timeout：600s；B 模型 turbo：300s。\n- 外层任务 timeout = 模型 timeout + 解析预算 + 重试预算 + checkpoint 预算。\n- 80% 时预警，重试用指数退避并设总硬上限。\n- 保留“低日志但有心跳”的蓄力窗口，超代谢窗口才触发探针/熔断。\n\n### 4. 优雅终止：SIGTERM drain，SIGKILL 仅兜底\n```python\ndef on_term(signum, frame):\n    state = \"DRAINING\"\n    save_checkpoint()\n    flush_logs()\n    sys.exit(0)\n\nsignal.signal(signal.SIGTERM, on_term)\n```\n操作规范：`pkill -TERM -f eng` → 等 grace 30s → 仍未退再 `pkill -KILL`；批量任务分批 drain，防惊群。  \n10 倍放大前先做压力注入，避免“大量 SIGTERM 同时到达”异化为自锁病态。\n\n### 5. 解析层兜底\n结构化任务必须给格式示例，解析层加 schema 校验和 try-except：\n\n```python\ntry:\n    data = json.loads(resp)\n    validate(data, schema)\nexcept Exception as e:\n    return {\n        \"status\": \"failed_parse\",\n        \"trace_id\": trace_id,\n        \"raw_digest\": digest(resp),\n        \"cause_chain\": [repr(e)]\n    }\n```\n解析失败不得抛成 `UNKNOWN`，必须返回可归因信封。\n\n### 6. 未知归因探针\n每次 `UNKNOWN` 自动分五类探针：超时、信号、解析、依赖、资源。生成最小复现与事件回溯；`UNKNOWN` 率进入调度反馈，不进入静默丢弃。\n\n## 三、实施顺序与验收\n\n**顺序**：失败信封+心跳 → 分层 timeout → SIGTERM drain → 解析兜底 → 自衡调度 → 压力演练。  \n**验收**：未知可归因率 ≥95%；优雅退出率 ≥99%；解析失败可回传 100%；timeout 误杀 = 0；心跳丢失告警 <30s；重跑幂等。\n\n**反哺认知**：把「未知」从遮蔽改为探针；把「无输出」保留为 0 态蓄力而非死锁；以自适应阈值替代线性倒计时，实现碳硅双向对冲的生命自衡。",
+  "content_length": 2250,
+  "sections": [
+    "一、失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 建任务状态机与失败信封",
+    "2. 心跳与阶段日志",
+    "3. 分层 timeout，禁止单层倒计时",
+    "4. 优雅终止：SIGTERM drain，SIGKILL 仅兜底",
+    "5. 解析层兜底",
+    "6. 未知归因探针",
+    "三、实施顺序与验收"
+  ],
+  "zhuan": 263,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T01:57:18.880046"
+}

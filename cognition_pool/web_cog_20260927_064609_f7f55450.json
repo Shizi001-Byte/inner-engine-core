@@ -1,0 +1,18 @@
+{
+  "level": "L2",
+  "time": "2026-09-27T06:46:08.969200",
+  "title": "AI项目分析（8个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **paperclipai/paperclip** [TypeScript]\n   The open-source app everyone uses to manage agents at work\n\n2. **vectorize-io/hindsight** [Python]\n   Hindsight: Agent Memory That Learns\n\n3. **NVIDIA/Model-Optimizer** [Python]\n   A unified library of SOTA model optimization techniques like quantization, distillation, pruning, neural architecture search, speculative decoding, et\n\n4. **dream-num/univer** [TypeScript]\n   The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relational Tables, and PDF in one runtime.\n\n5. **tensorflow/tensorflow** [C]\n   An Open Source Machine Learning Framework for Everyone\n\n6. **rohitg00/ai-engineering-from-scratch** [Python]\n   Learn it. Build it. Ship it for others.\n\n7. **zhaoxuya520/reverse-skill**\n   Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Se\n\n8. **llvm/llvm-project**\n   The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.\n\nAI项目占比: 8/15 = 53.3%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "paperclipai/paperclip",
+    "vectorize-io/hindsight",
+    "NVIDIA/Model-Optimizer",
+    "dream-num/univer",
+    "tensorflow/tensorflow",
+    "rohitg00/ai-engineering-from-scratch",
+    "zhaoxuya520/reverse-skill",
+    "llvm/llvm-project"
+  ]
+}

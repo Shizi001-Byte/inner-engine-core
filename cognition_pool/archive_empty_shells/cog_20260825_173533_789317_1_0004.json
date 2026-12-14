@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260825_173341_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "**现状盲区**：代码解释器被当作“计算器”，未与外部数据打通",
+      "source": "selfgen_20260825_173341_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**未利用能力**：代码执行环境可访问网络，实现“获取数据→运行分析→生成策略→执行交易”的闭环",
+      "source": "selfgen_20260825_173341_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T17:35:33.821278"
+}

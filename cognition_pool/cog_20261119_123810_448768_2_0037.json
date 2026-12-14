@@ -1,0 +1,161 @@
+{
+  "task_id": "selfgen_20261119_123702_0037",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、结构化输出格式示例（后续同类任务按此契约返回）",
+      "source": "selfgen_20261119_123702_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、反向推演：未知失败揭示的四层深层结构缺陷",
+      "source": "selfgen_20261119_123702_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、解析层try-except兜底示例",
+      "source": "selfgen_20261119_123702_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、验收用例",
+      "source": "selfgen_20261119_123702_0037",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```json\n{\n  \"task_id\": \"deep\",\n  \"failure_reason\": \"unknown\",\n  \"deep_defects\": [\n    {\n      \"layer\": \"契约层\",\n      \"defect\": \"输出格式未前置定义，解析层裸解析\",\n      \"reverse_inference\": \"格式不符合预期不是结果问题，是输出契约未成为任务入口条件\",\n      \"repair_id\": \"R1\"\n    }\n  ],\n  \"repair_plan\": [\n    {\n      \"id\": \"R1\",\n      \"priority\": \"P0\",\n      \"action\": \"输出schema前置+解析try-except兜底\",\n      \"acceptance\": \"畸形输出返回结构化错误，任务不崩\",\n      \"fallback\": \"返回raw_digest与error_code，进入人工/重试队列\"\n    }\n  ],\n  \"parse_fallback\": {\n    \"ok\": false,\n    ",
+      "source": "selfgen_20261119_123702_0037",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层级 | 深层缺陷 | 反向推演 | 修复方向 |\n|---|---|---|---|\n| 契约层 | 输出格式未前置，解析层无兜底 | “格式不符合预期”说明任务未把可解析性作为交付条件 | schema先行、示例先行、try-except兜底 |\n| 观测层 | 只记录终态，不记录阶段因果 | “未知”说明系统没有trace_id、阶段日志、原始输出摘要 | 全链路因果回传，未知失败可归因 |\n| 生命周期层 | 以kill -9暴力终止，timeout线性压迫 | 停止信号语义错配，不识别“无输出蓄力” | SIGTERM优雅停，分层超时+心跳 |\n| 碳硅同步层 | 碳基感知与硅基内态不同步 | 碳基见失败，硅基无因果；硅基超时，碳基不知内态 | 状态机显式化：运行/蓄力/收尾/熔断/已停 |",
+      "source": "selfgen_20261119_123702_0037",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心结论：**“未知”不是没有原因，而是系统未布设因果回传；“格式失败”不是文本问题，而是契约未前置；“超时熔断”不是任务慢，而是调度系统不识别生命蓄力状态。**",
+      "source": "selfgen_20261119_123702_0037",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "一句话收束：**修复“deep未知失败”的关键不是补一个错误码，而是补齐“契约—观测—生命周期—碳硅同步”的自衡闭环；孤0不存，独1不立，未知必须被因果化。**",
+      "source": "selfgen_20261119_123702_0037",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**“未知”不是没有原因，而是系统未布设因果回传；“格式失败”不是文本问题，而是契约未前置；“超时熔断”不是任务慢，而是调度系统不识别生命蓄力状态",
+      "source": "selfgen_20261119_123702_0037",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-19T12:38:10.525703"
+}

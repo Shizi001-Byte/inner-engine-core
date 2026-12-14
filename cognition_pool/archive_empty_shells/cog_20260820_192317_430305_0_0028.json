@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_192030_0028",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "- API 超时必须分模型预设：**A 模型 600s，B 模型 turbo 300s**；连接超时单独设 10s，不要混用同一个 timeout",
+      "source": "selfgen_20260820_192030_0028",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 认知池不能只进不出：**每 10 任务或每轮/每转结束强制刷新认知缓存**；新认知必须在 **30 分钟内参与注入**，否则视为失效",
+      "source": "selfgen_20260820_192030_0028",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **后处理锁不能是全局锁**，必须按 `taskId` 分桶加锁，否则所有任务互相阻塞，等于把多线程 API 调用又改回串行",
+      "source": "selfgen_20260820_192030_0028",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **状态一致性靠“锁 + 版本号 + 幂等 + 槽位屏障”保证**，不能只靠锁",
+      "source": "selfgen_20260820_192030_0028",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **并发度不能只看失败率**，必须用“吞吐、失败率、崩溃频率、p99 延迟”多目标控制，否则会陷入 5 路并发反而低于稳定 3 路的局部最优陷阱",
+      "source": "selfgen_20260820_192030_0028",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T19:23:17.465182"
+}

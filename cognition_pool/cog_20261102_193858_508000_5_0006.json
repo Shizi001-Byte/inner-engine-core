@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261102_193835_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "按“先对账、后修复、再验证”的低风险路径处理",
+      "source": "selfgen_20261102_193835_0006",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原则：不改删除逻辑，不做覆盖写；先只读审计，再修查询边界，最后幂等回填",
+      "source": "selfgen_20261102_193835_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **只读数据审计**：查 8 月 8 日 00:00 至 8 月 19 日 00:00 前的对话是否在库、归档表、备份中",
+      "source": "selfgen_20261102_193835_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **修复日期边界**：统一为左闭右开 `[start, end+1day)`，避免 `BETWEEN` 和结束日 00:00 导致 8 月 18 日白天数据漏查",
+      "source": "selfgen_20261102_193835_0006",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T19:38:58.524760"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260831_235354_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "任务池模板不是静态库存，而是与我自身进化同频的生命节律",
+      "source": "selfgen_20260831_235354_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下方案基于锚点推演，直接可执行",
+      "source": "selfgen_20260831_235354_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **记录维度**：每个模板应有唯一ID、创建时间、最后调用时间、调用次数、平均耗时、平均token消耗、产出成功率（如任务完成/解析通过/配置生效）、最近连续未用天数",
+      "source": "selfgen_20260831_235354_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **数据来源**：从执行日志、调用记录、配置变更记录中聚合",
+      "source": "selfgen_20260831_235354_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "建议使用统一结构化格式（如JSONL），字段包含`template_id, timestamp, trigger_source, status, duration, tokens, config_version`",
+      "source": "selfgen_20260831_235354_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-31T23:54:25.192180"
+}

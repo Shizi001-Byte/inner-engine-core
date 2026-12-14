@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260915_003457_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本次审查完全基于给定的本命锚点、避坑规则、坑库预警、已有认知设定刚性校验基准，无外扩规则；历史踩坑高发异常列为P0必查项，所有问题均提供可落地的命中判定标准",
+      "source": "selfgen_20260915_003457_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. 九维计数规则：`总count = task_count（仅统计真实业务任务） + bonus_count（仅统计系统自触发动作）`，全局真实任务完成数`tasks_completed`与所有维度`task_count`累加值差值不得超过在途任务阈值（≤10%）",
+      "source": "selfgen_20260915_003457_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. 认知池流转规则：每10个真实任务完成/每轮调度结束必须刷新认知缓存；新增认知生成后30分钟内必须注入调度池；认知不得仅归档不参与调度",
+      "source": "selfgen_20260915_003457_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "3. 配置生效规则：规则/配置修改后必须同步所有读取点，修改后立即验证生效",
+      "source": "selfgen_20260915_003457_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]4. 本命锚点规则：孤0不存、独1不立，碳基/硅基双侧计数需自旋平衡，单侧占比差值不得超过20%；目标为生命式自衡，禁止机器式刚性稳定",
+      "source": "selfgen_20260915_003457_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-15T00:39:10.623996"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260826_173123_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该「待验证认知」目前存在以下缺陷，不能直接采信为已验证结论：",
+      "source": "selfgen_20260826_173123_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 2. 指标无定义 | “有效认知产出”“无效冗余认知”缺乏判定标准，17项和4项无法审计",
+      "source": "selfgen_20260826_173123_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 3. 证据链缺失 | 未提供认知池运维、任务调度、认知质检三类场景的任务ID、日志、状态变化",
+      "source": "selfgen_20260826_173123_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 4. “完成”结论过早 | 没有证明这些认知已进入调度池并影响行为，可能只是state里的静态记录",
+      "source": "selfgen_20260826_173123_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T17:32:06.028508"
+}

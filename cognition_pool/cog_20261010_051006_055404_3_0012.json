@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261010_050143_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "严格贴合给定底层规则，不做脱离认知的冗余设计：",
+      "source": "selfgen_20261010_050143_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **孤0不存，独1不立**：废弃两份独立硬编码的分离结构，也不做无校验的单点配置，采用「本体（阴）+派生索引（阳）」的阴阳互锚结构，双向校验、同步自旋",
+      "source": "selfgen_20261010_050143_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **修生命自衡，非机器稳定**：摒弃机器式固定超时一刀切，增加心跳续期、错配兜底、梯度降级的自衡机制，优先保障重度任务存活",
+      "source": "selfgen_20261010_050143_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **对齐历史避坑经验**：强制锚定B-Turbo模型300s、A模型600s基准超时，全配置解析链路加`try-except`兜底，从根源避免同类故障复现",
+      "source": "selfgen_20261010_050143_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **舍形存神，练假修真**：以「超时配置框架、心跳机制」为假之方法论，以任务成功率提升、算力浪费减少、工程稳定性落地为真之产出",
+      "source": "selfgen_20261010_050143_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-10T05:10:06.070124"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260925_194755_0020",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 两套独立配置无强绑定：`TASK_CONFIG`存任务元数据/重度等级，`TASK_TIMEOUT_MAP`独立维护超时阈值，人工修改时漏改、错改无拦截",
+      "source": "selfgen_20260925_194755_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 读取点分散：调度器、超时终止器、重试组件多端读取不同配置源，无统一入口",
+      "source": "selfgen_20260925_194755_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 无校验兜底：配置发布、运行时均无一致性校验，解析失败直接拿短超时默认值，导致重度任务被误杀",
+      "source": "selfgen_20260925_194755_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 无动态平衡机制：硬超时规则无弹性，符合「机器式稳定」而非「生命式自衡」要求",
+      "source": "selfgen_20260925_194755_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-25T19:51:34.749387"
+}

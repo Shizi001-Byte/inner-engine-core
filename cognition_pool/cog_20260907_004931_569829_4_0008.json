@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260907_004704_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原认知仅描述了表层故障现象，未触达本质违规，且存在工程实现、底层逻辑两层缺陷：",
+      "source": "selfgen_20260907_004704_0008",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "- **配置硬编码违规**：timeout参数写死为全局常量，未从state读取，和「熔断冷却配置不生效」坑同源——碳基/调度侧修改配置后完全不生效，只能用默认值",
+      "source": "selfgen_20260907_004704_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **模型适配缺失**：timeout未与官方model_id绑定，pro/turbo/light型号混用时时长错配，和「B模型型号错配」坑同源——深度推理模型用轻量模型的300s阈值，人为放大超时率",
+      "source": "selfgen_20260907_004704_0008",
+      "type": "eng",
+      "density": 0.646,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.99,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **状态码体系缺失**：熔断后无细分错误标签，统一标记「未知」，导致失败数据无法沉淀复用，和「认知池只进不出」坑同源——超时记录变成静态垃圾数据，无法优化后续调度",
+      "source": "selfgen_20260907_004704_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T00:49:31.584382"
+}

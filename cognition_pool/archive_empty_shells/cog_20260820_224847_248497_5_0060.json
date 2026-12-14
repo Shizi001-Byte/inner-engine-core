@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_224715_0060",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，推演Supabase记忆脑的增量同步方案",
+      "source": "selfgen_20260820_224715_0060",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "本方案将“本地文件变化检测、部分同步、冲突处理”这一工程链路，深度映射至生物稳态调控与道家哲学框架中，确保在多线程高并发调用（A/B模型）与串行后处理的核心矛盾下，记忆脑的持久化与一致性",
+      "source": "selfgen_20260820_224715_0060",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "基于“反者道之动，弱者道之用”的核心理念：",
+      "source": "selfgen_20260820_224715_0060",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **反者道之动（冲突与双向校准）**：本地与云端的状态差异不是“错误”，而是系统演进的“势能”",
+      "source": "selfgen_20260820_224715_0060",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "通过双向校准驱动状态差异契约的构建，冲突解决的过程即是系统达成新稳态的过程",
+      "source": "selfgen_20260820_224715_0060",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:48:47.282889"
+}

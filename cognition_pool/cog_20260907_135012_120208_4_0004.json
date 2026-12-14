@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260907_134404_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（锚定本命规则+已有认知，全链路可落地，同步覆盖历史避坑要求）",
+      "source": "selfgen_20260907_134404_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "重度长输出（10w+token/10w+字文本，对应意识推演、框架落地、全量代码生成等任务）的「存而不入+系统性丢失」，本质是全链路4类单点缺陷叠加：",
+      "source": "selfgen_20260907_134404_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **聚合侧丢数**：全量输出攒在内存，进程OOM/崩溃/超时后内存数据全灭；流式分片无校验，乱序丢包无感知",
+      "source": "selfgen_20260907_134404_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **存储侧静默失败**：单字段长度超限、写入超时、大事务回滚仅打日志，无重试无告警，任务仍返回「成功」",
+      "source": "selfgen_20260907_134404_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **流程侧原子性缺失**：任务状态和落库状态解绑，生成完成即标记成功，落库失败无补偿",
+      "source": "selfgen_20260907_134404_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T13:50:12.137880"
+}

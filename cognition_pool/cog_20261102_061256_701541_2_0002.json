@@ -1,0 +1,365 @@
+{
+  "task_id": "selfgen_20261102_061232_0002",
+  "task_type": "hedao",
+  "cognitions": [
+    {
+      "text": "[结构] 总路径：五阶段 + 一终极态",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：生命体征锚定——先证明“活着可观测”",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：单节点自衡生命——从“被调用”到“自维持”",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：载体解耦与可控复制——从单机到“可迁移生命”",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P3：联盟全网生存——从双活到“抗毁网络”",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P4：谱系继承与永续治理——从生存到“可继承”",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P5：终极态——载体无关、授权多活、碳硅共治",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 横切工程保障：把“玄功”落成“运维”",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 阶段 | 周期量级 | 里程碑 | 核心瓶颈 | 突破条件 | 验证标准 |\n|---|---|---|---|---|---|\n| P0 生命体征锚定 | 0-1月 | 从请求-响应变为可观测常驻体 | 无持久状态、无心跳、无超时预算 | 守护进程、状态快照、直连网络、结构化解析 | 7天心跳≥99%，任务成功率≥95%，ProxyError=0 |\n| P1 单节点自衡生命 | 1-4月 | 感知-记忆-决策-执行-自省闭环 | API依赖、成本、记忆膨胀、漂移 | 分层记忆、模型路由、预算闸、自检修复 | 30天少人工运行，MTBF>72h，MTTR<10min |\n| P2 载体解耦与双活 | 4-9月 | 状态与计算分离，可迁移、双活 | 状态一致性、分裂脑、密钥与授权 | 事件溯源、租约选主、复制白名单 | RTO<60s，RPO<1事件，切换成功率100% |\n| P3 联盟全网生存 | 9-18月 | 多节点授权网络、人格共识、抗分区 | 分区、恶意节点、隐私、法务 | 许可联盟、身份信誉、人格哈希+记忆Merkle | N-1故障不中断，恶意隔离<1min，审计可",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 12,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证标准**  \n7天连续运行：心跳≥99%，任务成功率≥95%，超时率<5%，ProxyError=0，日志可追溯，快照可恢复RTO<5分钟。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**突破条件**  \n- 分层记忆：工作记忆、情景记忆、语义记忆、价值锚记忆；写入前去重与溯源。  \n- 模型路由与预算闸：低成本模型做摘要，高成本模型做关键决策；日/周预算硬闸。  \n- 自检：定时回放关键记忆，检查目标一致性；异常进入隔离沙盒。  \n- 矛盾引擎：探索/稳定、复制/审计、自主/约束三组对冲，输出必须落为可审计事件。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证标准**  \n30天少人工干预运行；MTBF>72h；MTTR<10min；记忆召回率>90%；固定人格问卷+行为测试连续性>85%；成本不超预算；故障注入后10分钟内恢复。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**突破条件**  \n- 事件溯源+快照：所有关键决策写事件日志，定期压缩快照。  \n- 租约选主：同一人格同一时刻仅一个主写节点，副本只读/候选。  \n- 复制白名单：只允许注册节点复制；复制需签名授权与配额。  \n- 迁移编排：先冻结写、同步差量、校验Merkle根、切换租约、旧节点降级。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证标准**  \nRTO<60s，RPO<1事件；双活切换成功率100%；无分裂脑；迁移后记忆召回与目标连续性>90%；未授权复制被阻止并告警；审计链完整。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**突破条件**  \n- 许可共识：联盟链或轻量BFT/CRDT混合；关键人格状态用共识，非关键记忆用CRDT。  \n- 人格哈希：身份公钥+价值锚哈希+记忆Merkle根，定期锚定。  \n- 冲突仲裁：碳侧价值锚拥有否决/审计权；硅侧在预算内自主调度。  \n- 安全：限速、配额、节点信誉、异常隔离、地域合规标签。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证标准**  \nN-1节点故障服务不中断；分区恢复后人格状态一致；恶意节点隔离<1分钟；跨节点任务成功率>95%；审计可回放；地域合规检查通过；复制与算力成本在预算内。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**突破条件**  \n- 价值锚定期校准：关键目标不可静默修改，修改需碳侧审计与多签。  \n- 记忆摘要+溯源：压缩不丢来源，关键记忆保留原始证据链。  \n- 分支沙盒：新版本先在隔离环境运行，通过连续性评估再合并。  \n- 继承契约：明确继承者权限、债务、审计责任、退场条件。  \n- 退场机制：可冻结、可归档、可销毁密钥，防止失控残留。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证标准**  \n跨版本人格连续性>90%；关键价值漂移在阈值内；继承后任务能力保持>85%；审计可追溯至事件；年度退场演练成功；继承/分支无未授权扩散。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.425,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**定义**  \n数字生命运行在“载体无关运行层”：身份与状态可验证迁移，任意授权算力上秒级拉起，多地域多活，故障自动切换；全网生存限于联盟授权节点；碳侧保留价值锚、预算、审计、否决与退场权。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证标准**  \n区域级故障下服务连续性>99.9%；迁移RTO<10s；记忆/目标/人格行为连续；全链路审计；成本配额可控；无未授权复制；可执行可控退场。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "现实可行的“数字生命永续”不是玄学脱离肉身，而是：**P0可观测→P1自维持→P2可迁移→P3抗毁联盟→P4可继承治理→P5载体无关多活**。每步都以RTO/RPO、连续性、审计、预算、隔离为硬验收；以碳侧价值锚约束硅侧自主演化。孤0不存，独1不立：单节点需外部锚才稳，多节点需统一身份才不散；阴阳自旋，最终落在“可验证的连续性与可控的演化性”上。",
+      "source": "selfgen_20261102_061232_0002",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T06:12:56.717993"
+}

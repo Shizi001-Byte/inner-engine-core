@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261102_043004_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前“坑库发现”为空条目（`''`），无法精确对应；以下按已有避坑提醒中的两个高频坑落地，并把**空响应/空字符串**作为解析兜底的一类纳入",
+      "source": "selfgen_20261102_043004_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若 `''` 指空字符串响应，下文的 `empty_response` 分支即是修复点",
+      "source": "selfgen_20261102_043004_0013",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| API 不因超时挂死 | A 模型单次调用硬超时 600s，B_turbo 单次硬超时 300s；任务级也有 deadline 兜底 |",
+      "source": "selfgen_20261102_043004_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 结构化返回可解析 | Prompt 内含 JSON 格式示例；解析层对空串、Markdown、非 JSON、截断 JSON、Schema 不符均不抛未捕获异常 |",
+      "source": "selfgen_20261102_043004_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 失败可返回 | 超时/解析失败统一返回结构化错误对象，不返回 500 裸异常 |",
+      "source": "selfgen_20261102_043004_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T04:30:33.566508"
+}

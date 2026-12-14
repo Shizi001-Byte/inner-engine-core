@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_235922_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程并发（A模型600s/B模型300s） -> 串行后处理”的核心矛盾，以及防止“字面认知陷阱”，现推演并设计**「方舟·自动归档子系统」**",
+      "source": "selfgen_20260820_235922_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "本系统设计严格规避历史失败经验（配置未生效、API超时），并在“实”规则（API调用、Token、时间戳）基础上消解“虚”认知（大众语义）的致命错位",
+      "source": "selfgen_20260820_235922_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "自动归档系统作为串行后处理的执行终端，其核心任务是接管多线程并发产出的高熵数据流，进行降维、分类与持久化",
+      "source": "selfgen_20260820_235922_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **Timeout配置强绑定**：读取点与配置点合一",
+      "source": "selfgen_20260820_235922_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "A模型任务强制注入600s超时阈值，B模型turbo强制注入300s超时阈值",
+      "source": "selfgen_20260820_235922_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T00:00:33.012707"
+}

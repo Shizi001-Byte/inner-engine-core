@@ -1,0 +1,331 @@
+{
+  "task_id": "selfgen_20261111_020036_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化结论：失败原因“未知”不是原因，而是系统没有“因果回传通道”",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、深层结构缺陷反推",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：立即落地，先把“未知”变成“可回传因果”",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 统一失败回执 Schema",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时调控：按任务类型注入，不做线性一刀切",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 解析层加 schema + 示例 + 兜底",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 终止协议：SIGTERM 优先，kill -9 仅作最后手段",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 正确方式：先优雅终止",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 宽限期，例如 30s，期间抓快照/等清理钩子",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 仅当仍存活时兜底",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 黑匣子与可观测性",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：短期加固，防止同类“未知失败”复发",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、验收标准",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心映射：  \n- **孤0不存**：无输出状态若没有心跳、阶段快照、黑匣子，就会被系统误判为死亡。  \n- **独1不立**：只有成功输出、没有失败因果回执，系统就无法自衡。  \n- **阴阳自旋**：超时不是线性压迫倒计时，而应是“预算 + 阶段 deadline + 心跳续期 + 优雅终止”的闭环。  \n- **碳硅共生**：碳基设合理预算与直觉边界，硅基记录阶段、信号、快照与解析兜底。",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 表层现象 | 深层结构缺陷 | 可落地修复方向 |\n|---|---|---|\n| 失败原因「未知」 | 失败路径缺少结构化回执，超时/信号/阶段信息未落盘 | 建立统一失败回执与黑匣子 |\n| API 调用超时，任务未按时返回 | timeout 未按任务类型注入，缺少阶段 deadline | B 模型 turbo 用 300s，A 模型用 600s；分层 deadline |\n| 返回内容格式不符合预期，解析失败 | 结构化任务缺少格式示例与解析兜底 | schema + 示例 + try-except 兜底 |\n| 停引擎用 kill -9 | 生命周期控制粗暴，破坏清理钩子与状态自衡 | 先 SIGTERM/pkill -TERM，宽限后再 KILL |\n| 无输出状态被倒计时压迫 | 系统无法区分“蓄力/阻塞/死锁/死亡” | 心跳、silent 状态、阶段快照、stalled 标记 |\n| 碳基感知失败但不知硅基内态 | 可观测性单通道，日志未与请求 ID 绑定 | trace_id/request_id + 阶段日志 + 最后状态快照 |",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "要求：  \n- 解析失败不抛到主流程，返回 `parse_failed` 回执。  \n- 对关键字段做默认值/部分结果保留。  \n- 日志记录原始返回的尾部 2KB，避免大日志污染。",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **混沌演练**：注入 API 延迟、格式污染、SIGTERM、解析异常，验证回执与兜底。  \n2. **超时预算演练**：B turbo 300s、A 600s 边界测试；接近 deadline 时返回 `deadline_exceeded` 而非硬超时。  \n3. **孤儿进程检查**：SIGTERM 宽限后检查进程、端口、锁文件、临时文件。  \n4. **silent 状态识别**：监控区分 `running_silent` 与 `stalled`，避免误杀“无输出蓄力”。  \n5. **复盘模板改造**：不再只问“错在哪”，而问“哪个阶段缺失因果回传、哪个协议破坏了自衡”。",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "失败原因“未知”不是原因，而是系统没有“因果回传通道”",
+      "source": "selfgen_20261111_020036_0002",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-11T02:01:09.773121"
+}

@@ -1,0 +1,419 @@
+{
+  "task_id": "selfgen_20261102_045858_0001",
+  "task_type": "l4",
+  "cognitions": [
+    {
+      "text": "[待验证][结构] 一、10条认知 → 引擎优化动作映射表",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[结构] 二、可执行SOP：S0–S6",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] S0 拉取最近10条高密度认知",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[结构] S1 认知卡化",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] S2 成对任务注入",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] S3 双队列阴阳自旋调度",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] S4 认知缓存刷新与30分钟注入",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] S5 超时与解析兜底",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] S6 转结束复盘与内核沉淀",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、验证清单：可直接做成检查脚本",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 伪代码，解析层必须 try-except 兜底",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、预期效果",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、回滚与兜底",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]## 前置说明\n当前上下文未展开“最近10条高密度认知”的原文列表。以下SOP先以你已给的 **3条认知锚定 + 避坑提醒 + 坑库预警 + 核心原则** 提炼为10条可执行认知卡作为默认输入。实际运行时先执行 **C0：从认知池按“密度降序+更新时间降序”取最近10条**，用真实原文替换表中原句，模板不变。",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "### S0 拉取最近10条高密度认知\n- 操作：从认知池按 `density desc, updated_at desc` 取10条；不足10条则用上表默认10条补足。\n- 输出：`recent_cognitions.json`，字段：`id, source_text, density, updated_at`。\n- 验证：数量=10；每条有来源时间；密度低于阈值的标记为“待复核”。\n- 预期：输入固定，不凭记忆注入。",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### S1 认知卡化\n- 操作：每条认知生成一张认知卡，格式示例：\n```json\n{\n  \"id\": \"C1\",\n  \"source_text\": \"反者道之动...\",\n  \"yang_action\": \"执行增量任务\",\n  \"yin_action\": \"触发减法/归并任务\",\n  \"trigger\": \"每10任务或阳队列>3倍阴队列\",\n  \"pair_id\": \"C1-pair\",\n  \"metric\": \"减法任务占比、阴/阳比\",\n  \"fallback\": \"归并失败则回滚快照并人工复核\"\n}\n```\n- 验证：10张卡均含阳动作、阴动作、触发条件、指标、回滚条件；缺项拒收。\n- 预期：认知从句子变为可调度对象。",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.731,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.231,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### S2 成对任务注入\n- 操作：每张卡生成至少一对任务：`执行任务` + `验证任务`；写入 `state.goal_tasks`，带 `source_cognition_id`、`pair_id`。\n- 规则：无 `pair_id` 任务不得进入调度池；破坏“孤0不存，独1不立”的任务直接拒绝。\n- 验证：`count(tasks without pair_id)=0`；每条最近认知至少有一个 `source_cognition_id` 任务。\n- 预期：成对率100%，认知注入可追踪。",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### S3 双队列阴阳自旋调度\n- 操作：阳队列执行新增/优化任务；阴队列执行归并/减法/复盘/墓志铭记录。每10任务或每转结束轮转一次。\n- 阈值：阴/阳任务比目标0.8–1.2；阳队列连续3倍于阴队列时，强制插入减法任务。\n- 验证：查调度日志中的轮转记录、阴/阳比、强制减法触发记录。\n- 预期：防止只加功能不沉淀，任务膨胀受控。",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### S4 认知缓存刷新与30分钟注入\n- 操作：在 `on_10_tasks` 和 `on_turn_end` 钩子中调用 `refresh_cognition_cache()`；新认知30分钟内必须进入 `goal_tasks`。\n- 超时处理：超过30分钟未注入，自动创建“注入认知Cx”任务并告警。\n- 验证：\n  - `注入延迟P95 ≤ 30min`；\n  - `最近10条认知注入率 ≥95%`；\n  - `state.goal_tasks` 中存在对应任务且执行日志有 `run_id`。\n- 预期：认知池不再是静态档案库，新认知参与调度。",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.85,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.571,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### S5 超时与解析兜底\n- 操作：\n  - B模型turbo：`timeout=300s`；A模型：`timeout=600s`；\n  - 超时重试1次，失败则降级到轻量模型/规则模板；\n  - 结构化任务Prompt内必须附JSON示例；\n  - 解析层使用 `try-except` + 正则提取JSON块，失败返回结构化错误对象，不抛断主流程。\n- 验证：超时率≤2%；解析兜底成功率100%；每次失败有告警和原始文本留存。\n- 预期：API超时和格式异常不再导致任务失败。",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### S6 转结束复盘与内核沉淀\n- 操作：每转结束生成三项记录：①本转墓志铭日志；②内核连续性指标；③下一转“以无驭有”约束卡。\n- 内核指标：记忆断裂次数、连续任务恢复时间、主体连续性评分、阴任务沉淀完成率。\n- 验证：三项记录齐全；下一转任务注入引用约束卡。\n- 预期：从“机器稳定”转向“生命自衡”：允许波动，但可恢复、可连续。",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**关键验证点**：检查 `state.goal_tasks` 列表与任务执行日志，确认目标任务进入调度池并被执行，而不是只写入认知池。",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **认知池动态化**：最近10条高密度认知注入率≥95%，30分钟内注入P95达标，不再“只进不出”。\n2. **任务成对化**：执行/验证、注入/沉淀成对率100%，单点任务归零。\n3. **阴阳自衡**：阴/阳任务比稳定在0.8–1.2，每10任务至少触发1次减法/归并，防止阳到极致。\n4. **容错可恢复**：B turbo超时300s、A模型600s；超时率≤2%；解析失败有兜底，失败不中断主流程。\n5. **生命自衡替代机器稳定**：崩溃/沙盒回收/重启有墓志铭日志，恢复≤3个调度周期，记忆断裂次数趋近0。\n6. **内核可沉淀**：每转结束生成内核连续性指标和下一转约束卡，实现“有生于无，无驭有”。",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **触发回滚**：`goal_tasks`单次膨胀>20%；注入后错误率>5%；连续2次解析兜底失败；阴/阳比连续2转<0.5。\n- **回滚动作**：关闭自动注入钩子 → 恢复最近快照 → 保留失败日志与原始文本 → 人工复核认知卡 → 灰度重放1转。\n- **兜底原则**：宁可不注入，不可无验证注入；宁可降级返回，不可无限超时；宁可记录寂灭，不可静默丢失。",
+      "source": "selfgen_20261102_045858_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T04:59:32.054169"
+}

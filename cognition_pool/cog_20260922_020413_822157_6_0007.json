@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260922_020016_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 两个平级配置是「独1分立」，无阴阳联动，不符合**孤0不存、独1不立**；",
+      "source": "selfgen_20260922_020016_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 碳基人工操作与硅基调度执行之间无自动握手，信息断层，是「碳基直觉与硅基算力缺少物理握手协议」在配置层的具体表现；",
+      "source": "selfgen_20260922_020016_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 靠人工规范保证一致性是「机器式刚性稳定」，无自衡能力，一旦人工出错直接触发故障",
+      "source": "selfgen_20260922_020016_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "所有验证均强制检查`state.goal_tasks`与任务执行日志，和坑库验证要求对齐，分三层覆盖全链路：",
+      "source": "selfgen_20260922_020016_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "① 提取`TASK_CONFIG`全量task_id集合A、`TASK_TIMEOUT_MAP`全量key集合B，计算双向差集：`A-B`为漏配任务，`B-A`为冗余脏配置；",
+      "source": "selfgen_20260922_020016_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T02:04:13.838579"
+}

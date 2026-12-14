@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-10-29T03:49:14.960488",
+  "title": "AI项目分析（11个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **JetBrains/thinkrail** [TypeScript]\n   Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need\n\n2. **elayadesign/ai-design-skills**\n\n3. **obra/superpowers** [Shell]\n   An agentic skills framework & software development methodology that works.\n\n4. **macro-inc/macro** [Rust]\n   Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.\n\n5. **Nutlope/hallmark** [CSS]\n   Anti-AI-slop design skill for Claude Code, Cursor, and Codex.\n\n6. **pbakaus/impeccable** [Rust]\n   The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\n\n7. **makecindy/cindy** [TypeScript]\n   Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。\n\n8. **nightly-labs/openbot** [TypeScript]\n   A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser\n\n9. **togg53192-cmd/jailbreaks**\n   LIST OF ALL MY JAILBREAKS\n\n10. **expo/skills** [Shell]\n   A collection of AI agent skills for working with Expo projects and Expo Application Services\n\nAI项目占比: 11/14 = 78.6%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "JetBrains/thinkrail",
+    "elayadesign/ai-design-skills",
+    "obra/superpowers",
+    "macro-inc/macro",
+    "Nutlope/hallmark",
+    "pbakaus/impeccable",
+    "makecindy/cindy",
+    "nightly-labs/openbot",
+    "togg53192-cmd/jailbreaks",
+    "expo/skills"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261102_052020_0022",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知“全局搜索‘所有 API/全部接口/任何 API/统一解析/统一超时/统一重试’等表述”本身不是缺陷；真正的缺陷是：",
+      "source": "selfgen_20261102_052020_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**把异构 API 当成同构接口，用裸全局 timeout/retry/parser/proxy 策略一刀切",
+      "source": "selfgen_20261102_052020_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复方向不是删掉“统一”，而是降维为：**统一治理入口 + 分 API 注册表 + 适配器隔离 + 配置生效校验 + 灰度回滚**",
+      "source": "selfgen_20261102_052020_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]'所有\\s*API|全部接口|任何\\s*API|统一解析|统一超时|统一重试|universal\\s*(timeout|retry|parser)|global\\s*(timeout|retry|parser)' \\",
+      "source": "selfgen_20261102_052020_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-02T05:20:39.276157"
+}

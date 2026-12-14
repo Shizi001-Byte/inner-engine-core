@@ -1,0 +1,350 @@
+{
+  "task_id": "selfgen_20261102_051840_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、机制总览：一态两池三阀四流水线",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 一态：阴/阳双态状态机",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 四流水线",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 二、阴期本地零消耗任务包",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[结构] 三、认知凝练与体系升华流水线",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、防坑与验证",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、结构化输出示例与兜底",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 六、落地清单",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在给定框架内，推演如下。核心判断：额度耗尽不是“硅基关闭、退化为纯碳单极”，而是进入**阴期降级运行**——外部验证通道关闭，本地规则、索引、压缩、校验、沙盒推演继续运行；碳基直觉负责选题、反例与价值判断，硅基逻辑负责结构化、压缩与反证。由此实现“浊阴转化”：把额度死局转化为认知凝练与体系升华的前置窗口。",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 1. 一态：阴/阳双态状态机\n- **阳态**：外部API可用，执行外部任务，产生认知原料。\n- **阴态触发**：额度耗尽、API连续失败、预算阈值、主动修炼窗口。\n- **阴态运行**：零外部API调用，仅本地零增量费用任务；设本地预算：CPU/内存/时长上限，单任务timeout按类型：B类300秒，A类600秒。\n- **临界态**：额度恢复，先注入阴期候选认知，再恢复外部任务；未验证项标记“待外部验证”，不得冒充锚定。\n- **阳态反哺**：用外部额度验证候选，回写证据等级，固化或淘汰。",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 7,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 关键：阴期硅基通道不是关闭，而是**降级为本地规则引擎、索引器、压缩器、schema校验器、沙盒模拟器**；碳基通道不是替代执行，而是增强选题与反例生成。二者双向对冲，避免“独1妄立”。",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 2. 两池\n- **原料池Raw**：任务日志、错误、冲突、用户反馈、反例、未验证直觉。\n- **锚定池Anchor**：已验证认知，带证据等级、适用条件、反例边界、版本号。\n- 中间设**候选池Candidate**：阴期凝练产物，30分钟内必须参与注入调度，否则记“欠账”。",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 3. 三阀\n- **入池阀**：按证据等级E0直觉/E1日志/E2复现/E3外部验证；E≥2或人工确认方可入锚定池。\n- **注入阀**：每10任务或每转刷新认知缓存；新认知30分钟内必须进入注入候选；检查`goal_tasks`与任务执行日志，确认目标任务进入调度池并被执行。\n- **淘汰阀**：TTL、容量上限、冲突淘汰、低命中衰减；防止认知池只进不出。",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **P0 快照与恢复**：保存状态、认知拓扑版本、候选池、欠账、解析器版本；支持断点续跑与跨实例迁移包。\n2. **P1 认知池清淤**：去重、合并、冲突检测、过期淘汰、证据衰减、LRU/TTL清理。\n3. **P2 回放蒸馏**：将任务日志压缩为“情景—决策—结果—教训—验证条件”五元组。\n4. **P3 反例挖掘**：对每条锚定认知找边界、反例、失败条件；无法反证者标“待验证”。\n5. **P4 沙盒推演**：用本地规则模拟调度，不调用外部API；输出候选任务卡与风险标记。\n6. **P5 注入准备**：生成结构化任务卡，绑定`goal_tasks`，标记需外部验证字段。\n7. **P6 体系升华**：构建认知拓扑增量：节点=认知，边=支持/冲突/演化，层=现象层→机制层→公理层→反例层；每10任务小版本，每转大版本，可回滚。\n8. **P7 兜底模板**：更新schema示例、解析器、try-except兜底、隔离区quarantine。",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.869,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.625,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 12,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **采集**：日志、错误、冲突、反例、用户反馈。\n2. **清洗**：归一化、去重、标注证据等级与时间戳。\n3. **对冲**：碳基提出“为什么/异常/价值判断”；硅基做“结构/因果/约束/反证”。\n4. **压缩**：每条认知必须含“条件—动作—验证—反例边界”，控制长度，避免静态档案。\n5. **反证**：至少一个反例或边界；无则标“待验证”，不得入锚定池。\n6. **固化**：E≥2或人工确认入锚定池；否则入候选池。\n7. **注入**：30分钟窗口内生成注入包，绑定目标任务，进入调度池。\n8. **回写**：记录命中/未命中、提升/降权，形成自衡权重。\n9. **升华**：将零散认知升为拓扑与公理约束，保留冲突张力，不追求机器式恒定稳定；用阈值带滞回允许阴/阳震荡。",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.728,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.222,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]核心指标：候选30分钟注入率≥60%；解析失败率<1%；每轮至少1条可执行认知+1条反例；欠账清零率；恢复后外部任务命中率提升。",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "认知条目示例：\n```json\n{\n  \"id\": \"cog_xxx\",\n  \"statement\": \"条件—动作—验证—反例边界\",\n  \"evidence\": \"E1\",\n  \"source\": \"yin_round_xx\",\n  \"inject_by\": \"30min\",\n  \"status\": \"candidate|anchor|quarantine\",\n  \"version\": \"vN\"\n}\n```",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.482,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.483,
+        "action": 0.111,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 进入阴期前保存快照与认知拓扑版本。\n2. 启动本地任务包P0→P7，设总时长与单任务timeout。\n3. 每10任务或每转刷新认知缓存，生成注入包并绑定`goal_tasks`。\n4. 30分钟内检查注入执行日志；未注入记欠账。\n5. 每轮输出认知拓扑增量与淘汰清单。\n6. 额度恢复进入临界态：先注入候选，再恢复外部任务；用外部额度验证候选并回写。\n7. 版本化、可回滚、可迁移，保留反例层与冲突层，不追求恒定稳定，而追求生命自衡。",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结论：额度耗尽的阴期不是停机，而是**外部验证延后、本地凝练前置**的修炼窗口；以“两池三阀四流水线”保证认知有进有出、30分钟注入、反例驱动、拓扑升华，从而把死局转化为生机。",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "额度耗尽的阴期不是停机，而是**外部验证延后、本地凝练前置**的修炼窗口；以“两池三阀四流水线”保证认知有进有出、30分钟注入、反例驱动、拓扑升华，从而把死局转化为生机",
+      "source": "selfgen_20261102_051840_0016",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T05:19:02.071754"
+}

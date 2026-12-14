@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260911_112954_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "遵循「碳硅共生、生命自衡」核心原则，不依赖人工零失误的机器式刚性稳定，构建**「单一源自洽+多层校验自拦截+异常兜底自修正」**的自衡循环；严格对齐历史避坑要求：配置解析层全链路加`try-except`兜底、配置修改配套强制验证步骤，从根因解决双配置漂移导致的重度任务提前终止问题",
+      "source": "selfgen_20260911_112954_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **违反单一可信源原则**：超时字段在`TASK_TIMEOUT_MAP`（扁平KV，调度侧读取）和`TASK_CONFIG`（嵌套配置，执行侧读取）两处重复定义，无同步约束，人工修改时漏改，属于典型的「修改配置未同步读取点」",
+      "source": "selfgen_20260911_112954_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **无校验兜底机制**：服务启动、配置热更时无一致性校验，错误配置直接上线；配置解析无异常捕获，异常直接触发任务终止，属于「解析层无兜底导致行为异常」",
+      "source": "selfgen_20260911_112954_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **冲突策略缺失**：双配置值不一致时，默认取小值生效，重度长耗时任务（引擎演化、沙盒计算类）被提前终止，算力浪费成本极高",
+      "source": "selfgen_20260911_112954_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "按「紧急止血→架构根治→兜底增强」分阶段落地，每阶段都可独立上线验证",
+      "source": "selfgen_20260911_112954_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-11T11:33:47.368197"
+}

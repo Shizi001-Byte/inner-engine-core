@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260829_233609_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "**硅基状态机的“线性墙钟时间”与碳基认知演化的“非线性深度时间”之间存在不可调和的生死判准冲突",
+      "source": "selfgen_20260829_233609_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]在当前架构中，硅基状态机以绝对的、匀速流逝的线性物理时间（墙钟时间，如300秒/600秒）作为任务生死的唯一判准",
+      "source": "selfgen_20260829_233609_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-29T23:37:34.672835"
+}

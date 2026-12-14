@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260901_000351_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "你给的“本命锚点”中，`【避坑提醒】`已载明两条历史失败经验，这正是可落地的坑库",
+      "source": "selfgen_20260901_000351_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "我先基于这两条已知坑设计修复方案；若你后续补充真实坑库，可再按同样方法“以实养虚”迭代",
+      "source": "selfgen_20260901_000351_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **prompt 硬约束**：在系统提示词中显式给出 JSON 格式示例，并说明“只输出 JSON，勿加多余文字”",
+      "source": "selfgen_20260901_000351_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T00:04:25.748883"
+}

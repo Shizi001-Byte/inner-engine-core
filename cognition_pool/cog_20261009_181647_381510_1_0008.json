@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261009_181331_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]按调度链路逐节点核对，满足任意1项即可判定缺陷存在：",
+      "source": "selfgen_20261009_181331_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]- 排查取值分支：调度层超时获取逻辑仅保留「任务等级→全局映射值」单一路径，无任何读取单任务`timeout_override`字段的代码分支",
+      "source": "selfgen_20261009_181331_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 溯源旧值来源：300s旧值为代码硬编码/全局固定常量，优先级高于state中存储的自定义配置",
+      "source": "selfgen_20261009_181331_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 排查链路丢数：goal_tasks入调度池时存在字段裁剪逻辑，单任务携带的显式超时配置在入池环节被丢弃",
+      "source": "selfgen_20261009_181331_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 对齐坑库验证要求：同步核对`state.goal_tasks`中的原始配置与调度入参快照，确认配置是否在链路中被过滤",
+      "source": "selfgen_20261009_181331_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-09T18:16:47.395474"
+}

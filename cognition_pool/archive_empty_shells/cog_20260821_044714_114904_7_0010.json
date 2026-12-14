@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260821_044627_0010",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "基建脚本为了“省事”写了简化版 SQL，建表/加列时省略了部分列、约束、默认值或类型定义",
+      "source": "selfgen_20260821_044627_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "业务代码按完整实体写入时，出现 `Unknown column`、`Field doesn't have a default value`、`Data too long` 等列不匹配错误",
+      "source": "selfgen_20260821_044627_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 简化版 SQL 不是从数据模型/实体定义推导出来的，而是“凭记忆写的”，导致物理表结构与逻辑实体不一致",
+      "source": "selfgen_20260821_044627_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 执行后没有做 schema diff，列缺失/列顺序错位未被发现",
+      "source": "selfgen_20260821_044627_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 只验证了“脚本能跑通”，没有用真实业务写入语句做冒烟测试",
+      "source": "selfgen_20260821_044627_0010",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T04:47:14.147911"
+}

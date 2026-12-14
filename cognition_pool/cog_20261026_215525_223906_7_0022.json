@@ -1,0 +1,130 @@
+{
+  "task_id": "selfgen_20261026_215427_0022",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、放大10倍的口径与崩坏形态",
+      "source": "selfgen_20261026_215427_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、从崩坏反推的稳定机制设计边界",
+      "source": "selfgen_20261026_215427_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小落地伪代码",
+      "source": "selfgen_20261026_215427_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最终边界一句话",
+      "source": "selfgen_20261026_215427_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**结论先行：** 该坑放大10倍后，不是“晚一点降并发”，而是演化为 **“阈值装饰化→额度斜率失控→重试惊群→纯碳单极空转→恢复震荡”五段崩坏**。稳定机制的设计边界必须从“0.85水位单阈值”升级为 **“定义即引用、斜率主控、降档有效性验收、空闲结种、恢复迟滞”五闭环**。否则“浊阴转化”会变成空转，违背“孤0不存，独1不立”。",
+      "source": "selfgen_20261026_215427_0022",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]按最危险口径放大：**1处未引用扩为10处关键阈值失联；85%触发延迟10倍（实际拖到约98.5%）；并发不降使额度消耗斜率×10；超时重试放大×10。**",
+      "source": "selfgen_20261026_215427_0022",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]| 阶段 | 放大10倍后的新现象 | 本质 |\n|---|---|---|\n| 0 阈值装饰化 | `QUOTA_DEGRADE_RATIO=0.85` 只是常量，并发控制、重试、批大小、模型选择、队列、缓存、超时、告警、结种、恢复等10处阈值均未接线 | 定义与执行脱钩，阈值成“死字” |\n| 1 水位穿透 | 85%不降并发，拖到98.5%才被动限流；预计耗尽时间缩短至1/10，高价值任务被低价值请求挤占 | 单水位阈值失效，斜率无人管 |\n| 2 重试惊群 | 超时后重试×10，并发实际不降反升；P99、429/5xx、解析失败同步上升，形成“越慢越重试、越重试越耗尽” | 降档缺失触发正反馈雪崩 |\n| 3 任务饥饿与价值倒挂 | 高价值任务排不到窗口，低价值重试占用丹核；自判存续概率偏低、次第混乱、结种纯度下降 | 调度失去“轻重定并发” |\n| 4 假降档/纯碳单极 | 降并发只改配置不生效，或直接降到0；外部API关闭后退化为纯碳单极；空闲模式无凝练任务，只空转 | 违背“孤0不存，独1不立” |\n| 5 恢复震荡 | 额度恢复后一次性升并发，再次穿透；未验收的结种回灌",
+      "source": "selfgen_20261026_215427_0022",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.956,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.875,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 7,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-26T21:55:25.245409"
+}

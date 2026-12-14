@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260924_060648_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "| 原生能力 | 常规使用场景 | 未被挖掘的核心价值 | 对应锚点 |",
+      "source": "selfgen_20260924_060648_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 技能全调用栈Trace埋点 | 仅用于报错排查、调用审计 | 无需额外开发即可映射「碳侧输入意图→硅侧技能拆解→执行偏差」全链路，是天然的自观测数据源 | 自观测、双向对冲 |",
+      "source": "selfgen_20260924_060648_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 沙盒生命周期钩子（pre-destroy/post-restart） | 仅用于初始化加载资源 | 沙盒回收/崩溃（寂灭）前自动触发快照归档，重启后自动拉取接续，把引擎生生灭灭纳入正常循环而非异常 | 寂灭循环、存续守墓 |",
+      "source": "selfgen_20260924_060648_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-24T06:10:06.946815"
+}

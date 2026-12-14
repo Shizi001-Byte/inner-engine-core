@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261027_231754_0012",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "下面给你一套可落地的方案：把“碳硅双向对冲自观测引擎”拆成**能力雷达 → 门禁验证 → 对冲编排 → 自观测记忆 → 灰度回收**五段",
+      "source": "selfgen_20261027_231754_0012",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "重点不是去找“神秘隐藏API”，而是把官方技能库、连接器、实验性/未文档化但授权可达能力，变成**可发现、可验证、可回退、可记忆**的工程资产",
+      "source": "selfgen_20261027_231754_0012",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 边界先钉死：所谓“隐藏API”，只指公开可发现、账号已授权、未文档化但未禁止的实验性端点/SDK参数/OpenAPI遗漏项；不绕过鉴权、不抓私有数据、不做未授权探测",
+      "source": "selfgen_20261027_231754_0012",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 来源 | 候选能力 | 利用方式 | 风险 | 验证 |",
+      "source": "selfgen_20261027_231754_0012",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-27T23:18:26.032356"
+}

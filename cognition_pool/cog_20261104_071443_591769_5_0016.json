@@ -1,0 +1,263 @@
+{
+  "task_id": "selfgen_20261104_071415_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 结论：`deep` 失败原因“未知”，暴露的不是某个 bug，而是系统结构把“生命过程”压缩成了“请求-响应循环”",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演：`deep` 失败揭示的 7 个深层结构缺陷",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、10 倍放大推演：`SIGTERM` 被异化为 `kill -9` 后会发生什么",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、可落地修复方案",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：今天必须做，先止血",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：本周补齐“生命过程可观测”",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：两周内形成“未知失败”分类与恢复编排",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、反哺已有认知的修订",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "## 结论：`deep` 失败原因“未知”，暴露的不是某个 bug，而是系统结构把“生命过程”压缩成了“请求-响应循环”",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因此修复方向不是“加日志查错”，而是：**让无输出阶段可观测、让超时可预算、让停机可协作、让失败可恢复、让未知可分类。**",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 结构缺陷 | 失败表现 | 反向推演 | 修复方向 |\n|---|---|---|---|\n| 生命态与调度态语义错配 | 无 API 输出时被 timeout 线性压迫 | 系统只承认“请求-响应”为进展，不承认“蓄力/代谢/自衡” | 引入 `soaking` 合法态，用 heartbeat 替代输出 |\n| 超时是线性倒计时，不是预算制 | B/A 模型阶段互相挤压，父任务到时熔断 | timeout 未按阶段和剩余预算分层 | A 模型 600s，B turbo 300s；deep 总预算 > 阶段预算和 + 缓冲 |\n| 因果回传缺失 | 失败原因 `未知` | 碳基看到失败，硅基只看到超时，中间因果未落盘 | 双通道日志：碳基 narrative + 硅基 JSONL trace |\n| 停机是“杀进程”而非“状态迁移” | `kill -9` 后脏状态、锁未释放、日志截断 | 生命周期由外部调度器单方面决定 | 常规用 `SIGTERM/pkill -f`，进入 drain 状态机 |\n| 状态非持久化 | 重启后从头再来或半途卡死 | 没有 checkpoint/幂",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.75,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.286,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "对应修复：**heartbeat 合法化 + drain 状态机 + 原子 checkpoint + 幂等键 + 分层 deadline + 未知失败分类。**",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **解析层加兜底**\n```python\ntry:\n    data = json.loads(resp)\n    validate_schema(data)\nexcept Exception as e:\n    save_raw_response(task_id, resp)\n    log_structured(\"parse_failed\", task_id=task_id, error=str(e))\n    return retry_with_repair_prompt(task_id, resp, max_retry=2)\n```\n结构化任务必须给 JSON schema 示例，失败时保存 raw response，最多修复重试 2 次，仍失败降级为 partial result 并标记 `degraded`。",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.728,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.222,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`deep` 失败原因“未知”，暴露的不是某个 bug，而是系统结构把“生命过程”压缩成了“请求-响应循环”",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复方向不是“加日志查错”，而是：**让无输出阶段可观测、让超时可预算、让停机可协作、让失败可恢复、让未知可分类",
+      "source": "selfgen_20261104_071415_0016",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-04T07:14:43.605024"
+}

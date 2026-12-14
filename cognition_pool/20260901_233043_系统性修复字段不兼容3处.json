@@ -1,0 +1,11 @@
+{
+  "level": "L1",
+  "time": "2026-09-01T23:30:43.273395",
+  "title": "系统性修复认知文件字段不兼容问题（3处）",
+  "content": "问题根源：认知池存在两种格式——30%单条认知（core_statement/text字段）+70%批量提取（cognitions列表字段）。多个阴期任务只认前一种，导致70%的文件被跳过或误判。\n\n修复的3处：\n1. yin_asset_health（资产健康评分）：完整性6%→100%，冗余87%→1%，健康分27→90\n2. yin_cognition_graph（认知图谱构建）：节点从3070→3111，之前cognitions格式文件提取不到文本，图谱缺节点\n3. yin_local_semantic_pilot（语义去重试点）：同样提取不到文本，去重功能对70%文件失效\n\n修复方式：统一增加字段识别优先级 text > core_statement > cognitions[0].text/content > title。\n\n经验：引擎内部所有读取认知文件的函数，必须兼容所有历史格式。新增数据格式时，要同步检查所有读取函数。后续应建立统一的认知文件读取工具函数，避免每个函数自己写字段判断。\n",
+  "source": "凡心自修复_20260901",
+  "fix_count": 3,
+  "files_modified": [
+    "autonomy/yin_tasks.py"
+  ]
+}

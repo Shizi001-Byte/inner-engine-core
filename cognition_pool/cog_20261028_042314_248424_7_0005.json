@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261028_042247_0005",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**范围**：引擎最近10转认知产出复盘",
+      "source": "selfgen_20261028_042247_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**方法**：因未提供逐转原始日志，本报告为“规则级质检”，不下具体数量断言；以已有认知锚定为A级证据、坑库为B级证据、逐转日志为C级待补证据",
+      "source": "selfgen_20261028_042247_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "字段缺失统一置 `unknown`，解析层加 try-except 兜底，不中断质检",
+      "source": "selfgen_20261028_042247_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**总体结论**：当前最大风险不是“认知产出不足”，而是“认知产出未闭环”",
+      "source": "selfgen_20261028_042247_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若最近10转呈现“新认知增加、goal_tasks映射未同步、执行日志引用偏少”，则判定为“有余无驭”：阳亢于堆量，阴弱于注入与沉淀",
+      "source": "selfgen_20261028_042247_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T04:23:14.266798"
+}

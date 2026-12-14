@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260822_114415_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- 坑 A：配置修改后未生效，行为无变化",
+      "source": "selfgen_20260822_114415_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 坑 B：API 调用超时，任务未在规定时间内返回",
+      "source": "selfgen_20260822_114415_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "如果 `''` 本身是指“坑库出现空 ID”，那它也是一个数据坑，最后我会给补丁",
+      "source": "selfgen_20260822_114415_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T11:46:16.934389"
+}

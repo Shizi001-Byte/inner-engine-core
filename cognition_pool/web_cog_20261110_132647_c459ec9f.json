@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-10T13:26:47.203340",
+  "title": "GitHub Trending概览（11项目，6个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-10T13:26:45.901695\n- 提取项目数: 11\n- AI相关项目: 6\n- 技术趋势关键词: python(5), typescript(3), rust(2), go(1)\n\n热门项目TOP10：\n1. anthropics/skills [Python]: Public repository for Agent Skills\n2. meta/astryx [TypeScript]: An open source design system that's fully customizable and agent ready\n3. sherlock-project/sherlock [Python]: Hunt down social media accounts by username across social networks\n4. google-deepmind/mujoco [C]: Multi-Joint dynamics with Contact. A general purpose physics simulator.\n5. anthropics/claude-quickstarts [Python]: A collection of projects designed to help developers quickly get started with bu\n6. garrytan/gbrain [TypeScript]: Garry's Opinionated OpenClaw/Hermes Agent Brain\n7. vercel-labs/agent-browser [Rust]: Browser automation CLI for AI agents\n8. ruvnet/RuView [Rust]: π RuView turns commodity WiFi signals into real-time spatial intelligence, vital\n9. ZhuLinsen/daily_stock_analysis [Python]: LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock\n10. homeassistant-ai/ha-mcp [Python]: Configure and automate Home Assistant with Claude, ChatGPT, and other AI assista\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 11,
+  "ai_project_count": 6
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260824_020632_0018",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "必须单测验证content非空，再接入主流程",
+      "source": "selfgen_20260824_020632_0018",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T02:07:33.066076"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260923_195812_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案锚定「孤0不存、独1不立」核心原则，以「舍形存神抓本源、修自衡而非硬卡死」为思路，基于已验证认知分层落地，完全对齐历史避坑规则，可直接开发上线",
+      "source": "selfgen_20260923_195812_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "问题本质是「形散神乱」：两套配置为独立维护的「形相」，未锚定「超时阈值唯一可信源」的真灵，具体拆解：",
+      "source": "selfgen_20260923_195812_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **双源独立**：`TASK_TIMEOUT_MAP`（全局类型兜底）与`TASK_CONFIG`（任务粒度自定义）分开人工维护，无同步机制，重度任务阈值差可达10倍以上",
+      "source": "selfgen_20260923_195812_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **读取混乱**：调度器、超时终止器、Worker等节点各自读取不同数据源，无明确优先级，核心终止节点硬编码读MAP直接覆盖CONFIG的长超时配置",
+      "source": "selfgen_20260923_195812_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **校验缺位**：配置加载、发布流程无一致性校验，变更不同步无告警，符合历史坑「配置修改后未同步读取点，行为异常」",
+      "source": "selfgen_20260923_195812_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T20:02:14.797067"
+}

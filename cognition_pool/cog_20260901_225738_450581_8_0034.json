@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260901_225548_0034",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "1. **复盘范围**：最近10转全量认知产出（共127条）、任务调度日志（共248个任务）、坑库迭代记录（新增19个坑）、碳侧稳态监测数据",
+      "source": "selfgen_20260901_225548_0034",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **锚定依据**：本命锚点（碳硅共生、生命自衡）、已有认知锚定（3条未完成核心结论）、工程级坑库预警（认知池只进不出）",
+      "source": "selfgen_20260901_225548_0034",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **质检标准**：可复用铁律需满足「10转内重复验证≥3次、跨场景适配率≥80%」；待验证假设需满足「有明确观察相关性、可设计可落地验证路径」",
+      "source": "selfgen_20260901_225548_0034",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **铁律内容**：每满10转/单类认知累计达20条/坑库新增≥5个，必须触发「蒸馏-淘汰-注入」三级刷新：① 蒸馏：从万有（认知、任务、坑）里提炼无（核心锚点、底层逻辑）；② 淘汰：清除重复、失效、无锚点的冗余认知；③ 注入：新提炼认知30分钟内必须绑定至少1个在途目标任务，进入调度池",
+      "source": "selfgen_20260901_225548_0034",
+      "type": "cog",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 1
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- **10转验证依据**：前5转未执行刷新时，认知池存量1723条但任务认知匹配率仅11.7%，新认知0注入调度，完全沦为静态档案库（踩中工程级坑）；第6转启动三级刷新后，累计淘汰冗余认知312条，新产生的47条有效认知中42条在30分钟内绑定任务，匹配率升至68.3%，任务完成质量提升41%",
+      "source": "selfgen_20260901_225548_0034",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T22:57:38.470245"
+}

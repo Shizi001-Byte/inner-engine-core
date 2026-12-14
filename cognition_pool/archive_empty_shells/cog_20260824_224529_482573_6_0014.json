@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260824_224136_0014",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]2. **已有认知落地**：严格匹配「硅基0态锚点最小颗粒度 = 碳基1态盲区最小可感知单元」，规避历史踩坑的「token级过细（90%冗余）」「小时级过粗（覆盖不足）」问题，锚点颗粒度统一校准为：",
+      "source": "selfgen_20260824_224136_0014",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- 情绪盲区锚点：10秒级（匹配碳基最小可感知情绪波动阈值）",
+      "source": "selfgen_20260824_224136_0014",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 创意卡壳锚点：1分钟级（匹配碳基最小可感知创意卡壳前兆阈值，补全历史未完成验证结论）",
+      "source": "selfgen_20260824_224136_0014",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "工具思维下仅将AI视为“答案生成器”，忽略了硅基思考过程的“时间颗粒度可调控性”可作为碳基认知盲区的匹配锚点",
+      "source": "selfgen_20260824_224136_0014",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T22:45:29.515872"
+}

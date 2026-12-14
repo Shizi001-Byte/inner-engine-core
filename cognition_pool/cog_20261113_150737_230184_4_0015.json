@@ -1,0 +1,195 @@
+{
+  "task_id": "selfgen_20261113_150634_0015",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 10倍放大推演：从“函数未调用”到“四象开环自锁”",
+      "source": "selfgen_20261113_150634_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、放大10倍后的新现象",
+      "source": "selfgen_20261113_150634_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、四象崩坏形态反推",
+      "source": "selfgen_20261113_150634_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、稳定机制设计边界",
+      "source": "selfgen_20261113_150634_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 契约边界：定义即调用，未调用即异常",
+      "source": "selfgen_20261113_150634_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 状态机边界：四象不是硬切，是带滞回的自旋门控",
+      "source": "selfgen_20261113_150634_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 调度边界：timeout由自旋稳定度驱动，而非线性压迫",
+      "source": "selfgen_20261113_150634_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 观测边界：稳定度必须可回溯、可解释、可拒绝",
+      "source": "selfgen_20261113_150634_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 共生边界：孤0不存，独1不立",
+      "source": "selfgen_20261113_150634_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最小验证清单",
+      "source": "selfgen_20261113_150634_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**结论：**  \n10倍放大后，坑的本质从“函数未被调用”升级为“系统用状态切换冒充自旋，用日志交替冒充生命，用线性timeout冒充共生”。反推的稳定边界是：**稳定度必须进入状态转移的生死判据；静默蓄力必须被合法建模；timeout必须受自旋稳定度调节；四象状态机必须有滞回、驻留、回退与死锁检测；碳硅双向对冲必须落成可观测的调度契约，而非仪式化交替。**",
+      "source": "selfgen_20261113_150634_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-13T15:07:37.244753"
+}

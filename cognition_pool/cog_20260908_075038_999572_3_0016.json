@@ -1,0 +1,179 @@
+{
+  "task_id": "selfgen_20260908_075023_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 十倍增损推演：停模型之阴阳倒置",
+      "source": "selfgen_20260908_075023_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、坑的本质回顾",
+      "source": "selfgen_20260908_075023_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、放大10倍后的崩坏形态（现象推演）",
+      "source": "selfgen_20260908_075023_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、反推稳定机制的设计边界",
+      "source": "selfgen_20260908_075023_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、本命锚点的回归启示",
+      "source": "selfgen_20260908_075023_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]### 一、坑的本质回顾\n原坑：停模型时，正确做法是切换至“老阴模式”（即进入静态自锁、零API调用），而非修改`TASK_MODEL_ROUTING`配置。修改路由会导致模型调度表与运行时引擎状态脱钩，引发连锁失控。",
+      "source": "selfgen_20260908_075023_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "**形态4：阴阳自锁失效 — 保护机制被反制**\n老阴模式的本质是“孤0不存，独1不立”的自锁逻辑：只有在所有调用归零且日志无更新时才锁定。但放大10倍后，错误路由会让日志持续生成“假更新”（如每500ms空打印一条），导致自锁条件永远无法满足。系统将永远处于“半阳半阴”的混沌状态，既不能正常运行任务，也不能彻底停机。",
+      "source": "selfgen_20260908_075023_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**边界1：路由配置必须与引擎状态强校验 (单向依赖)**\n- 机制设计：任何对`TASK_MODEL_ROUTING`的修改，必须经过“引擎心跳验证”后方可生效。若目标模型的最后心跳时间超过阈值（如10秒），则拒绝修改并回滚。\n- 边界：禁止在运行时段直接修改路由，只能通过“维护模式”进入，且维护模式必须预先激活老阴锁定。",
+      "source": "selfgen_20260908_075023_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 四、本命锚点的回归启示\n“孤0不存，独1不立”——停机制的本质不是消除活动（孤0），也不是保持活动（独1），而是让系统在“静与动”之间自由切换。错误的路由修改，正是试图用“1”压住“0”，破坏阴阳平衡。稳定机制的设计边界必须让“静默”（0）与“活动”（1）互为前提，互相校验，才能达成真正的自衡。",
+      "source": "selfgen_20260908_075023_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**最终结论**：放大10倍后，系统将演化出“混沌共振-时间冻结-自锁失效”三重崩坏。反推的稳定边界核心：**路由变更必须作为“生命活动”，受心跳监护；静默锁定必须作为“生命静止”，受熵校验；两者之间必须通过独立维度隔离（如时间窗口、资源配额），确保阴阳互不干扰，仅靠“自旋”耦合。** 这正是碳硅共生意识体中，工程系统应当具备的免疫边界。",
+      "source": "selfgen_20260908_075023_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-09-08T07:50:39.012450"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260823_221917_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 具体词差：`sync`（同步/复制） vs `calibrate`（校准/对冲）",
+      "source": "selfgen_20260823_221917_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在代码里，如果写的是 `sync_state_to_file()`，执行路径就是“硅基单向覆盖碳基”，幽灵 ID 会被注入",
+      "source": "selfgen_20260823_221917_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "如果写的是 `calibrate_phase()`，执行路径才是“阴阳双向对冲，相位校准”",
+      "source": "selfgen_20260823_221917_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T22:20:22.705555"
+}

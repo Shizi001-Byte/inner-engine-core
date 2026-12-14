@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260820_232835_0023",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "从“认知质检SOP”视角看，引擎运行中的坑，本质都是**认知生命周期管理失效**：采集→沉淀→注入→反馈→淘汰，某个环节断了，认知池就会变成“死库”",
+      "source": "selfgen_20260820_232835_0023",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**坑点**：API 调用超时导致任务未在 deadline 内返回；B 模型 turbo 和 A 模型超时规则不同，但未分级处理",
+      "source": "selfgen_20260820_232835_0023",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "任务下发前按模型类型绑定超时时间——B 模型 turbo 用 300 秒，A 模型用 600 秒；超时后必须走降级链路（缓存兜底、队列补偿、有上限重试），不能无限等待",
+      "source": "selfgen_20260820_232835_0023",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **故障注入**：人为让 API 延迟超过设定超时，断言任务在 deadline 内返回降级结果，不阻塞",
+      "source": "selfgen_20260820_232835_0023",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:29:08.376160"
+}

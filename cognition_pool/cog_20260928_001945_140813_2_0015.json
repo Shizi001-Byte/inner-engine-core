@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260928_001642_0015",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]原规则仅明确了「建公共文件、统一读路径、禁硬编码」的方向，缺少6项工程落地约束，直接执行会重蹈历史踩坑：",
+      "source": "selfgen_20260928_001642_0015",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. 缺动态优先级约束：未要求支持state运行时覆写，违反坑库「可配置参数优先从state读取、全局常量仅做默认兜底」原则，会引发配置修改不生效问题",
+      "source": "selfgen_20260928_001642_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 缺异常降级逻辑：配置文件损坏、路径非法时无兜底，会直接导致引擎探测全链路崩溃",
+      "source": "selfgen_20260928_001642_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 缺增量拦截卡口：仅改造存量硬编码无防护，后续迭代会重新出现硬编码回退",
+      "source": "selfgen_20260928_001642_0015",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 缺生效观测链路：无埋点无法快速定位配置是否生效，排查成本高",
+      "source": "selfgen_20260928_001642_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T00:19:45.158481"
+}

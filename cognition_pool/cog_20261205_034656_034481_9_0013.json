@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261205_034229_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**该待验证认知判定为「部分成立，原则表述有缺陷」",
+      "source": "selfgen_20261205_034229_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "成立的部分：模型（碳侧语义）与解析器（硅侧结构）双向校验，确实是碳硅共生在工程层的唯一可落地形态——一为语义、一为结构，阴阳互验",
+      "source": "selfgen_20261205_034229_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 碳侧超时 → 硅侧空等 → 累计占满调度池 → 触发坑库里的 **API 超时**级联；",
+      "source": "selfgen_20261205_034229_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-05T03:46:56.039335"
+}

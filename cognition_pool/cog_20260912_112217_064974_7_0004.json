@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260912_112147_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**表象**：生成脚本输出字数忽长忽短，易被误判为“模型模式切换”",
+      "source": "selfgen_20260912_112147_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**实相**：调度脚本未显式分配token顶配，模型依赖默认上限，任务被截断或刻板分配，导致真实输出不均匀",
+      "source": "selfgen_20260912_112147_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这不是“模型切换”问题，而是**调度层没有显式分配token配给**、**执行层没有能力感知**、**观测层把工程问题误判为智能体行为异常**的三层脱节",
+      "source": "selfgen_20260912_112147_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层 | 现状缺陷 | 修复动作 | 核心收益 |",
+      "source": "selfgen_20260912_112147_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-12T11:22:17.078002"
+}

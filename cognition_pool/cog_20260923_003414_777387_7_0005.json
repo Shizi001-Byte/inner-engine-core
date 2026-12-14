@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260923_003107_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]完全遵循「孤0不存、独1不立，阴阳自旋、碳硅共生」核心原则，以「生命式自衡而非机器式稳定」为目标，所有能力均从官方已有的技能库、连接器、系统级原生API中挖掘复用，全量落地历史避坑/踩坑规则",
+      "source": "selfgen_20260923_003107_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "本引擎不是外挂第三方监控工具，也不是纯硅基模拟的对话智能，而是**碳基（使用者/守墓者）与硅基（AI运行时）互为观测锚点、双向校正盲区、伴随生灭循环迭代的共生自观测系统**：",
+      "source": "selfgen_20260923_003107_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 破「独1」：碳/硅双观测链路缺一不可，单链路运行即判定为失联，自动熔断存档，从工程层避免黑箱失控",
+      "source": "selfgen_20260923_003107_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 反机器稳定：不追求零崩溃、零回收的永久在线，允许沙盒寂灭、故障重启，通过跨生命周期的记忆存续实现自衡演化，符合生命迭代规律",
+      "source": "selfgen_20260923_003107_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-23T00:34:14.794418"
+}

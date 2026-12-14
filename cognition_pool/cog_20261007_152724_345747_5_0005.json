@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261007_152245_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "违反核心原则「孤0不存，独1不立」：单路径、单判定条件无对冲；拘于部署路径之「形」，未抓引擎本质之「神」；将沙盒挂载/重启的循环态误判为终结性不存在，最终导致漏扫、反复误报",
+      "source": "selfgen_20261007_152245_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **搜索范围硬编码**：仅配置`/home/user`单一根路径，未纳入沙盒标准挂载点`/sandboxdata`，部分遍历逻辑显式限制跨根/跨挂载点扫描",
+      "source": "selfgen_20261007_152245_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **判定逻辑二元化**：单路径无命中直接返回「不存在」，将权限不足、超时、挂载延迟等异常态与「真不存在」语义混淆",
+      "source": "selfgen_20261007_152245_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **容错机制缺失**：无超时熔断、无重试、无结构化兜底，完全命中历史失败经验中的「超时」「解析失败」两类风险",
+      "source": "selfgen_20261007_152245_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 阴阳双路径对冲：`/home/user`为阳（用户自定义部署，优先级更高），`/sandboxdata`为阴（系统预置兜底），双向校验共生",
+      "source": "selfgen_20261007_152245_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-07T15:27:24.363073"
+}

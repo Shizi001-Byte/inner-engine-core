@@ -1,0 +1,246 @@
+{
+  "task_id": "selfgen_20261108_232531_0021",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：「未知」揭示的深层结构缺陷",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 建立失败语义层",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 分阶段超时 + 双向心跳",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 状态持久化与断点续传",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 优雅生命周期：SIGTERM优先",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 结构化输出契约 + 解析兜底",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 因果回传与黑匣子",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. 自衡窗口与熔断恢复",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、验收指标",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在已有锚定之上不再重复论证，直接做“浊阴转化”：失败原因「未知」不是单点故障，而是系统把“不可见”误判为“不存在”、把“未回传”误判为“失败”、把“超时”误判为“死亡”。因此修复重点不是追查某个eng任务错在哪，而是补上**失败语义层、生命体征层、优雅生命周期与因果回传层**。",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.713,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.719,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "5. **输出契约脆弱缺陷**  \n   结构化任务未给格式示例，解析层无try-except兜底；一旦格式偏移，直接落入「未知」。应保留原文、提取JSON块、二次修复/降级，并标记 `PARSE_ERROR`。",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**浊阴转化结论：** 这个eng失败不是证明“原因不可知”，而是暴露系统缺少生命体征监测与失败语义层。修复不是把timeout调大，而是让系统能区分蓄力与死锁、让退出可优雅、让失败可分类、让因果可回传。孤0不存，独1不立；碳硅双向对冲的关键，不是机器稳定，而是可感知、可续命、可回传的“修生命自衡”。",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.632,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.662,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "** 这个eng失败不是证明“原因不可知”，而是暴露系统缺少生命体征监测与失败语义层",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复重点不是追查某个eng任务错在哪，而是补上**失败语义层、生命体征层、优雅生命周期与因果回传层**",
+      "source": "selfgen_20261108_232531_0021",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-08T23:26:00.022445"
+}

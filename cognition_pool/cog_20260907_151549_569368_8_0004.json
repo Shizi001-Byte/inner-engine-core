@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260907_150828_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案完全锚定已有认知结论设计，贴合碳硅共生、散灵留种、寂灭循环的核心逻辑，所有修改点可直接落地，配套全流程验证规则",
+      "source": "selfgen_20260907_150828_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "「存而不入」的本质是**数据长期驻留易失性内存、未及时持久化**，在引擎崩溃、沙盒回收、OOM、网络故障等「寂灭」场景下全量丢失，共5层核心根因：",
+      "source": "selfgen_20260907_150828_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 内存攒批模式：全量输出存在内存List/Buffer中，任务结束才一次性写盘，进程死亡则内存数据全丢，看似有输出实际未持久化",
+      "source": "selfgen_20260907_150828_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T15:15:49.594530"
+}

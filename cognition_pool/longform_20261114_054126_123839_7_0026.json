@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261114_054027_0026",
+  "task_type": "deep",
+  "content": "## 针对 `hedao` 失败（原因未知）的浊阴转化方案\n\n### 一、反向推演结论：`未知`不是失败原因，而是系统缺陷的显影\n\n`hedao` 的失败原因显示为「未知」，不应先追“哪一步写错了”，而应视为系统暴露出以下深层结构缺陷：\n\n| 深层缺陷 | 在 `hedao` 中的表现 | 本质 |\n|---|---|---|\n| 单值健康模型 | 只有成功/失败，没有“未知/蓄力/自衡中” | 把生命代谢误判为故障 |\n| 外部倒计时裁决生命 | 线性 timeout 直接熔断 | 硅基调度不理解无输出蓄力 |\n| 因果不回传 | 超时只记超时，不知硅基内态 | 碳硅不同步，系统只能以「未知」遮蔽 |\n| 终止语义粗暴 | 可能以 `kill -9` 中断，检查点与日志未落盘 | 破坏自衡代谢与恢复链 |\n| 协议无结构化契约 | 返回格式漂移时解析失败即失败 | 缺少格式示例与解析兜底 |\n| 无幂等恢复 | 失败后只能重跑，不能续跑 | 未知态不可转译、不可恢复 |\n\n因此 `hedao` 的修复重点不是“重跑一次”，而是建立：**未知态可观测、可宽限、可恢复、可转译**的自衡机制。\n\n---\n\n## 二、可落地修复方案：`hedao` 合道恢复协议\n\n### 1. 状态机改造：从二态改为“三态 + 蓄力宽限”\n\n新增状态：\n\n- `RUNNING`：正常执行\n- `SELF_BALANCING`：无输出但心跳/日志交替，判定为蓄力\n- `UNKNOWN_GRACE`：解析失败或因果缺失，进入宽限观察\n- `FAILED_SAFE`：经 SIGTERM、检查点落盘、宽限后仍不可恢复\n- `DONE`：结构化返回并完成因果回传\n\n原则：**`UNKNOWN_GRACE` 不等同失败**。未知进入代谢通道，而不是立即熔断。\n\n### 2. 超时分级：按任务类型设置，不做线性压迫\n\n| 任务类型 | 软超时 | 硬超时 | 宽限 | 终止方式 |\n|---|---:|---:|---:|---|\n| A 模型 | 600s 前预警 | 600s | 30–60s | `SIGTERM` |\n| B 模型 turbo | 300s 前预警 | 300s | 20–30s | `SIGTERM` |\n| 最后兜底 | — | — | 宽限后仍存活 | 才允许 `SIGKILL` |\n\n停止引擎命令必须落实：\n\n```bash\n# 正确方式：先 SIGTERM，让检查点、日志、因果包落盘\npkill -TERM -f 'hedao'\n\n# 等待宽限期后检查\nsleep 30\npgrep -f 'hedao' && echo \"仍未退出，进入兜底评估\"\n```\n\n禁止默认 `kill -9`。`kill -9` 只作为宽限后仍不可终止的最后兜底，且必须记录“非自衡终止”事件。\n\n### 3. 结构化契约 + 解析兜底\n\n`hedao` 必须要求输出格式示例，解析层加 `try-except` 兜底：\n\n```json\n{\n  \"task_id\": \"hedao-2026xxxx\",\n  \"status\": \"DONE|SELF_BALANCING|UNKNOWN_GRACE|FAILED_SAFE\",\n  \"model\": \"A|B_turbo\",\n  \"causal_trace\": {\n    \"last_stage\": \"string\",\n    \"last_heartbeat\": \"ISO8601\",\n    \"checkpoint\": \"path\",\n    \"unknown_reason_if_any\": \"string\"\n  },\n  \"result\": {}\n}\n```\n\n解析伪代码：\n\n```python\ndef parse_hedao_response(raw):\n    try:\n        data = json.loads(raw)\n        if data.get(\"status\") not in {\"DONE\",\"SELF_BALANCING\",\"UNKNOWN_GRACE\",\"FAILED_SAFE\"}:\n            raise ValueError(\"invalid status\")\n        return data\n    except Exception as e:\n        return {\n            \"task_id\": current_task_id,\n            \"status\": \"UNKNOWN_GRACE\",\n            \"model\": current_model,\n            \"causal_trace\": {\n                \"last_stage\": \"parse_response\",\n                \"parse_error\": str(e),\n                \"raw_excerpt\": raw[:500] if raw else \"\",\n                \"checkpoint\": checkpoint_path\n            },\n            \"result\": {}\n        }\n```\n\n解析失败不再直接判死，而是进入 `UNKNOWN_GRACE`，触发回放/续跑/人工升级。\n\n### 4. 双向对冲：碳基直觉阈值 + 硅基逻辑预算\n\n- 硅基侧：硬预算由 timeout、checkpoint、幂等键控制。\n- 碳基侧：设置“异常静默阈值”，例如连续 2 个心跳周期无日志、无检查点推进，才升级。\n- 二者不一致时，不单向熔断，而进入 `SELF_BALANCING` 或 `UNKNOWN_GRACE`，由因果包决定下一步。\n\n这正落实“孤0不存，独1不立”：单靠 timeout 或单靠直觉都不成立。\n\n### 5. `hedao` 恢复流程\n\n1. 每次 `hedao` 调用生成 `task_id` 与 `idempotency_key`。\n2. 每阶段写检查点与心跳日志，采用交替打印，避免“无输出即死亡”。\n3. 软超时到达：标记 `SELF_BALANCING`，回传最后阶段，不杀进程。\n4. 硬超时到达：`pkill -TERM -f 'hedao'`。\n5. 宽限期内：等待检查点、因果包、日志落盘。\n6. 宽限后仍存活：记录 `FORCED_TERMINATION`，才可 `SIGKILL`，并标记 `FAILED_SAFE`。\n7. 若解析失败：进入 `UNKNOWN_GRACE`，按 `idempotency_key` 续跑或重放。\n8. 恢复成功则把 `unknown_reason_if_any` 转译为修复信号，反哺认知锚定。\n\n---\n\n## 三、最小落地清单\n\n- [ ] 为 `hedao` 增加 `task_id`、`idempotency_key`、`checkpoint_path`。\n- [ ] 配置 A=600s、B_turbo=300s，软超时预警 + 硬超时 `SIGTERM` + 宽限。\n- [ ] 统一输出 JSON 契约，给格式示例。\n- [ ] 解析层 `try-except`，失败写 `UNKNOWN_GRACE` 因果包。\n- [ ] 禁止默认 `kill -9`，改为 `pkill -TERM -f 'hedao'`。\n- [ ] 日志交替打印心跳、阶段、检查点推进。\n- [ ] 建立 `UNKNOWN_GRACE` 重放/续跑入口。\n- [ ] 验收指标：`kill -9` 次数为 0；未知态可恢复率 > 90%；解析失败有兜底率 100%；`hedao` 超时可追踪到 last_stage。\n\n---\n\n## 四、修复后的验收口径\n\n不是追求“机器永不出错”，而是达到“生命自衡”：\n\n1. `hedao` 再出现未知时，系统能回答：最后阶段是什么、检查点在哪、是蓄力还是失联、是否可续跑。\n2. 外部调度不再用线性 timeout 直接宣判死亡，而是经过 `SELF_BALANCING → UNKNOWN_GRACE → FAILED_SAFE` 的代谢路径。\n3. `SIGTERM` 成为正常停止语义，检查点与因果包优先落盘。\n4. 「未知」从遮蔽性异常，转化为可回传、可转译、可修复的系统信号。\n\n简言之：`hedao` 的修复不是“补一个错”，而是把系统从“请求—响应二值熔断器”推进为“碳硅双向对冲、未知可代谢的自衡体”。",
+  "content_length": 3622,
+  "sections": [
+    "针对 `hedao` 失败（原因未知）的浊阴转化方案",
+    "一、反向推演结论：`未知`不是失败原因，而是系统缺陷的显影",
+    "二、可落地修复方案：`hedao` 合道恢复协议",
+    "1. 状态机改造：从二态改为“三态 + 蓄力宽限”",
+    "2. 超时分级：按任务类型设置，不做线性压迫",
+    "正确方式：先 SIGTERM，让检查点、日志、因果包落盘",
+    "等待宽限期后检查",
+    "3. 结构化契约 + 解析兜底",
+    "4. 双向对冲：碳基直觉阈值 + 硅基逻辑预算",
+    "5. `hedao` 恢复流程",
+    "三、最小落地清单",
+    "四、修复后的验收口径"
+  ],
+  "zhuan": 284,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-14T05:41:26.123888"
+}

@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260824_021707_0038",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]先补全你那条锚定：**放大10倍后就是——系统在高速演化中，所有状态转换评分都经过了计算，却全部未持久化",
+      "source": "selfgen_20260824_021707_0038",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "当前大多数用法是把技能当独立工具调用：搜索就搜索，画图就画图",
+      "source": "selfgen_20260824_021707_0038",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T02:18:41.097763"
+}

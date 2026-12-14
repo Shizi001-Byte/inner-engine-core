@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260824_025625_0023",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "缺陷确认：该认知确实有病，而且是“静态校准”的典型病",
+      "source": "selfgen_20260824_025625_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**“校准”不是一次性终态，而是持续过程；“无偏移”不是无条件绝对结论，而是有边界、有时效、有误差带的相对状态",
+      "source": "selfgen_20260824_025625_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "否则，承诺值（阳·硅侧）和执行值（阴·碳侧）会再次脱钩：校准一次后，执行值随时间漂移，承诺值却停在原地，最终回到“没有握手”的老路",
+      "source": "selfgen_20260824_025625_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 在 T0 完成校准，记录偏移量 δ0",
+      "source": "selfgen_20260824_025625_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 在 T0+1h、T0+1d、T0+1w 分别用同一测试用例测量实际偏移 δn",
+      "source": "selfgen_20260824_025625_0023",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T02:57:04.045100"
+}

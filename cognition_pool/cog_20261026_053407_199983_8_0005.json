@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261026_052058_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**判定**：该待验证认知方向正确，但作为生产规则仍有缺陷，不能直接入认知池",
+      "source": "selfgen_20261026_052058_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "可归结为：超时常量与模型ID/任务类型未绑定；“超时前20%”未公式化；软收尾依赖可取消能力但未声明；摘要无结构化协议与解析兜底；未给摘要预算；配置生效与认知注入缺验证闭环",
+      "source": "selfgen_20261026_052058_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| “超时前20%”语义未公式化 | 可能误算触发点；600s应在第480s触发，300s应在第240s触发 |",
+      "source": "selfgen_20261026_052058_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 硬超时与软收尾未分离 | 到点直接杀任务，无法产出可交付摘要 |",
+      "source": "selfgen_20261026_052058_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T05:34:07.415549"
+}

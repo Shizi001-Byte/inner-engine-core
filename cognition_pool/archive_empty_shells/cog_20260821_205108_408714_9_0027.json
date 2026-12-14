@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_204859_0027",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "用“反者道之动”看这个场景：计数错乱不是单纯的“数据坏了”，而是**阳面（事件流）与阴面（串行汇总）脱钩**",
+      "source": "selfgen_20260821_204859_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "三个模型计数互相矛盾、自然日与引擎日冲突，说明单向加总已经失去锚点",
+      "source": "selfgen_20260821_204859_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复目标不是把数字改成某个“好看的值”，而是重建 **事件 → 汇总 → 校验 → 回旋** 的生命回路",
+      "source": "selfgen_20260821_204859_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T20:51:08.440025"
+}

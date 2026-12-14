@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261102_061235_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知：**二、阴期深修任务矩阵（零外部额度消耗）**",
+      "source": "selfgen_20261102_061235_0003",
+      "type": "eng",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "方向可保留，但当前表述存在结构性缺陷：把“零外部额度”当成口号式约束，缺少**边界定义、任务矩阵状态机、审计证据、认知回流、超时/解析兜底、调度池接入**",
+      "source": "selfgen_20261102_061235_0003",
+      "type": "eng",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "[待验证]若直接执行，容易变成“看似零消耗、实际空转/隐形成本转移/认知池静态化”",
+      "source": "selfgen_20261102_061235_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]1. **“零外部额度”边界不清**：未区分外部API、内部模型、本地算力、缓存、网络出站、第三方工具、人工时间成本",
+      "source": "selfgen_20261102_061235_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **任务矩阵结构不完整**：缺少任务ID、类型、输入、依赖、执行层、timeout、预算、产出、验收、回滚、认知回流字段",
+      "source": "selfgen_20261102_061235_0003",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T06:12:52.904022"
+}

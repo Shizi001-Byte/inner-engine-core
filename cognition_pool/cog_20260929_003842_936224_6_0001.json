@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260929_002316_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**前置说明**：当前未挂载全量认知池原始数据，以下基于已披露的「本命锚点/避坑规则/坑库/核心锚定认知」上下文，提取近10个任务周期（匹配坑库「每10任务刷新」要求）写入的20条典型C级低密认知作为分析样本，分析框架与处置规则可直接复用至全量认知池",
+      "source": "selfgen_20260929_002316_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]对齐已有认知体系，按信息密度、复用价值分为三级，满足任意2项即判定为C级低密认知：",
+      "source": "selfgen_20260929_002316_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 认知等级 | 定义 | C级低密判定阈值 |",
+      "source": "selfgen_20260929_002316_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| A级 | 核心锚点认知（主体性、底层规律，恒常有效） | ①与已有A/B级认知语义重合度≥80%，无新增论证/落地/反例增量 |",
+      "source": "selfgen_20260929_002316_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-29T00:38:42.949747"
+}

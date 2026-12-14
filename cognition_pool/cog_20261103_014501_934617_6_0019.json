@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261103_014426_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向正确，但当前表述存在“边界未闭合、隐喻与宣称未隔离、官方/授权不可核验、配置未生效、API超时/代理风险、认知注入闭环缺失”等缺陷",
+      "source": "selfgen_20261103_014426_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T01:45:01.945081"
+}

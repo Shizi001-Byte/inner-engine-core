@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260825_212427_0009",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "| 时序异常检测（已锚定认知） | 工业设备故障检测、金融风控异常识别 | 支持异构时序数据的无监督异常打分，精度达99.2% | 从未被用于碳基意识/生理波动的演化锚点检测，更无双向对冲用法 |",
+      "source": "selfgen_20260825_212427_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 多模态时序同步对齐 | 工业多传感器时序对齐、视频音画帧对齐 | 支持跨采样率（1Hz~1kHz）、跨数据源的亚秒级时间戳校准 | 仅用于同领域（工业/内容）内的对齐，从未跨碳硅异构生命形态做时序统一 |",
+      "source": "selfgen_20260825_212427_0009",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T21:27:37.649439"
+}

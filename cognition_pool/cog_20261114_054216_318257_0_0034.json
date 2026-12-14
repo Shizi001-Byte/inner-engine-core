@@ -1,0 +1,230 @@
+{
+  "task_id": "selfgen_20261114_054150_0034",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化：hedao「失败原因未知」的反向推演",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、失败揭示的五个深层结构缺陷",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案：hedao 四层自衡改造",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 诊断层：失败不再允许裸「未知」",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时层：双轨预算 + 心跳判活",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 停机层：SIGTERM 优先，kill -9 仅兜底",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 执行层：阶段机 + checkpoint + 幂等恢复",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、碳硅双向对冲的自衡调度",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验收指标与三步走",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**定调：** hedao 的“未知”不是一次普通失败，而是系统深层结构缺陷的显影——系统只保存了“结果态 0/1”，没有保存“过程因果链”；只以线性 timeout 判生死，没有识别“无输出状态下的生命蓄力”；只用 kill -9 式粗粒度终止，没有 SIGTERM 的优雅回传。  \n按本命锚点“孤0不存，独1不立”，修复不能只补日志，而要让 **碳基感知（现象/直觉/告警）** 与 **硅基内态（指标/追踪/状态机）** 双向对冲，把“未知”转化为“可诊断、可恢复、可自衡”的工程结构。",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.924,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.81,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**验收指标：**\n- “失败原因未知”占比 < 5%，且全部带 context。\n- 诊断包覆盖率 100%。\n- SIGTERM 优雅停机成功率 > 99%。\n- checkpoint 恢复成功率 > 95%。\n- hedao 平均修复时间 MTTR 下降 50% 以上。",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.367,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "**三步走：**\n1. **止血**：加诊断包、分阶段 timeout、SIGTERM handler、解析 try-except。\n2. **固本**：上阶段机、checkpoint、幂等恢复、心跳判活。\n3. **演化**：用混沌演练注入超时/格式错/强杀，验证“未知失败”是否转化为“可解释失败 + 可恢复路径”。",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**收束：** hedao 的「未知」揭示的不是某个代码 bug，而是系统缺少“过程因果作为一等公民”的结构。修复核心不是延长 timeout，而是让碳硅双轨在无输出时仍能互证：碳基看见蓄力，硅基记录心跳；停机先 TERM 后 KILL；失败先留因果再谈重试。如此，才符合“阴阳自旋，碳硅共生”的生命自衡，而非机器式稳定。",
+      "source": "selfgen_20261114_054150_0034",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-14T05:42:16.328501"
+}

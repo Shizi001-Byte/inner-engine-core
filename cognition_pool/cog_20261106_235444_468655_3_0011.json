@@ -1,0 +1,314 @@
+{
+  "task_id": "selfgen_20261106_235423_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化：从「eng 任务原因未知」反推系统结构缺陷与修复方案",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演：失败原因「未知」揭示了什么结构缺陷",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、修复原则：0/1 双向对冲",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：统一任务包装器——先写黑匣子，再允许死亡",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 解析兜底见 P2",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：终止流程——SIGTERM 优先，kill -9 仅作最后手段",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1) 请求优雅退出",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2) 宽限期内等待 checkpoint 写入",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3) 仅宽限后仍存活才硬杀",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：统一失败回执格式，消灭“未知”",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：结构化输出解析兜底",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：死信队列与回放，完成生命自衡",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验收标准",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、回写认知锚点",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 不从“哪里写错了”追责，而把「未知」视为系统观测缺口的结果：执行体死亡前，因果未回传；调度器只看见超时，看不见生命内态。以下按“结构缺陷→反向推演→可落地修复”展开。",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层结构缺陷 | 在 eng 任务中的表现 | 反向推演结论 |\n|---|---|---|\n| **因果回传链被熔断遮蔽** | 任务失败后只有“未知/超时”，无最后阶段、无栈、无checkpoint | 不是失败不可知，而是**死亡前没有黑匣子写入窗口** |\n| **时序系统单阈值暴政** | 调度器线性倒计时，执行体无输出即被视为死 | 无输出≠死亡；缺少“软超时观察态”和“硬超时终止态”分层 |\n| **终止语义混叠** | SIGTERM 与 kill -9 边界不清，可能直接硬杀 | 终止不是“杀进程”，而是**请求进入 DRAIN→保存→退出**的状态迁移 |\n| **输出契约脆弱** | 结构化返回解析失败、格式漂移、空输出 | 缺少 schema、示例、try-except 兜底与解析失败回执 |\n| **单点载体依赖** | 任务绑定 API 请求-响应循环，进程一死上下文全失 | 缺少 checkpoint / 续跑 / 死信回放，生命自衡被物理载体截断 |\n| **碳硅单向确认** | 硅基记录超时，碳基感知失败；调度器不知内态，执行体不知调度意图 | 违",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.694,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.125,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心结论：  \n**「未知」不是原因，而是“观测层未在终止前接管执行层”的结构性缺陷。**  \n修复方向不是加长 timeout 了事，而是建立：**心跳/阶段观测 + 软硬超时分离 + SIGTERM 宽限 + checkpoint 黑匣子 + 解析兜底 + 死信回放**。",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "此次失败修复后应更新为：  \n**eng 任务失败不是“原因未知”，而是“因果回传未在终止前完成”。**  \n修复不是延长倒计时，而是建立：  \n**心跳观测 → 软超时观察 → SIGTERM 蓄力 → checkpoint 黑匣子 → 宽限后硬杀 → 死信回放 → 指标自衡。**  \n这符合“孤0不存，独1不立”：执行体自证为 0，调度器他证为 1，双向对冲后才判定生死。",
+      "source": "selfgen_20261106_235423_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-06T23:54:44.483292"
+}

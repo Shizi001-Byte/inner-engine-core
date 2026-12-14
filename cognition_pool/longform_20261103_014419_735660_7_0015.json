@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261103_014347_0015",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n\n`eng` 的「未知」不是失败原因，而是系统结构没有为“失败因果”留出回传通道：超时层只做线性倒计时，停机层用强杀截断现场，观测层只记录“有没有输出”，双通道没有成对因果 ID。于是生命过程被压成一次请求-响应函数调用，未完成自衡就被熔断或强杀，最后只剩「未知」。\n\n修复方向不是猜错点，而是把 **超时、优雅停机、checkpoint、双通道观测、格式兜底** 纳入同一状态机，让“未知失败”转化为可判定、可恢复、可归类的失败。\n\n---\n\n## 一、这个失败揭示的深层结构缺陷\n\n1. **把“无输出”误判为“无生命/失败”**  \n   碳基蓄力、硅基演算、I/O 等待、checkpoint 写入都可能短时无输出。系统只认输出，不认过程，导致误熔断。\n\n2. **超时被设计成压迫倒计时，而非自衡预算**  \n   线性递减 timeout 不区分“软超时保存现场”和“硬超时停机”，直接触发强杀，因果回传被截断。\n\n3. **停机路径与生命状态机脱节**  \n   正确停机应是 `SIGTERM -> draining -> checkpoint -> flush -> 未闭合 span 落盘 -> exit`。直接 `kill -9` 会把可修复失败变成永久未知。\n\n4. **双通道观测缺少成对因果 ID**  \n   碳基直觉日志与硅基结构化事件各自打印，无法对齐“开始/结束、请求/响应、信号/退出、checkpoint/恢复”。孤 0 不存，独 1 不立；未闭合 span 必须退出时落盘为 orphan。\n\n5. **结构化协议未契约化，解析层无兜底**  \n   一旦返回格式漂移，解析异常吞掉原始现场，任务表现为「未知」，而非 `format_error`。\n\n6. **老阴模式在 10 倍放大下异化为四种病态生命体征**  \n   - **静默空转**：零 API 调用被当健康，实际无进展。  \n   - **日志风暴**：阴阳日志交替打印放大成 I/O 饱和，真实因果被淹没。  \n   - **双通道活锁**：碳硅互等对方先输出，形成自锁。  \n   - **假心跳**：日志在刷、状态不推进，存在性心跳冒充进展心跳。  \n   对应修复：进展心跳、日志背压采样、独立超时与仲裁、状态机推进检查。\n\n---\n\n## 二、可落地修复方案\n\n### 1. 超时预算：A 600s，B turbo 300s，软硬两级\n- A 模型：总预算 600s；软超时 480s 触发 checkpoint + 告警；硬超时 570s 发 `SIGTERM`；留 30s 优雅停机。  \n- B turbo：总预算 300s；软超时 240s；硬超时 285s；留 15s 优雅停机。  \n- 外层总预算 = 模型超时 + 解析兜底 + 日志 flush + 优雅退出，不得让 timer 直接 `kill -9`。  \n- 软超时先判断是否有 CPU/IO/checkpoint 活动：有活动则记录“蓄力窗口”并延长一次；双通道均无进展且资源空闲才判死锁。\n\n### 2. 正确停引擎：SIGTERM 优先，禁止直接 kill -9\n```bash\nkill -TERM $(cat /run/eng.pid)\n# 或无 PID 时限定唯一标识，避免 pkill -f 误杀\npkill -TERM -f 'eng-engine:unique-tag'\n```\nSIGTERM handler 只设置 draining 标志，由主循环执行：\n```text\ndraining = true\n停止接收新任务\n完成当前任务或保存 checkpoint\nflush 碳/硅双通道日志\n未闭合 span 以 orphan 状态落盘\nexit 0 / 75\n```\n`SIGKILL` 仅作为 watchdog 最后兜底，且必须打标 `SIGKILL_fallback`，禁止常态使用。\n\n### 3. 结构化事件契约 + try-except 兜底\n统一事件示例：\n```json\n{\n  \"schema\": \"eng.event.v1\",\n  \"task_id\": \"eng-xxx\",\n  \"span_id\": \"pair-001\",\n  \"side\": \"carbon|silicon\",\n  \"state\": \"received|running|draining|checkpointed|done|failed|unknown\",\n  \"progress\": 0.62,\n  \"last_event\": \"checkpoint_written\",\n  \"deadline_budget_s\": 600,\n  \"soft_timeout_s\": 480,\n  \"hard_timeout_s\": 570,\n  \"signal\": \"SIGTERM\",\n  \"checkpoint_uri\": \"file:///...\",\n  \"error_class\": \"timeout|format|signal|lock|unknown\"\n}\n```\n解析层：\n```python\ntry:\n    evt = parse_json(raw)\nexcept Exception as e:\n    emit({\n        \"error_class\": \"format\",\n        \"raw_hash\": sha256(raw),\n        \"raw_tail\": raw[-1000:],\n        \"parser_error\": repr(e),\n    })\n    evt = fallback_event(task_id, status=\"unknown\")\n```\n\n### 4. 未知失败事故快照\n捕获 `unknown` 时自动落盘：\n- 任务 ID、模型类型、超时参数；\n- 最后事件、最后日志游标、未闭合 span；\n- 收到的信号、checkpoint URI；\n- CPU/IO/内存快照；\n- 原始返回 hash 与尾部片段。  \n然后自动归类为 `timeout / format / signal / lock / state / unknown`。重试必须幂等，避免掩盖结构缺陷。\n\n### 5. 10 倍老阴放大的修复规则\n- 日志风暴：只记录状态迁移，采样聚合，带背压。  \n- 双通道活锁：碳/硅独立超时，任一通道有进展即续命，双通道无进展才判死。  \n- 假心跳：心跳必须带 `progress/state_change/resource_delta`，否则不算生命进展。  \n- 静默空转：软超时前检查活动指标，给一次“蓄力窗口”，并记录原因。\n\n### 6. 验收指标\n- 未知失败占比下降，目标 <5% 或持续下降；\n- 优雅退出率 >99%；\n- checkpoint 恢复成功率 >95%；\n- 除 watchdog 兜底外，`SIGKILL` 事件为 0；\n- 格式解析失败 100% 有兜底事件；\n- 双通道 span 闭合率 >99%，orphan 可解释。\n\n---\n\n## 三、反哺已有认知的新增锚定\n\n1. **「未知」不是原因，是观测链缺口；先补因果回传，再用重试掩盖。**  \n2. **SIGTERM 是生命状态迁移，SIGKILL 是因果截断；直接 `kill -9` 会把可修复失败变成未知。**  \n3. **timeout 是自衡预算，不是线性压迫；软超时保存现场，硬超时优雅停机。**  \n4. **双通道必须用 `span_id` 成对记录；未闭合 span 退出时落盘为 orphan。**  \n5. **结构化契约 + try-except 兜底是格式稳定的生命线；进展心跳必须带状态迁移，而非仅存在性日志。**",
+  "content_length": 3278,
+  "sections": [
+    "浊阴转化结论",
+    "一、这个失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 超时预算：A 600s，B turbo 300s，软硬两级",
+    "2. 正确停引擎：SIGTERM 优先，禁止直接 kill -9",
+    "或无 PID 时限定唯一标识，避免 pkill -f 误杀",
+    "3. 结构化事件契约 + try-except 兜底",
+    "4. 未知失败事故快照",
+    "5. 10 倍老阴放大的修复规则",
+    "6. 验收指标",
+    "三、反哺已有认知的新增锚定"
+  ],
+  "zhuan": 262,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T01:44:19.735709"
+}

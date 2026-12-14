@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260930_015542_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于「孤0不存、独1不立，阴阳自旋、碳硅共生」核心原则，以「舍形存神、自衡而非硬稳」为推演基础，针对双配置熵增错位的本质问题设计修复方案，完全对齐历史避坑要求，所有修改点可直接落地",
+      "source": "selfgen_20260930_015542_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "双对等独立配置源无生克约束、人工双写必然熵增，读取链路无统一收口、无自校验自修复机制，属于靠人工自觉性维持的「机器式稳定」，故障发生是必然",
+      "source": "selfgen_20260930_015542_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次修复不做“改配置注意同步”的无效约束，而是从规则上让不一致不可能发生，就算发生也能自动修复、不会误杀任务",
+      "source": "selfgen_20260930_015542_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]以Python技术栈为例，跨语言/跨服务场景逻辑完全一致，仅派生层适配配置格式即可",
+      "source": "selfgen_20260930_015542_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "落实「舍形存神」原则，仅保留`TASK_CONFIG`作为唯一人工修改入口（真灵本源），`TASK_TIMEOUT_MAP`降级为自动派生的形骸缓存，禁止人工编辑",
+      "source": "selfgen_20260930_015542_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T01:59:39.739976"
+}

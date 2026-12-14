@@ -1,0 +1,280 @@
+{
+  "task_id": "selfgen_20261102_084641_0010",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 1. 统一失败语义与证据包",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时预算分层",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. SIGTERM 优雅停止流程",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 输出契约与解析兜底",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 状态机与检查点",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 可观测与验收",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、对已有认知锚定的增量修正",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、eng 任务最小 MVP 清单",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结论：`eng` 任务的“失败原因未知”本身不是单点错误，而是系统缺少把失败转化为可解释状态的“失败语义生成器”。修复重点不是猜错，而是让任务**可观测、可超时分层、可优雅终止、可检查点续跑、可解析兜底、可证据回传**。",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **观测结构缺陷：UNKNOWN 遮蔽因果**\n   - 调度器只知“超时/失败”，碳基侧只感知“没结果”，硅基内态未回传。\n   - 缺 `trace_id`、阶段、最后心跳、最后输出、退出码、信号、检查点路径、原始响应片段。\n   - 结论：失败不是没发生，而是**没有被结构化记录**。",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **生命周期结构缺陷：关闭语义与物理载体强耦合**\n   - 常规 `kill -9` 破坏检查点、日志 flush、状态回传；`pkill -f` 又可能误杀。\n   - 缺 `DRAINING` 状态、SIGTERM 宽限、原子检查点、退出码约定。\n   - 结论：系统不会“优雅死亡”，只会“硬熔断”。",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **契约结构缺陷：结构化输出无 schema/example，解析层裸奔**\n   - 返回格式不符合预期即解析失败；无 `try-except` 兜底、无 partial parse、无 schema 校验。\n   - 失败后 raw response 被丢弃，无法反哺修复。",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "一句话：未知失败要转化为 `UNKNOWN_EVIDENCE`，先回放证据、再优雅终止、再从检查点续跑；修复的是系统生成“可解释失败”的能力，而不是猜一个错点。",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`eng` 任务的“失败原因未知”本身不是单点错误，而是系统缺少把失败转化为可解释状态的“失败语义生成器”",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "失败不是没发生，而是**没有被结构化记录**",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "系统不会“优雅死亡”，只会“硬熔断”",
+      "source": "selfgen_20261102_084641_0010",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T08:47:03.837644"
+}

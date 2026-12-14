@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260820_182325_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于【已有认知锚定】中关于V7.5方舟效能引擎的“多线程并发->串行后处理”核心矛盾，以及“生物稳态规则”的系统定位，引擎崩溃恢复机制不能依赖外部“医生（守护进程）”来抢救，而必须具备类似于生物体“细胞自愈”与“断点续跑”的能力",
+      "source": "selfgen_20260820_182325_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]以下是完全从引擎内部实现、无外部守护进程依赖的崩溃自动恢复机制与完整代码架构方案",
+      "source": "selfgen_20260820_182325_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **状态原子持久化（生物记忆）**：采用 SQLite (WAL模式) 作为本地状态轮毂，确保多线程状态变更的原子性",
+      "source": "selfgen_20260820_182325_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]任何状态流转必须先落盘，再执行内存操作",
+      "source": "selfgen_20260820_182325_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **内部心跳检测（生物神经反射）**：在引擎主循环内部起一个轻量级守护协程/线程，不依赖外部进程",
+      "source": "selfgen_20260820_182325_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T18:26:18.141419"
+}

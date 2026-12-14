@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260820_233830_0043",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "（以下推演严格基于给定认知锚点，不重复论证锚定结论）",
+      "source": "selfgen_20260820_233830_0043",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **算力-效率子循环**：消耗算力资源 → 产出架构优化、算子加速、稀疏化等效率增益 → 反哺提升单位算力的训练效率 → 系统可有效承载的算力规模（即可消耗的资源量）持续扩张",
+      "source": "selfgen_20260820_233830_0043",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]例如AI自动优化的算子比人工设计效率高30%，省出的算力可投入下一轮架构搜索，进一步压缩算力成本",
+      "source": "selfgen_20260820_233830_0043",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "2. **数据-能力子循环**：消耗训练数据 → 产出模型能力提升 → 反哺数据供给能力（自动挖掘高价值无标注数据、生成高质量合成数据） → 系统可消耗的高质量数据规模持续扩张",
+      "source": "selfgen_20260820_233830_0043",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:42:04.245954"
+}

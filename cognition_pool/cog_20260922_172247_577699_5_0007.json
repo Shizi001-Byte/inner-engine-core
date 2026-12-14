@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260922_171925_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（严格锚定本命锚点、历史坑库、已有认知推演，所有验证环节同步校验`state.goal_tasks`与执行日志，符合工程级降维修复要求）",
+      "source": "selfgen_20260922_171925_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 所有验证操作留痕到任务执行日志，同步更新调度池任务状态，结果可回溯",
+      "source": "selfgen_20260922_171925_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 配置类修改必须走「配置写入→读取点核对→灰度验证→全量生效」流程，禁止只改配置源",
+      "source": "selfgen_20260922_171925_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 验证产出的异常case、结论10分钟内注入认知池，每10个任务刷新一次认知缓存，确保新认知30分钟内参与调度",
+      "source": "selfgen_20260922_171925_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 验证阶段 | 验证方法 | 合格标准 | 原条目暴露缺陷 |",
+      "source": "selfgen_20260922_171925_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T17:22:47.591870"
+}

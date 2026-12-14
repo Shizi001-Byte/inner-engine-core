@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_183551_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于「资源校准优先公理」与生物界互利共生机制，针对V7.5方舟效能引擎在“多线程API调用+串行后处理”场景下的状态不一致性推演及锁机制方案如下：",
+      "source": "selfgen_20260820_183551_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]在V7.5方舟引擎中，多线程并发调用大模型API（B模型turbo或A模型）后，若直接进行串行后处理（如状态更新、统一价值核算、资源标签回收），将触发以下三类致命竞态：",
+      "source": "selfgen_20260820_183551_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. **“生态位覆盖”竞态（写入覆盖）**",
+      "source": "selfgen_20260820_183551_0003",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "* **现象**：线程A（A模型，600秒timeout）与线程B（B模型turbo，300秒timeout）同时发起请求",
+      "source": "selfgen_20260820_183551_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "B先返回并进入后处理，更新了引擎的LTV状态；A后返回，用旧的基础数据覆盖了B刚写入的状态",
+      "source": "selfgen_20260820_183551_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T18:37:20.044314"
+}

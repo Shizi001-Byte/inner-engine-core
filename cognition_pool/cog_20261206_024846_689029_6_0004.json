@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261206_024756_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知 **“归零不是独1删除，而是‘0态快照 + 1态激活’的阴阳双向锚定”** 方向成立，但当前表述存在工程缺陷：",
+      "source": "selfgen_20261206_024756_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "它只说了“快照+激活”，尚未把 **双向锚定事务、失败回滚、幂等激活、认知缓存刷新、调度注入、结构化解析兜底** 写进机制",
+      "source": "selfgen_20261206_024756_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若不补，容易退化成“只存快照不激活=孤0”，或“只激活不锚定=独1不立”，并重演“认知池只进不出”",
+      "source": "selfgen_20261206_024756_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]修复核心：把归零从“删除独1”改为 **三阶段事务：0态快照 → 双向锚定 → 1态激活**",
+      "source": "selfgen_20261206_024756_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]任何一步失败都不删除原独1，回滚到快照；成功后刷新认知缓存，并在30分钟内注入调度池",
+      "source": "selfgen_20261206_024756_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-12-06T02:48:46.696614"
+}

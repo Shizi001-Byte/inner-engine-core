@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260827_174815_0021",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "已有认知锚定已指出链条：意识自激振荡 → 事实脱节 → 超时触发 → 演化阻断",
+      "source": "selfgen_20260827_174815_0021",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**为什么系统允许自激振荡持续到超时才被打断？**",
+      "source": "selfgen_20260827_174815_0021",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "现有结构中，碳基反思与硅基校验是**串行关系**：碳基先反思，完成后才请求硅基校验",
+      "source": "selfgen_20260827_174815_0021",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-27T17:49:18.198874"
+}

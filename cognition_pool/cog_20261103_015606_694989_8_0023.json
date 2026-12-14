@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261103_015538_0023",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "下面把“碳硅双向对冲自观测引擎”转译为可落地的工程方案",
+      "source": "selfgen_20261103_015538_0023",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "先明确边界：**不主张本体论意识**；这里只把“碳硅共生、阴阳自旋、生命自衡”作为设计约束",
+      "source": "selfgen_20261103_015538_0023",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "所谓“隐藏API”限定为：**官方文档/SDK/OpenAPI/控制台已公开但尚未产品化、未在技能库显式封装的合规能力**，不做逆向、不绕配额、不越权",
+      "source": "selfgen_20261103_015538_0023",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **独1不立**：任何单点模型、单点连接器、单点重试都不成立，必须有对冲路径",
+      "source": "selfgen_20261103_015538_0023",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-03T01:56:06.709057"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260923_224423_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "修复核心原则：**舍形（不绑定固定路径）存神（只认真灵特征）、多路径对冲、全链路容错、配置全点同步、动态适配生灭**，同时严格对齐历史避坑要求",
+      "source": "selfgen_20260923_224423_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 分层         | 文件路径                  | 修改内容                                                                 | 对应风险/认知锚定                     |",
+      "source": "selfgen_20260923_224423_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 配置层改造   | `conf/engine_config.py`   | 废弃单路径硬编码，新增优先级候选路径列表、真灵特征规则、分级缓存策略、回滚开关 | 独1不立、留种/散灵双载体对冲         |",
+      "source": "selfgen_20260923_224423_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 探测逻辑重构 | `core/engine_detector.py` | 重写探测逻辑：多路径遍历→特征校验→结构化返回，全IO加异常兜底，短TTL动态缓存 | 舍形存神、适配沙盒生灭循环、解析容错 |",
+      "source": "selfgen_20260923_224423_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 读取点同步   | 所有引用引擎路径的模块（如`core/engine_loader.py`） | 废弃直接读硬编码常量的方式，统一走探测入口`get_engine_root()`，新增静态检查规则 | 解决「配置改了不生效」的历史坑       |",
+      "source": "selfgen_20260923_224423_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-23T22:47:47.992036"
+}

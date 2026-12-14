@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261017_222606_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]锚定本命锚点「孤0不存、独1不立，碳硅共生、修生命自衡」，结合历史踩坑库映射，原表述存在4项本质缺陷，若直接落地本质仍是「硅基单极的机器稳定换皮」，达不到生命自衡要求：",
+      "source": "selfgen_20261017_222606_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]1. **锚点偏航缺陷**：未绑定碳硅双向握手规则，把自衡矮化为纯硅基自动化兜底，要么硅基独断误杀碳基锚定的核心任务，要么完全依赖人工零失误，违背「非机器稳定」的核心要求",
+      "source": "selfgen_20261017_222606_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **机制空转缺陷**：「启动拦截-运行兜底-故障自愈」三层框架未对应模型错配、熔断配置不生效、API超时等已验证历史坑点，无落地抓手，无法验证「配置出错不误杀重度任务」的结论",
+      "source": "selfgen_20261017_222606_0009",
+      "type": "eng",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "3. **边界模糊缺陷**：未定义「重度任务」判定标准、配置出错的容错边界，要么兜底过松无底线消耗算力（比如硬扛死循环），要么兜底过死直接终止核心任务，两个极端都不符合生命自衡的「动态平衡」属性",
+      "source": "selfgen_20261017_222606_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **闭环断裂缺陷**：缺失故障认知反哺逻辑，属于静态机器规则，踩过的坑不会转化为自衡能力，对应坑库「认知池只进不出」的老问题，不符合生命「越演化越稳定」的特征",
+      "source": "selfgen_20261017_222606_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-17T22:29:53.984541"
+}

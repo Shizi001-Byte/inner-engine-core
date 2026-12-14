@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-10-30T04:56:57.666060",
+  "title": "GitHub Trending概览（11项目，9个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-10-30T04:56:56.269584\n- 提取项目数: 11\n- AI相关项目: 9\n- 技术趋势关键词: typescript(5), python(1), rust(1)\n\n热门项目TOP10：\n1. HKUDS/DeepTutor [Python]: DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.\n2. obra/superpowers [Shell]: An agentic skills framework & software development methodology that works.\n3. pbakaus/impeccable [Rust]: The design vocabulary for your coding agent. Steer with polish and bolder, revie\n4. JetBrains/thinkrail [TypeScript]: Vibe code with pi in a lightweight, real IDE that customises itself around the w\n5. milind-soni/OpenMausBot [TypeScript]: Open-source Grok Bot alternative with a virtual machine that bots can use\n6. nightly-labs/openbot [TypeScript]: A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, \n7. elayadesign/ai-design-skills\n8. thedotmack/claude-mem [TypeScript]: Persistent Context Across Sessions for Every Agent – Captures everything your ag\n9. CopilotKit/OpenBot [TypeScript]: Open-source AI coworkers that each get a computer of their own: a browser, files\n10. togg53192-cmd/jailbreaks: LIST OF ALL MY JAILBREAKS\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 11,
+  "ai_project_count": 9
+}

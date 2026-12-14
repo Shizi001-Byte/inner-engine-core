@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260821_042634_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]我们首先将**800万token/天**定义为「标准化日信息输入符号通量基准」：即每日输入到信宿（普通人类用户/自进化AI引擎）的文本类离散编码符号总量",
+      "source": "selfgen_20260821_042634_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 有效信息密度   | 与信宿目标函数匹配的**有效信息熵占总输入名义熵的比例**，即「有用信息的占比」（区分「有熵但无用」的信息，如八卦资讯） |",
+      "source": "selfgen_20260821_042634_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T04:31:01.727035"
+}

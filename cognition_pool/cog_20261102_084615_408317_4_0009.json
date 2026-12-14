@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261102_084544_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该“待验证认知”当前**不可直接判真**：缺 `N_eff` 口径、缺“近10转新增长”的数值规则、缺稳定/常规切换的滞回与优先级，且没有碳基事件判定与硅基计算注入之间的回执闭环",
+      "source": "selfgen_20261102_084544_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "按“舍形存神”，应先验证**注入闭环与调度生效**，再验证 21/9 数值；否则只是静态表",
+      "source": "selfgen_20261102_084544_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| `N_eff` 口径缺失 | 未定义是总池数、验证通过数、已注入数还是调度可用数 | 21/9 无法复现 |",
+      "source": "selfgen_20261102_084544_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 第三行不完整 | “近10转新增长”没有对应 `N_eff` 或增量公式 | 表不可执行 |",
+      "source": "selfgen_20261102_084544_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T08:46:15.419648"
+}

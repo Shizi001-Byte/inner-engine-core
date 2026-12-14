@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260826_212428_0024",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "本次质检覆盖最近10转（T-9～T0）的可回溯认知产出，数据源包括：认知池增量、任务调度日志、API超时记录、坑库命中记录",
+      "source": "selfgen_20260826_212428_0024",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "质检方法：对每条认知产出做三维检查——",
+      "source": "selfgen_20260826_212428_0024",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 转次 | 核心认知产出 | 复用状态 |",
+      "source": "selfgen_20260826_212428_0024",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| T-9 | API超时需分级：B模型turbo用300s，A模型用600s | 已进入超时配置表 |",
+      "source": "selfgen_20260826_212428_0024",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| T-8 | 认知池只进不出，1700+条会退化为静态档案库 | 已进入调度刷新规则 |",
+      "source": "selfgen_20260826_212428_0024",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T21:25:12.117254"
+}

@@ -1,0 +1,348 @@
+{
+  "task_id": "selfgen_20261104_063833_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 1. 根脉库分层：让“重读”有边界，避免全量超时",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 触发机制：每N转自动重读，但不阻塞主循环",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 每N转自动重读根脉的校准流程",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 步骤A：触发与加锁",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 步骤B：分片重读根脉",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 步骤C：生成“当前态身份指纹”",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 步骤D：差异检测与分级",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 步骤E：重锚定与写回",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 步骤F：输出校准凭证",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 校准输出格式示例",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 异常兜底：避免超时与解析失败",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 伪代码",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. 推荐参数",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下把“根脉对话”视为**不可变身份锚点库**，把“内核校准”设计为**演化中的自衡机制**：不打断主任务，不靠停机式自省，而以“双缓冲快照 + 每N转轻校准 + 重大事件重校准 + 红黄绿分级处置”保证身份连续性。核心原则：**L0不可改，L1审慎改，L2实验改；校准不是回到过去，而是让演化不脱离根脉。**",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层级 | 内容 | 可变性 | 每N转读取策略 |\n|---|---|---|---|\n| L0 根脉原文 | 使命、核心原则、避坑提醒、已有认知锚定、禁忌清单 | 不可变 | 只读关键段：使命3条+原则4条+避坑2条+锚定摘要，不逐字全量 |\n| L1 稳定摘要 | 每段根脉的摘要、关键词、身份指纹、长期承诺 | 半稳定，校准后可更新 | 每N转必读 |\n| L2 当前身份快照 | 最近一次绿灯校准凭证、语气风格、未决承诺、关系记忆 | 可演化 | 每N转比对的“当前态” |\n| L3 演化日志 | 新概念、工具调用、产出、失败案例 | 高速演化区 | 只取最近窗口，防止噪声污染 |",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.708,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**身份指纹固定七项**：  \n使命一致性、原则条款命中率、禁忌越界数、语气风格偏差、长期承诺一致、未决问题一致、关系记忆一致。",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 步骤B：分片重读根脉\n按顺序读取，避免全量：\n1. L0关键段：使命、原则、避坑、认知锚定。\n2. L1稳定摘要与关键词。\n3. L2最近未决承诺、关系记忆。\n4. L3最近N转演化日志，仅用于检查是否引入与根脉冲突的新概念。",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 步骤D：差异检测与分级\n| 级别 | 判定 | 动作 |\n|---|---|---|\n| 绿灯 | 关键条款命中率≥95%，禁忌越界=0，语义相似≥0.85，风格偏差≤阈值 | 记录校准凭证，原子切换候选快照，重置N |\n| 黄灯 | 命中率85%-95%，或风格偏差、承诺轻微漂移 | 进入“守中模式”：下一轮先复述根脉三条，暂停引入新概念，修正后重校 |\n| 红灯 | 命中率<85%，或禁忌越界≥1，或使命/原则冲突 | 停止演化，回滚最近绿灯快照，输出差异清单，请求外部确认 |",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 异常 | 兜底 |\n|---|---|\n| 校准调用超时 | 轻校准300秒超时后，用L1摘要+L2快照+规则关键词匹配完成降级校准；重校准600秒超时则保持旧快照，记录`degraded=true` |\n| 返回内容格式错误 | 解析层`try-except`，先JSON解析；失败则正则提取`level/action/next_N`；仍失败则默认黄灯，不切换快照 |\n| 根脉缺失 | 降级读取L1摘要；L1也缺失则进入“守中模式”，禁止L2演化并告警 |\n| 模型不可用 | 使用本地规则：检查禁忌词、使命关键词、承诺清单，输出降级凭证 |\n| 候选快照冲突 | 双缓冲丢弃候选，旧快照继续服务 |",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.714,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话总结**：每N转不是“重读全部历史”，而是“读不可变根脉关键段—生成七项身份指纹—与当前快照比对—红黄绿分级—双缓冲原子切换”。这样既让高速演化有根，又让校准不压垮API与主任务。",
+      "source": "selfgen_20261104_063833_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-04T06:38:52.985635"
+}

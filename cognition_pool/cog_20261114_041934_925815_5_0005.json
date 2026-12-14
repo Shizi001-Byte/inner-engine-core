@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261114_041825_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原认知可保留为原则，但工程实现必须补上“外部执行、原因码强制、审计旁路、SLO 分母、配置生效探针、超时兜底”六项，才能形成可验证的碳硅终止握手协议",
+      "source": "selfgen_20261114_041825_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-14T04:19:34.942028"
+}

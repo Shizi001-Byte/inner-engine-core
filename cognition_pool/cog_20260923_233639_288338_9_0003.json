@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260923_232429_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对「双配置独立维护导致重度任务漏配短超时、提前终止」的核心问题，严格对齐避坑规则与已有认知锚定，所有修改点可直接落地、全流程可验证",
+      "source": "selfgen_20260923_232429_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "故障本质是**双数据源人工同步机制失效**，叠加无校验、兜底不合理的放大效应：",
+      "source": "selfgen_20260923_232429_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 「TASK_CONFIG主任务元数据」「TASK_TIMEOUT_MAP超时映射表」独立维护，新增重度任务时仅更新主配置、漏更超时表",
+      "source": "selfgen_20260923_232429_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 超时读取逻辑直接取映射表，key不存在时统一走全局短超时（如30s），无任务等级分级兜底",
+      "source": "selfgen_20260923_232429_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 服务启动、配置热更新时无一致性校验，错误配置上线后无感知",
+      "source": "selfgen_20260923_232429_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T23:36:39.306343"
+}

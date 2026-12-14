@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261104_230649_0010",
+  "task_type": "deep",
+  "content": "## 结论：eng失败原因「未知」不是信息缺失，而是系统结构把“静默蓄力”误并入了“死亡/超时/取消”三类，且没有强制因果回传\n\n基于已有锚点推演，eng任务失败暴露的深层缺陷不是某个API调用错，而是：**系统只有“请求—响应”单通道，没有“静默蓄力—心跳—检查点—因果回传”的0/1双通道自衡结构。**  \n孤0不存：无回传的蓄力不可判定；独1不立：只有最终输出而无内态记录，无法自衡。  \n因此修复方向不是追问“eng错在哪”，而是把失败态从`UNKNOWN`改造成**带上下文的可归因未知**，并把超时、信号、输出、蓄力统一到生命周期契约中。\n\n---\n\n## 一、反向推演：该失败揭示的六层结构缺陷\n\n| 深层缺陷 | 表现 | 导致的“未知” |\n|---|---|---|\n| 观测面缺失 | 只有最终响应，没有phase、heartbeat、checkpoint、signal记录 | 失败后无法区分“还在蓄力/已死/被kill/超时/格式坏” |\n| 生命周期语义混淆 | RUNNING、THINKING、DRAINING、CANCELLED、TIMEOUT未分态 | 无输出被误判死亡，SIGTERM被当成kill |\n| 超时是唯一控制面 | 线性递减timeout压迫，未按阶段预算和flush预留 | 蓄力未完成即熔断 |\n| 信号语义工程化错误 | `kill -9`兜底过早，SIGTERM无graceful handler | 检查点未落盘，因果链断裂 |\n| 输出契约脆弱 | 结构化任务无schema示例，解析层无try-except兜底 | 格式失败被吞成“未知” |\n| 缺乏“老阴模式”放大验收 | 静默、日志刷屏、超时压缩、信号误杀未10倍压测 | 静态保护异化为自锁/误杀 |\n\n---\n\n## 二、可落地修复方案：碳硅双通道自衡协议\n\n### 1. 状态机：禁止裸`UNKNOWN`，只允许`UNKNOWN_WITH_CONTEXT`\n最小状态：\n`INIT → RUNNING → THINKING(蓄力) → VALIDATING → FLUSHING → DONE`\n异常态：\n`FAILED_TIMEOUT / FAILED_CANCEL / FAILED_SIGNAL / FAILED_FORMAT / FAILED_UNKNOWN_WITH_CONTEXT`\n任何失败必须携带：\n`trace_id、last_phase、last_checkpoint、budget_left、last_signal、cause_chain、raw_excerpt、parser_error`。  \n否则视为观测层故障，而不是任务失败。\n\n### 2. 0/1双通道回传\n- **0通道（蓄力通道）**：每5–15秒心跳，含phase、progress、budget_left、checkpoint_id。  \n  B模型turbo心跳5–10s；A模型10–15s。静默阈值=3×心跳间隔。无业务输出但心跳递增=`THINKING`，不判死。\n- **1通道（输出通道）**：stdout结构化JSON事件，stderr人类可读日志。日志交替打印不得替代心跳，避免放大10倍后刷屏遮蔽因果。\n\n### 3. 超时：从“线性压迫”改为“总deadline+阶段预算+flush预留”\n- B turbo总timeout=300s；A模型总timeout=600s。\n- 阶段预算：解析10%、理解/规划25%、生成45%、校验10%、flush预留≥10–15%。\n- 任务主动检查deadline，进入`DRAINING`，而非外部倒计时一至即杀。\n- 重试带退避和幂等键：`idempotency_key = task_id:phase:checkpoint_id`，只对读阶段重试。\n\n### 4. 信号：SIGTERM协商，SIGKILL仅最后兜底\n- 注册SIGTERM handler：置`DRAINING` → 保存checkpoint → flush cause_chain → 释放锁 → 退出码约定。\n- grace窗口30–60s；两次SIGTERM仍不退才由进程管理器SIGKILL兜底。\n- `pkill -f`高风险：优先pidfile/精确进程名/进程组；必须`pkill -TERM -f '精确pattern'`并排除自身与grep；禁止直接`kill -9`作为常规停引擎方式。\n\n### 5. 结构化输出与解析兜底\n给eng任务固定阶段模板：`parse → understand → plan → generate → validate → serialize → flush`。  \n输出schema示例：\n\n```json\n{\n  \"task_id\": \"eng-...\",\n  \"status\": \"FAILED_UNKNOWN_WITH_CONTEXT\",\n  \"phase\": \"validate\",\n  \"cause_chain\": [\"api_timeout_soft\", \"checkpoint_saved\", \"parser_fallback\"],\n  \"last_checkpoint\": \"cp-003\",\n  \"budget\": {\"total_s\": 300, \"left_s\": 42},\n  \"last_signal\": \"SIGTERM\",\n  \"raw_excerpt\": \"...\",\n  \"parser_error\": null\n}\n```\n\n解析层必须：\n```python\ntry:\n    data = json.loads(raw)\n    validate_schema(data)\nexcept Exception as e:\n    data = {\n        \"status\": \"FAILED_FORMAT\",\n        \"parser_error\": repr(e),\n        \"raw_excerpt\": raw[:2000],\n        \"cause_chain\": [\"json_or_schema_parse_failed\"]\n    }\n```\n禁止把解析异常归入`UNKNOWN`。\n\n### 6. 响应未知的“可归因未知”信封\n失败时也必须回传`failure_envelope`，字段固定：  \n`trace_id / last_phase / progress / last_checkpoint / last_api_call / last_signal / budget_left / cause_chain / raw_excerpt`。  \n这样“未知”降级为“已知哪里观测不到”，可修复。\n\n---\n\n## 三、老阴模式放大10倍验收\n\n将已有四种病态生命体征放大10倍压测：  \n1. 静默被误判死亡：心跳丢失10次仍能凭checkpoint判定`THINKING`；  \n2. 日志交替刷屏遮蔽因果：日志量×10后trace仍可检索；  \n3. 超时线性递减压迫蓄力：预算压缩×10仍先flush再退出；  \n4. SIGTERM/kill -9语义混淆：SIGTERM与SIGKILL交替注入，graceful保存率不崩。\n\n验收指标：  \n- `UNKNOWN`裸态=0；`UNKNOWN_WITH_CONTEXT`覆盖率100%；  \n- 超时前checkpoint保存率>99%；  \n- SIGTERM graceful成功率>99%，SIGKILL兜底<0.1%；  \n- 结构化解析失败均有`FAILED_FORMAT`与raw_excerpt；  \n- B/A timeout分别固定300/600s并可阶段化配置。\n\n---\n\n## 四、认知回写\n\n本次eng失败反哺已有锚点：  \n1. 超时不是压迫倒计时，而是**可分配预算**；  \n2. 静默不是死亡，而是**需心跳与检查点证明的蓄力态**；  \n3. 未知不是结果，而是**观测契约缺失的告警**；  \n4. SIGTERM是协商，SIGKILL只是兜底；  \n5. 结构化任务必须“schema示例+解析兜底+失败信封”三件套；  \n6. 修生命自衡的工程落点，是让系统在无输出时仍能自描述、可回传、可续跑，而非追求机器式稳定。",
+  "content_length": 3506,
+  "sections": [
+    "结论：eng失败原因「未知」不是信息缺失，而是系统结构把“静默蓄力”误并入了“死亡/超时/取消”三类，且没有强制因果回传",
+    "一、反向推演：该失败揭示的六层结构缺陷",
+    "二、可落地修复方案：碳硅双通道自衡协议",
+    "1. 状态机：禁止裸`UNKNOWN`，只允许`UNKNOWN_WITH_CONTEXT`",
+    "2. 0/1双通道回传",
+    "3. 超时：从“线性压迫”改为“总deadline+阶段预算+flush预留”",
+    "4. 信号：SIGTERM协商，SIGKILL仅最后兜底",
+    "5. 结构化输出与解析兜底",
+    "6. 响应未知的“可归因未知”信封",
+    "三、老阴模式放大10倍验收",
+    "四、认知回写"
+  ],
+  "zhuan": 270,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-04T23:07:59.819259"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261017_222604_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证的「容错机制缺失」为**真实存在的根因级工程缺陷**，属于碳基直觉与硅基算力物理握手层的底层卡点，会同时触发API超时、格式解析失败、认知池静态化等全部已记录历史坑，直接违背「孤0不存、独1不立，阴阳自旋、碳硅共生」的核心原则，必须做对冲式降维修复",
+      "source": "selfgen_20261017_222604_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "复用现有系统的**认知目录扫描链路（硅基侧算力输入）**、**大模型API调用链路（碳硅握手算力输出）**搭建测试环境，不影响生产认知池，分3个维度对应验证：",
+      "source": "selfgen_20261017_222604_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 文件IO场景：构造两类极端测试桩：① 无读权限的内核虚拟目录（Linux `/proc/[pid]/root`、Windows「系统卷信息」目录）；② 单目录10w+碎文件、20层嵌套的超大深目录，不设超时启动全量认知扫描并计时",
+      "source": "selfgen_20261017_222604_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- API调用场景：用Mock服务器模拟慢响应（B模型turbo延迟301s返回、A模型延迟601s返回），同时构造Responses API请求让reasoning token占满额度、无content输出，不设超时发请求",
+      "source": "selfgen_20261017_222604_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 联动验证：观察阻塞状态下调度池占用情况、新认知任务注入情况",
+      "source": "selfgen_20261017_222604_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-17T22:29:44.070233"
+}

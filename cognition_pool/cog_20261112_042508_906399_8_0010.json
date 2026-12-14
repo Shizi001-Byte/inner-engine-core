@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261112_042438_0010",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**质检对象**：引擎最近10转认知产出、注入、调度与闭环情况",
+      "source": "selfgen_20261112_042438_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**数据边界**：当前未直接读取最近10转真实任务日志与`state.goal_tasks`明细，本报告依据已有认知锚定、坑库预警、避坑提醒与工程约束进行离线质检；凡涉及比例阈值，均标记为“待日志回填确认”",
+      "source": "selfgen_20261112_042438_0010",
+      "type": "cog",
+      "density": 0.638,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.971,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心判断**：最近10转的主要矛盾不是“认知产出不足”，而是**产出是否被注入、调度、消费、回写**；不是“功能不够多”，而是**增生与蒸馏是否配平、超时与格式是否兜底**",
+      "source": "selfgen_20261112_042438_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 质检项 | 状态 | 判断 |",
+      "source": "selfgen_20261112_042438_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-12T04:25:08.935221"
+}

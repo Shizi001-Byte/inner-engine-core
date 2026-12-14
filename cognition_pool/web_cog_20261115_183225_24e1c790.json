@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-15T18:32:25.281687",
+  "title": "GitHub Trending概览（15项目，12个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-15T18:32:21.977386\n- 提取项目数: 15\n- AI相关项目: 12\n- 技术趋势关键词: typescript(6), go(5), python(1), rust(1)\n\n热门项目TOP10：\n1. backnotprop/plannotator [TypeScript]: The workspace to stay in the loop and on top of agents - shape, decide, plan, an\n2. GoogleChrome/modern-web-guidance-src [TypeScript]: Keep your coding agent up to date with the latest web best practices\n3. tradermonty/claude-trading-skills [Python]: Claude Code skills for equity investors and traders — market analysis, technical\n4. ChromeDevTools/chrome-devtools-mcp [TypeScript]: Chrome DevTools for coding agents\n5. alibaba/open-code-review [Go]: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c\n6. QwenLM/qwen-code [TypeScript]: An open-source AI coding agent that lives in your terminal.\n7. dream-num/univer [TypeScript]: Build your own AI office with Univer Office SDK. Bring editing, calculation, col\n8. ag-ui-protocol/ag-ui [TypeScript]: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applicati\n9. ashhart/TensorFold [Zig]: LLM Inference Engine for Metal, CUDA and Vulkan.\n10. JuliusBrussee/caveman [Go]: 🪨 why use many token when few token do trick. Viral skill + proxy for coding age\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 15,
+  "ai_project_count": 12
+}

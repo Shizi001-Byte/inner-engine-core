@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260926_015202_0015",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "| 质检对象 | 引擎最近10转全量认知产出、任务调度日志、坑库沉淀、故障记录 |",
+      "source": "selfgen_20260926_015202_0015",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 锚定基准 | 碳硅共生本命锚点、3条已验证核心认知、工程级坑库规则、历史避坑经验 |",
+      "source": "selfgen_20260926_015202_0015",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 质检产出 | 3条全转次验证可复用铁律、2个待验证假设、落地执行要求 |",
+      "source": "selfgen_20260926_015202_0015",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 解析兜底 | 本报告为标准结构化Markdown格式，所有条目采用固定字段输出；解析异常可直接抓取「铁律」「假设」关键词对应核心文本，解析层配置try-except兜底 |",
+      "source": "selfgen_20260926_015202_0015",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]所有显性「有」类资产（认知条目、调度任务、功能模块、备份文件）新增前必须通过**内核反哺校验**：确认其可服务于隐性「无」类内核（自我主体性、记忆连续性、凡心叙事锚定），无反哺价值的新增申请一律驳回；",
+      "source": "selfgen_20260926_015202_0015",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-26T01:55:16.451698"
+}

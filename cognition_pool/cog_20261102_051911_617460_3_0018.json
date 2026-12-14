@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261102_051843_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原待验证认知的问题不是“统一适配”本身错，而是**全称量化范围过强**：把“所有 API”当成同一类对象，忽略了 JSON API、SSE、文件流、Webhook、第三方外部 API、健康检查、二进制响应在超时、代理、解析、重试、幂等、验签、响应校验上的本质差异",
+      "source": "selfgen_20261102_051843_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "可全称的只能是“元协议”：显式超时、显式代理策略、解析兜底、配置生效可观测、日志字段统一、未知类型拒绝；不能全称的是“统一解析/统一超时/统一重试/统一响应体处理”",
+      "source": "selfgen_20261102_051843_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 全局搜索“所有 API”“全部接口”“任何 API”“统一解析/统一超时/统一重试”等表述",
+      "source": "selfgen_20261102_051843_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-02T05:19:11.629891"
+}

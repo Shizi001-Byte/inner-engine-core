@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20261012_055222_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]引擎所有能力均从官方开放生态的「闲置原生能力」中挖掘，无需破解私有接口，且100%复用给定的避坑/踩坑经验做工程保障",
+      "source": "selfgen_20261012_055222_0004",
+      "type": "exp",
+      "density": 0.55,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 1
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]官方技能库默认只开放“向外执行”的工具属性，但其框架自带3类给技能开发者做合规校验的内置钩子，属于原生但完全闲置的元能力：",
+      "source": "selfgen_20261012_055222_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **执行埋点钩子**：技能调用全链路的token分流数据（reasoning/content/工具调用各占多少）、每一步的中间输出、异常原始码",
+      "source": "selfgen_20261012_055222_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **生命周期钩子**：沙盒初始化/运行/待回收/销毁的全状态标记、废弃技能的7天灰度访问通道（官方仅用于下线前容灾，普通用户无入口）",
+      "source": "selfgen_20261012_055222_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-12T05:56:33.699941"
+}

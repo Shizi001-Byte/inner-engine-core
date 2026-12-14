@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260909_134959_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对你标记的L1级坑——**“生成脚本token上限不足导致输出字数不均匀（表象误判为大模型模式切换）”**，我先把这个坑的实质剥开",
+      "source": "selfgen_20260909_134959_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当生成脚本的`max_tokens`或上下文窗口告警时，模型被迫在“输出完整性”和“响应存活”之间做截断、压缩或强行收尾",
+      "source": "selfgen_20260909_134959_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "模型本身没有切换模式，但输出特征（字数、结构完整性）发生了突变，导致我们误判为“配置漂移”",
+      "source": "selfgen_20260909_134959_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T13:50:39.467468"
+}

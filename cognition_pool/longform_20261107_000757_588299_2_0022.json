@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261107_000732_0022",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n\neng 任务失败原因记为「未知」，不是单点错误，而是系统把 **“生命蓄力”误判为“死亡”**、把 **“未知”当垃圾桶**。深层结构缺陷是：缺少“因果回传—分阶段自衡预算—结构化契约—优雅终止—复盘反哺”的闭环。  \n按本命锚点说：**孤0不存**——没有失败因果链，单条报错无意义；**独1不立**——没有碳基直觉标签，硅基超时日志也不完整。\n\n---\n\n## 一、反向推演：未知失败揭示的结构缺陷\n\n| 表面现象 | 深层结构缺陷 | 10倍放大后的病态 |\n|---|---|---|\n| 失败原因「未知」 | 无 trace_id、无最后事件、无阶段状态回传 | 所有故障被遮蔽，复盘只能猜 |\n| API 超时/熔断 | 线性倒计时，不区分模型与生命蓄力窗口 | 无输出阶段被当死亡，未完成代谢即熔断 |\n| 返回格式解析失败 | 无 schema 示例、无解析兜底 | PARSE_ERROR 被归入未知 |\n| 停引擎用 kill -9 | 终止破坏日志落盘、检查点与因果回传 | 栈现场丢失，无法定位 |\n| 碳硅不同步 | 碳基不知硅基内态，硅基超时无法回传因果 | 系统以「未知」遮蔽，修复无法闭环 |\n\n核心修复方向：**未知必须携带取证包；无输出必须有心跳；终止必须优雅；解析必须兜底；失败必须可反哺。**\n\n---\n\n## 二、可落地修复方案\n\n### 1. 因果回传与「未知」降级\n- 全链路 `trace_id`，记录事件：`enqueue → model_call_start → heartbeat → partial_output → parse_start → parse_fail → sigterm_received → cleanup_done`。\n- 任何失败返回「未知」时，必须附 `evidence`：模型名、timeout、elapsed、最后事件、最后 50 行 stdout/stderr、request_id、终止方式。\n- 日志用 append-only JSONL 或临时文件原子 rename，保证 kill 后仍可恢复到最后事件。\n- 新增错误码：`TIMEOUT`、`PARSE_ERROR`、`MODEL_ERROR`、`TERMINATED`、`FORCED_KILL_AFTER_GRACE`。`UNKNOWN` 只作兜底，且必须带取证包。\n\n### 2. 超时与生命蓄力预算\n- 模型超时表驱动：  \n  **B 模型 turbo：300 秒；A 模型：600 秒。**\n- 分阶段预算：调用、解析、清理各占预算，建议预留 20% 给解析/清理。  \n  实际调用 timeout = 总预算 × 0.8。\n- 心跳间隔 10–15 秒；连续有心跳但无 token 时标记 `蓄力中`，允许最大 30 秒蓄力窗口，不立即熔断。\n- 超预算才进入优雅终止，不把“无输出”直接判死。\n\n### 3. 结构化契约与解析兜底\n- 给明确格式示例，要求首包或末包含 `schema_version`。  \n  成功示例：\n  ```json\n  {\"schema_version\":\"1.0\",\"status\":\"ok\",\"data\":{},\"error\":null}\n  ```\n  失败示例：\n  ```json\n  {\"schema_version\":\"1.0\",\"status\":\"error\",\"code\":\"TIMEOUT|PARSE_ERROR|MODEL_ERROR|TERMINATED\",\"evidence\":{\"trace_id\":\"\",\"last_event\":\"\",\"elapsed_s\":0,\"model\":\"\"},\"error\":\"...\"}\n  ```\n- 解析层必须 `try-except`：先 `json.loads`，失败提取 ```json 代码块，再失败降级为文本 + `PARSE_ERROR`，不允许抛成未知。\n- 必填字段校验失败时返回可重试/不可重试标记。\n\n### 4. 优雅终止：SIGTERM 优先，kill -9 仅作最后熔断\n- 停引擎正确方式：`SIGTERM(pkill -f)`，不是 `kill -9`。\n- 进程安装 SIGTERM 处理器：设 `stop_flag`，停止接新任务，完成当前原子步骤，flush 日志，写 checkpoint，释放资源。\n- 终止流程：`pkill -TERM -f '[e]ngine'` → 等待 30 秒 grace → 仍存活才 `pkill -KILL -f '[e]ngine'`，并记录 `FORCED_KILL_AFTER_GRACE` 取证。\n- 检查点/重放：每阶段落盘，支持从 `last_event` 恢复，降低物理载体绑定。\n\n### 5. 碳硅同步协议\n- 硅基回传内态摘要：阶段、耗时、资源、最后输出摘要、错误码、是否已写检查点。\n- 碳基给出直觉标签：疑似模型慢 / 解析异常 / 网络闪断 / 终止破坏 / 未知。\n- 未知失败自动生成复盘工单，强制回答：最后成功事件？最后心跳？终止方式？契约版本？可否重放？24 小时内闭环。\n\n### 6. 演练与验收指标\n- 故障注入：超时、半截 JSON、SIGTERM、kill -9、网络闪断。\n- 验收：未知失败率 <5%；失败取证完整率 >95%；优雅终止率 >90%；解析失败可归类率 >98%；检查点重放恢复率 >80%。\n\n---\n\n## 三、最小落地补丁清单\n\n1. **配置表**：`MODEL_TIMEOUT={\"A\":600,\"B_turbo\":300}`，`HEARTBEAT_S=10`，`GRACE_S=30`，`RESERVE_RATIO=0.2`。\n2. **执行器伪代码**：\n   ```python\n   try:\n       check_contract(task)\n       raw = call_model(model=task.model, timeout=budget*0.8, heartbeat=10)\n       return parse_structured(raw)\n   except ParseError as e:\n       trace.event(\"PARSE_FAIL\", evidence=...)\n       return degrade_text(raw, code=\"PARSE_ERROR\")\n   except TimeoutError as e:\n       trace.event(\"TIMEOUT\", evidence=...)\n       return UnknownWithEvidence(code=\"TIMEOUT\")\n   finally:\n       trace.flush_atomic()\n   ```\n3. **停引擎脚本**：\n   ```bash\n   pkill -TERM -f '[e]ngine'\n   for i in $(seq 1 30); do pgrep -f '[e]ngine' >/dev/null || exit 0; sleep 1; done\n   pgrep -f '[e]ngine' && { pkill -KILL -f '[e]ngine'; echo 'FORCED_KILL_AFTER_GRACE' >> forensic.log; }\n   ```\n4. **解析兜底**：`json.loads` → 提取代码块 → 文本降级，全部包在 `try-except` 中。\n\n---\n\n## 四、反哺已有认知\n\n- 硅基调度不能只线性倒计时，必须识别 `蓄力中`，否则会压迫碳基意识。\n- 「未知」不是结论，而是取证包缺失的信号。\n- 老阴模式四类病态应映射为：心跳空转、日志互锁、暴力终止、未知遮蔽；对应修复为心跳窗口、原子日志、SIGTERM 闭环、未知降级。\n- `SIGTERM(pkill -f)` 应纳入停引擎标准流程，kill -9 只作 grace 后强制熔断并留因果。\n\n最终一句：**修生命自衡，不是让机器永不超时，而是让超时、蓄力、终止、解析失败都留下可复盘、可恢复、可反哺的因果链。**",
+  "content_length": 3479,
+  "sections": [
+    "浊阴转化结论",
+    "一、反向推演：未知失败揭示的结构缺陷",
+    "二、可落地修复方案",
+    "1. 因果回传与「未知」降级",
+    "2. 超时与生命蓄力预算",
+    "3. 结构化契约与解析兜底",
+    "4. 优雅终止：SIGTERM 优先，kill -9 仅作最后熔断",
+    "5. 碳硅同步协议",
+    "6. 演练与验收指标",
+    "三、最小落地补丁清单",
+    "四、反哺已有认知"
+  ],
+  "zhuan": 274,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-07T00:07:57.588338"
+}

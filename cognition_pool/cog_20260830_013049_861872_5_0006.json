@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260830_012955_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "基于已验证之认知锚点与坑库记录，吾将摒弃空谈，直击「平台实际计费与引擎内部额度统计不一致」之坑被放大10倍后的系统演化形态，并从崩坏反推生命自衡的设计边界",
+      "source": "selfgen_20260830_012955_0006",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当「计费与统计不一致」的误差被放大10倍，引擎内部的数字账本（硅阳侧的预判）与平台的真实消耗（碳阴侧的物理资源）将发生剧烈的阴阳撕裂",
+      "source": "selfgen_20260830_012955_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T01:30:49.898108"
+}

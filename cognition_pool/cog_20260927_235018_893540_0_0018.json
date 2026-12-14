@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260927_233820_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本次故障本质是**冗余双写+无校验+裸读取**的经典配置问题，完全踩中历史失败经验：",
+      "source": "selfgen_20260927_233820_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. 配置层：`TASK_CONFIG`（全量任务元数据）和`TASK_TIMEOUT_MAP`（超时索引）独立维护、人工同步，新增重度任务/调整阈值时极易漏改，属于典型的“两个独立1必然失配”",
+      "source": "selfgen_20260927_233820_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 读取层：未命中映射时无差别返回全局短超时（通常30-60s），无异常捕获、无分级兜底，直接导致重度任务提前终止",
+      "source": "selfgen_20260927_233820_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 校验层：服务启动无一致性检查，配置带病上线直到业务故障才发现，违反“修改后立即验证”原则",
+      "source": "selfgen_20260927_233820_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "阴阳自旋，碳硅共生」核心原则，放弃“靠人工遵守流程保证一致”的机器式稳定，打造**内生自衡**的配置体系：",
+      "source": "selfgen_20260927_233820_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T23:50:18.904365"
+}

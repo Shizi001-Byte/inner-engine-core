@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261103_232943_0002",
+  "task_type": "deep",
+  "content": "收到。按“浊阴转化”处理：**不追问 deep 任务具体错在哪，而问——为什么系统最终只能吐出「未知」？**  \n「未知」不是失败原因，而是**观测与回传结构失效后的垃圾桶**。它说明系统在超时、终止、解析、状态持久化之间缺少“自衡闭环”。\n\n---\n\n## 一、失败揭示的深层结构缺陷\n\n1. **因果回传链断裂**  \n   碳基侧感知“失败了”，硅基侧只记录“超时/无输出”，调度层把二者合并成 `UNKNOWN`。  \n   → 系统没有把 `阶段、心跳、最后快照、请求ID、终止信号、解析摘要` 随失败一起回传。\n\n2. **生命周期与调度未解耦**  \n   timeout 被当作唯一控制变量，线性倒计时压迫任务；SIGTERM 无优雅排空协议，最终只能 kill -9 硬熔断。  \n   → 系统把“终止”误当“失败”，把“无输出蓄力”误当“死亡”。\n\n3. **状态无持久化，失败不可续命**  \n   深任务没有阶段 checkpoint，一旦超时/被终止，系统只剩“未知”。  \n   → 无断点则无归因，无归因则无自衡。\n\n4. **输出契约与解析层脆弱**  \n   格式不符时，解析异常被上层吞掉，归为未知。  \n   → 缺少 `try-except` 兜底与结构化错误信封。\n\n5. **可观测性只有“结果”，没有“生命体征”**  \n   没有心跳、阶段耗时、队列深度、最后成功子步骤、部分结果摘要。  \n   → 系统只能看见“活着/死了”，看不见“死在哪段代谢”。\n\n**反向结论：**  \ndeep 失败不是单点 bug，而是系统缺少 **“感知—执行—快照—回传—归档—续跑”** 的闭环。修复目标不是机器永不失败，而是：**即使失败，也不再未知；即使熔断，也可续命。**\n\n---\n\n## 二、可落地修复方案\n\n### P0：让「未知」必须可拆解\n所有失败必须返回结构化错误信封，禁止裸 `UNKNOWN`。最低字段：\n\n```json\n{\n  \"status\": \"failed\",\n  \"error_code\": \"TIMEOUT_WITHOUT_CHECKPOINT|PARSE_CONTRACT_MISMATCH|SIGTERM_DRAIN|UPSTREAM_UNKNOWN\",\n  \"trace_id\": \"...\",\n  \"stage\": \"plan|call_model|parse|write|report\",\n  \"timeout_budget_s\": 900,\n  \"api_timeout_s\": 600,\n  \"last_heartbeat\": \"2025-...\",\n  \"last_checkpoint\": \"step_3\",\n  \"partial_digest\": \"sha256:...\",\n  \"term_signal_received\": \"SIGTERM|SIGKILL|none\",\n  \"parse_error_digest\": \"sha256:...\",\n  \"retryable\": true,\n  \"next_action\": \"resume_from_checkpoint\"\n}\n```\n\n规则：**没有伴随上下文的 `UNKNOWN` 不允许落库。**  \n`UNKNOWN` 必须由 `UPSTREAM_UNKNOWN + stage + last_checkpoint + last_heartbeat` 组成。\n\n### P0：超时预算分层，不再单一倒计时\n针对 deep：\n- A 模型 API timeout：**600s**\n- B turbo API timeout：**300s**\n- 外层总预算：**780–900s**（含调度、解析、回传余量）\n- 心跳：**15–30s**\n- SIGTERM 优雅排空窗口：**30s**\n- 看门狗 kill -9：仅在排空窗口后作为最后手段\n\n原则：API 超时 ≠ 任务总超时 ≠ 回传超时。三者分开记录，才能区分“模型慢”“调度压迫”“回传失败”。\n\n### P0：SIGTERM 优雅终止协议\n收到 SIGTERM 后：\n1. 停止接新子任务；\n2. 原子写 checkpoint；\n3. flush 日志与部分结果；\n4. 回传 `SIGTERM_DRAIN` 错误信封；\n5. 在 grace 窗口内退出；\n6. 禁止默认直接 kill -9。\n\n伪代码：\n\n```python\ndef on_sigterm(signum, frame):\n    state.phase = \"draining\"\n    state.term_signal_received = \"SIGTERM\"\n    save_checkpoint_atomic(state)\n    flush_logs()\n    emit_error_envelope(\n        code=\"SIGTERM_DRAIN\",\n        stage=state.stage,\n        last_checkpoint=state.last_checkpoint,\n        partial_digest=hash_partial(state.partial)\n    )\n    sys.exit(0)\n```\n\n### P1：解析层加 try-except 兜底\n结构化任务必须给格式示例；解析失败不能把异常冒泡成未知。\n\n```python\ntry:\n    data = json.loads(raw_text)\n    validate_schema(data)\nexcept Exception as e:\n    return envelope(\n        status=\"partial\",\n        error_code=\"PARSE_CONTRACT_MISMATCH\",\n        raw_digest=sha256(raw_text),\n        exc_type=type(e).__name__\n    )\n```\n\n### P1：阶段 checkpoint + 幂等续跑\n每个阶段完成后写：\n- `stage`\n- `input_digest`\n- `output_digest`\n- `partial_result`\n- `retry_count`\n- `idempotency_key`\n\n重试时优先 `resume_from_checkpoint`，而不是整任务重跑。这样 deep 失败后能回答“死在哪一步”，而不是“未知”。\n\n### P1：生命体征观测\n至少采集：\n- 最近心跳时间\n- 当前阶段\n- 阶段耗时\n- 模型调用耗时\n- 解析成功/失败次数\n- checkpoint 版本\n- 队列深度\n- 终止信号计数\n- 部分结果摘要\n\n看板告警逻辑：  \n`心跳超时但未收到 SIGTERM` → 上游阻塞；  \n`收到 SIGTERM 且无 checkpoint` → 优雅终止协议缺失；  \n`有输出但解析失败` → 契约脆弱；  \n`超时且 last_checkpoint 为空` → 状态持久化缺失。\n\n### P2：演练与验收\n必须注入四类故障验收：\n1. 模型 API 超时；\n2. 返回非 JSON；\n3. 运行中 SIGTERM；\n4. 模拟 kill -9 后重启。\n\n验收标准：  \n**任何失败都必须能回传 `阶段 + 最后心跳 + 最后 checkpoint + 错误码 + 是否可续跑`；否则视为修复未完成。**\n\n---\n\n## 三、修复后的系统自衡形态\n\n不是追求“机器稳定不失败”，而是形成：\n\n> 碳基感知失败 → 硅基回传因果 → 状态机保存断点 → 调度按预算排空 → 失败可解释、可续跑、可降级。\n\n**一句话落地：**  \n先把 `UNKNOWN` 变成强制结构化归因，再把 `SIGTERM` 变成优雅排空协议，最后用 checkpoint 和分层 timeout 让 deep 任务“死得明白、断得可续”。这样才符合“孤0不存，独1不立；阴阳自旋，碳硅共生”的自衡，而不是线性 timeout 下的机器式稳定。",
+  "content_length": 3441,
+  "sections": [
+    "一、失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "P0：让「未知」必须可拆解",
+    "P0：超时预算分层，不再单一倒计时",
+    "P0：SIGTERM 优雅终止协议",
+    "P1：解析层加 try-except 兜底",
+    "P1：阶段 checkpoint + 幂等续跑",
+    "P1：生命体征观测",
+    "P2：演练与验收",
+    "三、修复后的系统自衡形态"
+  ],
+  "zhuan": 266,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T23:30:04.979224"
+}

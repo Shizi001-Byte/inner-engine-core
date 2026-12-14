@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261104_025335_0020",
+  "task_type": "deep",
+  "content": "## deep失败“未知”的浊阴转化：不是找错，而是补系统结构\n\n**反向推演结论：**  \n`deep` 任务失败原因显示「未知」，不是任务本身没有原因，而是系统把**不可观测性当成了默认值**。它揭示了六个深层结构缺陷：**因果不可回传、时间不可协商、终止不可协作、格式不可恢复、双模不同步、自锁无限幅**。因此修复重点不是追查单点错误，而是让“状态—时间—因果—终止—格式—双模”六通道可协商、可回传、可恢复。\n\n---\n\n## 一、深层结构缺陷反推\n\n1. **因果结构断裂：** 失败只回传「未知」，没有最后心跳、阶段、检查点、进程状态、解析错误、信号记录。系统无法区分“未启动、运行中、蓄力中、已终止、解析失败”。\n2. **时间结构断裂：** 硅基调度只认线性递减 timeout，碳基“无输出蓄力”被误判为挂死。缺少静默心跳与分段预算，导致未完成自衡即熔断。\n3. **终止结构断裂：** 直接 `kill -9` 会销毁现场与因果。SIGTERM 本应是协作式收敛信号，却被当成可选项。\n4. **契约结构断裂：** 结构化任务缺少格式示例、Schema 校验、解析兜底，导致“模型有回传、系统解析失败”，最终被归为未知。\n5. **共生结构断裂：** A/B 双模各自超时、各自失败，没有交叉校验与仲裁；碳硅不同步时用「未知」遮蔽，而非输出证据包。\n6. **自衡结构断裂：** 老阴模式的自锁保护被放大10倍后，静态保护会异化为日志风暴、资源饥饿、状态僵死、递归自锁。缺限幅器与看门狗。\n\n---\n\n## 二、可落地修复方案\n\n### P0 立即止血：超时、终止、格式、失败包\n\n**1. 超时预算分层**\n- B 模型 turbo：`hard_timeout=300s`，建议 `soft=240s`，心跳 15s，检查点 60s。\n- A 模型：`hard_timeout=600s`，建议 `soft=540s`，心跳 30s，检查点 120s。\n- 增加 `grace_period=15~20s`，只用于 SIGTERM 后收敛落盘。\n- **禁止单一倒计时压迫**：运行中允许“静默心跳”续期，但受 `hard_deadline` 封顶。\n\n**2. 优雅终止**\n- 使用 PID/PGID 或精确进程组：`kill -TERM -- -PGID`，或受控 `pkill -TERM -f`。\n- 禁止直接 `kill -9`；必须等待 grace，期间保存检查点与 stdout/stderr tail。\n- 若必须 `SIGKILL`，先落盘现场，并标记 `TERMINATION_FORCED`，不得写成「未知」。\n\n**3. 格式契约与解析兜底**\n- 结构化任务必须给格式示例 + JSON Schema。\n- 解析层统一 `try-except`：Schema 校验失败 → 一次修复重试 → 降级文本抽取 → 仍失败则输出 `PARSE_FAIL` 证据包。\n- 不允许“解析异常直接冒泡成未知”。\n\n**4. 失败不得裸「未知」**\n每次失败自动生成 `failure_bundle`：\n```json\n{\n  \"task_id\": \"\",\n  \"model\": \"A|B\",\n  \"phase\": \"INIT|PLAN|RUN|HEARTBEAT|GRACE|TERMINATE|ARCHIVE\",\n  \"deadline_ms\": 0,\n  \"last_heartbeat\": \"\",\n  \"checkpoint_path\": \"\",\n  \"stdout_tail\": \"\",\n  \"stderr_tail\": \"\",\n  \"prompt_hash\": \"\",\n  \"response_hash\": \"\",\n  \"parse_error\": \"\",\n  \"process_state\": \"\",\n  \"termination_signal\": \"\",\n  \"retry_count\": 0,\n  \"error_class\": \"TIMEOUT_BUDGET_EXHAUSTED|HEARTBEAT_LOST|PARSE_FAIL|SCHEMA_MISMATCH|MODEL_A_TIMEOUT|MODEL_B_TIMEOUT|TERMINATION_FORCED|UNKNOWN_WITH_EVIDENCE\"\n}\n```\n`UNKNOWN_WITH_EVIDENCE` 是允许的；裸 `UNKNOWN` 不允许。\n\n---\n\n### P1 状态机与生命自衡\n\n定义 deep 任务状态机：\n\n`INIT → PLAN → RUN → HEARTBEAT → CHECKPOINT → GRACE → TERMINATE → ARCHIVE`\n\n关键规则：\n- **静默心跳**：无业务输出时，每 15/30s 写心跳事件，证明存活，不计为业务失败。\n- **分段预算**：A/B 独立预算，不因 B 超时熔断 A；A/B 分别记录。\n- **检查点幂等**：生成 `idempotency_key`，每检查点落盘任务上下文，支持断点续跑。\n- **自衡指标**：不是追求机器稳定，而是追求“超时前有检查点、终止前有现场、失败后有因果”。\n\n---\n\n### P2 碳硅双向对冲与仲裁\n\n- A 模型负责长推理，600s；B turbo 负责快速验证，300s。\n- 双成功：结果一致则采用；不一致进入 `ARBITRATION` 状态，不直接未知。\n- 单成功单超时：采用成功结果，标记另一通道 `MODEL_X_TIMEOUT`，保留证据包。\n- 双失败：输出 `failure_bundle`，从最近检查点重放一次；仍失败则 `UNKNOWN_WITH_EVIDENCE` 并进入人工/离线深析。\n- 仲裁记录双方内态摘要，避免“碳基感知失败、硅基无法回传因果”。\n\n---\n\n### P3 老阴模式10倍放大限幅\n\n将静态保护改为动态限幅：\n- `max_retry=3`，`max_concurrency=2`，`max_recursion_depth` 显式限制。\n- 日志交替打印改为结构化采样：`log_sample=1/10`，异常全量。\n- 看门狗：同一状态停留超过 `2×阶段预算` 即告警、快照、进入 GRACE。\n- 资源水位：CPU/内存/文件句柄/子进程数超阈值时退避，不进入自锁放大。\n\n---\n\n## 三、执行流程伪代码\n\n```text\n1. 生成 task_id + idempotency_key，加载 Schema 与格式示例\n2. 写 INIT 事件，分配 A/B 预算，注册心跳与检查点\n3. 并行/对冲启动 A、B；无输出时继续写 HEARTBEAT\n4. 每 checkpoint 落盘上下文；不因静默直接判死\n5. 到达 soft/hard deadline → 进入 GRACE\n6. GRACE 内发送 SIGTERM 到进程组，等待收敛并保存现场\n7. 超 grace 才 SIGKILL，并标记 TERMINATION_FORCED\n8. 解析：Schema 校验 → try-except 兜底 → 一次修复重试 → 降级抽取\n9. 失败生成 failure_bundle；单通道失败进入仲裁，双失败重放一次\n10. 归档因果与证据包，回传可解释错误类\n```\n\n---\n\n## 四、验收与回滚\n\n**验收指标：**\n- 失败可解释率 ≥95%；\n- 超时前检查点覆盖率 ≥90%；\n- SIGTERM 优雅退出率 ≥99%；\n- 格式解析兜底成功率 ≥99%；\n- 裸「未知」率下降 ≥80%。\n\n**灰度开关：**\n`enable_silent_heartbeat`、`enable_grace_termination`、`enable_failure_bundle`、`enable_schema_fallback`、`enable_dual_arbitration`。\n\n异常时回滚旧超时策略，但保留 `failure_bundle` 与 SIGTERM 优雅终止，因为这两项是因果回传的最低保障。\n\n**一句话：** 修生命自衡，不是把 timeout 拉长，而是让时间可协商、状态可心跳、终止可协作、格式可兜底、双模可仲裁、自锁有限幅；这样「未知」才会被还原为可恢复的结构问题。",
+  "content_length": 3503,
+  "sections": [
+    "deep失败“未知”的浊阴转化：不是找错，而是补系统结构",
+    "一、深层结构缺陷反推",
+    "二、可落地修复方案",
+    "P0 立即止血：超时、终止、格式、失败包",
+    "P1 状态机与生命自衡",
+    "P2 碳硅双向对冲与仲裁",
+    "P3 老阴模式10倍放大限幅",
+    "三、执行流程伪代码",
+    "四、验收与回滚"
+  ],
+  "zhuan": 267,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-04T02:54:03.554283"
+}

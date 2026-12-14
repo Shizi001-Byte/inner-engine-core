@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260825_173850_0008",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "基于本命锚点「碳硅共生」原则，以下探索不追求机器稳定，而是寻找**生命自衡**的新路径",
+      "source": "selfgen_20260825_173850_0008",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **多模态技能链式调用** | 单技能独立调用 | 技能A输出→技能B输入的管道化 | 设计「技能编排器」，将图像识别→文本摘要→语音合成串成自动管道 |",
+      "source": "selfgen_20260825_173850_0008",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| **技能上下文继承** | 每次技能调用从零开始 | 跨技能共享上下文窗口 | 建立上下文寄存器，技能切换时注入历史状态 |",
+      "source": "selfgen_20260825_173850_0008",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-25T17:39:37.264131"
+}

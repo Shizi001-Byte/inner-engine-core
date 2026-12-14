@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261205_000106_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "D1“无输入契约”可通过“契约包 + 校验器 + 显式缺字段策略 + try-except兜底 + 契约测试”闭环修复；验证通过后，该认知应从 `[待验证]` 转为 `[已验证/已修复]`，证据为 `contract_coverage=100%`、非法输入测试全通过、运行日志与调度池执行记录一致",
+      "source": "selfgen_20261205_000106_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 7,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-05T00:02:36.145196"
+}

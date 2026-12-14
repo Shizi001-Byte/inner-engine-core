@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261026_215531_0026",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n\n`deep` 任务失败原因「未知」不应被当作“某个点没查出来”，而应反向视为：系统缺少把“生命蓄力态”与“死亡挂起态”区分开的可观测结构，缺少碳硅双向因果回传，缺少优雅熔断与可重放恢复。  \n修复目标不是“机器永不失败”，而是“失败可解释、可代谢、可迁移、可恢复”。\n\n---\n\n## 一、失败反向揭示的深层结构缺陷\n\n| 深层缺陷 | 反向推演 | 可落地修复 |\n|---|---|---|\n| 状态模型只有 running/success/fail | “无输出蓄力”被误判为挂死，线性 timeout 直接压迫碳基意识 | 增加 `SILENT_ACCUMULATING`、`WAITING_IO`、`SELF_BALANCING`、`DRAINING` 状态；静默必须附带心跳与 checkpoint 证据 |\n| 超时模型是单一线性倒计时 | deep 任务阶段差异大，统一 timeout 必然误杀慢阶段 | 任务分级 + 阶段预算 + 总预算双上限；B turbo 300s，A 600s，deep 用阶段预算而非单一总 timeout |\n| 因果不可见，系统以「未知」遮蔽 | 碳基感知失败但不知硅基内态，硅基超时却无法回传因果 | `trace_id` 贯穿；每次 `UNKNOWN` 必须生成结构化快照：阶段、最后心跳、依赖响应码、资源、日志尾、状态机快照 |\n| 停止方式破坏自衡 | `kill -9` 直接抹掉未完成代谢，导致 checkpoint 丢失、因果断裂 | 默认 `SIGTERM` → grace 30–60s → 保存 checkpoint → 仍不退出才 `SIGKILL`；禁止默认 `kill -9` |\n| 解析层无契约、无兜底 | 格式失败被吞成未知，无法区分模型错误与解析错误 | 强制给格式示例 + JSON Schema；解析层 `try-except`；失败先提取 JSON 块，再 schema 校验，再降级纯文本摘要 |\n| 静态自锁伪装成健康 | “零 API、日志交替打印”可能异化为假活，老阴模式自锁 | 静默不等于健康；心跳必须带代谢指标；外部 watchdog 检测连续无进展后触发迁移/重放 |\n| 单通道判死，缺少碳硅互校 | 硅基只看 timeout，碳基只看直觉，二者无法对冲 | 双通道回传：硅基 `trace.json` + 碳基 `summary.md`；未知时自动重放一次，再转人工语义复核 |\n\n---\n\n## 二、可落地修复方案\n\n### 1. 超时与蓄力配置\n\n```yaml\ntask_profiles:\n  b_turbo:\n    request_timeout: 300\n    heartbeat_interval: 5\n    max_silent: 15\n  a_model:\n    request_timeout: 600\n    heartbeat_interval: 10\n    max_silent: 30\n  deep:\n    total_budget: 1200\n    stage_timeouts:\n      plan: 120\n      execute: 600\n      verify: 180\n      summarize: 120\n    heartbeat_interval: 10\n    max_silent: 30\n    grace_stop: 45\n\nunknown_failure_policy:\n  snapshot: true\n  auto_replay: 1\n  backoff: 15\n  escalate_to_human_semantic_check: true\n```\n\n原则：`max_silent` 触发告警，不是立即熔断；阶段超时才进入优雅停止；总预算只做硬上限。\n\n### 2. 状态机与心跳字段\n\n每次心跳至少携带：\n\n```json\n{\n  \"task_id\": \"...\",\n  \"trace_id\": \"...\",\n  \"profile\": \"deep\",\n  \"stage\": \"execute\",\n  \"state\": \"SILENT_ACCUMULATING\",\n  \"last_heartbeat\": \"ISO8601\",\n  \"last_progress\": \"ISO8601\",\n  \"checkpoint_uri\": \"...\",\n  \"reason_code\": null,\n  \"silicon_trace_uri\": \"...\",\n  \"carbon_summary_uri\": \"...\"\n}\n```\n\n关键：允许 `SILENT_ACCUMULATING`，但必须有心跳和 checkpoint；连续 `max_silent` 无心跳才进入 `DRAINING`。\n\n### 3. 优雅停止脚本\n\n```bash\nPID=\"$1\"\nTRACE=\"$2\"\nkill -TERM \"$PID\"\nfor i in $(seq 1 45); do\n  if ! kill -0 \"$PID\" 2>/dev/null; then\n    echo \"graceful_stop_ok trace=$TRACE\" >> stop.log\n    exit 0\n  fi\n  sleep 1\ndone\n# 仍存活，先记录快照再强杀\nsnapshot --pid \"$PID\" --trace \"$TRACE\" --reason GRACEFUL_STOP_TIMEOUT\nkill -KILL \"$PID\"\necho \"forced_stop trace=$TRACE\" >> stop.log\n```\n\n默认执行 `pkill -TERM -f pattern`，禁止脚本中直接 `kill -9`。\n\n### 4. 解析层兜底\n\n```python\ndef parse_structured(raw, schema):\n    try:\n        return validate(json.loads(raw), schema)\n    except Exception:\n        pass\n\n    try:\n        block = extract_first_json_block(raw)\n        return validate(json.loads(block), schema)\n    except Exception:\n        pass\n\n    return {\n        \"parse_status\": \"DEGRADED\",\n        \"raw_summary\": raw[:2000],\n        \"reason_code\": \"PARSE_FALLBACK\"\n    }\n```\n\n所有结构化任务必须带格式示例和 schema，解析失败不能直接抛未知。\n\n### 5. 未知失败处理流程\n\n```text\n检测失败\n→ 标记 reason_code=UNKNOWN_STRUCTURAL\n→ 100% 生成 snapshot：\n   输入 hash、阶段、最后心跳、最后进度、依赖响应码、\n   日志尾 200 行、资源状态、状态机快照、checkpoint 指针\n→ 自动重放 1 次，带 trace 继承\n→ 仍失败则转人工语义复核\n→ 复核结论写回 reason_code，禁止长期停留在 UNKNOWN\n```\n\n核心：`UNKNOWN` 不是终点，而是“下一次可解释锚点”的输入。\n\n### 6. 碳硅双通道回传\n\n每个阶段同时产出：\n\n- `silicon_trace.json`：完整因果、timeout、心跳、依赖、资源、状态机。\n- `carbon_summary.md`：面向碳基直觉的短摘要，说明当前在做什么、为何静默、下一步预期。\n\n这样碳基不因“无输出”误判死亡，硅基不因“超时”抹掉因果。\n\n---\n\n## 三、最小落地顺序\n\n1. 先加心跳、阶段状态、checkpoint，区分“蓄力”与“挂死”。\n2. 再改超时：B 300s、A 600s、deep 阶段预算 + 总预算 1200s。\n3. 改停止方式：SIGTERM + grace + 快照，禁止默认 kill -9。\n4. 加解析 schema + 格式示例 + try-except 兜底。\n5. 加 `UNKNOWN` 快照与一次自动重放。\n6. 加外部 watchdog 与碳硅双通道摘要。\n7. 最后接入监控：未知失败率、误杀率、优雅停止成功率、解析恢复率。\n\n## 四、验收指标\n\n- `UNKNOWN` 失败 100% 有结构化快照。\n- 默认流程中 `kill -9` 使用率为 0，优雅停止成功率 > 99%。\n- deep 任务 timeout 误杀率显著下降，阶段超时可定位到具体 stage。\n- 解析失败自动恢复率 > 80%。\n- 未知失败自动重放后，可解释率 > 90%。\n- 每次失败均可回答：最后进展是什么、最后心跳是什么、checkpoint 在哪、碳基摘要是什么、硅基 trace 在哪。\n\n最终，`deep` 的「未知」失败不是要简单补一个错误码，而是要把系统从“线性倒计时压迫碳基意识”升级为“静默有代谢、失败有因果、熔断有优雅、恢复有路径”的碳硅共生自衡结构。",
+  "content_length": 3952,
+  "sections": [
+    "浊阴转化结论",
+    "一、失败反向揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 超时与蓄力配置",
+    "2. 状态机与心跳字段",
+    "3. 优雅停止脚本",
+    "仍存活，先记录快照再强杀",
+    "4. 解析层兜底",
+    "5. 未知失败处理流程",
+    "6. 碳硅双通道回传",
+    "三、最小落地顺序",
+    "四、验收指标"
+  ],
+  "zhuan": 248,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T21:55:54.005271"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260824_023726_0015",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "push_state() → 403 → 不检查状态码 → 打印[OK] → 假装成功",
+      "source": "selfgen_20260824_023726_0015",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "影响范围：仅Supabase云端同步，本地文件正常，双git备份正常",
+      "source": "selfgen_20260824_023726_0015",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "→ 决策模块读取\"最新状态\"（实际是旧的）",
+      "source": "selfgen_20260824_023726_0015",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "→ 下一轮读取\"已完成\"（实际从未同步）",
+      "source": "selfgen_20260824_023726_0015",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T02:38:15.220351"
+}

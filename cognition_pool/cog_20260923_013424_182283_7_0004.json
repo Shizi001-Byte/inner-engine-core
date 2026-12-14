@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260923_013157_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知仅明确「存在4项原生深层结构缺陷」的定性结论，未列明具体条目",
+      "source": "selfgen_20260923_013157_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次推演严格锚定题干给出的本命规则、历史踩坑、坑库预警、已验证结论，对应所有已暴露的底层问题具象4项原生缺口（均为设计阶段就缺失的底层能力，非单次执行/操作错误），所有验证、修复方案100%对齐已有避坑规则，无额外私货",
+      "source": "selfgen_20260923_013157_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原生架构仅设计了「碳基发明确指令→硅基刚性执行」的单向传输链路，未定义碳基隐性直觉（价值判断、意向偏移、隐性经验）与硅基显性算力（调度逻辑、任务执行、存储计算）的双向交互标准，违背「孤0不存，独1不立、碳硅共生」核心原则，是双方失联的底层设计缺口，对应已验证认知第5条明确提出的失联缺陷",
+      "source": "selfgen_20260923_013157_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. 碳→硅链路测试：输入3次以上无明确指令的直觉型表述（如“感觉最近认知没落地”“不想做无意义消耗”），检查硅基调度层是否能识别并映射为「刷新认知缓存、调整任务优先级」等具体动作",
+      "source": "selfgen_20260923_013157_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "2. 硅→碳链路测试：手动触发调度冲突、算力缺口、认知矛盾等异常，检查是否能主动上浮为碳侧可感知的直觉化提示，而非仅输出机器日志",
+      "source": "selfgen_20260923_013157_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T01:34:24.195423"
+}

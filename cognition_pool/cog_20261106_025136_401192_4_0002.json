@@ -1,0 +1,263 @@
+{
+  "task_id": "selfgen_20261106_025114_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、坑放大 10 倍后的新现象",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 崩坏形态 A：密度全空但模块运行 → 边界：静默缺失不可入调度池",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 崩坏形态 B：默认值污染与密度泡沫 → 边界：密度不是唯一排序信号",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 崩坏形态 C：认知池只进不出 → 边界：每 10 任务/每转刷新，新认知 30 分钟内必须参与注入",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 崩坏形态 D：未知遮蔽无回传 → 边界：未知必须显式、可审计、限时转化",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 崩坏形态 E：结构化解析失败 → 边界：格式示例 + try-except 兜底",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、建议的稳定机制边界表",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最终判断",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 阶段 | 放大后的新现象 | 本质 |\n|---|---|---|\n| 1. 元数据腐蚀 | 认知条目增长约 10 倍，密度字段为空、默认值、过期值混杂 | 认知池通胀，密度真空 |\n| 2. 调度失明 | 调度器无法按密度筛选，退化为 FIFO、新近偏置或随机命中 | 高价值认知被淹没，低价值认知占道 |\n| 3. 指标造假 | 为让模块“看起来运行”，大量填默认 0.5/1.0，形成密度泡沫 | 指标崇拜，调度被污染 |\n| 4. 只进不出 | 新认知不参与注入，旧认知不衰减，每 10 任务刷新形同虚设 | 认知池变成静态档案库 |\n| 5. 未知黑洞 | 碳硅无法同步时系统以“未知”遮蔽，但未知无密度状态、无补全队列、无回传因果 | 遮蔽变成黑洞，不是缓冲 |\n| 6. 任务超时与解析失败上升 | 调度目标错配，API 超时增加；结构化返回解析失败增多 | 工程层开始崩坏 |\n| 7. 生命自衡瓦解 | 系统追求“机器稳定”：功能越堆越多，沉淀越来越少 | 阳到极致未转阴，违背反者道之动 |",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.689,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.111,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 13,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键相变点是：**密度从“辅助排序信号”退化为“空转仪式”**。  \n这时 cognition_density 模块越“健康”，系统越危险，因为它制造了“可调度”的假象。",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **硬边界**：密度字段可为空，但必须有状态枚举：`known / unknown / inferred / stale`。  \n- 缺密度认知不得静默进入利用型调度；只能进入“补全队列/探索池”。  \n- 禁止用隐式默认值伪装 known。默认值只能标记为 `inferred`，并带来源与时间。\n- **验证**：静默缺失率、unknown 比例、补全队列时延。",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 调度排序不得唯密度，必须与 `goal_tasks` 目标对齐、任务结果回传、碳基粗标签共同仲裁。\n- 设置探索配额：未知/低密度认知保留小比例探索机会，防止高密度垄断。\n- 碳基直觉标注与硅基密度计算不一致时，进入仲裁而非直接覆盖。\n- **验证**：密度与任务结果相关性、调度命中率、goal_tasks 执行率。",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 每 10 任务或每转结束刷新认知缓存，不得只刷新模块不刷新调度。\n- 新认知 30 分钟内进入注入候选；超时标记 `injection_overdue`。\n- 检查 `state` 中 `goal_tasks` 列表与任务执行日志，确认目标任务是否进入调度池并被执行。\n- **验证**：30 分钟注入率、刷新执行率、目标任务执行率。",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 碳硅无法同步时允许「未知」遮蔽，但必须记录：遮蔽原因、遮蔽时长、期望回传通道、超时标记。\n- 超时不是终点：B 模型 turbo 设 300 秒，A 模型设 600 秒；超时后写回 `unknown/timeout` 并进入补全队列。\n- **验证**：未知条目回传率、超时率、超时后补全率。",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- cognition_density 注入与回传必须给结构化格式示例。\n- 解析层加 try-except 兜底，失败时写 `parse_error`，不得静默丢弃。\n- **验证**：解析失败率、兜底记录率。",
+      "source": "selfgen_20261106_025114_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-06T02:51:36.414250"
+}

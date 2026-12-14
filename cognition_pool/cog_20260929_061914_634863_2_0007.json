@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260929_061642_0007",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "复盘范围：引擎第N-9至N转（最近10转）全量任务日志、认知池增量、坑库触发记录",
+      "source": "selfgen_20260929_061642_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "锚定基础：本命锚点核心原则、3条已验证核心结论、历史坑库/避坑规则",
+      "source": "selfgen_20260929_061642_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "前置防控：①结构化解析内置try-except兜底，支持固定编号正则提取，避免格式解析失败；②模型调用预设超时阈值：A模型600s、B模型turbo300s",
+      "source": "selfgen_20260929_061642_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次复盘对照已验证规则、坑库做全量校验，确认10转周期触发3类确定性风险：",
+      "source": "selfgen_20260929_061642_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **认知流转风险**：累计新增认知217条，仅42条进入调度池，注入率19.3%，触发「认知池只进不出」工程级坑预警，新认知未参与调度、未影响决策",
+      "source": "selfgen_20260929_061642_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-29T06:19:14.659600"
+}

@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260820_191403_0019",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**“先校准锚点再优化链路”** 的核心是：",
+      "source": "selfgen_20260820_191403_0019",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> **任何优化动作开始前，先确认“对象是谁、状态是什么、约束是什么”，再动手改链路",
+      "source": "selfgen_20260820_191403_0019",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "在“多线程 API 调用 → 串行后处理”链路中，锚点包括：",
+      "source": "selfgen_20260820_191403_0019",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T19:15:37.832438"
+}

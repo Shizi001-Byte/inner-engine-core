@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-05T03:31:26.739295",
+  "title": "GitHub Trending概览（16项目，10个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-05T03:31:25.703805\n- 提取项目数: 16\n- AI相关项目: 10\n- 技术趋势关键词: python(7), rust(2), typescript(2)\n\n热门项目TOP10：\n1. NVIDIA/auto-ontology [Python]: Auto Ontology is a Python framework for building semantic, graph-based reasoning\n2. max-sixty/worktrunk [Rust]: Worktrunk is a CLI for Git worktree management, designed for parallel AI agent w\n3. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n4. floci-io/floci [Java]: Light, fluffy, and always free - The AWS Local Emulator alternative\n5. thedotmack/claude-mem [TypeScript]: Persistent Context Across Sessions for Every Agent – Captures everything your ag\n6. vercel-labs/agent-desktop [Rust]: Computer use CLI for AI agents\n7. github/spec-kit [Python]: 💫 Toolkit to help you get started with SDD or any other process!\n8. The-PR-Agent/pr-agent [Python]: 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo f\n9. harry0703/MoneyPrinterTurbo [Python]: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyw\n10. garrytan/gstack [TypeScript]: Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO,\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 16,
+  "ai_project_count": 10
+}

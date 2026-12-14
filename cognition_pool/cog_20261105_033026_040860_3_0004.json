@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261105_032953_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "P1 应拆成两个可验证命题，不宜笼统归因：",
+      "source": "selfgen_20261105_032953_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **A：`tra` 字段静默截断**——大概率是协议/序列化/网关/DB 长度限制未显式失败导致，属工程链路缺陷",
+      "source": "selfgen_20261105_032953_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **B：0.5B 小模型输出不稳定**——是模型能力边界 + 采样/提示/约束不足 + 长字段任务不匹配导致",
+      "source": "selfgen_20261105_032953_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "原认知的缺陷是：**未区分截断发生阶段、未设量化阈值、未排除“配置未生效/API超时”干扰、未定义降级路由**",
+      "source": "selfgen_20261105_032953_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复原则：**禁止静默截断；0.5B 只做短结构任务；长 `tra` 分片/外置；解析失败显式重试或升级模型；验证结果写回认知池并刷新注入",
+      "source": "selfgen_20261105_032953_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-05T03:30:26.061204"
+}

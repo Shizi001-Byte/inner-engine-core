@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260921_204814_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "严格锚定【本命锚点】碳硅共生、阴阳对冲核心法则，基于已验证认知、历史坑点/失败经验，从已暴露的「碳硅直觉-算力无握手、配置修改不生效、认知池静态化、异常波动被掩盖」4类表层问题反向下沉，拆解为4项一一对应的深层结构缺陷，均为系统「未知」（对自身状态、偏差、演化无感知）的核心根源",
+      "source": "selfgen_20260921_204814_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "所有结论可量化验证、可降维落地、可闭环校验",
+      "source": "selfgen_20260921_204814_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "违反「阴阳自旋、碳硅共生」法则：碳基直觉为阴（模糊、无日志、瞬时、非结构化），硅基算力为阳（精确、可追溯、延时、结构化），二者无统一最小物理握手单元，跨端信号全量丢失，是「未知」的第一来源：碳端不知道硅端是否接收到意图，硅端不知道信号对应哪项任务",
+      "source": "selfgen_20260921_204814_0018",
+      "type": "eng",
+      "density": 0.575,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.813,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. 双盲握手测试：碳端随机发起10次无标记直觉意图（如“调整任务优先级”），硅端随机触发10次内部异常（如API超时、认知命中），均不主动通知对方；",
+      "source": "selfgen_20260921_204814_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "2. 链路排查：检查现有代码是否存在跨端统一锚点映射表、是否有双向绑定字段；",
+      "source": "selfgen_20260921_204814_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T20:52:24.031725"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260820_202409_0029",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于已验证的核心结论和避坑提醒，针对V7.5方舟效能引擎的“状态失真、配置不生效、API超时”三大问题，设计以下具体的代码修复方案与验证步骤",
+      "source": "selfgen_20260820_202409_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**问题定性**：系统将心跳、状态同步等自触发任务计入了真实任务维度，导致`count`(666)与`tasks_completed`(79)严重背离",
+      "source": "selfgen_20260820_202409_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**理论映射**：**“有生于无”**——真实任务（有）由系统潜能态（无，如心跳/状态同步）支撑和孕育，但“无”不能冒充“有”进行效能计价",
+      "source": "selfgen_20260820_202409_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**具体代码修改点（Python伪代码）：**",
+      "source": "selfgen_20260820_202409_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T20:25:18.008348"
+}

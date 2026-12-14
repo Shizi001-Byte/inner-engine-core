@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20261009_180906_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]| 硬编码单点 | 默认扫描根仅配置`/home/user`，完全遗漏留种域`/sandboxdata` | 违背「孤阴不生、独阳不长」的双生对冲原则，丢了留种保障 |",
+      "source": "selfgen_20261009_180906_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 容错缺失 | 单路径扫描无结果直接返回「引擎不存在」，未区分「未挂载/权限不足/扫描超时」和「真的不存在」 | 把未知等同于不存在，不符合自衡演化的认知逻辑 |",
+      "source": "selfgen_20261009_180906_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-09T18:13:05.591797"
+}

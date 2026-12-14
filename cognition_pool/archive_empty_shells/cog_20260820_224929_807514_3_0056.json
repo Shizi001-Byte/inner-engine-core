@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_224713_0056",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程API调用（A模型600s/B模型300s） -> 串行后处理”这一链路的核心矛盾，我们将生物稳态调控逻辑与道家经典《道德经》“反者道之动，弱者道之用”深度内嵌，推演出完整的锁机制方案",
+      "source": "selfgen_20260820_224713_0056",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_231652_055602_7_0006.json"
+    },
+    {
+      "text": "并发吞吐（多线程）为“动”，串行后处理为“静”；“反者道之动”要求在动的极处引入静的收敛，“弱者道之用”则要求锁机制应如细胞膜般柔性隔离、非暴力阻塞",
+      "source": "selfgen_20260820_224713_0056",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下为状态一致性竞态条件的推演与完整锁机制方案：",
+      "source": "selfgen_20260820_224713_0056",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在“多线程并发调用 -> 串行后处理”链路中，核心竞态条件及避坑策略如下：",
+      "source": "selfgen_20260820_224713_0056",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **状态覆盖与读写竞态**：多线程API返回时间不一（A模型最慢600s，B模型最慢300s），若同时进入串行后处理区，会导致全局状态上下文被交叉覆盖（对应生物学基因组紊乱）",
+      "source": "selfgen_20260820_224713_0056",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:49:29.846843"
+}

@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-13T10:24:01.525534",
+  "title": "GitHub Trending概览（13项目，8个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-13T10:23:58.360477\n- 提取项目数: 13\n- AI相关项目: 8\n- 技术趋势关键词: typescript(5), go(1), python(1)\n\n热门项目TOP10：\n1. GoogleChrome/modern-web-guidance-src [TypeScript]: Keep your coding agent up to date with the latest web best practices\n2. openai/codex-security [TypeScript]: OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixi\n3. nvm-sh/nvm [Shell]: Node Version Manager - POSIX-compliant bash script to manage multiple active nod\n4. pookjw/HermesEnabler: Enable Hermès Watch Faces on any Apple Watch devices\n5. we-promise/sure [Ruby]: The personal finance app for everyone (by everyone)\n6. QwenLM/qwen-code [TypeScript]: An open-source AI coding agent that lives in your terminal.\n7. ashhart/TensorFold [Zig]: LLM Inference Engine for Metal, CUDA and Vulkan.\n8. nodejs/node [JavaScript]: Node.js JavaScript runtime ✨🐢🚀✨\n9. addyosmani/agent-skills [JavaScript]: Production-grade engineering skills for AI coding agents.\n10. meta/astryx [TypeScript]: An open source design system that's fully customizable and agent ready\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 13,
+  "ai_project_count": 8
+}

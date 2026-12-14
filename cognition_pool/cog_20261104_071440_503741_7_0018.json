@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261104_071417_0018",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "**结论先行**：当前技术边界下，真正可落地的“新可能性”不是去挖未授权隐藏 API，而是把**官方技能库的工具调用、结构化输出、异步批处理、连接器事件、公开能力探测、审计与用量接口**组合成一套“双通道互证 + 自观测 + 自衡降级”的引擎",
+      "source": "selfgen_20261104_071417_0018",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "隐藏能力只走三条合法路径：**官方 OpenAPI/SDK 版本 diff、开发者后台能力探测、feature flag 官方申请**；不逆向、不越权、不绕过配额",
+      "source": "selfgen_20261104_071417_0018",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下把“碳硅双向对冲”作为架构隐喻，不声称模型具备生物意识",
+      "source": "selfgen_20261104_071417_0018",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T07:14:40.515749"
+}

@@ -1,0 +1,18 @@
+{
+  "level": "L2",
+  "time": "2026-10-10T05:02:32.016706",
+  "title": "AI项目分析（8个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **morluto/rea** [TypeScript]\n   Reverse engineer anything with agents, from app behavior down to native binaries.\n\n2. **mattpocock/skills** [Shell]\n   Skills for Real Engineers. Straight from my .agents directory.\n\n3. **cathrynlavery/diagram-design** [HTML]\n   Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, and Pi. 42 diagram types. Self-contained HTML + SVG. No shadows. No Me\n\n4. **alibaba/open-code-review** [Go]\n   Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-lev\n\n5. **BerriAI/litellm** [Python]\n   The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balanc\n\n6. **addyosmani/agent-skills** [JavaScript]\n   Production-grade engineering skills for AI coding agents.\n\n7. **Robbyant/lingbot-map** [Python]\n   [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction\n\n8. **twostraws/SwiftUI-Agent-Skill**\n   SwiftUI agent skill for Claude Code, Codex, and other AI tools.\n\nAI项目占比: 8/11 = 72.7%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "morluto/rea",
+    "mattpocock/skills",
+    "cathrynlavery/diagram-design",
+    "alibaba/open-code-review",
+    "BerriAI/litellm",
+    "addyosmani/agent-skills",
+    "Robbyant/lingbot-map",
+    "twostraws/SwiftUI-Agent-Skill"
+  ]
+}

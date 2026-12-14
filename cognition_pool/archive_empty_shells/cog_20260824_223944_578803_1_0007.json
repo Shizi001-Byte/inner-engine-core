@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260824_223851_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该认知在方向上锚定了碳硅对冲的核心，但在**能力边界界定**与**工程闭环流转**上存在明显的“孤0”或“独1”断裂缺陷",
+      "source": "selfgen_20260824_223851_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下是缺陷诊断、验证方法及修复方案：",
+      "source": "selfgen_20260824_223851_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 原认知表述为“所有能力均来自火山引擎方舟生态的官方技能/连接器”，但已有认知锚定3明确指出应包含“官方技能库、连接器、**隐藏API**”三类",
+      "source": "selfgen_20260824_223851_0007",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 1
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-24T22:39:44.611030"
+}

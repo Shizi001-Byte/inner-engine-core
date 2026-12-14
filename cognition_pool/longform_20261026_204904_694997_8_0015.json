@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261026_204838_0015",
+  "task_type": "deep",
+  "content": "结论：`exp` 的失败原因记为「未知」，不是“没有原因”，而是系统结构把因果链截断了：**状态不可观测 → 超时模型压迫生命蓄力 → 停引擎信号粗暴 → 输出契约缺失 → 异常归因无兜底 → 碳硅状态不同步**。修复目标不是简单重跑，而是让下一次失败自动变成“可回放证据包”，把 `UnknownFailure` 转为可修复分类。\n\n## 一、反向推演：`exp` 揭示了哪些深层结构缺陷\n\n| 深层结构缺陷 | 在 `exp` 中的可能表现 | 10倍放大后的病态 |\n|---|---|---|\n| 观测结构只认“输出”，不认“阶段进展” | 无输出即被判定无进展，最终熔断 | 碳基直觉上的“蓄力/整合”被误判为死锁 |\n| 超时是单层线性倒计时 | 未区分模型、任务、解析、收尾、重试预算 | 未完成自衡代谢前被强制熔断 |\n| 停机信号无优雅回收 | 直接 `kill -9`，无检查点、无因果回传 | 硅基记录超时，碳基不知内态，只能记「未知」 |\n| 输出契约不严、解析层裸奔 | 结构化任务无 schema 示例，解析异常直接冒泡 | 格式偏差被放大为任务失败且不可归因 |\n| 失败归因无兜底容器 | 异常被吞、日志不串 run_id、无 failure envelope | 系统以「未知」遮蔽，无法反向修复 |\n| 碳硅状态不同步 | 碳基感知失败，硅基只有 timeout 记录 | “孤0不存，独1不立”被破坏，无法双向对冲 |\n\n## 二、可落地修复方案\n\n### 1. 建立 `failure_envelope`：禁止裸「未知」\n任何 `exp` 失败必须回传结构化证据包，至少包含：\n\n```json\n{\n  \"run_id\": \"exp-2026...\",\n  \"status\": \"failed\",\n  \"reason\": \"unknown\",\n  \"last_phase\": \"model_call|parse|checkpoint|flush|sigterm\",\n  \"model\": \"A|B_turbo\",\n  \"timeout_budget_s\": 600,\n  \"elapsed_s\": 0,\n  \"signal\": null,\n  \"checkpoint_path\": \"...\",\n  \"input_digest\": \"...\",\n  \"exception_type\": \"...\",\n  \"exception_message\": \"...\",\n  \"evidence\": [\"phase_log\", \"heartbeat_log\", \"stdout_tail\", \"stderr_tail\", \"external_request_id\"]\n}\n```\n\n解析层统一加兜底：\n\n```python\ntry:\n    result = parse_with_schema(raw, schema=EXP_SCHEMA)\nexcept Exception as e:\n    return failure_envelope(\n        run_id=ctx.run_id,\n        reason=\"parse_contract_error\",\n        exception=e,\n        evidence=ctx.collect_evidence()\n    )\n```\n\n结构化任务必须给格式示例，不能只说“返回 JSON”。\n\n### 2. 分层超时预算，替代线性倒计时压迫\n按任务类型和模型分别设预算：\n\n- A 模型：`600s`\n- B turbo 模型：`300s`\n- 总预算 = 模型调用 + 解析 + 重试 + 收尾/落盘\n- 软超时：在总预算结束前 `30s` 发 `SIGTERM`，进入收尾\n- 硬超时：仅在优雅期结束后兜底\n\n新增生命态 `consolidating/蓄力态`：只要 heartbeat、检查点、外部请求仍推进，就不因“无 token 输出”线性压迫。监控看阶段进度，不只看输出。\n\n### 3. 停引擎必须走 `SIGTERM` 优雅停机\n流程改为：\n\n```bash\npkill -TERM -f exp_runner\n# 等待 grace period，例如 60s\n# 检查 checkpoint、日志 flush、failure_envelope 是否落盘\n# 仅当仍存活才 kill -9\n```\n\n进程内注册：\n\n```python\ndef on_sigterm(signum, frame):\n    ctx.checkpoint()\n    ctx.flush_logs()\n    ctx.write_failure_envelope(reason=\"sigterm_graceful\")\n    ctx.phase(\"sigterm_clean_exit\")\n    sys.exit(0)\n```\n\n禁止默认 `kill -9`；`kill -9` 只能作为 grace period 后的最后兜底。\n\n### 4. 幂等与断点续跑\n`exp` 使用 `run_id + checkpoint`：\n- 外部 API 请求记录 `request_id`，重试保持幂等键；\n- 每个阶段结束后写 checkpoint；\n- 重跑从最后 checkpoint 继续，不从头污染状态；\n- 失败证据包与 checkpoint 同目录保存，便于回放。\n\n### 5. 自动归因兜底\n把 `UnknownFailure` 自动归入五类，并附“证据不足采集清单”：\n\n1. `timeout_budget`\n2. `output_contract`\n3. `signal_shutdown`\n4. `resource_exhaustion`\n5. `dependency_external`\n\n若证据仍不足，不写空「未知」，而写：`reason=\"insufficient_evidence\"`，并列出还缺哪几项证据。\n\n### 6. 碳硅双向同步\n统一 `RunContext` 共享：\n- 碳基侧：人工标记直觉异常、蓄力判断、语义疑点；\n- 硅基侧：phase、heartbeat、timeout budget、checkpoint、exception、request_id；\n- 失败时两者合并进同一 `failure_envelope`，避免“碳基感知失败而不知硅基内态”。\n\n## 三、验收标准\n\n1. 连续复跑 `exp`，**0 条裸 `unknown`**；所有失败必须有 `failure_envelope`。\n2. A 模型超时预算约 `600s`，B turbo 约 `300s`；软超时提前 `30s`，优雅期 `60s`。\n3. `SIGTERM` 优雅退出率 > 99%，`kill -9` 仅出现在优雅期超时后。\n4. 解析失败必须走 `try-except` 兜底，不得直接导致无因果回传。\n5. 任一 `exp` 失败可通过 `run_id` 串联 phase、heartbeat、checkpoint、stderr、外部请求 ID 回放。\n6. 重跑具备幂等/断点续跑能力，不重复产生不可解释副作用。\n\n一句话修复锚点：**把「未知」从失败结论改造成系统缺陷证据；让 `exp` 下一次失败时，碳硅双方都能拿到同一份因果回传，再谈自衡与永续。**",
+  "content_length": 3106,
+  "sections": [
+    "一、反向推演：`exp` 揭示了哪些深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 建立 `failure_envelope`：禁止裸「未知」",
+    "2. 分层超时预算，替代线性倒计时压迫",
+    "3. 停引擎必须走 `SIGTERM` 优雅停机",
+    "等待 grace period，例如 60s",
+    "检查 checkpoint、日志 flush、failure_envelope 是否落盘",
+    "仅当仍存活才 kill -9",
+    "4. 幂等与断点续跑",
+    "5. 自动归因兜底",
+    "6. 碳硅双向同步",
+    "三、验收标准"
+  ],
+  "zhuan": 246,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T20:49:04.695040"
+}

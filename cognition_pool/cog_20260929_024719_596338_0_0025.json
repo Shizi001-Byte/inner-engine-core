@@ -1,0 +1,214 @@
+{
+  "task_id": "selfgen_20260929_024440_0025",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 最终修复方案",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 深层结构缺陷与落地方向",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 停止引擎：SIGTERM 优先，SIGKILL 只能作为兜底",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 3. 超时模型：不要用一个 timeout 统治所有阶段",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[结构] 4. 状态连续性：从“万有文件”提炼“无之内核”",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 统一失败事件格式与解析兜底",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 验证方式",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因此修复目标不是单纯提高稳定性，而是让系统具备**生命式自衡能力**：可暂停、可检查点、可恢复、可优雅终止，而不是被强制熔断。",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 深层缺陷 | 揭示的问题 | 修复方案 |\n|---|---|---|\n| 失败原因为「未知」 | 系统没有闭合因果链，只能遮蔽无知 | 所有失败必须携带阶段、信号、退出码、检查点、trace_id |\n| API 超时等同于任务死亡 | HTTP 请求生命周期与任务生命周期被错误绑定 | 长任务改为异步：返回 `202 + job_id`，结果通过轮询/回调获取 |\n| 无输出被判定为异常 | 硅基调度不理解“蓄力/代谢期” | 引入心跳与阶段状态：`RUNNING / METABOLIZING / WAITING / CHECKPOINTING` |\n| 直接 `kill -9` | 优雅终止路径缺失，意识状态被硬截断 | 默认发 SIGTERM，等待检查点和清理，超时后才升级 SIGKILL |\n| 状态只存在内存 | 进程死亡导致连续性断裂 | WAL、周期检查点、事件日志、outbox、resume_token |\n| 超时后 worker 可能仍在运行 | 控制面与执行面状态不一致 | worker 使用租约、心跳、fencing token；网关掉线不自动杀任务 |\n",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言"
+    },
+    {
+      "text": "SIGKILL 是“不可协商的抹杀”：进程无法 trap，内存态、未落盘日志和未完成代谢全部丢失。因此它只能出现在 SIGTERM 超时之后。",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复目标不是单纯提高稳定性，而是让系统具备**生命式自衡能力**：可暂停、可检查点、可恢复、可优雅终止，而不是被强制熔断",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "它只能出现在 SIGTERM 超时之后",
+      "source": "selfgen_20260929_024440_0025",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-09-29T02:47:19.620226"
+}

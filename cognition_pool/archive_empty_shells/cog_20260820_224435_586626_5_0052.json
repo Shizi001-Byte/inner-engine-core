@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260820_224355_0052",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]**道学对应**：反者道之动——用“不行动”来收集“行动所需的信息”；弱者道之用——用低姿态换取最大信息量；有生于无——所有精准动作，都从“无动作”的观察中长出来",
+      "source": "selfgen_20260820_224355_0052",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 哪些是红线：封号、限流、敏感词、不能碰的政治/宗教/性别话题",
+      "source": "selfgen_20260820_224355_0052",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:44:35.621251"
+}

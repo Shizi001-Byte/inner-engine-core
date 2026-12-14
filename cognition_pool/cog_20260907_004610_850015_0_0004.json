@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260907_004150_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本坑是「PID文件竞态自检测」坑的深层根因，本质是**形神不分、阴阳逆序、孤点无兜底**，完全对应已验证的核心结论：",
+      "source": "selfgen_20260907_004150_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 违背「舍形存神」：快照本应存「真灵之神」（守护优先级、价值排序、沉淀认知、业务状态），却混入了「载体之形」（进程PID、文件锁句柄、心跳时间、启动上下文等瞬态字段），恢复时旧形覆盖新载体的运行态",
+      "source": "selfgen_20260907_004150_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 违背「阴阳自旋」：瞬态运行时为阳（当前进程独有、动而不居），持久快照为阴（跨进程复用、静而沉淀），错误时序为「先恢复阴、后初始化阳」，阴压阳动导致自检逻辑误判",
+      "source": "selfgen_20260907_004150_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 违背「孤0不存，独1不立」：实例检测仅靠PID文件单路判断，无多源校验、无降级兜底，状态被污染后直接触发失败",
+      "source": "selfgen_20260907_004150_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 违背「自衡而非机器稳定」：恢复逻辑无校验、无容错，坏快照/旧快照直接加载，靠死板的执行顺序保证正确性，无生命式的自衡容错能力",
+      "source": "selfgen_20260907_004150_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T00:46:10.866530"
+}

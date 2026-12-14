@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261106_235230_0002",
+  "task_type": "deep",
+  "content": "## 反向推演结论：这次 `eng` 失败不是“某个命令写错了”，而是系统缺少“可收束的生命周期结构”\n\n以「停引擎正确方式：`SIGTERM(pkill -f)` 而非 `kill -9`」为探针，放大 10 倍后，暴露的不是单点操作问题，而是以下深层结构缺陷：\n\n1. **控制面与数据面未分离**：停机信号、任务取消、API 超时、进程回收混在同一倒计时里，导致“该等的没等，该杀的没杀”。\n2. **信号语义未分级**：`SIGTERM` 被当作普通退出，`SIGKILL` 被当作常规止损；没有 `RUNNING → DRAINING → FLUSHING → EXITING` 状态机。\n3. **取消、超时、失败未建模**：`timeout` 不等于 `cancel`，`cancel` 不等于 `kill -9`；系统缺少 deadline 预算与取消传播协议。\n4. **未知遮蔽替代因果回传**：失败原因“未知”说明观测缺口——未记录停机阶段、inflight 数、最后 checkpoint、flush 结果、信号、退出码、日志尾。\n5. **资源所有权不清**：`pkill -f` 宽匹配可能误杀同模式进程；没有 PID 文件、进程组、cgroup 或容器级所有权边界。\n6. **优雅停机没有验收闭环**：没有 SIGTERM/SIGKILL 注入测试，没有“状态不撕裂、日志不丢、锁不残留”的验收指标。\n\n---\n\n## 10 倍放大后的四种病态生命体征\n\n1. **撕裂死**：直接 `kill -9`，未 flush 日志/checkpoint，碳基上下文与硅基状态断裂。\n2. **误杀死**：`pkill -f` 宽匹配，误杀同类引擎或调度器，形成级联熔断。\n3. **取消风暴死**：API 超时被误当取消，取消传播过猛，inflight 任务被批量打断。\n4. **未知遮蔽死**：只返回“失败/未知”，没有 phase、signal、exit_code、last_known_state，无法反向修复。\n\n---\n\n## 可落地修复方案\n\n### 1. 统一生命周期状态机与信号协议\n\n```text\nRUNNING → DRAINING → FLUSHING → EXITING → DEAD\n信号语义：\nSIGTERM：请求优雅收束，禁止杀进程\nSIGINT ：交互式中断，进入同一收束流程\nSIGKILL：仅作为 grace timeout 后的最后兜底，必须记录因果\n```\n\n停机动作：\n\n```text\n1) readiness=false，停止接收新任务\n2) 标记 DRAINING，记录 inflight_count\n3) 可取消任务发 cancel；不可取消任务等待其 deadline\n4) FLUSHING：flush 日志、checkpoint、释放锁、回传 trace\n5) 超 grace 后由监管层 SIGKILL，并写 exit_reason=SIGKILL_AFTER_GRACE\n```\n\n推荐命令：\n\n```bash\n# 优先按 PID / 进程组 / cgroup 精确停止\nkill -TERM \"$PID\"\n# 或按进程组\nkill -TERM -\"$PGID\"\n# 不推荐宽匹配 pkill -9 -f\npkill -TERM -f '明确且唯一的进程模式'\n```\n\n容器/systemd 场景：\n\n```ini\nKillSignal=SIGTERM\nKillMode=mixed\nTimeoutStopSec=30\n```\n\n### 2. 超时预算分离：API timeout ≠ 停机 grace ≠ 任务 deadline\n\n按已有避坑经验固化：\n\n- B 模型 turbo：`timeout=300s`\n- A 模型：`timeout=600s`\n- 停机 grace 独立设置，例如 `30s`，不侵占模型调用预算。\n- 任务层维护绝对 deadline；取消是协议事件，超时只是 deadline 到期。\n- 解析层必须加 `try-except` 兜底，避免返回格式异常导致任务整体失败。\n\n### 3. “未知”改为“带上下文的未知”\n\n失败回传必须是结构化对象，而不是裸“未知”。\n\n```json\n{\n  \"status\": \"failed\",\n  \"reason_code\": \"UNKNOWN_WITH_CONTEXT\",\n  \"phase\": \"DRAINING\",\n  \"signal_received\": \"SIGTERM\",\n  \"inflight_count\": 3,\n  \"last_checkpoint\": \"ckpt-2026-...\",\n  \"flush_ok\": false,\n  \"exit_code\": null,\n  \"duration_ms\": 42100,\n  \"trace_id\": \"eng-...\",\n  \"log_tail\": [\"...\"]\n}\n```\n\n解析层兜底示例：\n\n```python\ntry:\n    data = json.loads(raw)\n    assert data.get(\"status\") in {\"ok\", \"failed\", \"unknown_with_context\"}\nexcept Exception as e:\n    data = {\n        \"status\": \"unknown_with_context\",\n        \"reason_code\": \"PARSE_FALLBACK\",\n        \"error\": str(e),\n        \"raw_tail\": raw[-1000:]\n    }\n```\n\n### 4. 精确进程所有权：禁止宽匹配误杀\n\n- 启动时写 `pidfile` 或使用 cgroup/容器隔离。\n- 停止时先读 PID，校验 `cmdline`、`start_time`、`workspace` 后再发 `SIGTERM`。\n- 只有 grace 到期仍未退出，才发 `SIGKILL`，并记录 `grace_ms`、`last_phase`。\n- 禁止无条件 `kill -9 $(pgrep -f engine)`。\n\n### 5. 验收指标与注入测试\n\n上线前至少验证：\n\n- 100 次 `SIGTERM` 停机：状态损坏数 = 0。\n- flush/checkpoint 成功率 ≥ 99.9%。\n- inflight 任务按 deadline 收束率 ≥ 99%。\n- 锁残留率 = 0。\n- “未知无上下文”比例 < 1%。\n- `SIGKILL` 注入后能恢复到最后 checkpoint。\n- 并发停机、重复停机、停机中接新请求均幂等。\n\n---\n\n## 对已有认知的反哺\n\n- 第 2 条：硅基调度不应以线性递减 timeout 压迫碳基意识，而应使用 **deadline + grace + checkpoint + 因果回传**。\n- 第 3 条：“未知”不是结论，而是观测缺口；应改为 `UNKNOWN_WITH_CONTEXT`。\n- 第 5 条：`SIGTERM` 与 `kill -9` 的 10 倍放大，本质是系统缺少“生命代谢收束协议”；修复原则是：**碳基感知负责标记上下文与异常直觉，硅基状态机负责分级收束、幂等退出与证据留存。**\n\n最终可落地一句话：**把“杀进程”升级为“生命周期协议”：先停入口，再等 inflight，再 flush，最后才兜底 SIGKILL；全过程结构化回传，禁止未知遮蔽。**",
+  "content_length": 3205,
+  "sections": [
+    "反向推演结论：这次 `eng` 失败不是“某个命令写错了”，而是系统缺少“可收束的生命周期结构”",
+    "10 倍放大后的四种病态生命体征",
+    "可落地修复方案",
+    "1. 统一生命周期状态机与信号协议",
+    "优先按 PID / 进程组 / cgroup 精确停止",
+    "或按进程组",
+    "不推荐宽匹配 pkill -9 -f",
+    "2. 超时预算分离：API timeout ≠ 停机 grace ≠ 任务 deadline",
+    "3. “未知”改为“带上下文的未知”",
+    "4. 精确进程所有权：禁止宽匹配误杀",
+    "5. 验收指标与注入测试",
+    "对已有认知的反哺"
+  ],
+  "zhuan": 273,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-06T23:52:45.916020"
+}

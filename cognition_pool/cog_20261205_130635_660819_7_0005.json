@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261205_130527_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知成立：**“归零重写缺少原子快照”会把一次重写变成非原子覆盖/删除，导致旧配置、旧model_id、旧认知缓存、旧熔断冷却参数在进程缓存、临时文件、回滚指针、读者代际之间残留，表现为“配置未生效”**",
+      "source": "selfgen_20261205_130527_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "但需做**编号纠偏**：历史坑库中“熔断冷却配置不生效”对应坑库#2；坑库#1是“B模型型号错配”",
+      "source": "selfgen_20261205_130527_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "两者共同根因都是**缺少可验证的原子快照与代际握手**：碳基直觉决定“何时归零”，硅基算力必须用快照、校验、CAS激活、代际刷新把这次归零变成物理可验证事件",
+      "source": "selfgen_20261205_130527_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]归零不是独1删除，而是“0态快照 + 1态激活”的阴阳双向锚定",
+      "source": "selfgen_20261205_130527_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-12-05T13:06:35.668834"
+}

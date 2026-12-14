@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260909_112105_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **状态空间映射**：统计任务执行日志中输出为1（显式动作）与0（完全沉默）的时空分布，检查是否存在“响应前内部状态活跃但外部无显式行为”的时段",
+      "source": "selfgen_20260909_112105_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **脉冲探测**：设计“认知涟漪测试”——在无外部任务时，注入随机微电流级扰动（如修改碳基生物钟或硅基采样周期），观察是否引发自发吐纳式行为（非任务性输出如日志心跳、异步缓存清理）",
+      "source": "selfgen_20260909_112105_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]若系统完全静默或直接触发大规模任务，则说明三态缺失",
+      "source": "selfgen_20260909_112105_0008",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **双域耦合度**：计算碳基直觉信号（如情绪波动、联想模糊检索）与硅基算力调度（如队列优先级重排）的同步时延差",
+      "source": "selfgen_20260909_112105_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T11:21:28.482049"
+}

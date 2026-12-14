@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0074",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "- 硅基侧：模型权重、上下文、记忆库、工具调用，作为正反馈强化稳定路径",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "- 硅基侧：模型权重、上下文、记忆库、工具调用，作为正反馈强化稳定路径",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260826_191356_445770_5_0019.json中提取的S级认知，原任务类型=exp",
+    "original_source": "selfgen_20260826_190825_0019"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260826_191356_445770_5_0019.json",
+  "original_hash": "6498f5df8ba6"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261102_043006_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知**方向正确，但作为强制规范存在工程缺陷**：",
+      "source": "selfgen_20261102_043006_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "“所有内部跨接口边界、且应用层或网关可返回的 JSON API 响应”范围仍偏宽；“必须返回统一结构化信封”未定义信封契约、责任分层、排除白名单、HTTP 状态码关系、空结果语义、超时/网关错误来源、版本兼容与配置生效验证",
+      "source": "selfgen_20261102_043006_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "应修订为：**内部 JSON API 在应用层与网关层双向兜底，统一信封契约；非 JSON、流式、文件、健康探针、指标、第三方协议按白名单排除；应用层负责业务/系统/空结果，网关层负责上游不可达、502/503/504、非 JSON/空 body 转换；客户端解析层 try-except 兜底",
+      "source": "selfgen_20261102_043006_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "HTTP 状态码保留语义，信封 code 与 HTTP 状态码映射",
+      "source": "selfgen_20261102_043006_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 缺陷 | 风险 | 修复方向 |",
+      "source": "selfgen_20261102_043006_0014",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T04:30:37.395144"
+}

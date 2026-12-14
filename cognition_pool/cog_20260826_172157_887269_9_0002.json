@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260826_172039_0002",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "我先按你「避坑提醒」里的两条历史失败经验给出可落地修复方案；如果你实际要修的是「认知池只进不出」，直接看第三部分",
+      "source": "selfgen_20260826_172039_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "配置写入点和读取点分离，读取点存在硬编码；修改配置后没有触发重新加载，也没有验证生效",
+      "source": "selfgen_20260826_172039_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 新增 `config.py`，统一管理配置",
+      "source": "selfgen_20260826_172039_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. 所有读取点改为 `get_config()`，删除散落硬编码",
+      "source": "selfgen_20260826_172039_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-26T17:21:57.920055"
+}

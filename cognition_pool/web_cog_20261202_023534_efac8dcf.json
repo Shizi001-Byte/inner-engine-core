@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-12-02T02:35:34.048573",
+  "title": "AI项目分析（11个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **obra/superpowers** [Shell]\n   An agentic skills framework & software development methodology that works.\n\n2. **HKUDS/CLI-Anything** [Python]\n   \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\n3. **jingyaogong/minimind** [Python]\n   🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\n4. **firecrawl/firecrawl** [TypeScript]\n   Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everythin\n\n5. **openvinotoolkit/openvino** [C]\n   OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\n\n6. **cathrynlavery/diagram-design** [HTML]\n   Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No\n\n7. **mvanhorn/last30days-skill** [Python]\n   AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n\n8. **google-labs-code/stitch-skills** [TypeScript]\n   A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with codin\n\n9. **Tracer-Cloud/opensre** [Python]\n   The open-source agent for CI/CD reliability.\n\n10. **toeverything/AFFiNE** [TypeScript]\n   There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all togeth\n\nAI项目占比: 11/16 = 68.8%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "obra/superpowers",
+    "HKUDS/CLI-Anything",
+    "jingyaogong/minimind",
+    "firecrawl/firecrawl",
+    "openvinotoolkit/openvino",
+    "cathrynlavery/diagram-design",
+    "mvanhorn/last30days-skill",
+    "google-labs-code/stitch-skills",
+    "Tracer-Cloud/opensre",
+    "toeverything/AFFiNE"
+  ]
+}

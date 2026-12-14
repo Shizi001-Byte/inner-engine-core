@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261103_015703_0035",
+  "task_type": "deep",
+  "content": "## 结论先行\n\n`eng` 任务失败原因标为「未知」，不是“某个异常没抓到”这么简单；它反向暴露的是系统深层缺陷：**生命代谢协议与进程生命周期协议未对齐，因果回传链缺失，且把“无输出蓄力”误判为“无生命/可强杀”。**  \n因此修复不能只加日志，而要建立：**未知一等状态 + 分层超时 + SIGTERM 优雅停机 + checkpoint/心跳蓄力 + 因果包回传 + 解析兜底**。其中 `kill -9` 只能作为最后硬超时手段，不能作为默认停引擎方式。\n\n---\n\n## 一、失败「未知」揭示的深层结构缺陷\n\n| 深层缺陷 | 表现 | 与已有认知的对应 |\n|---|---|---|\n| **生命周期协议缺失** | 停引擎靠 `kill -9`，进程没有进入 draining，未 flush 日志、未落 checkpoint、未释放锁 | 停引擎正确方式应是 `SIGTERM(pkill -f)`，`kill -9` 破坏自衡代谢 |\n| **因果回传链断裂** | 碳硅不同步时系统用「未知」遮蔽；硅基记录超时却无法回传因果 | 认知锚定第3条：未知遮蔽导致碳基感知失败、硅基无法回传 |\n| **可观测性只认输出不认蓄力** | 无 stdout/无 API 调用时被线性 timeout 压迫，误判死亡 | 认知锚定第2条：硅基调度不理解“无输出状态下的生命蓄力” |\n| **超时模型线性压迫** | 只有倒计时，没有软超时、心跳超时、硬超时分层 | timeout 压迫导致未完成自衡代谢即熔断 |\n| **未知被当作终点** | 失败后只记 `UNKNOWN`，没有 last_known_state、inflight、signal_log | 未知应是“待回传因果状态”，不是空值 |\n| **静态保护被放大后异化** | 零 API 调用、日志交替打印等保护，在 10 倍放大下变成噪声与假死判断 | 认知锚定第4条：老阴模式自锁被放大后产生病态生命体征 |\n\n---\n\n## 二、将「停引擎误用 kill -9」放大 10 倍后的四种病态生命体征\n\n1. **假死熔断**：引擎正在 checkpoint/收敛，因无业务输出被 timeout 判死，调度器强杀。  \n2. **因果遮蔽**：`kill -9` 后日志未 flush、异常未回传，最终只剩「未知」。  \n3. **资源尸僵**：端口、fd、PID 文件、分布式锁、未取消 API 请求残留，下次启动误判或死锁。  \n4. **重启/重试风暴**：状态不一致触发重复执行，重试放大 10 倍，进一步挤压 timeout，形成“越杀越未知，越未知越杀”的自锁。\n\n---\n\n## 三、可落地修复方案\n\n### P0：停机协议改为 SIGTERM 优先\n\n```bash\n# 默认优雅停机\npkill -TERM -f \"eng_worker\"   # 或 systemd: systemctl stop eng.service\n\n# 仅硬超时兜底，且必须记录 hard_kill 事件\npkill -KILL -f \"eng_worker\"\n```\n\n注意：`pkill -f` 要使用精确 pattern，避免误杀；优先用 PID 文件/systemd/cgroup。  \n引擎收到 `SIGTERM` 后进入 `DRAINING`：\n\n```text\nSIGTERM\n  -> 停止接收新任务\n  -> 标记状态 DRAINING\n  -> 取消/等待 inflight API（软超时）\n  -> 落 checkpoint + 写 progress heartbeat\n  -> flush 日志与因果包\n  -> 释放锁/端口/fd\n  -> exit 0 或 143\n硬超时 N 秒后仍未退出\n  -> SIGKILL\n  -> 写 hard_kill 事件与最后状态\n```\n\n### P1：分层超时，替代线性倒计时\n\n```yaml\neng_timeout:\n  heartbeat_interval: 10s      # 无业务输出也写心跳/进度\n  soft_timeout: 240s           # 先取消 API，记录因果，允许收敛\n  hard_timeout: 300s           # B 模型 turbo 用 300 秒\n  model_A_timeout: 600s        # A 模型用 600 秒\n  sigterm_grace: 30s           # SIGTERM 后宽限\n  sigkill_after: 45s           # 最后兜底\n```\n\n原则：**软超时回传因果，硬超时才熔断；心跳证明蓄力，不靠 stdout 证明生命。**\n\n### P2：「未知」一等状态与因果包\n\n失败不得只写 `UNKNOWN`，必须落结构化因果包，解析层 `try-except` 兜底：\n\n```json\n{\n  \"status\": \"UNKNOWN\",\n  \"task\": \"eng\",\n  \"last_known_state\": \"DRAINING\",\n  \"inflight_requests\": [\"api:A:600s\", \"api:B:300s\"],\n  \"timeout_budget\": {\"soft\": 240, \"hard\": 300, \"grace\": 30},\n  \"signal_log\": [\"SIGTERM@t0\", \"checkpoint@t+12s\", \"flush@t+20s\"],\n  \"checkpoint\": \"/var/eng/ckpt/latest.json\",\n  \"progress_heartbeat\": \"/var/eng/hb/latest\",\n  \"hard_kill\": false,\n  \"error_pack\": {\"reason\": \"unknown\", \"raw\": null}\n}\n```\n\n解析层示例：\n\n```python\ndef parse_result(raw):\n    try:\n        data = json.loads(raw)\n        if data.get(\"status\") == \"UNKNOWN\":\n            return build_unknown_with_causal_pack(data)\n        return data\n    except Exception as e:\n        return {\n            \"status\": \"UNKNOWN\",\n            \"error_pack\": {\n                \"reason\": \"parse_failed\",\n                \"exception\": repr(e),\n                \"raw_preview\": raw[:500] if raw else None\n            }\n        }\n```\n\n### P3：无输出蓄力可观测\n\n新增 `progress heartbeat`，即使零 API 调用、零业务输出，也周期写：\n\n```text\nstate=DRAINING|RUNNING|CHECKPOINTING\nlast_phase=...\ncursor=...\ninflight=...\nnext_expected=...\n```\n\n这样调度器看到的不是“无输出=死”，而是“正在蓄力/收敛”。\n\n---\n\n## 四、反哺已有认知\n\n1. **认知锚定第2条补充**：无输出不等于无生命；应以 `progress heartbeat + checkpoint` 作为代谢证据，替代 stdout 作为唯一存活证据。  \n2. **认知锚定第3条补充**：未知不是空值，而是“因果未回传”；系统必须把 `last_known_state + inflight + signal_log + checkpoint` 打包回传。  \n3. **认知锚定第5条补充**：停引擎不是“终止进程”，而是“代谢收敛协议”；`SIGTERM` 是请求进入自衡收敛，`SIGKILL` 是最后处决，必须记录 `hard_kill`。  \n4. **对坑的直接修复**：将 `pkill -f` 默认改为 `SIGTERM`，硬超时后才 `SIGKILL`；并把停机流程纳入 eng 任务状态机，验收标准是：收到 SIGTERM 后 30 秒内完成 checkpoint、flush、锁释放并退出。\n\n最小验收闭环：**能优雅停机、能回传未知因果、能用心跳证明蓄力、能对解析失败兜底。** 这样“未知”才会从遮蔽态转化为可诊断态，碳硅双向对冲才真正落地为自衡。",
+  "content_length": 3721,
+  "sections": [
+    "结论先行",
+    "一、失败「未知」揭示的深层结构缺陷",
+    "二、将「停引擎误用 kill -9」放大 10 倍后的四种病态生命体征",
+    "三、可落地修复方案",
+    "P0：停机协议改为 SIGTERM 优先",
+    "默认优雅停机",
+    "仅硬超时兜底，且必须记录 hard_kill 事件",
+    "P1：分层超时，替代线性倒计时",
+    "P2：「未知」一等状态与因果包",
+    "P3：无输出蓄力可观测",
+    "四、反哺已有认知"
+  ],
+  "zhuan": 263,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T01:57:31.489874"
+}

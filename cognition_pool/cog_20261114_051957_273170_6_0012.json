@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261114_051846_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "两条待验证认知方向成立，但当前表述存在工程化缺陷，必须降维为“可配置状态机 + 可回放因果缺口对象”，否则会重蹈两类坑：",
+      "source": "selfgen_20261114_051846_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **超时自衡窗口**若未参数化、未从 `state` 读取、未定义软/硬边界和恢复语义，会退化成新的硬编码线性压迫，并复现“`fuse_cooldown_override=300` 实际仍用 120 秒”的熔断坑",
+      "source": "selfgen_20261114_051846_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **“未知=因果链缺失”**若只停留在标签，没有缺口对象、补证计划、注入调度和日志验证，会退化成静态档案，复现“认知池只进不出”",
+      "source": "selfgen_20261114_051846_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 认知 | 表面正确点 | 工程缺陷 |",
+      "source": "selfgen_20261114_051846_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 超时不是线性压迫，而是自衡窗口：软超时快照，硬超时熔断 | 区分软/硬超时，保护碳基判断与硅基执行 | 未定义窗口参数来源；未定义软快照后恢复/降级策略；未定义硬熔断冷却读 `state`；未定义半开探测；易硬编码 |",
+      "source": "selfgen_20261114_051846_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-14T05:19:57.291240"
+}

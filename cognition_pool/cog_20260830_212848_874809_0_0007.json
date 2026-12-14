@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260830_212820_0007",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "- 稳定机制边界 = 对冲校验触发阈值",
+      "source": "selfgen_20260830_212820_0007",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **该失败暴露的是\"单点依赖断裂\"——系统存在单一调用链路上的不可降级节点",
+      "source": "selfgen_20260830_212820_0007",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当一个失败原因无法被追溯，恰恰说明：系统在某个环节是**黑盒穿透**的——请求发出后，系统对中间状态**无感知、无锚点、无回声**",
+      "source": "selfgen_20260830_212820_0007",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:28:48.899735"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261018_142819_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **配置双写对立**：超时规则同时存在于硬编码`TASK_TIMEOUT_MAP`和全局`TASK_CONFIG`两处，新增/修改任务时仅更新单侧，天然存在不一致风险",
+      "source": "selfgen_20261018_142819_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **优先级倒挂**：业务代码优先读取旧的`TASK_TIMEOUT_MAP`，导致`TASK_CONFIG`中配置的重度任务长超时（A模型600s）被短值覆盖，触发提前终止",
+      "source": "selfgen_20261018_142819_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **无校验机制**：配置加载、变更环节没有一致性校验，错误配置会直接上线，运行时才触发故障",
+      "source": "selfgen_20261018_142819_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **无分级兜底**：配置异常时默认使用短超时，未按任务优先级做资源倾斜，核心演化任务被无差别终止",
+      "source": "selfgen_20261018_142819_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **孤0不存，独1不立**：废弃两套独立配置的对立逻辑，采用「唯一真源+派生映射+双向校验+多级兜底」的共生架构，无单点故障点，配置层与校验层阴阳互锚",
+      "source": "selfgen_20261018_142819_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-18T14:32:40.134132"
+}

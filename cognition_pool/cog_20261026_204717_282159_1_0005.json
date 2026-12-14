@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261026_204651_0005",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "> **数据边界**：本次未接入引擎最近10转原始日志与state明细，以下报告基于【本命锚点】、已有认知锚定、避坑提醒与坑库进行推演性质检，**不虚构10转统计数值**",
+      "source": "selfgen_20261026_204651_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **质检判定**：黄灯——认知“有”充足，但“无”的注入与闭环存在沉积风险；可运行，需防“只进不出”",
+      "source": "selfgen_20261026_204651_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 认知产出 | 文件、任务、坑、备份等“有”持续累积 | 认知池可能只进不出，静态档案化 |",
+      "source": "selfgen_20261026_204651_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 认知注入 | 新认知未必在30分钟内参与任务注入 | `goal_tasks`与执行日志可能脱节 |",
+      "source": "selfgen_20261026_204651_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T20:47:17.295519"
+}

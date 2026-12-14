@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260905_091345_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "L4成品转化模块当前仅对 `sop` 类型做了处理，`code` 和 `checklist` 类型进入转化流程时会被直接拒绝或触发异常",
+      "source": "selfgen_20260905_091345_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]这种写法导致类型扩展时必须不断新增 `if`，且任何未预料的类型都会静默失败或报错不明确",
+      "source": "selfgen_20260905_091345_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-05T09:14:22.953832"
+}

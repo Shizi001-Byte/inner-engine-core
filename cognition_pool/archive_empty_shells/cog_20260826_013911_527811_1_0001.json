@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260826_013811_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于已知坑库预警与认知锚点，对引擎状态文件进行逻辑矛盾排查",
+      "source": "selfgen_20260826_013811_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 九维计数 | `count = task_count + bonus_count`，task仅真实任务，bonus仅系统自触发 | 坑库预警#2 |",
+      "source": "selfgen_20260826_013811_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 认知池 | 每10任务或每转结束刷新缓存，新认知30分钟内必须参与注入 | 坑库预警#1 |",
+      "source": "selfgen_20260826_013811_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T01:39:11.559711"
+}

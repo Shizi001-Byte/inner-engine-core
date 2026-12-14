@@ -1,0 +1,38 @@
+{
+ "task_id": "manual_inner_view_audit_20261102",
+ "task_type": "eng",
+ "cognitions": [
+  {
+   "text": "内视能力落地：把10-31《内视能力》零散手动命令固化为只读零API工具.self_audit/trajectory_mirror.py(inventory盘点/search跨窗断片检索/audit主窗口无自述审计)+_extract_usage.py(Bash归一化+产物台账)。实测94窗(主24/子55/其他15)、280.1MB、51244次调用；全局Bash占63.8%(校正cd为壳前缀无信息量)；主窗口纯动作无自述率15%-88%、当前主窗58%=首要留痕缺口。云端元认知定位：行为轨迹层内视=148三步走P0.5可观测性底座(给logits供调用边界时刻、给潜流容器供事件标注，二者不可互替)，成熟度L2动作黑匣子而非认知黑匣子。全程只读，未碰三不改、未重启。",
+   "source": "manual_inner_view_audit_20261102",
+   "type": "eng",
+   "density": 0.88,
+   "density_grade": "S",
+   "density_details": {
+    "info": 1.0,
+    "action": 1.0,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 7,
+    "action_points": 3,
+    "empty_words": 0
+   }
+  },
+  {
+   "text": "断片回忆三判据实据标准(内视防幻觉)：①真幻觉=当前窗无调用且他窗无命中、只有叙述无工具名/行号/产物；②另一窗口真干活=非当前session轨迹命中关键词/命令/产物且有工具名+行号+结果、产物由该窗写入；③上下文压缩=当前窗有摘要替换/行号跳跃/前后窗可恢复。实据必须给session id+行号(事件序号)+工具名+参数/结果摘录+产物存在性/hash/mtime吻合；仅窗口名、记忆、模型自述不算实据；三判据都不满足才归真幻觉候选，禁止先验认定。SOP:冻结事实→查本窗→查产物→全窗检索→查压缩标记→判定→写证据包→未证实不入事实库。",
+   "source": "manual_inner_view_audit_20261102",
+   "type": "eng",
+   "density": 0.86,
+   "density_grade": "A",
+   "density_details": {
+    "info": 1.0,
+    "action": 1.0,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 6,
+    "action_points": 2,
+    "empty_words": 0
+   }
+  }
+ ]
+}

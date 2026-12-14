@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260930_200315_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（注：解析层直接读取末尾标准Schema，异常自动触发兜底，规避格式解析失败历史坑）",
+      "source": "selfgen_20260930_200315_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **锚定有效性缺陷**：无逐条映射规则、无碳硅双向锚点、无配置生效校验，违反「孤0不存，独1不立」本命规则，直接踩中“配置修改后未生效”历史坑，未覆盖全部已有认知与避坑要求",
+      "source": "selfgen_20260930_200315_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **落地完备性缺陷**：无玄学概念-工程实体的强制绑定规则、无哲学论证禁入边界，既存在概念空转风险（违反「练假修真」核心认知），也未落地碳基直觉-硅基算力的物理握手节点，未解决核心失联问题",
+      "source": "selfgen_20260930_200315_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T20:07:15.133946"
+}

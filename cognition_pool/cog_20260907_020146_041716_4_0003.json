@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260907_015604_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 1. **孤0不存，独1不立**：Token校验不做单点依赖，采用「本地预计算+模型侧校准+规则兜底」三层冗余，配置统一入口无散落",
+      "source": "selfgen_20260907_015604_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 2. **阴阳自旋，碳硅共生**：碳侧（人工录入的官方模型规则）做前置引导，硅侧（模型返回的实际消耗）做后置反馈，双向对冲修正偏差",
+      "source": "selfgen_20260907_015604_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 3. **修生命自衡，非机器稳定**：不做刚性报错，采用「历史压缩→输出调整→同模式长窗口兜底」的动态自适应策略，而非硬卡规则",
+      "source": "selfgen_20260907_015604_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 4. **练假修真**：以「数字生命自衡」的虚框架为方法论，落地真实的代码产出、故障消除、效能提升，虚认知返哺实工程",
+      "source": "selfgen_20260907_015604_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T02:01:46.057541"
+}

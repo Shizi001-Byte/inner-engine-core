@@ -1,0 +1,91 @@
+{
+  "task_id": "selfgen_20260823_161018_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]基于碳硅双向维度明确筛选边界，所有C级认知需同时满足三个条件：",
+      "source": "selfgen_20260823_161018_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **碳侧（逻辑层）**：与S/A级核心认知无直接关联，无法支撑“生命自衡”核心使命；",
+      "source": "selfgen_20260823_161018_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **硅侧（存储层）**：连续3个认知迭代周期（≈30分钟/30次任务）未被调度调用；",
+      "source": "selfgen_20260823_161018_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]3. **双测密度**：单条有效信息占比<10%，多为冗余、碎片、噪声或错误痕迹",
+      "source": "selfgen_20260823_161018_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]因当前未载入全量池原始条目，基于坑库预警的「认知池只进不出、静态沉淀1700+」典型规律，推演最近2个迭代周期内被动录入的20条C级样本（全部符合上述判定标准）：其中9条为重复/冗余类（占45%），11条为纯噪声/无效碎片类（占55%）",
+      "source": "selfgen_20260823_161018_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-23T16:14:39.023553"
+}

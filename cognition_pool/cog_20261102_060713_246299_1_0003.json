@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261102_060651_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "下面把 `坑库发现''` 理解为：**坑库查询/解析结果为空字符串或空引号占位**，同时把历史两个坑一并纳入修复：①API超时；②返回格式不符合预期",
+      "source": "selfgen_20261102_060651_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "方案以“配置化超时 + 调用封装重试 + 结构化协议 + 解析兜底 + 空坑库跳过”为主线",
+      "source": "selfgen_20261102_060651_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 修改点 | 文件/模块建议 | 修改内容 | 目的 |",
+      "source": "selfgen_20261102_060651_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 1. 超时配置集中化 | `config/model_timeouts.py` | 增加模型到 timeout 映射：A=600s，B_turbo=300s，默认120s | 避免硬编码，按任务类型预设 |",
+      "source": "selfgen_20261102_060651_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T06:07:13.259231"
+}

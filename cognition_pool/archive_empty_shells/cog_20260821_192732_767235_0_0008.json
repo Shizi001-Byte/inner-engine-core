@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260821_192620_0008",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "> 阳极（并发吞吐）无节制膨胀冲破阴极（串行消化）容量边界，需通过限流/背压/容量匹配实现阴阳平衡，系统方得不假死",
+      "source": "selfgen_20260821_192620_0008",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "该认知隐含一个处方：**加平衡器**——限流器、背压阀、队列深度监控、信号量管控——让阳不破阴",
+      "source": "selfgen_20260821_192620_0008",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当系统为维持阴阳平衡而引入的**平衡机制自身资源开销在高负载下进入非线性增长区**时，该认知彻底失效",
+      "source": "selfgen_20260821_192620_0008",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "→ 平衡器激活（限流计算 + 队列调度 + 背压传播 + 状态同步）",
+      "source": "selfgen_20260821_192620_0008",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "→ 平衡器内部状态：并发计数器CAS重试、队列深度采样、信号量等待队列维护",
+      "source": "selfgen_20260821_192620_0008",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T19:27:32.791049"
+}

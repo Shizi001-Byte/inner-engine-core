@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260822_191636_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "坑库发现项是空的，我先按你给出的两条历史失败经验作为待修复项，同时把“空字符串”这个隐坑也一并堵住",
+      "source": "selfgen_20260822_191636_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心思路：**配置注册和读取点必须成对存在**（孤0不存），**超时上限和任务类型必须成对判断**（独1不立）",
+      "source": "selfgen_20260822_191636_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不是做机器式死补丁，而是让系统具备“修改后能自检、失效后能暴露”的自衡能力",
+      "source": "selfgen_20260822_191636_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 配置写入后，读取点仍然用硬编码常量",
+      "source": "selfgen_20260822_191636_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 新增配置时只写了配置项，没有同步替换读取点",
+      "source": "selfgen_20260822_191636_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:18:25.702049"
+}

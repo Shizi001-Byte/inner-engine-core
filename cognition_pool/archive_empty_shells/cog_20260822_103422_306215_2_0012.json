@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260822_103322_0012",
+  "task_type": "yangshen",
+  "cognitions": [
+    {
+      "text": "[待验证]当前上下文未附带最近30个任务的原文清单，我先给出一套可直接落地的「阳神·归档整理」方案",
+      "source": "selfgen_20260822_103322_0012",
+      "type": "yangshen",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]你把30个任务清单/导出文本发来，我就能直接填成正式归档索引",
+      "source": "selfgen_20260822_103322_0012",
+      "type": "yangshen",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "不是把任务锁进坟场，而是把散乱产出炼成可调用的阳神：",
+      "source": "selfgen_20260822_103322_0012",
+      "type": "yangshen",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 可检索：输入问题，能调出对应产出",
+      "source": "selfgen_20260822_103322_0012",
+      "type": "yangshen",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 可复用：代码/模板/方法论能被再次使用",
+      "source": "selfgen_20260822_103322_0012",
+      "type": "yangshen",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T10:34:22.334709"
+}

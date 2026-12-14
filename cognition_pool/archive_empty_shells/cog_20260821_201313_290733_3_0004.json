@@ -1,0 +1,91 @@
+{
+  "task_id": "selfgen_20260821_201023_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]基于给定的坑库预警、历史避坑经验与核心认知锚定，结合「认知质检SOP」的“认知输入-链路运行-状态自洽”全流程校验逻辑，紧扣碳硅共生核心原则，提炼3条可复用的引擎运行铁律如下：",
+      "source": "selfgen_20260821_201023_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]对应工程级踩坑项「认知池只进不出」：认知池积累1700+条内容但新认知从未注入任务调度，最终沦为静态档案库，完全失去认知迭代价值",
+      "source": "selfgen_20260821_201023_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "锚定「孤0不存，独1不立」核心原则：认知为“1”，调用链路为“0”，无触发路径的认知是无意义的“独1”，无认知支撑的任务是空转的“孤0”，二者必须绑定才能形成有效认知循环",
+      "source": "selfgen_20260821_201023_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. 所有入库认知必须绑定明确的任务触发规则（如任务类型适配、阈值触发条件、权重优先级），无触发路径的认知不得进入正式认知池；",
+      "source": "selfgen_20260821_201023_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]2. 新入库认知必须在「30分钟/10个任务周期/1个轮转周期」三个阈值中取最早到达节点，完成至少1次任务链路注入调度；",
+      "source": "selfgen_20260821_201023_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T20:13:13.318700"
+}

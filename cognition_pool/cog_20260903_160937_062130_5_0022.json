@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260903_160715_0022",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前问题是：**熔断状态的“写”和“读”不闭环**",
+      "source": "selfgen_20260903_160715_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 但没有调用软熔断接口，把 `over_budget` 写进 `state.engine_fuse`；",
+      "source": "selfgen_20260903_160715_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 结果下一次调度、健康检查、直连路由查询熔断状态时，该模型仍显示“可用”；",
+      "source": "selfgen_20260903_160715_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 同时硬熔断冷却时间如仍用硬编码 `120s`，会无视 `state.fuse_cooldown_override=300`，导致配置不生效",
+      "source": "selfgen_20260903_160715_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-03T16:09:37.087341"
+}

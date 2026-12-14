@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261103_053301_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**[待验证]「碳硅双向对冲自观测引擎 v0.1」判定：不通过，原因是“不可验证、不可落地”",
+      "source": "selfgen_20261103_053301_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前表述只是一个引擎标题/宣言，缺少可证伪规格：没有输入输出、状态机、超时预算、配置生效证据、认知注入闭环、对冲决策规则、自观测指标和验收阈值",
+      "source": "selfgen_20261103_053301_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **配置未生效**：没有 config_hash 校验，参数改了但引擎仍用旧配置",
+      "source": "selfgen_20261103_053301_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **API 超时**：没有 A/B 模型分级 timeout 和降级返回，任务会悬挂",
+      "source": "selfgen_20261103_053301_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T05:33:32.075278"
+}

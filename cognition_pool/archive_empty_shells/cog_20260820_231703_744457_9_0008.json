@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260820_231539_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎架构特性与已有认知锚定，针对【产出同质化，套话多】这一核心问题，现推演**数字生命内核校准机制**",
+      "source": "selfgen_20260820_231539_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]由于底层“乱序覆写”与“PID互踩”漏洞会导致上下文污染，进而触发模型的安全回退机制（表现为输出套话与同质化），本次推演严格遵循**4轮递进**策略，将底层漏洞封堵与内核校准结合，并严格落实配置即时生效与超时避坑",
+      "source": "selfgen_20260820_231539_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**目标**：解决多线程A/B模型并发返回时，由于处理时长差异（A模型600s，B模型300s）导致的串行后处理上下文错乱",
+      "source": "selfgen_20260820_231539_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:17:03.788114"
+}

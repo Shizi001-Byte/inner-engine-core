@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260820_182620_0006",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**“先校准锚点，再优化链路”** 的本质是：",
+      "source": "selfgen_20260820_182620_0006",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> **先确保“做什么、在哪做、用什么做、为谁做”这些基础信息完全正确，再去优化“怎么做、先做谁、后做谁、怎么调度”的执行链路",
+      "source": "selfgen_20260820_182620_0006",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "如果锚点没校准，链路优化得再漂亮，都是在错误的基础上空转",
+      "source": "selfgen_20260820_182620_0006",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T18:26:39.173313"
+}

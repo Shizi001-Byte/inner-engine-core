@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260821_201023_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "方案代号：**碳硅对冲 / 反同质化补丁**",
+      "source": "selfgen_20260821_201023_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "基于已有认知锚定，不重推引擎架构",
+      "source": "selfgen_20260821_201023_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**同质化不只在采样端，而在“多线程获取 → 串行后处理”的收敛点**",
+      "source": "selfgen_20260821_201023_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "多路结果进入后处理时，如果采用“选第一个/选分数最高/直接覆盖”的确定性策略，状态机最终会被单一模板吸住",
+      "source": "selfgen_20260821_201023_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T20:12:10.352070"
+}

@@ -1,0 +1,280 @@
+{
+  "task_id": "selfgen_20261106_235322_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：缺陷 → 修复",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、执行器统一包装方案",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、优雅停机协议",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 等待最多 30s",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] runner 收到 SIGTERM 后：",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1) 停止接新任务",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2) 写 checkpoint",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3) flush 日志和 raw evidence",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4) 退出 0",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 仅超时仍存活时才 SIGKILL，并记录 kill9_event",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、失败工单 eng 的具体处理顺序",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、验收指标",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "按“浊阴转化”的工程映射：**失败原因「未知」不是根因，而是系统没有把失败转成可诊断证据**。这个失败揭示的深层结构缺陷是：**状态不可观测、超时模型线性压迫、请求-响应契约不闭合、停机协议缺失、碳硅双通道未闭环**。第一动作不是重跑 eng，而是固化现场，让“未知”降维成“阶段级已知”。",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 反推结论 | 可落地修复 |\n|---|---|---|\n| 失败原因未知 | 系统只记录“失败”，未记录阶段、检查点、因果链 | 统一失败结构：`task_id/phase/error_class/retryable/last_checkpoint/correlation_id/evidence_ref`；unknown 必须带证据指针 |\n| 无输出被误判卡死 | 只有线性 timeout，无法区分“蓄力等待”与“真卡死” | 增加 heartbeat + phase progress + soft timeout/hard timeout；B 模型 turbo 用 300s，A 模型用 600s，80% 软预警，100% 硬熔断 |\n| API 超时 | 同步阻塞调用缺少取消传播和退避 | 每次 API 显式 timeout；超时后 cancel；重试最多 2 次，指数退避；失败进入熔断 |\n| 格式解析失败 | 结构化契约不清，解析层无兜底 | 强制给 JSON Schema + 格式示例；解析层 `try-except`；失败保存原始响应 raw，先尝试 r",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.942,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.833,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **冻结现场**：保存输入、prompt、模型参数、原始输出、日志、checkpoint、correlation_id。  \n2. **打标而非归因**：先标 `error_class=unknown`、`phase=?`，禁止直接写“模型问题”。  \n3. **阶段重放**：用相同输入，但 mock API/缩短 timeout，定位到 `api_call / parse / validate / shutdown` 哪一段。  \n4. **结构修复**：若无法重放，按上表修复对应结构缺陷，而不是单点重跑。  \n5. **回归验收**：超时、格式错、SIGTERM、解析失败四类故障注入必须通过。",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "一句话收束：**“孤0不存，独1不立”在工程上就是——单通道无法定位失败，双通道加检查点才能闭环。先把未知变成可回放的已知，再谈修复。**",
+      "source": "selfgen_20261106_235322_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-06T23:53:39.215939"
+}

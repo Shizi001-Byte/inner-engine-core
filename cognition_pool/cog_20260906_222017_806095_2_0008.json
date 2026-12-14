@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260906_221522_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 对应认知锚定：以星卷IP虚框架为载体，实打实地沉淀代码、校验规则等工程资产为「修真」；外部标杆为「形」，类型规则、兜底内核为「神」；最小规则为「有」，全链路防控为「万物」；故障寂灭为循环底色，修复迭代为进化动力",
+      "source": "selfgen_20260906_221522_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 覆盖避坑要求：全链路加异常兜底防解析失败，统一配置入口+多级验证防配置不生效",
+      "source": "selfgen_20260906_221522_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "Bug现象：调用大纲生成接口时，错误加载正文标杆，模型直接输出正文初稿、无结构化大纲",
+      "source": "selfgen_20260906_221522_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 配置层 | 标杆无全局统一类型枚举，存在「outline/大纲/dagang」多种写法；标杆靠目录隐式分类，无显式元数据标签，放错后无校验依据 |",
+      "source": "selfgen_20260906_221522_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T22:20:17.824855"
+}

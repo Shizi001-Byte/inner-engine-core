@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260821_010721_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**踩坑描述**：任务调用模型时统一使用默认超时，导致B模型turbo因算力不足频繁超时，A模型却因等待过久浪费调度窗口，最终整体任务积压，质检环节拿不到返回结果",
+      "source": "selfgen_20260821_010721_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**可复用铁律**：所有外部模型调用必须按模型能力预设独立超时阈值，并配套自动熔断与降级策略",
+      "source": "selfgen_20260821_010721_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "B类turbo模型超时上限300秒，A类复杂模型上限600秒；超时后立即中断当前调用，转入缓存结果或重试队列，不允许无超时阻塞",
+      "source": "selfgen_20260821_010721_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 在测试环境模拟注入200个并发任务，其中50%人为延迟至超过超时阈值，观察引擎是否在预设时间点准确熔断并返回错误码",
+      "source": "selfgen_20260821_010721_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]- 监控超时率与任务完成时长曲线，若P95任务耗时超过超时阈值的1.5倍，则说明熔断未生效或超时设置不合理",
+      "source": "selfgen_20260821_010721_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T01:08:23.541323"
+}

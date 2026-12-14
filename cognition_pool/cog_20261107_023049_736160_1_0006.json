@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261107_023021_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该修复把“共享”拆成控制面资产注册、数据面引用拉取、租约权限、事件失效、本地只读缓存五层；先只读灰度，再开写租约，能以 medium 风险可控地建立跨分识资产共享",
+      "source": "selfgen_20261107_023021_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T02:30:49.749074"
+}

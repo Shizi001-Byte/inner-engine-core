@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20260820_224025_0048",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程API调用（A模型600s/B模型300s） -> 串行后处理”的链路核心矛盾，本方案将生物稳态调控逻辑深度内嵌，推演出**基于设计引擎产出的自动归档系统**",
+      "source": "selfgen_20260820_224025_0048",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_222918_790797_4_0027.json"
+    },
+    {
+      "text": "[待验证]该系统通过4轮链式推演机制，实现从高并发调用到靶向自动归档（分类、打标签、存入目录）的全链路闭环",
+      "source": "selfgen_20260820_224025_0048",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "*   **执行逻辑**：接收[配置中心]注入的版本号，构建任务执行契约",
+      "source": "selfgen_20260820_224025_0048",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **避坑内嵌**：针对“配置修改未生效”，本环节实施**双向校准**",
+      "source": "selfgen_20260820_224025_0048",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:41:41.600633"
+}

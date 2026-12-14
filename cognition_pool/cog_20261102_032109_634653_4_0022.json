@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261102_030904_0022",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知**方向正确，但不可直接作为工程规范**：",
+      "source": "selfgen_20261102_030904_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "应降维修复为：**跨进程/跨团队/跨信任域的同步 JSON HTTP API 强制统一；流式、二进制、第三方透传等显式例外；成功与空结果不得错误化；超时与网关错误由产生层按同 schema 输出",
+      "source": "selfgen_20261102_030904_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 缺陷 | 问题 | 修复方向 |",
+      "source": "selfgen_20261102_030904_0022",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 范围过宽 | “所有内部跨接口边界”会误伤 gRPC/Protobuf、SSE/WebSocket、文件下载、二进制、第三方透传、健康探针 | 只约束“跨进程/跨团队/跨信任域且同步返回 JSON 的 HTTP API”，建立例外白名单 |",
+      "source": "selfgen_20261102_030904_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-02T03:21:09.647829"
+}

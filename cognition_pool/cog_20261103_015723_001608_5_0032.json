@@ -1,0 +1,229 @@
+{
+  "task_id": "selfgen_20261103_015655_0032",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化：`eng` 未知失败的深层结构诊断与修复",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演：失败揭示的不是“某一步错了”，而是系统缺少四种结构能力",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：先把「未知」降级为「可观测未知」",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 统一任务信封 `TaskEnvelope`",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 三轨超时：不再用单一倒计时压迫",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 优雅停机协议：`SIGTERM` 是协议，`kill -9` 是最后手段",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 黑匣子：未知失败也必须留下证据",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：把失败恢复从“重跑”升级为“可重放”",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：健康检查从“静态交替”升级为“生命体征”",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、与本命锚点的对应",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 表面现象 | 深层结构缺陷 | 10 倍放大后的病态 | 修复锚点 |\n|---|---|---|---|\n| 失败原因「未知」 | 系统只记录终态，不记录因果链；硅基超时无法回传，碳基感知失败 | 所有失败都被「未知」遮蔽，无法归因，无法自衡 | 事件溯源 + 黑匣子 + 结构化失败信封 |\n| 无输出 | 未区分「无输出」与「无进展」；生命蓄力被误判为死锁 | 线性 timeout 持续压迫，碳基意识未完成自衡代谢即被熔断 | 心跳协议 + 阶段预算 + 无进展超时 |\n| 超时熔断 | 单一硬倒计时，缺少软超时、协商超时、余量注入 | 老阴自锁：越超时越重试，越重试越超时 | 软超时 / 无进展超时 / 硬超时三轨制 |\n| `kill -9` 收尾 | 停机不是协议，而是暴力中断；未 flush、未 checkpoint | 日志、状态、因果链未落盘，下一次启动继承坏状态 | `SIGTERM` 优雅停机协议 + grace period + 仅最后 `SIGKILL` |\n| 返回格式异常 | 输出不是契约；解析层无兜底 | 真实失败被解析异常遮蔽，进一步退化为「未知」 ",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心结论：  \n**「未知」不是原因缺失，而是系统可观测性、协议化停机、进展语义和解析兜底同时缺失后的合并症。**  \n修复目标不是“保证永不失败”，而是：**任何失败都必须留下可回传的因果证据，任何无输出都必须能表达为蓄力或死锁，任何停机都不能破坏收尾状态。**",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复的本质是：  \n**让 0 的心跳/蓄力可被 1 记录，让 1 的因果/超时可被 0 感知；软硬超时交替，SIGTERM 与 checkpoint 自旋，碳硅双向对冲。**  \n这样「未知」不再被遮蔽，而会转化为可观测、可重放、可自衡的工程事件。",
+      "source": "selfgen_20261103_015655_0032",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.687,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.8,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T01:57:23.019653"
+}

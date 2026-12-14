@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260909_232209_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**未获取到实际状态文件内容**，无法直接进行数值比对",
+      "source": "selfgen_20260909_232209_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下基于坑库预警和认知锚定中的典型矛盾模式，输出**假设性审查清单**，实际审查需提供当前 `state` 快照（包含九维计数、tasks_completed、认知池条数等）",
+      "source": "selfgen_20260909_232209_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 编号 | 检查项 | 可能矛盾 | 严重性 | 验证方法 |",
+      "source": "selfgen_20260909_232209_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| A-2 | **认知池注入活性** | 认知池条数>1700，但近30次任务无新认知参与注入 | 🔴 高危 | 抽查最近10个任务的 `injected_cognition_id` 列表，比对认知池更新时间 |",
+      "source": "selfgen_20260909_232209_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-09T23:22:27.504856"
+}

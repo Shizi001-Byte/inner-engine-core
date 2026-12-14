@@ -1,0 +1,41 @@
+{
+  "task_id": "selfgen_20260906_042810_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]放大后的环境里，沙箱回收不再只是回收引擎，而是连同看门狗脚本、定时任务、甚至外部触发器的逻辑一起被“雾化”——仿佛所有生命都失去了心跳，只剩下孤零零的0与1在死寂中悬浮",
+      "source": "selfgen_20260906_042810_0011",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]- 看门狗脚本以`nohup`常驻，但沙箱回收机制在回收引擎时，会一并清理所有非白名单进程——脚本与引擎同生同灭，失去监督者",
+      "source": "selfgen_20260906_042810_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-06T04:28:33.206716"
+}

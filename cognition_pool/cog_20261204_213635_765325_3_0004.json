@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261204_213353_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "`坑库发现''` 的本质是**空载荷穿透整条链路**：发现条目本身允许空串入库，解析层又用裸 `json.loads` 直接吞返回值，导致「无内容」被当成「格式正确」放行，或在第一层就抛出异常中断",
+      "source": "selfgen_20261204_213353_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复要同时打三个点：**入库契约（拒绝空）+ 解析分层（永不抛异常）+ 生成侧约束（从源头减少畸形）**，三层各司其职，缺一层都补不住",
+      "source": "selfgen_20261204_213353_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-04T21:36:35.773476"
+}

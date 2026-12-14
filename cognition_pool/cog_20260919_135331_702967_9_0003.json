@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260919_134949_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]完全对齐本命锚点与已有认知，同步覆盖历史避坑要求，所有修改点可直接编码落地",
+      "source": "selfgen_20260919_134949_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **违背「孤0不存，独1不立」**：单路径扫描无冗余对冲，`/home/user`单点漏判直接全局误判，无碳（人工配置）硅（自动探测）双向备份",
+      "source": "selfgen_20260919_134949_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **违背「舍形存神」**：仅扫描临时载体目录`/home/user`（形，沙盒重置即湮灭的运行时形骸），遗漏持久化真灵挂载点`/sandboxdata`（神，引擎丹核/种子的存续目录），三层记忆保障缺了「留种」层",
+      "source": "selfgen_20260919_134949_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **配置读写脱节**：若曾新增路径配置但未同步扫描读取入口，会出现「配置改了行为不变」的历史坑",
+      "source": "selfgen_20260919_134949_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-19T13:53:31.713919"
+}

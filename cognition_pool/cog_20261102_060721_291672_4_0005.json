@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261102_060654_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向正确，但作为工程目标有缺陷——它目前是“口号式目标”，缺少四可定义、阈值、证据链、碳硅握手、失效恢复、配置生效校验和认知注入闭环",
+      "source": "selfgen_20261102_060654_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T06:07:21.313494"
+}

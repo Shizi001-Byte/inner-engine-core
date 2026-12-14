@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260820_172844_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎架构与VSCM（向量状态契约）原则，对当前引擎状态文件进行一致性审查",
+      "source": "selfgen_20260820_172844_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "直接跳过机制论证，输出当前存在的逻辑矛盾清单及基建脚本SQL检查项",
+      "source": "selfgen_20260820_172844_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **现象定标**：状态文件中前四维 `count=666`，但底层真实 `tasks_completed=79`，数据膨胀达8.4倍",
+      "source": "selfgen_20260820_172844_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`task_count` 未实现“仅真实任务”约束，`bonus_count` 未实现“仅系统自触发”隔离，导致系统自触发任务被错误计入真实吞吐量，指标严重失真",
+      "source": "selfgen_20260820_172844_0010",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T17:30:20.730636"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260929_003934_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "严格对齐历史避坑规则：全链路结构化+异常兜底、配置变更同步读取点+强制验证生效；核心逻辑贴合「孤0不存独1不立、阴阳共生、自衡而非静态稳定」的锚点原则",
+      "source": "selfgen_20260929_003934_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]两类配置独立维护、无绑定关系，所有不一致场景最终都会导致重度任务匹配到短超时被提前终止：",
+      "source": "selfgen_20260929_003934_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **Key缺失**：TASK_CONFIG新增重度任务（如批量数据同步、模型微调），但TASK_TIMEOUT_MAP未同步新增对应档位/任务key，静默 fallback 到轻量任务默认30s超时",
+      "source": "selfgen_20260929_003934_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **Value错位**：两边均存在key，但重度任务超时阈值仅修改了其中一份（如CONFIG调大到600s、MAP保留旧值120s），读取逻辑优先命中MAP旧值",
+      "source": "selfgen_20260929_003934_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **格式不兼容**：CONFIG用`0/1/2`标记档位、MAP用`light/medium/heavy`字符串，类型不匹配导致匹配失败",
+      "source": "selfgen_20260929_003934_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T00:44:33.641452"
+}

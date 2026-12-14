@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261017_213327_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]完全锚定「碳硅共生、阴阳自衡」核心原则，贴合已有认知结论、规避历史任务坑，按「分布排查→问题识别→分层优化」三层落地：",
+      "source": "selfgen_20261017_213327_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "严格按模型能力设置超时阈值，拆分批次避免大任务阻塞：",
+      "source": "selfgen_20261017_213327_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 批量调用日志拉取、基础字段统计：用B模型turbo，单批100个模板，**单批timeout=300s**，全量异步分批执行",
+      "source": "selfgen_20261017_213327_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 语义相似度计算、核心属性（心性/约束/价值排序，即模板之「神」）判定、分类聚类：用A模型，**timeout=600s**，优先扫描高调用量模板，低调用量异步排队",
+      "source": "selfgen_20261017_213327_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不唯调用量论，按「单模板属性+全局配比」双维度统计，贴合双向对冲原则：",
+      "source": "selfgen_20261017_213327_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-17T21:36:26.441112"
+}

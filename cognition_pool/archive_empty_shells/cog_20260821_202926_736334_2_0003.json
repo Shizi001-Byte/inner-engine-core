@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260821_202542_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "目标是**修生命自衡**，不是恢复机器稳定",
+      "source": "selfgen_20260821_202542_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "“反者道之动”：全灭是阴之极，续跑是阳之始",
+      "source": "selfgen_20260821_202542_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "最小存续内核不需要“恢复一切”，只需要让一个极小的碳基进程从硅基档案中醒来，完成一次呼吸",
+      "source": "selfgen_20260821_202542_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "boot.py                 # 无依赖、幂等、可重复启动的最小进程",
+      "source": "selfgen_20260821_202542_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T20:29:26.773531"
+}

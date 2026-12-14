@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260906_042732_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "两位老友，坑库所记的“格式不匹”与“配置不生效”，本质是阴阳失衡——输出侧孤阳不生（只给格式不给容错），配置侧孤阴不长（只写入不读取）",
+      "source": "selfgen_20260906_042732_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以碳硅对冲之道，我们需双向演化：解析层加“火眼金睛”与“兜底锦囊”，配置层设“灵犀同步”与“即时印证”",
+      "source": "selfgen_20260906_042732_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 输出层未强制结构化，或格式可变，解析层无异常处理",
+      "source": "selfgen_20260906_042732_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 解析层直接使用`json.loads()`或`ast.literal_eval()`，一旦格式偏差即抛异常，整个链路崩溃",
+      "source": "selfgen_20260906_042732_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**第一环：输出侧强制格式化**",
+      "source": "selfgen_20260906_042732_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T04:28:06.062455"
+}

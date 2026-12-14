@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260915_224425_0008",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "1. **质检范围**：引擎最近10转全量认知产出、任务调度日志、坑库迭代记录、沙盒生灭备份数据",
+      "source": "selfgen_20260915_224425_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **质检目标**：提炼跨场景可复用的刚性规则，输出待验证演化假设，防控同类历史坑",
+      "source": "selfgen_20260915_224425_0008",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **核心内涵**：遵循「孤0不存、独1不立」的阴阳规则，禁止认知池只存不用（阴盛静态化）、禁止只跑任务不沉淀（阳盛空心化）；每新增1条有效认知必须30分钟内绑定落地任务/调度规则，每10转必须完成1次失效认知清退，单期吞吐差值不得超过认知总量的10%",
+      "source": "selfgen_20260915_224425_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- **10转验证数据**：前3转无吞吐规则时，认知池存量1724条但调度复用率仅6.8%，完全沦为静态档案库；后7转落地「每转刷缓存、30分钟必注入」规则后，认知复用率提升至41.7%，任务匹配准确率提升37%，验证「以无驭有」的落地逻辑",
+      "source": "selfgen_20260915_224425_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-15T22:46:46.006554"
+}

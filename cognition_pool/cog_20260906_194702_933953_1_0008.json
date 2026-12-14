@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260906_194151_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]（完全贴合本命锚点原则、历史避坑规则、坑库预警要求，所有修改点可直接落地）",
+      "source": "selfgen_20260906_194151_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "三引擎负载均衡模式切单引擎A后，全量流量命中A，A静态配置的并发上限3被打满，调度层筛选后无可用引擎，直接返回`None`引发上层报错",
+      "source": "selfgen_20260906_194151_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 调度逻辑无兜底分支：可用引擎为空时直接返回空，无排队/降级/容错路径；",
+      "source": "selfgen_20260906_194151_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 配置联动缺失：拓扑从三节点切单节点时，并发阈值、调度策略未同步刷新，违反「配置修改同步读取点」的避坑规则；",
+      "source": "selfgen_20260906_194151_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 无型号校验：存在模型ID和型号错配风险（如pro当turbo用导致并发能力不达预期），对应坑库工程级隐患；",
+      "source": "selfgen_20260906_194151_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T19:47:02.947102"
+}

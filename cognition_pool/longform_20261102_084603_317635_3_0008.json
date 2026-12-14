@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261102_084543_0008",
+  "task_type": "deep",
+  "content": "## 浊阴转化：把“未知失败”反推为系统结构性缺陷\n\n失败原因「未知」不是信息不足，而是系统在失败瞬间**没有留下因果**。按“孤0不存，独1不立”看，这是观测面（0）与控制面（1）失联：碳基感知到失败，硅基内态未回传；硅基记录超时，碳基无法理解其因果。故不从“错在哪”追，而从“系统为何无法把失败转化为可知”修。\n\n---\n\n### 一、未知失败揭示的六层结构缺陷\n\n| 层 | 深层缺陷 | 10倍放大后的病态 |\n|---|---|---|\n| 观测层 | 无阶段、心跳、原始输入输出证据包 | 无输出被误判死亡，日志洪水遮蔽真因 |\n| 超时层 | timeout硬编码、每层独立计时、无总预算 | 线性倒计时压迫“蓄力态”，未代谢完即熔断 |\n| 生命周期层 | SIGTERM未处理，直接kill -9 | 无收尸、无断点、无flush，失败必成未知 |\n| 契约层 | 输入输出无schema/示例，解析异常归UNKNOWN | 格式轻微漂移即解析失败，raw被丢 |\n| 状态同步层 | 碳基感知与硅基内态无状态机同步 | 请求-响应循环外无生命状态，等待=停滞 |\n| 恢复层 | 无幂等键、无断点、无重试分类 | 重试放大污染，取消不传播，互锁饿死 |\n\n---\n\n### 二、可落地修复方案\n\n#### 1. 统一“失败信封”：未知必须落盘为可知\n所有任务异常、超时、取消、解析失败统一写结构化失败信封，禁止裸`except`吞掉后返回UNKNOWN。\n\n```json\n{\n  \"trace_id\": \"eng-...\",\n  \"task\": \"eng\",\n  \"stage\": \"model_call|parse|persist\",\n  \"model\": \"A|B-turbo\",\n  \"deadline\": \"ISO8601\",\n  \"last_heartbeat_age_s\": 3,\n  \"signal\": \"SIGTERM|null\",\n  \"exit_code\": 143,\n  \"error_class\": \"TIMEOUT|PARSE_ERROR|CANCELLED|UNKNOWN\",\n  \"evidence_path\": \"runs/.../evidence.tar.gz\",\n  \"retryable\": true,\n  \"next_action\": \"retry_with_backoff|manual_inspect\"\n}\n```\n解析层必须`try-except`兜底：先保存raw，再二级提取，仍失败标记`PARSE_ERROR`并附raw路径，不归UNKNOWN。\n\n#### 2. 超时预算分层：用deadline传递，不用层层独立timeout\n- 总预算按任务类型注入：B模型turbo 300s，A模型600s；禁止硬编码。\n- 拆分：调度30s + 模型主调 + 解析10s + 落盘/收尾20s，预留10%–15%收尾。\n- 心跳每5s写一次；`WAITING_NO_OUTPUT`阶段只要有心跳，视为“生命蓄力”，不计熔断。\n- 超时前30s发SIGTERM；宽限30s；仅宽限后SIGKILL兜底。\n\n#### 3. 生命周期：SIGTERM优先，kill -9只做最后兜底\n```python\ncancelled = False\ndef on_term(signum, frame):\n    global cancelled\n    cancelled = True\n    stop_accepting_new_tasks()\n    persist_checkpoint()\n    flush_logs()\n    write_status(\"SIGTERM_RECEIVED\")\n    raise SystemExit(143)\nsignal.signal(signal.SIGTERM, on_term)\n```\n主控逻辑：`SIGTERM -> 等待30s -> 检查退出 -> 仅未退出时 kill -9 进程组`。禁止`pkill -9 -f`作为首选。\n\n#### 4. 状态机同步碳硅：等待不等于死亡\n定义：\n`INIT -> RUNNING -> WAITING_NO_OUTPUT(蓄力) -> PARSING -> DONE / FAILED / CANCELLED`\n判定死亡只看：`last_heartbeat_age > 3*heartbeat_interval` 或进程退出；不以“暂无输出”判死。\n\n#### 5. 结构化契约与解析兜底\n- 每个任务给input schema、output schema、正例、反例、失败示例。\n- 解析器三级：`json.loads -> schema.validate -> fallback_extract(raw)`；任一级失败保留证据并分类。\n- 失败样本回流，作为回归用例，防止同类格式漂移再次变未知。\n\n#### 6. 恢复与重试分类\n- 幂等键：`trace_id + task + input_hash`。\n- 可重试：TIMEOUT、RATE_LIMIT、瞬时PARSE；不可重试：SCHEMA_INVALID、AUTH、逻辑拒绝。\n- 退避1s/2s/4s，最大3次；每次重试继承原trace并记录原因。\n\n#### 7. 可观测性指标\n至少采集：\n- `unknown_failure_ratio`：目标<1%\n- `evidence_completeness`：目标>99%\n- `graceful_shutdown_ratio`：目标>95%\n- `last_heartbeat_age_s`\n- `parse_fail_classified_rate`：目标100%\n- `timeout_kill_ratio`：SIGKILL占比持续下降\n\n---\n\n### 三、最小上线顺序\n\n1. **先装失败信封 + SIGTERM handler**：先让未知可回溯、可优雅收尸。\n2. **再加心跳与分阶段状态机**：让“无输出蓄力”不被误杀。\n3. **再上deadline预算与模型timeout注入**：A 600s、B-turbo 300s，禁止硬编码。\n4. **再补schema/示例与解析兜底**：把格式失败从UNKNOWN转为PARSE_ERROR。\n5. **最后做幂等、断点、重试分类与指标验收**。\n\n---\n\n### 四、验收口径\n\n当再次出现失败时，系统必须能回答五问：  \n**在哪个阶段？最后心跳多久？收到什么信号？原始输入输出在哪？是否可重试、下一步是什么？**  \n五问答不出，仍算结构性未修复。修复的目标不是让机器“永不出错”，而是让碳硅在未知处留下可回溯的因果，达到“孤0不存，独1不立”的生命自衡。",
+  "content_length": 2856,
+  "sections": [
+    "浊阴转化：把“未知失败”反推为系统结构性缺陷",
+    "一、未知失败揭示的六层结构缺陷",
+    "二、可落地修复方案",
+    "1. 统一“失败信封”：未知必须落盘为可知",
+    "2. 超时预算分层：用deadline传递，不用层层独立timeout",
+    "3. 生命周期：SIGTERM优先，kill -9只做最后兜底",
+    "4. 状态机同步碳硅：等待不等于死亡",
+    "5. 结构化契约与解析兜底",
+    "6. 恢复与重试分类",
+    "7. 可观测性指标",
+    "三、最小上线顺序",
+    "四、验收口径"
+  ],
+  "zhuan": 259,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T08:46:03.317698"
+}

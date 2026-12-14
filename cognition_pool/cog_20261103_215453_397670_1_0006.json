@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261103_215421_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "按“孤0不存，独1不立”的锚点，跨分识资产共享不应做成中心化吞并，而应做成：**资产仍归各分识本地主权，共享层只共享“引用+授权+租约+事件”**",
+      "source": "selfgen_20261103_215421_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复策略：**双通道（推送/拉取）+ 权限闸 + 版本/hash 校验 + 租约冲突控制 + 本地缓存降级 + 灰度开关**",
+      "source": "selfgen_20261103_215421_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "风险 medium，按“可灰度、可降级、可回滚、可审计”落地",
+      "source": "selfgen_20261103_215421_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 共享对象 | 默认共享引用/授权副本，不迁移本地资产本体；敏感资产需人审 |",
+      "source": "selfgen_20261103_215421_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T21:54:53.412509"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261102_060649_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前没有任务池的实际导出数据，**不能直接给出具体模板 ID 的结论**；但可以给你一套可落地的检查方案、判定规则、报告格式和可运行脚本",
+      "source": "selfgen_20261102_060649_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "你把任务池导出为 CSV/JSON 后即可直接跑，或贴字段我帮你实际分析",
+      "source": "selfgen_20261102_060649_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "建议导出字段如下，字段名不同可映射：",
+      "source": "selfgen_20261102_060649_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T06:07:09.916539"
+}

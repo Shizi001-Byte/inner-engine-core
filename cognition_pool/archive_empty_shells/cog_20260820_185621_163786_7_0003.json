@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_185507_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程并发获取 -> VSCM双向校准 -> 串行稳态后处理”链路中的竞态条件，运用**八步拆解法**推演并固化标准稳态决策模块（SSDM）的完整锁机制方案如下：",
+      "source": "selfgen_20260820_185507_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "在多线程API调用后紧接串行后处理的场景中，核心竞态条件表现为：",
+      "source": "selfgen_20260820_185507_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **高熵覆写突变**：多个并发线程同时返回结果，未经校准直接写入状态层，导致后处理引擎读取到跳跃或同质化的数据（“17转飙快但同质化”的引擎空转现象）",
+      "source": "selfgen_20260820_185507_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **生命周期错位**：API请求发出后，线程挂起等待期间若发生配置热更新或超时，未被正确回收的线程可能在串行处理阶段写入“脏状态”",
+      "source": "selfgen_20260820_185507_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **幻影锁/死锁自检**：类似PID文件竞态，后处理串行锁的获取与释放若依赖异步状态判定，极易出现“锁已释放但标志位未更新”的竞态",
+      "source": "selfgen_20260820_185507_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T18:56:21.193086"
+}

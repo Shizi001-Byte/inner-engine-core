@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260906_042929_0021",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "您的认知批判精准命中了一个工程级致命伤",
+      "source": "selfgen_20260906_042929_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**绝对化一刀切超时确为缺陷**，现将验证方法与修复方案实证如下：",
+      "source": "selfgen_20260906_042929_0021",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法A**——异常注入测试：",
+      "source": "selfgen_20260906_042929_0021",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 在核心路径注入人工延迟（如持久化模块增加2s阻塞，超过统一超时阈值）",
+      "source": "selfgen_20260906_042929_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 观察状态保存是否失败、调度是否中断",
+      "source": "selfgen_20260906_042929_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T04:32:27.465246"
+}

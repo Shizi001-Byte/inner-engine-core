@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260821_201319_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对“三模型消耗不均衡”问题，直接给结论和可落地的调整方案，不绕弯",
+      "source": "selfgen_20260821_201319_0010",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **看路由日志**：统计每个模型实际接到的任务量、任务类型分布、超时/失败率",
+      "source": "selfgen_20260821_201319_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若某模型接到的任务类型天然少（如复杂推理类占比低），则消耗低是“任务类型缺失”而非路由错误",
+      "source": "selfgen_20260821_201319_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **看任务画像**：实际流量中，简单问答、代码生成、长文本分析、多轮对话各占多少比例",
+      "source": "selfgen_20260821_201319_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若简单任务占比过高，而模型A只配置在复杂任务上，则A消耗必然低",
+      "source": "selfgen_20260821_201319_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T20:13:39.421968"
+}

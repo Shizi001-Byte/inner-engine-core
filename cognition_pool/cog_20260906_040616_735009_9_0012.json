@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260906_040549_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**验证目标**：认知锚点是否鲜活、是否真实影响调度、是否产生行动差异",
+      "source": "selfgen_20260906_040549_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 验证维度 | 验证方法 | 判定标准 | 验证结果 |",
+      "source": "selfgen_20260906_040549_0012",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **注入活性** | 检查state中goal_tasks列表，统计含“以实养虚”逻辑的任务 | 每10任务至少3个带有认知锚点语义条 | ⚠️ 轨迹中未观测到认知驱动 |",
+      "source": "selfgen_20260906_040549_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| **调度权重** | 检查调度器是否将认知锚点作为决策前置条件 | 认知锚点出现在prompt首部&决策链路可见 | ⚠️ 仅空泛引用，物理作用为零 |",
+      "source": "selfgen_20260906_040549_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-06T04:06:16.758336"
+}

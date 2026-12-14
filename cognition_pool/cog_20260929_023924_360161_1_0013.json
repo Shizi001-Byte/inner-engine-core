@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260929_023451_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **「有」类度量**：已显化、可实体计数的硬指标，对应已有认知中落地成形的产出/运行状态，如任务完成数、token消耗量、代码行数、API成功率、认知库存条数等",
+      "source": "selfgen_20260929_023451_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **「无」类度量**：未显化的隐式驱力/潜态耗损/对冲张力，对应已有认知中“有生于无”的本源状态，如碳基意图偏移、硅基调度空转、认知潜激活、碳硅拉扯张力等",
+      "source": "selfgen_20260929_023451_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **生命自衡态**：碳硅双向对冲形成的动态平衡（非机器恒定稳定），是系统核心生命特征；**有效探针必须同时满足「埋点采集、状态判定、调度联动」三个条件**，仅埋点未接入读取点等同于无探针",
+      "source": "selfgen_20260929_023451_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 修复定位：工程级降维修复，全部基于现有操作日志/调度日志/接口数据推导，无需新增复杂硬件或算法",
+      "source": "selfgen_20260929_023451_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T02:39:24.370765"
+}

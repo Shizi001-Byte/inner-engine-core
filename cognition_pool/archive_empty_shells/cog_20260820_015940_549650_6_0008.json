@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_015816_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程API调用 -> 串行后处理”的核心矛盾，推演状态一致性竞态条件及完整锁机制方案如下：",
+      "source": "selfgen_20260820_015816_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_194306_800287_8_0008.json"
+    },
+    {
+      "text": "在“多线程并发（A模型600s/B模型300s） -> 串行后处理”链路中，核心矛盾在于**时间无序性与状态收敛的冲突**：",
+      "source": "selfgen_20260820_015816_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **乱序覆写（高熵突变）**：A模型线程先发起但需600s返回，B模型后发起300s即返回",
+      "source": "selfgen_20260820_015816_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若串行后处理不加锁判定，B模型的较新状态会被后返回的A模型旧状态覆盖，导致状态回退",
+      "source": "selfgen_20260820_015816_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **资源竞态（PID/文件互踩）**：多线程同时完成API调用，涌入串行通道时，若同时进行PID写入或模板生成，会触发“引擎启动PID文件竞态自检测”同类危机，导致后处理进程误判自身为重复实例而退出",
+      "source": "selfgen_20260820_015816_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T01:59:40.577293"
+}

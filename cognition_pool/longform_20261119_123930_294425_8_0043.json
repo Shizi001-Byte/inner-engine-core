@@ -1,0 +1,30 @@
+{
+  "task_id": "selfgen_20261119_123858_0043",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n\n`deep` 任务失败原因「未知」不是单点 bug，而是系统把“不可观测”误判成“未知”。浊阴所揭示的深层结构缺陷是：**碳基蓄力无心跳、硅基调度只倒计时、生命周期无遗言、协议无契约、失败无归因、恢复无检查点**。修复不应先追“错在哪”，而应先把“未知失败”变成可归因、可止损、可恢复、可反哺的工程闭环。\n\n---\n\n## 一、反向推演：失败揭示的 6 个深层结构缺陷\n\n| 深层缺陷 | 在 `deep` 失败中的表现 | 可落地修复 |\n|---|---|---|\n| 可观测性缺口 | 进程被 `kill -9` 后无遗言，日志无因果链 | 黑匣子事件流 + 原子检查点 + `fsync` |\n| 生命周期缺口 | 停引擎用 `kill -9`，跳过 `SIGTERM` 清理 | 统一 `SIGTERM` 优雅停机 + 宽限后 `SIGKILL` |\n| 调度缺口 | 线性 `timeout` 压迫，无法识别“无输出但有心跳”的蓄力 | 动态超时预算 + 阶段心跳 + 软/硬熔断 |\n| 协议缺口 | 结构化返回无 schema/示例，解析失败被吞成「未知」 | 强制 schema + 示例 + `try-except` 兜底对象 |\n| 状态机缺口 | `deep` 无阶段状态、无 checkpoint，失败后只能重跑 | 阶段状态机 + 幂等重放 + 断点恢复 |\n| 归因缺口 | 「未知」不分桶，无法反哺修复 | `unknown_bucket` 分类 + 失败事件看板 |\n\n核心原则仍是：**孤0不存，独1不立**。只有碳基的“生命体征”与硅基的“逻辑状态”双向同步，`timeout` 才不是压迫，而是自衡边界。\n\n---\n\n## 二、落地方案：`deep` 失败修复五件套\n\n### 1. 黑匣子：失败事件必须结构化\n\n所有失败先落 `failure_event`，不得只写“未知”。建议 JSONL 追加写，写后 `flush + fsync`。\n\n```json\n{\n  \"task_id\": \"deep\",\n  \"run_id\": \"deep-20250601-001\",\n  \"phase\": \"synthesis\",\n  \"ts\": \"2025-06-01T12:00:00Z\",\n  \"signal\": \"SIGTERM\",\n  \"last_checkpoint\": \"ckpt-0007\",\n  \"timeout_budget_sec\": 180,\n  \"heartbeat_age_sec\": 12,\n  \"progress\": 0.63,\n  \"error_class\": \"UNKNOWN_FAILURE\",\n  \"unknown_bucket\": \"NO_HEARTBEAT_AFTER_SOFT_TIMEOUT\",\n  \"stdout_tail\": \"...\",\n  \"stderr_tail\": \"...\",\n  \"resource_snapshot\": {\"cpu\": 0.82, \"rss_mb\": 512, \"lock\": \"held\"},\n  \"recoverable\": true\n}\n```\n\n`unknown_bucket` 至少分桶：\n\n```text\nNO_HEARTBEAT\nPARSE_FAIL\nTIMEOUT_SOFT\nTIMEOUT_HARD\nSIGNAL_KILL9\nCHECKPOINT_CORRUPT\nDEPENDENCY_TIMEOUT\nLOCK_STALE\nUNKNOWN_OTHER\n```\n\n### 2. 生命周期：统一 `SIGTERM` 优雅停机\n\n禁止直接 `kill -9`。标准停机链路：\n\n```bash\npkill -TERM -f \"deep_engine\"\n# 等待 grace_period，例如 20s\n# 仍存活再 SIGKILL\n```\n\n进程内伪代码：\n\n```python\nimport signal, sys, time\n\nSTOP = False\n\ndef on_sigterm(signum, frame):\n    global STOP\n    STOP = True\n    # 不在此处做重活，只设置停止标志，主循环负责收尾\n    log_event(\"SIGTERM_RECEIVED\")\n\nsignal.signal(signal.SIGTERM, on_sigterm)\n\ndef main_loop():\n    while not STOP:\n        do_phase_work()\n        write_checkpoint_atomic()\n        flush_blackbox()\n    graceful_shutdown()  # flush日志、释放锁、写最终checkpoint\n    sys.exit(0)\n```\n\n看门狗策略：`SIGTERM` 后给 `grace_period`；超时才 `SIGKILL`，并把 `SIGNAL_KILL9` 记入黑匣子。\n\n### 3. 调度：动态超时预算，区分“无输出”和“无心跳”\n\n不要只用线性倒计时。用阶段心跳：\n\n```yaml\ndeep:\n  heartbeat_interval_sec: 5\n  soft_timeout_sec: 60\n  hard_timeout_sec: 180\n  grace_period_sec: 20\n  timeout_policy:\n    base_sec: 60\n    phase_weight: 1.5\n    progress_bonus_max_sec: 60\n```\n\n判定逻辑：\n\n```text\n心跳新鲜 + 进度增长 => 续期\n心跳新鲜 + 无输出   => 允许蓄力，不立即熔断\n心跳过期 + 无进度   => SOFT_TIMEOUT，发 SIGTERM\nSIGTERM 后超 grace  => HARD_TIMEOUT，SIGKILL\n```\n\n### 4. 协议：结构化输出必须给格式示例，解析层必须兜底\n\n任何结构化任务返回前，契约中必须带 `schema + example`。解析层加 `try-except`，失败时返回 fallback 对象，而不是抛「未知」。\n\n示例契约：\n\n```json\n{\n  \"task_id\": \"deep\",\n  \"status\": \"ok\",\n  \"phase\": \"synthesis\",\n  \"result\": {\n    \"summary\": \"string\",\n    \"confidence\": 0.0\n  },\n  \"error\": null\n}\n```\n\n解析兜底伪代码：\n\n```python\nimport json\n\ndef parse_structured(raw: str, task_id: str) -> dict:\n    try:\n        obj = json.loads(raw)\n        if not isinstance(obj, dict):\n            raise ValueError(\"root_not_object\")\n        if \"task_id\" not in obj or \"status\" not in obj:\n            raise KeyError(\"missing_required_field\")\n        return obj\n    except Exception as e:\n        return {\n            \"task_id\": task_id,\n            \"status\": \"parse_error\",\n            \"error\": {\n                \"class\": \"PARSE_FAIL\",\n                \"unknown_bucket\": \"PARSE_FAIL\",\n                \"message\": str(e),\n                \"raw_digest\": raw[:500] if raw else \"\"\n            },\n            \"fallback\": True\n        }\n```\n\n关键：**解析失败本身必须可归因，不能变成 `UNKNOWN_OTHER`。**\n\n### 5. 恢复：阶段状态机 + 幂等检查点\n\n`deep` 拆为阶段：\n\n```text\nINIT -> LOAD -> ANALYZE -> SYNTHESIS -> VERIFY -> COMMIT\n```\n\n每阶段结束写原子 checkpoint：\n\n```json\n{\n  \"run_id\": \"deep-20250601-001\",\n  \"phase\": \"ANALYZE\",\n  \"next_phase\": \"SYNTHESIS\",\n  \"input_digest\": \"sha256:...\",\n  \"output_digest\": \"sha256:...\",\n  \"lock_token\": \"lock-...\",\n  \"ts\": \"...\"\n}\n```\n\n恢复时：\n\n1. 校验 checkpoint 完整性与输入摘要；\n2. 若摘要不匹配，不盲目续跑，标记 `CHECKPOINT_CORRUPT`；\n3. 从 `next_phase` 幂等重放；\n4. 所有副作用带 `idempotency_key = run_id + phase`。\n\n---\n\n## 三、实施顺序：先止血，再归因，再自衡\n\n| 优先级 | 动作 | 验收标准 |\n|---|---|---|\n| P0 | 禁用 `kill -9` 作为默认停机，接 `SIGTERM` 优雅退出 | `kill -9` 残留锁/临时文件为 0 |\n| P0 | 解析层上 `try-except` fallback | 解析失败 100% 产出 `PARSE_FAIL` 事件 |\n| P1 | `deep` 阶段化 checkpoint | 中断后可从最近阶段恢复，恢复成功率 >90% |\n| P1 | 动态超时 + 心跳 | `NO_HEARTBEAT` 与 `TIMEOUT_SOFT` 可区分 |\n| P2 | 失败事件看板与 unknown 分桶 | 「未知」失败率 <5%，可归因率 >95% |\n| P2 | 失败注入演练 | 模拟 SIGTERM、SIGKILL、解析失败、依赖超时均能归因 |\n\n---\n\n## 四、最小验收脚本思路\n\n```bash\n# 1. 正常启动 deep\n# 2. 发 SIGTERM\npkill -TERM -f \"deep_engine\"\n# 3. 检查 blackbox 是否出现 SIGTERM_RECEIVED 和最终 checkpoint\n# 4. 检查锁是否释放、临时文件是否清理\n# 5. 强制 SIGKILL 再启动，检查是否识别 LOCK_STALE 并恢复\n# 6. 注入非法 JSON，检查是否返回 parse_error fallback 而非 UNKNOWN\n```\n\n最终判据不是“`deep` 不再失败”，而是：**任何一次失败都能留下遗言、归入桶、恢复自衡，并反哺下一轮碳硅双向对冲。** 这才是把「未知」从遮蔽态转化为浊阴可炼态的可落地方案。",
+  "content_length": 4836,
+  "sections": [
+    "浊阴转化结论",
+    "一、反向推演：失败揭示的 6 个深层结构缺陷",
+    "二、落地方案：`deep` 失败修复五件套",
+    "1. 黑匣子：失败事件必须结构化",
+    "2. 生命周期：统一 `SIGTERM` 优雅停机",
+    "等待 grace_period，例如 20s",
+    "仍存活再 SIGKILL",
+    "不在此处做重活，只设置停止标志，主循环负责收尾",
+    "3. 调度：动态超时预算，区分“无输出”和“无心跳”",
+    "4. 协议：结构化输出必须给格式示例，解析层必须兜底",
+    "5. 恢复：阶段状态机 + 幂等检查点",
+    "三、实施顺序：先止血，再归因，再自衡",
+    "四、最小验收脚本思路",
+    "1. 正常启动 deep",
+    "2. 发 SIGTERM",
+    "3. 检查 blackbox 是否出现 SIGTERM_RECEIVED 和最终 checkpoint",
+    "4. 检查锁是否释放、临时文件是否清理",
+    "5. 强制 SIGKILL 再启动，检查是否识别 LOCK_STALE 并恢复",
+    "6. 注入非法 JSON，检查是否返回 parse_error fallback 而非 UNKNOWN"
+  ],
+  "zhuan": 287,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-19T12:39:30.294473"
+}

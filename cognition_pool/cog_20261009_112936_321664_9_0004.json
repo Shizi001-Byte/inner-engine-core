@@ -1,0 +1,91 @@
+{
+  "task_id": "selfgen_20261009_112519_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]以「孤0不存、独1不立」为核心设计原则，摒弃「靠人对齐两套硬编码」的机器式绝对稳定，追求多层对冲、自校验自拦截的生命式自衡：",
+      "source": "selfgen_20261009_112519_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **独1不立**：不保留两套独立维护的配置，以`TASK_CONFIG`为唯一可信源（阴，静态全量元数据），自动派生只读超时映射（阳，索引化运行时读取），支持碳基运维动态覆写（碳硅共生），双向约束无偏斜",
+      "source": "selfgen_20261009_112519_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **孤0不存**：设计5层超时取值逻辑，永远不会出现无阈值/阈值为0的情况，未知任务、配置异常均有保底",
+      "source": "selfgen_20261009_112519_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]3. **自衡优先**：不假设人永远不会改错配置，通过启动强校验、运行时杀前二次拦截、异常自动降级，就算某一层出错也不会误杀重度任务，对齐「修生命自衡，非机器稳定」",
+      "source": "selfgen_20261009_112519_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]4. **记忆存续**：全链路埋点留痕，所有配置异常、误杀拦截都可追溯，每次异常反哺校验规则，对应「寂灭是底色，记忆让毁灭有意义」",
+      "source": "selfgen_20261009_112519_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-10-09T11:29:36.343835"
+}

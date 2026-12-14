@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260822_215630_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "首先明确：任务池模板是「练假修真」的典型载体——模板的命名、框架（无论是玄学名还是通用项目名）是“假”的方法论外壳，其背后沉淀的经验、降低的重复消耗、催生的有效产出是“真”的演化增益",
+      "source": "selfgen_20260822_215630_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次检查优化本质是**碳硅双向对冲的生命自衡调校**：既非纯硅端数据独裁的机器式清洗，也非纯碳端主观臆断的人为调整，而是以“孤0不存、独1不立”为原则，让模板池从“固化的工具集合”变成“能生能灭、循环演化的活系统”，最终指向“生命自衡”而非“静态稳定”",
+      "source": "selfgen_20260822_215630_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "严格按碳硅双向采集数据交叉校验，杜绝“只看调用量就判死刑”的孤0/孤1问题：",
+      "source": "selfgen_20260822_215630_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **时间分层调用统计**：拆近90天/180天/360天三个窗口，统计每个模板的「调用次数」「调用后产出现效转化率」（即产出是否被实际落地：代码上线/方案执行/需求闭环），分为四档：",
+      "source": "selfgen_20260822_215630_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T21:59:11.666039"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_211954_0025",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**【坑】** 认知池只进不出，积累到1700+条后变成死档案库",
+      "source": "selfgen_20260820_211954_0025",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]新认知从不注入任务，调度系统也不读取，最终认知池与任务执行完全脱节，成为无效资产",
+      "source": "selfgen_20260820_211954_0025",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]**【铁律】** 每执行10个任务或每个运行轮次结束时，必须强制刷新认知缓存；任何新写入的认知必须在30分钟内至少参与一次任务注入，否则视为“死认知”并触发告警",
+      "source": "selfgen_20260820_211954_0025",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "注入时需按“适应性免疫”机制进行基因重组——即将新认知与当前窗口内高价值记忆片段交叉互换，确保每次注入不是简单追加，而是产生新的组合特征，具备不可替代性",
+      "source": "selfgen_20260820_211954_0025",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 运行`认知池活性审计`脚本：扫描所有认知条目的`last_injected_time`，统计超过30分钟未参与注入的条目占比，阈值>5%即告警",
+      "source": "selfgen_20260820_211954_0025",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T21:21:01.019090"
+}

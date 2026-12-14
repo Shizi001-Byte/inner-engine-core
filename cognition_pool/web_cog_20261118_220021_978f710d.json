@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-18T22:00:21.830894",
+  "title": "GitHub Trending概览（20项目，10个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-18T22:00:19.307671\n- 提取项目数: 20\n- AI相关项目: 10\n- 技术趋势关键词: python(6), typescript(5), go(3), docker(1), rust(1)\n\n热门项目TOP10：\n1. elementalsouls/Claude-BugHunter [Python]: A Claude Code skill bundle for bug hunting and external red-team work - 82 skill\n2. cursor/plugins [TypeScript]: Cursor plugin specification and official plugins\n3. HKUDS/CLI-Anything [Python]: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything\n4. mvanhorn/last30days-skill [Python]: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark\n5. getarcaneapp/arcane [Go]: Modern Docker Management, Designed for Everyone\n6. NVIDIA/SkillEvaluator [Python]: Multi-tier framework for evaluating AI agent skills and plugins with quality gat\n7. nvm-sh/nvm [Shell]: Node Version Manager - POSIX-compliant bash script to manage multiple active nod\n8. astral-sh/uv [Rust]: An extremely fast Python package and project manager, written in Rust.\n9. google-research/paper-orchestra [Python]: PaperOrchestra is a multi-agent framework for automated AI research paper writin\n10. google-labs-code/stitch-skills [TypeScript]: A library of Agent Skills designed to work with the Stitch MCP server. Each skil\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 20,
+  "ai_project_count": 10
+}

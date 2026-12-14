@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260820_231108_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎架构与历史踩坑经验，针对“串行后处理瓶颈”与“信息-物理耦合系统熵增”的核心约束，设计以下**任务池动态扩充与自进化闭环机制**",
+      "source": "selfgen_20260820_231108_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "本机制严格遵循「配置三联生效」、「模型差异化检测」、「认知强制注入」及「硬性Timeout熔断」四大防御性约束",
+      "source": "selfgen_20260820_231108_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]当重复率超过阈值（如连续20个任务相似度>85%），触发**模板裂变引擎**，自动生成新任务模板并注入任务池",
+      "source": "selfgen_20260820_231108_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-20T23:12:31.632228"
+}

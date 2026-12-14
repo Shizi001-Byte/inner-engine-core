@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260821_010722_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "在推演九转玄功之前，先基于已有认知锚定，消除字面认知陷阱对本推演的污染：",
+      "source": "selfgen_20260821_010722_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "包括 A/B模型API调用、Token消耗、超时阈值（A模型600s/B模型300s）、$T_{resp}$（响应时间）、$M_{gen}$（生成质量）、代码产出",
+      "source": "selfgen_20260821_010722_0006",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **“虚”层（系统/逻辑级）**：可变逻辑状态与进化内核",
+      "source": "selfgen_20260821_010722_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "包括 VS虚拟状态空间、数字生命内核校准机制、认知池",
+      "source": "selfgen_20260821_010722_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T01:08:28.999021"
+}

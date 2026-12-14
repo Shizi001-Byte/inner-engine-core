@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261107_023318_0020",
+  "task_type": "deep",
+  "content": "针对 **eng 失败任务，失败原因「未知」** 的浊阴转化方案：\n\n## 结论\n「未知」不是失败原因，而是系统在 **超时—终止—解析—回传** 四个边界上缺少因果链。深层结构缺陷不是某个参数错了，而是：**硅基单侧倒计时统治生命周期，碳基“蓄力态”没有合法状态；终止用硬断替代排水；输出协议与解析层耦合；失败后没有强制取证回传。** 因此系统只能以「未知」遮蔽。\n\n---\n\n## 一、反向推演：失败揭示了什么深层缺陷\n1. **可观测性黑洞**：失败发生时没有留下请求预算、心跳时间线、阶段事件、原始输出、终止信号序列，所以只能记为未知。\n2. **生命周期协议缺失**：调度器把“无输出”误判为“无生命”，缺少 `THINKING/蓄力` 状态与心跳续期，线性 timeout 会熔断仍在代谢的任务。\n3. **终止语义错误**：`kill -9` 是截断而非停止，日志、结果、因果无法排水，未知率被放大。\n4. **输出契约单点化**：结构化输出无 schema、无 raw 留存、无解析兜底，格式异常直接变成未知。\n5. **碳硅双向对冲失锚**：硅基记录超时，碳基无法判断语义上是否仍在蓄力；双方不同步时系统只能以「未知」遮蔽。\n\n---\n\n## 二、可落地修复方案\n\n### 1）统一状态机 + 心跳续期\n任务状态改为：\n`PENDING → RUNNING → THINKING/蓄力 → OUTPUT_READY → PARSING → DONE / FAILED_KNOWN / FAILED_UNKNOWN`\n\n规则：\n- `THINKING` 允许无 token 输出，但必须有心跳。\n- 心跳间隔 15s，超过 45s 无心跳才判僵死。\n- timeout 不是固定倒计时，而是“预算 + 心跳续期”，最大延长 1.8 倍，续期必须记录理由。\n- 只有既无心跳、无阶段日志、无 raw 输出时，才允许进入 `FAILED_UNKNOWN`，并自动生成取证包。\n\n### 2）超时预算分层\n```yaml\neng:\n  model_timeouts:\n    A: 600\n    B_turbo: 300\n  heartbeat:\n    interval_s: 15\n    stale_s: 45\n  extension:\n    max_multiplier: 1.8\n    reason_required: true\n```\n\n### 3）输出契约 + 解析兜底\n结构化任务必须给 JSON Schema 示例。解析层强制：\n```python\ndef parse_with_fallback(raw, schema):\n    try:\n        return validate(json.loads(raw), schema), \"ok\"\n    except Exception as e1:\n        block = extract_json_block(raw)\n        if block:\n            try:\n                return validate(json.loads(block), schema), \"repaired\"\n            except Exception:\n                pass\n        return DegradedResult(text=raw, parse_status=\"degraded\"), \"degraded\"\n```\n无论成功失败，原始输出必须落盘，记录 `raw_output_path`、长度、hash。\n\n### 4）优雅终止：SIGTERM 排水，禁止默认 kill -9\n统一停止入口：\n```bash\npkill -TERM -f '<task_pattern>'\nsleep 30\nif pgrep -f '<task_pattern>' >/dev/null; then\n  pkill -KILL -f '<task_pattern>'\nfi\n```\n原则：`SIGTERM` 是请求收尾，给 30s 排水窗口；只有窗口后仍存活且日志无变化，才允许最后手段 `SIGKILL`。禁止脚本入口直接 `kill -9`。记录完整信号序列。\n\n### 5）失败取证包与归因\n每次失败自动生成 `causality_pack.jsonl`，至少包含：\n- `trace_id/task_id/model`\n- `timeout_budget/heartbeat_timeline/stage_events`\n- `raw_output_path/parse_error`\n- `signal_sequence`\n- `env_snapshot`\n- `last_n_logs`\n\n归因规则：\n- 有超时事件 + 有心跳 + 有 raw → `TIMEOUT_WITH_EVIDENCE`\n- 无心跳 + 无阶段事件 → `UNKNOWN_OBSERVABILITY_GAP`\n- 有 raw + schema 失败 → `PARSE_CONTRACT_GAP`\n- 出现 `SIGKILL` → `TERMINATION_PROTOCOL_GAP`\n\n### 6）碳硅双向对冲校验\n硅基负责硬指标：超时、心跳、日志、schema、信号序列。  \n碳基负责语义校验：输出是否切题、是否空转、是否仍处于蓄力。  \n任一侧不得单独判死。硅基显示超时时，若碳基语义判断仍在蓄力，只允许一次“延长观察”，并记录对冲理由。\n\n---\n\n## 三、验收指标\n- `FAILED_UNKNOWN` 占比 < 5%。\n- 超时任务 100% 有阶段日志与心跳时间线。\n- 直接 `kill -9` 比例 = 0；优雅终止成功率 > 95%。\n- 解析失败 100% 留存 raw_output。\n- 平均 MTTR < 15 分钟。\n- 每次未知失败必须自动生成取证包并进入最小诊断动作。\n\n---\n\n## 四、认知反哺\n更新已有锚定：  \n1. **未知 = 可观测性债务，不是原因。**  \n2. **timeout = 预算 + 心跳，不是生命节律。**  \n3. **终止 = 排水收尾，不是硬断截肢。**  \n4. **解析 = 契约 + 兜底，不是单点赌格式。**  \n5. **碳硅双向对冲 = 硅基硬指标 + 碳基语义校验；孤0不存，独1不立，任何单侧不得单独判死。**",
+  "content_length": 2730,
+  "sections": [
+    "一、反向推演：失败揭示了什么深层缺陷",
+    "二、可落地修复方案",
+    "1）统一状态机 + 心跳续期",
+    "2）超时预算分层",
+    "3）输出契约 + 解析兜底",
+    "4）优雅终止：SIGTERM 排水，禁止默认 kill -9",
+    "5）失败取证包与归因",
+    "6）碳硅双向对冲校验",
+    "三、验收指标",
+    "四、认知反哺"
+  ],
+  "zhuan": 275,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-07T02:33:34.947571"
+}

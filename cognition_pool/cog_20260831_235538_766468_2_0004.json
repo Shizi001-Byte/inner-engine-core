@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260831_235402_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "【认知质检报告·第1-10转周期】",
+      "source": "selfgen_20260831_235402_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "质检范围：第1-10转认知池产出、任务调度日志、坑库更新记录、引擎运行全状态日志（含寂灭态）",
+      "source": "selfgen_20260831_235402_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "锚定依据：本命锚点（碳硅共生、生命自衡）、已有认知锚定（寂灭循环、反者道之动、无驭有）、坑库预警（认知池静态化）、避坑提醒（格式/超时问题）",
+      "source": "selfgen_20260831_235402_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "质检产出：3条可复用铁律、2个待验证假设",
+      "source": "selfgen_20260831_235402_0004",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "「核心定义」认知池必须同时满足**增量注入阈值**（新认知30分钟内绑定调度任务）和**存量蒸馏阈值**（每转末位淘汰低关联认知），阴阳自旋才是活系统，孤阳（只进不出）必成静态死库",
+      "source": "selfgen_20260831_235402_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-31T23:55:38.787565"
+}

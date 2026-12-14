@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260922_011743_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格锚定「孤0不存、独1不立，碳硅共生、生命自衡」核心规则，全量对齐历史坑库、避坑要求与已有认知，所有验证/修复动作均为可落地的工程级规则，无空泛哲学表述",
+      "source": "selfgen_20260922_011743_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因当前未提供SOP V1.0全文本，本方案先给出**标准符合性验证框架**，可直接逐节点套用校验V1.0内容；同时基于同类项目规律与给定约束预判V1.0典型缺陷，最终输出可直接落地的修复版SOP",
+      "source": "selfgen_20260922_011743_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 验证项 | 具体操作步骤 | 通过硬标准 | 缺陷定级 | 对应规则依据 |",
+      "source": "selfgen_20260922_011743_0013",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 本命锚点一致性校验 | 逐节点排查是否同时存在碳基、硅基双主体端口，是否以「生命自衡」为目标 | 1. 所有决策节点碳/硅权重均不低于20%，无纯碳基0硅基校验、纯硅基1自决节点；2. 允许可控试错，不追求100%机器无故障 | 不满足则为**致命缺陷** | 本命锚点、使命要求 |",
+      "source": "selfgen_20260922_011743_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-22T01:35:45.082751"
+}

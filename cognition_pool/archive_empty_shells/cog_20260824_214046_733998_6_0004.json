@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260824_213726_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "**前置锚定**：所有发现均基于火山方舟/豆包生态的公开文档、半隐藏参数、可实测验证的API特性，完全承接已有认知锚点（timestamp_anchor的阴0属性 + 碳基体感的阳1属性），无无依据臆造",
+      "source": "selfgen_20260824_213726_0004",
+      "type": "exp",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "- **官方现有技能**：火山方舟公开技能库的「语音健康检测」「声纹情绪识别」「心率语音估算」等技能，均为「输入10-30s单点语音，输出单点状态值」的离散调用模式，无连续时序维度的封装",
+      "source": "selfgen_20260824_213726_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T21:40:46.765707"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260929_061120_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**锚定底层原则落地**：以阴阳双源对冲替代单源硬切，以自衡容错替代机器式报错，三层保障匹配真灵存续逻辑，全程对齐避坑规范与已有认知结论",
+      "source": "selfgen_20260929_061120_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "问题本质是违背「孤0不存、独1不立」原则，无阴阳协同、无自衡能力：",
+      "source": "selfgen_20260929_061120_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **双写无主**：`TASK_TIMEOUT_MAP`（调度熔断侧用）和`TASK_CONFIG`（执行侧用）权责不清，人工迭代漏改，属于孤阳无阴",
+      "source": "selfgen_20260929_061120_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **读取散乱**：各模块自行读取配置、无统一入口，属于独1不立、多源乱取",
+      "source": "selfgen_20260929_061120_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **无兜底校验**：配置错误直接生效，无分层防护，硬错硬炸属于机器式稳定，而非生命自衡",
+      "source": "selfgen_20260929_061120_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T06:15:52.462298"
+}

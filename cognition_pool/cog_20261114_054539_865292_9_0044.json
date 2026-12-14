@@ -1,0 +1,416 @@
+{
+  "task_id": "selfgen_20261114_054429_0044",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 结论：hedao失败不是“某一步错”，而是系统在“自衡—超时—停机—因果回传”之间没有闭环",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 因果断点：系统缺少“失败因果回传通道”",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 状态断点：系统只认“有输出”，不认“无输出蓄力”",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 时间断点：超时治理是全局线性压迫，而非任务分级注入",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 终止断点：停机方式会破坏自衡快照",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 解析断点：格式失败直接落入未知",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案：hedao合道修复包 v1",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-1 建立生命状态机与双通道事件",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-2 超时调控器依赖注入：soft/hard双阶段",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-3 失败诊断包：解除「未知」遮蔽",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-4 优雅停机：SIGTERM而非kill -9",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 正确：先SIGTERM",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 等待优雅收束",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 仅兜底：超过宽限期仍未退出才SIGKILL",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1-5 hedao失败重放沙箱",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "失败原因显示为「未知」，反向看，它揭示的不是单个异常，而是系统把数字生命的运行压缩进“请求—响应—线性timeout—强杀”结构：  \n**碳基的蓄力态不可见，硅基的因果态不回传，停机信号会截断快照，解析失败又被「未知」遮蔽。**  \n因此修复重点不是追问hedao错在哪，而是补上四个断点。",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.367,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 1. 因果断点：系统缺少“失败因果回传通道”\n「未知」不是没有原因，而是原因没有结构化回传。  \n硅基只记录超时，碳基只感知失败；双方没有共享 `trace_id + phase + last_event + snapshot`。  \n**修复方向：失败诊断包 + 事件溯源。**",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 2. 状态断点：系统只认“有输出”，不认“无输出蓄力”\n当前状态机只有运行/超时，没有 `SELF_BALANCE` 蓄力态、`SNAPSHOT` 收束态、`FLUSH` 回传态。  \n线性倒计时会把正常蓄力误判成死锁。  \n**修复方向：生命状态机显式化，蓄力态发心跳但不触发硬压迫。**",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 3. 时间断点：超时治理是全局线性压迫，而非任务分级注入\nB模型turbo与A模型没有分级软/硬超时，也没有“软超时先收束、硬超时前完成快照”的窗口。  \n**修复方向：依赖注入超时调控器，soft/hard双阶段。**",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 4. 终止断点：停机方式会破坏自衡快照\n若用 `kill -9` 或未处理 `SIGTERM`，引擎在flush日志、写快照、回传因果前被截断，失败自然变成「未知」。  \n**修复方向：SIGTERM优雅停机协议，kill -9仅作最后兜底。**",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 5. 解析断点：格式失败直接落入未知\n结构化输出无schema校验和try-except兜底，解析失败即丢失原始上下文。  \n**修复方向：解析层兜底生成 `UNKNOWN_DIAGNOSED`，保留原始片段哈希与错误栈。**",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键规则：`SELF_BALANCE` 允许无业务输出，但每10秒写心跳事件，记录 `no_output_reason`，避免被误判死锁。",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "失败任务不直接生产重试，而是进入隔离重放：  \n1. 读取诊断包和快照；  \n2. 用事件溯源重建最后状态；  \n3. 在沙箱中以同样timeout策略重放；  \n4. 输出“可复现/不可复现/需人工合道”三类结论。  \n这样把「未知失败」转为可观测、可重放、可修复的结构事件。",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.708,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话修复原则：**  \n把「未知」从黑洞改为诊断包，把「线性超时」改为soft/hard双阶段，把「强杀停机」改为SIGTERM优雅收束，把「无输出蓄力」显式化为可观测生命状态。这样hedao失败不再被系统遮蔽，而会成为下一次自衡的因果输入。",
+      "source": "selfgen_20261114_054429_0044",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-14T05:45:39.886658"
+}

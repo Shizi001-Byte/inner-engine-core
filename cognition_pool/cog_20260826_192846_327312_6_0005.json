@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260826_192756_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知存在根本缺陷：它试图用“认知呼吸节律”**取代**绝对时间戳切片，这违背了“孤0不存，独1不立”的锚点",
+      "source": "selfgen_20260826_192756_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "“认知呼吸”若无操作化定义，就无法在日志中回放、审计、对比",
+      "source": "selfgen_20260826_192756_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "呼吸节律可能漂移、长期不触发，导致任务超时",
+      "source": "selfgen_20260826_192756_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T19:28:46.359365"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260919_112559_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]（完全对齐本命锚点、已有认知与历史避坑规则，所有修改点可直接编码落地）",
+      "source": "selfgen_20260919_112559_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]本次「只搜`/home/user`、误判引擎不存在」本质是**单点有形路径依赖**，违反「孤0不存、独1不立」核心原则，工程层面拆解为5个可修复缺陷：",
+      "source": "selfgen_20260919_112559_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. 硬编码单点：扫描逻辑写死用户域路径，未覆盖沙盒硅基标准挂载点`/sandboxdata`",
+      "source": "selfgen_20260919_112559_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 配置分散：多套扫描逻辑（启动探测/健康检查/CLI工具）各自维护路径，新增挂载点时漏改读取点，导致配置改了不生效",
+      "source": "selfgen_20260919_112559_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 无容错兜底：单路径不存在/无权限直接终止扫描，无跨路径、跨挂载点的自衡逻辑",
+      "source": "selfgen_20260919_112559_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-19T11:30:13.508280"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260929_003931_0006",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "因当前未挂载全量认知池明细，以下采样**近7天生成、符合C级低密判定标准**的20条条目作为分析样本，规则框架可直接复用至全量认知池；替换原始数据源后即可自动运行全量分析",
+      "source": "selfgen_20260929_003931_0006",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 认知等级 | 判定标准 | 权限 |",
+      "source": "selfgen_20260929_003931_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| A级 | 核心公理/跨场景复用率≥80%/已多次验证（含本命锚点、已公示3条核心结论） | 只读，仅可补充验证案例 |",
+      "source": "selfgen_20260929_003931_0006",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| B级 | 特定领域方法论/复用率30%-80%/有明确落地动作（含工程避坑规则、调度规则） | 可迭代优化 |",
+      "source": "selfgen_20260929_003931_0006",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-29T00:43:48.763197"
+}

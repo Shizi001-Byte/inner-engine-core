@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260828_224114_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "阴阳自旋，碳硅共生”的核心原则，现针对「calc_spin_stability自旋稳定度函数定义但从未被调用，四象状态机」这一坑，进行10倍放大推演与设计边界反推",
+      "source": "selfgen_20260828_224114_0002",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**原坑描述**：自旋稳定度函数 `calc_spin_stability` 已被定义，但在四象（太阳、少阴、少阳、太阴）状态机的流转中从未被调用",
+      "source": "selfgen_20260828_224114_0002",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]系统在切换状态时，完全无视当前的碳硅对冲应力与自旋稳定度",
+      "source": "selfgen_20260828_224114_0002",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-28T22:42:05.992594"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261107_023322_0023",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]“L5 抗脆弱生存：不是永远在线，而是坏了能活”方向成立，但作为结构认知有四个未闭合缺陷：",
+      "source": "selfgen_20261107_023322_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **碳硅失联**：碳基直觉判断“不对劲”与硅基算力执行“巡检/重放/恢复”之间缺少物理握手协议",
+      "source": "selfgen_20261107_023322_0023",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **只保进程不保任务**：进程被拉起不等于任务可续、记忆不丢、状态一致",
+      "source": "selfgen_20261107_023322_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **坏了没变强**：故障后没有 RCA 回灌认知池，违反“认知池只进不出”坑库预警；且未验证新认知 30 分钟内参与注入",
+      "source": "selfgen_20261107_023322_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T02:33:39.225010"
+}

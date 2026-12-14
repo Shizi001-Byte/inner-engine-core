@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260820_192458_0031",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> ⚠️ **前提说明**：本次未检测到当前引擎状态文件的实际数据快照，以下审查基于坑库预警中已暴露的矛盾现象与认知锚定中的架构规则进行推演",
+      "source": "selfgen_20260820_192458_0031",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若需精确比对，请补充当前状态文件原文",
+      "source": "selfgen_20260820_192458_0031",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T19:26:16.173141"
+}

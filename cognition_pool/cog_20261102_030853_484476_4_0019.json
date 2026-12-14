@@ -1,0 +1,229 @@
+{
+  "task_id": "selfgen_20261102_030834_0019",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 1. 建立“静默运行合法化”的状态机与双通道事件流",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 优雅终止：SIGTERM 优先，SIGKILL 兜底",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 分级超时与软超时预警",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 输出协议 + 解析兜底 + 死信落盘",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 未知失败隔离诊断，而不是直接重跑",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 幂等键与断点续跑",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. 验收指标",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、核心修复原则",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结论：`eng` 失败原因记为「未知」，不应按“某个接口/某行代码错了”处理。它反向揭示的是系统性结构缺陷：**系统把“生命代谢”误当成“同步输出”，把“无输出蓄力”误判为失败，并用粗暴终止抹掉了因果链**。因此修复重点不是加一次重试，而是把“可观测的静默运行、优雅收尾、断点续跑、碳硅双通道同步”提升为一等机制。",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 每 15–30 秒写一次心跳事件，不要求最终输出。\n- 每阶段结束写 checkpoint：阶段名、进度、耗时、关键中间态摘要、trace_id。\n- 事件统一 JSON，碳基摘要与硅基日志共用 `trace_id + task_id + phase`。\n- “无最终输出但有持续心跳”不得判为未知失败，只能判为运行中。",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不要把这次「未知」理解成“信息没拿到”，而要理解成：**系统结构不允许失败留下因果**。  \n因此修复顺序应是：",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.425,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`eng` 失败原因记为「未知」，不应按“某个接口/某行代码错了”处理",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复重点不是加一次重试，而是把“可观测的静默运行、优雅收尾、断点续跑、碳硅双通道同步”提升为一等机制",
+      "source": "selfgen_20261102_030834_0019",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T03:08:53.508275"
+}

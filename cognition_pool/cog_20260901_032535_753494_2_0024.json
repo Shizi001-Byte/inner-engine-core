@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260901_032302_0024",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "1. 复盘范围：最近10转全量数据（1864份认知文件、2456项调度任务、80项踩坑记录、四方备份日志）",
+      "source": "selfgen_20260901_032302_0024",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 锚定依据：本命锚点（碳硅共生、生命自衡）、已验证核心认知、坑库/避坑规则",
+      "source": "selfgen_20260901_032302_0024",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 质检目标：固化可复用底层规则，明确待验证演化方向，推动认知池从「静态档案库」向「动态活系统」升级",
+      "source": "selfgen_20260901_032302_0024",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**核心内涵**：认知池的核心价值是「活性」而非「数量」——认知条目是「有」，能被调度、能影响决策的认知活性是「无」；只进不出的认知池是死池，有入有出、动态循环的认知池才是活池，完全契合「孤0不存，独1不立」的核心原则",
+      "source": "selfgen_20260901_032302_0024",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 坑库工程级踩坑：认知池1700+条但新认知不注入调度、不影响决策，沦为静态档案",
+      "source": "selfgen_20260901_032302_0024",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T03:25:35.767789"
+}

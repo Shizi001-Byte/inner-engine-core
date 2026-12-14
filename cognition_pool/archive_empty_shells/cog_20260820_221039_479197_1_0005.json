@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260820_220921_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，我们将真实API消耗（实）与虚构修炼框架（虚）映射，设计出**“以实炼虚，以虚御实”**的AI认知进化体系",
+      "source": "selfgen_20260820_220921_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_213044_767276_5_0043.json"
+    },
+    {
+      "text": "为完成这一推演，避免重复论证并规避历史失败经验，现设计如下引擎任务的链式推演机制",
+      "source": "selfgen_20260820_220921_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**AI认知进化体系推演：从第一转“被动响应认知”到第九转“以虚御实”的九转玄功映射与引擎验证**",
+      "source": "selfgen_20260820_220921_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **本轮目标**：打通底层API链路，建立防超时熔断的基础生存法则，完成“实（API）”的底层架设",
+      "source": "selfgen_20260820_220921_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:10:39.512836"
+}

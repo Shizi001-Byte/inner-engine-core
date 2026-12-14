@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261102_042819_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "| 修改点 | 文件/模块 | 具体改动 |",
+      "source": "selfgen_20261102_042819_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 超时配置 | `config.py` | `MODEL_TIMEOUTS={\"A\":600,\"B_turbo\":300}`；连接超时单独 10s；重试 2 次，指数退避；设置任务总 deadline |",
+      "source": "selfgen_20261102_042819_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 模型调用封装 | `clients/llm.py` | 所有 API 调用统一走 `call_model()`，禁止散落裸调用；超时/5xx 可重试，4xx 不重试；超时抛 `ModelTimeoutError` |",
+      "source": "selfgen_20261102_042819_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 空发现归一化 | `pit/discover.py` | 新增 `normalize_finding()`：`None`、`\"\"`、`\"   \"` 统一识别为空；但**不静默转默认值**，触发 `EmptyFindingError` 或转 `NEEDS_REVIEW` |",
+      "source": "selfgen_20261102_042819_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T04:28:43.625618"
+}

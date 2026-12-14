@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20261204_213356_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "逐条定位 5 个致命缺陷（这正是修复靶点）：",
+      "source": "selfgen_20261204_213356_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| D1 | 无输入契约 | 10条只写了\"做什么\"，没写\"从哪拿、什么格式、缺字段怎么办\" | 无法自动执行，只能人读 |",
+      "source": "selfgen_20261204_213356_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-12-04T21:36:39.916057"
+}

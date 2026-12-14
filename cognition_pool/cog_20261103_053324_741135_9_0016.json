@@ -1,0 +1,212 @@
+{
+  "task_id": "selfgen_20261103_053259_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：未知失败暴露的深层结构缺陷",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0·立即止血（当天）",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 仅超宽限后最后手段",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1·结构修复（24~72小时）",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2·演化修复（1~2周）",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、结构化失败包示例（必须落盘）",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验收标准",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【浊阴转化·结论】  \n“失败原因未知”不是信息缺失，而是系统只保留了结果态（1），丢失了过程态（0）：停机未排空、超时无回传、解析无兜底、因果未双链。修复不应从“错在哪”补一个错误码，而应补一套 **“排空—回传—兜底—演练”** 的结构，使未知失败可被捕获、可被回放、可被自适应。",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 10倍放大后的病态表现 | 可落地修复 |\n|---|---|---|\n| 单时钟线性压迫 | 碳基蓄力被硅基倒计时误判为死亡，未完成自衡即熔断 | 双时钟：硅基deadline + 碳基heartbeat/蓄力窗口；设最大宽限，防挂死 |\n| 未知遮蔽 | 只写“unknown”，不落盘证据，无法演化 | 强制生成 `UnknownFailureEnvelope`：时间线、最后心跳、超时配置、信号、日志尾、状态快照 |\n| kill -9式终止 | 日志未flush、状态未checkpoint、因果链断裂 | 停引擎统一 `SIGTERM`：RUNNING→DRAINING→FLUSHING→STOPPED；`SIGKILL`仅最后手段 |\n| 解析层硬预期 | 返回格式稍变即崩，失败不可归因 | JSON schema + `try/except` + raw fallback + repair层 |\n| 超时未分级/依赖注入缺失 | B turbo与A模型共用超时，长任务被短超时杀死 | B turbo read=300s，A read=600s；connect",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.75,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.286,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### P1·结构修复（24~72小时）\n5. **SIGTERM状态机**\n```python\ndef on_sigterm(signum, frame):\n    set_state(\"DRAINING\")\n    stop_accepting_new_tasks()\n    cancel_remote_soft()\n    checkpoint_state()\n    flush_logs_and_metrics()\n    set_state(\"STOPPED\")\n    sys.exit(0)\n```\n状态机：`RUNNING → DRAINING → FLUSHING → STOPPED`；超宽限才允许`FORCED_KILL`。",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.402,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.308,
+        "action": 0.083,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### P2·演化修复（1~2周）\n8. **自适应超时**：以B=300s、A=600s为上限，动态值取 `min(base_timeout, max(30, P95*3))`，防止历史慢任务被误杀。\n9. **因果双链**：每次任务生成 `trace_id`，硅基trace与碳基事件日志共链；缺失字段进入 `missing_evidence`。\n10. **混沌演练纳入CI**：注入超时、SIGTERM、格式污染，验收后再上线。",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. `unknown`失败必须100%附带失败包；缺失字段显式列入`missing_evidence`。  \n2. `SIGTERM`停机下：日志不丢、状态可恢复、远端软取消完成；`kill -9`除演练外使用率为0。  \n3. B turbo 300s、A 600s超时生效；重试不突破总deadline。  \n4. 坏JSON/空返回不导致进程崩溃，fallback可解析。  \n5. 混沌演练通过：API hang、SIGTERM、格式污染三类故障均有回放与修复记录。",
+      "source": "selfgen_20261103_053259_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T05:33:24.757769"
+}

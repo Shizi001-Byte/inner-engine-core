@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-09-22T00:30:37.251513",
+  "title": "GitHub Trending概览（12项目，8个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-09-22T00:30:36.609716\n- 提取项目数: 12\n- AI相关项目: 8\n- 技术趋势关键词: typescript(3), rust(3), python(3), go(1)\n\n热门项目TOP10：\n1. BuilderIO/agent-native [TypeScript]: A framework for building agentic apps\n2. trycua/cua [HTML]: Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks\n3. Open-Dev-Society/OpenStock [TypeScript]: OpenStock is an open-source alternative to expensive market platforms. Track rea\n4. akitaonrails/ai-memory [Rust]: Solution for long term memory for agent coding CLIs and to facilitate handoff be\n5. coder/coder [Go]: Secure environments for developers and their agents\n6. anthropics/financial-services [Python]\n7. cloudflare/quiche [Rust]: 🥧 Savoury implementation of the QUIC transport protocol and HTTP/3\n8. mvt-project/mvt [Python]: MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devi\n9. zhouxiaoka/autoclip [Python]: AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具\n10. ruanyf/weekly: 科技爱好者周刊，每周五发布\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 12,
+  "ai_project_count": 8
+}

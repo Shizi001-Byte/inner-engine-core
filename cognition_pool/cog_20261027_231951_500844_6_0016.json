@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261027_231926_0016",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向正确，但存在三个未闭合缺陷：①“所有关键状态外置”未定义关键/半状态边界，易产生幽灵状态与一致性缺口；②统一网关只提幂等键和权限令牌，未治理超时、熔断、配置未生效和单点瓶颈；③缺少碳基直觉与硅基执行之间的物理握手协议，人工干预、回滚、审计回执未成链",
+      "source": "selfgen_20261027_231926_0016",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-27T23:19:51.517817"
+}

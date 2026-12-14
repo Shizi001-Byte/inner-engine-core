@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260927_200008_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]低负载下使用率远低于阈值，故障无任何显性表现；一旦流量突增/额度泄漏触及阈值，保护机制完全不触发，故障直接从「少量任务排队的轻微影响」跳变到「额度超限、API批量超时、全链路雪崩的完全不可用」，影响面放大10倍以上",
+      "source": "selfgen_20260927_200008_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]违背本命锚点「孤0不存，独1不立」原则：只有硅基的代码定义（孤1）、没有碳基直觉的落地链路，只有碳基的经验判断（孤0）、没有硅基算力的自动执行，碳硅直觉握手完全断裂",
+      "source": "selfgen_20260927_200008_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "grep -r \"QUOTA_DEGRADE_RATIO\" ./业务代码根目录",
+      "source": "selfgen_20260927_200008_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 故障实锤：输出仅1行（常量定义行），无任何模块引用；或仅被配置模块加载，未接入调度链路",
+      "source": "selfgen_20260927_200008_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "- 半挂载风险：仅被1个业务模块引用，缺统计/决策/执行任意一环",
+      "source": "selfgen_20260927_200008_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T20:02:47.624423"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261113_103023_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知**成立，但不是“筛不出来”的算法问题，而是三层工程缺陷叠加**：",
+      "source": "selfgen_20261113_103023_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **数据契约缺失**：C级、低密、最近、有效状态没有可执行字段与阈值，名单无法复现",
+      "source": "selfgen_20261113_103023_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **查询排序缺失**：未明确按 `created_at` 还是 `updated_at` 排序，未处理重复、归档、缺失密度字段",
+      "source": "selfgen_20261113_103023_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **调度闭环缺失**：即使筛出名单，也可能不进入 `goal_tasks`、不刷新认知缓存、不在30分钟内注入任务，重演“认知池只进不出”",
+      "source": "selfgen_20261113_103023_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "名单必须由真实 state 快照生成，并进入真实调度与执行日志，否则只是口头名单",
+      "source": "selfgen_20261113_103023_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-13T10:30:58.427575"
+}

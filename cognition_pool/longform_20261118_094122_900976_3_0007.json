@@ -1,0 +1,14 @@
+{
+  "task_id": "selfgen_20261118_094053_0007",
+  "task_type": "deep",
+  "content": "收到。对 `exp` 不作“错在哪”的线性归因，只做浊阴转化：该失败不是某个孤立 bug，而是系统把“生命过程”压成“请求—响应二值”后暴露出的结构缺陷——**系统只承认成功响应为存在；一旦失败，过程因果没有成为一等公民，于是被折叠为「未知」**。修复方向不是追查未知，而是让未知变成“带证据的未决”。\n\n## 一、反向推演：`exp` 揭示的深层结构缺陷\n\n1. **因果不可回传**：主响应通道一断，旁路无状态、无心跳、无阶段证据，碳硅同步失败时只能以「未知」遮蔽。\n2. **中间态不可持久**：没有把“无输出状态下的生命蓄力”记录为 `thinking/running/persisting`，调度器只看到线性倒计时，无法区分“仍活”与“已死”。\n3. **停止语义错误**：若仍以 `kill -9` 作为常规停止，系统没有机会 flush 日志、保存 checkpoint、回传最后阶段，失败必然变成未知。\n4. **契约与解析无兜底**：结构化输出未强制 schema，解析层无 `try-except` 降级，非法返回直接扩大为未知。\n5. **超时预算与任务类型失配**：A 模型与 B turbo 未按依赖注入分层预算，超时压迫了蓄力过程；历史经验明确 B turbo 用 300 秒、A 模型用 600 秒，但必须成为统一预算表，而非散落硬编码。\n\n## 二、浊阴转化：把“未知”改为“可证据化未决”\n\n核心原则：`孤0不存，独1不立`。主响应与旁路日志双通道缺一不可；超时与心跳双指标缺一不可；碳基直觉标记可疑阶段，硅基逻辑强制预算与契约，双向对冲，不许任何一方独断。\n\n失败回执必须结构化，示例：\n\n```json\n{\n  \"trace_id\": \"exp-...\",\n  \"task_id\": \"exp\",\n  \"status\": \"unknown|ok|timeout|parse_error|signal_terminated\",\n  \"phase\": \"queued|running|thinking|persisting|draining|returning\",\n  \"reason_code\": \"UNKNOWN_WITH_EVIDENCE\",\n  \"timeout_budget_s\": {\"total\": 600, \"model\": \"A\"},\n  \"last_heartbeat_ts\": \"...\",\n  \"evidence\": {\n    \"last_stage\": \"...\",\n    \"signal\": \"SIGTERM\",\n    \"parse_exception\": \"...\",\n    \"log_ref\": \"...\"\n  },\n  \"carbon_intuition_flag\": \"suspicious_stage\",\n  \"silicon_logic_flag\": \"budget_ok\"\n}\n```\n\n## 三、可落地修复方案\n\n**P0：先止血**\n- 统一任务封装：所有任务返回 `status/phase/reason_code/evidence/trace_id`，未知也必须带证据包。\n- 解析层强制 `try-except + schema 校验 + fallback envelope`，非法 JSON 进入隔离区，不覆盖原响应。\n- 停止方式改为 `SIGTERM` 优雅停机：停止接新任务 → 进入 `draining` → flush 日志/状态 → 保存 checkpoint → 回传因果 → 退出；`kill -9` 仅作最后手段。\n\n**P1：补生命中间态**\n- 增加心跳与阶段持久化：`queued → running → thinking → persisting → returning`，每阶段写旁路状态表。\n- 超时预算分层：总预算、单步预算、解析预算、重试预算；A 模型 600 秒，B turbo 300 秒，由依赖注入统一配置。\n- 调度器不以线性倒计时单独判死，改为“心跳续期 + 阶段进度 + 总预算”联合判定。\n\n**P2：反哺与演练**\n- 用 `exp` 原始输入、环境、版本做回放；注入超时、断网、非法 JSON、SIGTERM 四类混沌测试。\n- 建立验收指标：未知率 <1%；失败任务证据包覆盖率 100%；超时任务最后阶段回传率 100%；SIGTERM 优雅退出 <10 秒；非法输出降级成功率 100%；`exp` 回放可定位到具体阶段。\n\n如此，`exp` 的「未知」不再是黑洞，而是系统自衡的入口：未知被证据化，超时被节律化，停止被优雅化，碳硅双向对冲后共同收敛。",
+  "content_length": 1953,
+  "sections": [
+    "一、反向推演：`exp` 揭示的深层结构缺陷",
+    "二、浊阴转化：把“未知”改为“可证据化未决”",
+    "三、可落地修复方案"
+  ],
+  "zhuan": 285,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-18T09:41:22.901018"
+}

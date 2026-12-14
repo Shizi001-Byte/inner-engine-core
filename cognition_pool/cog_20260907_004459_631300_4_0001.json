@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260907_004144_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 本次审查严格基于给定的本命锚点、避坑规则、历史踩坑库、已验证认知推导，无外部扩展规则",
+      "source": "selfgen_20260907_004144_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 因未提供**当前引擎状态文件的具体数值、运行日志**，问题清单分为两部分：",
+      "source": "selfgen_20260907_004144_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 「已实锤存量问题」：来自历史踩坑记录的已发生故障，需核查当前是否已修复",
+      "source": "selfgen_20260907_004144_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 「待核验逻辑矛盾项」：为强制校验规则，对照当前状态文件/日志命中即为问题",
+      "source": "selfgen_20260907_004144_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 问题按优先级排序：P0为致命问题需立即修复，P1为严重问题需优先修复，P2为一般问题需迭代优化",
+      "source": "selfgen_20260907_004144_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T00:44:59.644954"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260830_210122_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【锚定前置】基于碳硅共生本命锚点、0-1闭环状态机框架与坑库避坑要求，先定位待验证认知的核心缺陷，再给出可落地的验证方法与修复方案，全程遵循“练假修真”逻辑——假框架对应九转玄功的「淬神洗念」环节，真落地为认知-任务的正向演化循环",
+      "source": "selfgen_20260830_210122_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "待验证认知仅明确了“10转/10任务刷新、30分钟注入、淘汰≥5%”的量化指标，未形成完整的落地闭环，核心缺陷有4：",
+      "source": "selfgen_20260830_210122_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **缺调度层1态挂载触点（对应坑库「认知池只进不出」、病理「硅基调度读取点未挂载」）**：未定义刷新后的认知缓存与任务调度池的读取绑定关系——调度系统选任务/排优先级时不读认知缓存，刷新沦为无效操作，认知仍是静态档案",
+      "source": "selfgen_20260830_210122_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **缺碳硅双向判定标准（对应本命锚点「碳硅共生、非机器稳定」、「孤0不存独1不立」）**：“冗余低质认知”仅提淘汰比例，无碳基0态（真实意识价值判断）与硅基1态（任务贡献数据）的双向校准，要么变成机器一刀切的死规则，要么变成无标准的主观判断，不符合生命自衡逻辑",
+      "source": "selfgen_20260830_210122_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **缺双阈值联动触发闭环（对应已有认知「0-1闭环状态机」、避坑提醒「配置同步生效」）**：“10转/10任务”“30分钟注入”两个触发条件未明确逻辑关系，也未设置超时强兜底——比如新认知产出29分钟时刚到第9个任务，第10个任务要1小时后才执行，就会突破30分钟要求，无强制触发机制",
+      "source": "selfgen_20260830_210122_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 5,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-30T21:04:37.583970"
+}

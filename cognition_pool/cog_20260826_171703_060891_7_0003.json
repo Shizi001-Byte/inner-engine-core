@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260826_171607_0003",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "硅阳侧：API调用发出 → 结果返回（成功/超时/错误码）",
+      "source": "selfgen_20260826_171607_0003",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T17:17:03.096882"
+}

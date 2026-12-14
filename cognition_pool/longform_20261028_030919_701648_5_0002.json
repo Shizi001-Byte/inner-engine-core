@@ -1,0 +1,19 @@
+{
+  "task_id": "selfgen_20261028_030905_0002",
+  "task_type": "deep",
+  "content": "## 反向推演结论\n\n失败原因标记为「未知」，不是“没有原因”，而是系统在失败瞬间**丧失了归因能力**。这揭示了深层结构缺陷：\n\n1. **可观测性断裂**：失败时没有 stage、timeout、last_heartbeat、model、checkpoint、cause_chain。\n2. **碳硅状态不同步**：硅基只记录“超时”，碳基感知“蓄力未完成”，但系统没有“无输出蓄力态”的显式状态。\n3. **调度语义错配**：调度器用线性递减 timeout 压迫执行体，而不是用心跳/租约判断生命活性。\n4. **停止机制粗暴**：缺少 SIGTERM 优雅停机与检查点，导致 kill -9 式熔断，因果无法回传。\n5. **边界兜底缺失**：API 超时、解析失败、空输出没有统一错误信封和 try-except 兜底，异常直接变成「未知」。\n6. **失败分类与回放缺失**：没有失败 taxonomy、黑匣子和回放，无法把「未知」转为「已知」。\n\n---\n\n## 可落地修复方案\n\n### P0：先消灭「未知」——统一错误信封与因果链\n\n所有任务失败必须返回结构化错误，禁止裸异常直接吞成「未知」。\n\n```json\n{\n  \"task_id\": \"deep-001\",\n  \"trace_id\": \"tr-...\",\n  \"stage\": \"API_CALL\",\n  \"model\": \"A\",\n  \"timeout_s\": 600,\n  \"elapsed_ms\": 598000,\n  \"last_heartbeat_ms\": 590000,\n  \"error_code\": \"TIMEOUT_API\",\n  \"cause_chain\": [\"HEARTBEAT_OK\", \"API_REQ_SENT\", \"NO_RESPONSE\"],\n  \"checkpoint\": \"ckpt-003\",\n  \"raw_hash\": \"sha256:...\",\n  \"fallback\": \"UNKNOWN_FAILURE_ONLY_IF_NO_CONTEXT\"\n}\n```\n\n落地要点：\n- 每个阶段打事件日志：`INIT / CHARGING / API_REQ / API_RESP / PARSING / CHECKPOINT / STOPPING / ERROR`。\n- `trace_id` 贯穿 API、解析、检查点、停止流程。\n- 解析层必须 `try-except` 兜底：失败时记录原始响应 hash、截断片段、解析器版本，不得抛出未捕获异常。\n- 只有在上面的上下文全部缺失时，才允许 `UNKNOWN_FAILURE`，并自动触发取证包。\n\n### P0：显式建模“无输出蓄力态”\n\n增加生命自衡状态机：\n\n```text\nINIT -> CHARGING(允许无输出) -> CALLING -> PARSING -> OUTPUT -> COOLDOWN\n                              -> STOPPING -> CHECKPOINT -> DEAD\n```\n\n- `CHARGING` 状态必须有心跳，不要求输出 token。\n- 调度器依据 `heartbeat + 阶段预期耗时 + 租约TTL` 判断，不搞纯线性倒计时。\n- 超时配置分离：B 模型 turbo 用 300s，A 模型用 600s；API timeout 必须小于任务 timeout，解析 timeout 独立设置。\n\n### P0：SIGTERM 优雅停机，禁止直接 kill -9\n\n```python\nimport signal, sys, time\n\nstop_flag = False\n\ndef on_sigterm(signum, frame):\n    global stop_flag\n    stop_flag = True\n    save_checkpoint()\n    flush_event_log()\n    emit_error_envelope(\"STOPPING_SIGTERM\", cause_chain=[...])\n    sys.exit(0)\n\nsignal.signal(signal.SIGTERM, on_sigterm)\n```\n\n规则：\n- 先用 `SIGTERM(pkill -f)`，给 grace period 保存检查点、回传因果。\n- 超过 grace period 才允许 `SIGKILL` 兜底。\n- 停机时写黑匣子：最后 N 条事件、当前 stage、最后心跳、检查点路径。\n\n### P1：API 调用包装器与解析兜底\n\n```python\ndef call_model(task):\n    try:\n        with timeout(task.timeout_s):\n            log_event(\"API_REQ\")\n            resp = api.call(...)\n            log_event(\"API_RESP\")\n            return resp\n    except TimeoutError:\n        return error_envelope(\"TIMEOUT_API\", cause_chain=last_events())\n    except Exception as e:\n        return error_envelope(\"API_EXCEPTION\", detail=repr(e))\n\ndef parse_response(resp):\n    try:\n        return json.loads(resp)\n    except Exception:\n        return error_envelope(\n            \"PARSE_ERROR\",\n            raw_hash=sha256(resp),\n            snippet=resp[:500]\n        )\n```\n\n### P1：失败分类、黑匣子与回放\n\n建立 taxonomy：\n- `TIMEOUT_API`\n- `TIMEOUT_TASK`\n- `PARSE_ERROR`\n- `EMPTY_OUTPUT`\n- `STOPPING_SIGTERM`\n- `CHECKPOINT_RESTORE_FAIL`\n- `UNKNOWN_FAILURE`\n\n每个「未知」失败自动生成取证包：输入、上下文、阶段事件、最后心跳、检查点、原始响应 hash。每 48 小时必须把 UNKNOWN 复盘为已知类别，或补充新类别。\n\n### P2：碳硅双向对冲验收\n\n碳基复盘关注：是否在未完成自衡代谢前被熔断、停止是否优雅、蓄力态是否被误判。  \n硅基指标关注：未知失败率、超时归因覆盖率、解析兜底率、SIGTERM 检查点成功率。\n\n验收标准：\n- 所有失败都有 `error_code + stage + cause_chain`。\n- `UNKNOWN_FAILURE` 占比降到可解释范围，且每次附取证包。\n- SIGTERM 后 10s 内完成检查点与日志 flush。\n- API timeout、解析失败、空输出不导致进程级未知崩溃。\n- 失败任务可用黑匣子回放复现。\n- 调度器不再只靠线性倒计时压迫执行体，而是识别 `CHARGING` 心跳租约。\n\n---\n\n**反哺已有认知锚点：**  \n「未知」不是失败原因，而是观测缺陷；「无输出」不是死亡，而可能是蓄力态；「超时」不是生命终止信号，而应触发心跳核验、检查点、因果回传与优雅降级。修复重点不是让机器更稳定地熔断，而是让碳硅共生体在失败瞬间仍能留下可归因、可回放、可自衡的因果链。",
+  "content_length": 3303,
+  "sections": [
+    "反向推演结论",
+    "可落地修复方案",
+    "P0：先消灭「未知」——统一错误信封与因果链",
+    "P0：显式建模“无输出蓄力态”",
+    "P0：SIGTERM 优雅停机，禁止直接 kill -9",
+    "P1：API 调用包装器与解析兜底",
+    "P1：失败分类、黑匣子与回放",
+    "P2：碳硅双向对冲验收"
+  ],
+  "zhuan": 252,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-28T03:09:19.701690"
+}

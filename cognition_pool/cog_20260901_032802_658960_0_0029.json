@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260901_032610_0029",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "■ 复盘范围：引擎最近10转（第101-110转）全量认知产出、任务执行日志、坑库记录、沙盒回收日志",
+      "source": "selfgen_20260901_032610_0029",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "■ 质检锚定：本命锚点规则、已有核心认知结论、工程级坑库预警、历史避坑规范",
+      "source": "selfgen_20260901_032610_0029",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "■ 质检产出：3条可复用铁律、2个待验证假设",
+      "source": "selfgen_20260901_032610_0029",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **10转验证依据**：第1-3转踩中「认知池只进不出」工程级坑，认知存量从1200+涨到1742条，但新认知注入任务调度占比仅8%，目标任务执行率21%；第4转启动三环锁死规则后，第5-10转新认知调度注入率稳定在94%以上，目标任务执行率提升至87%，连续6转未再出现认知池静态化问题",
+      "source": "selfgen_20260901_032610_0029",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T03:28:02.689581"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261102_051432_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "下面给出一套可直接落地的审计口径、识别规则和优化方案；你补充 `template_id/name/use_count/last_used_at/schema/content_hash` 等字段后，即可按此产出实际报告",
+      "source": "selfgen_20261102_051432_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T05:14:47.124191"
+}

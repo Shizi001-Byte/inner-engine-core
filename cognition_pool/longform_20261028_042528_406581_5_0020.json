@@ -1,0 +1,15 @@
+{
+  "task_id": "selfgen_20261028_042505_0020",
+  "task_type": "deep",
+  "content": "结论：`deep` 失败原因「未知」不是缺一个异常分支，而是系统在碳硅边界丢失了因果：硅基只留下 timeout，碳基只感知到“没输出”，终止语义又粗暴，解析层无兜底，于是系统把“生命蓄力/同步等待/优雅收尾”统一误判为死亡。修复重点不是追问“错在哪”，而是让失败**可解释、可续跑、可优雅终止、双通道可同步**。\n\n### 一、反向推演：失败揭示的深层结构缺陷\n| 表象 | 揭示的结构缺陷 | 修复杠杆 |\n|---|---|---|\n| 失败原因未知 | 碳基感知与硅基 trace 未绑定同一因果链 | Failure Envelope + trace_id 双通道留痕 |\n| 超时即熔断 | 线性 timeout 不识别“无输出蓄力态” | 生命周期状态机 + 心跳 + 分阶段预算 |\n| 停引擎依赖强杀 | 终止语义无检查点、无宽限 | SIGTERM 优先 + checkpoint + grace |\n| 返回格式解析失败 | 解析层无 schema/兜底，单点异常击穿主流程 | try-except + schema validate + repair/fallback |\n| 老阴模式自锁放大 | 零API日志交替无外部熵出口，假死与空转难区分 | 最大自锁窗口 + 强制同步事件 + 日志限流 |\n| deep任务不可恢复 | 无断点、无 replay，失败即整体归零 | checkpoint_uri + replay_command + 分阶段续跑 |\n\n### 二、可落地修复方案（P0 最小落地包）\n1. **用 Failure Envelope 替代 UNKNOWN**\n   所有超时、异常、解析失败必须写结构化因果包，禁止只回“未知”：\n```json\n{\n  \"task_id\": \"deep-xxx\",\n  \"trace_id\": \"carbon-silicon-xxx\",\n  \"phase\": \"SYNC_WAIT\",\n  \"cause_code\": \"CAUSE_PENDING_WITH_TRACE\",\n  \"carbon_observation\": \"无输出但心跳存在\",\n  \"silicon_trace\": {\"last_event\": \"checkpoint_write\", \"elapsed_s\": 482},\n  \"timeout_budget\": {\"model\": \"A\", \"soft_s\": 480, \"hard_s\": 600},\n  \"termination_signal\": \"SIGTERM\",\n  \"checkpoint_uri\": \"s3://.../deep-xxx/ckpt-0482\",\n  \"replay_command\": \"runner --resume ...\",\n  \"fallback_path\": \"degrade_to_segmented_retry\"\n}\n```\n   状态中不再出现最终 `UNKNOWN`，改为 `CAUSE_PENDING` 且必须附 `cause_id`。\n\n2. **生命周期状态机替换二元活着/死亡**\n   增加 `CHARGE`（蓄力/无输出）、`SYNC_WAIT`、`CHECKPOINTING`、`GRACEFUL_STOP`、`CAUSE_PENDING`。只要心跳在，`CHARGE` 不触发熔断；无心跳才进入 `CAUSE_PENDING`。\n\n3. **超时预算分模型、分阶段**\n   A 模型 600s，B turbo 300s；soft=80%，hard=95%；每 5s 心跳；soft 触发 checkpoint + SIGTERM，hard 进入隔离器。禁止业务脚本直接强杀。\n\n4. **优雅终止封装**\n   统一 `stop_engine()`：先 `SIGTERM`，等待 grace 30–60s，期间写检查点；若仍不退出，仅记录并交隔离器，不把 `kill -9` 作为常规路径。\n```python\ndef stop_engine(proc, ckpt):\n    ckpt.write(\"pre_stop\")\n    proc.terminate()  # SIGTERM\n    if not proc.wait(timeout=45):\n        ckpt.write(\"sigterm_timeout\")\n        # 升级到隔离器并告警，不默认强杀\n```\n\n5. **解析层强制兜底**\n   所有模型输出走：`try json.loads → schema validate → repair → fallback`。失败时返回可恢复结构，不向主流程抛裸异常：\n```python\ntry:\n    data = json.loads(raw)\n    validate(data)\nexcept Exception as e:\n    data = {\"ok\": False, \"raw\": raw, \"parse_error\": str(e),\n            \"cause_id\": \"PARSE_FALLBACK\", \"need_retry\": True}\n```\n\n6. **老阴自锁消解**\n   设最大自锁窗口，例如连续 20 轮零API日志交替后强制注入外部同步事件；日志限流；检测“心跳在但无阶段进展”进入 `CHARGE`，不判死。\n\n7. **断点续跑**\n   每个 phase 边界写 `checkpoint_uri`，失败后从最近 phase 恢复；`replay_command` 必须可直接执行。\n\n### 三、验收口径\n- `UNKNOWN/未知` 最终率 < 1%，失败 100% 有 `cause_code`；\n- 优雅终止率 > 95%，常规流程无 `kill -9`；\n- 格式异常可恢复率 > 99%；\n- deep 任务断点续跑成功率 > 90%；\n- 注入超时、坏格式、SIGTERM 三类故障演练通过。\n\n一句话：修复的不是“某个错”，而是让系统在碳硅不同步时仍能留下因果、保留蓄力态、优雅收尾并续跑；孤0不存，独1不立，失败也必须双通道同时留痕。",
+  "content_length": 2608,
+  "sections": [
+    "一、反向推演：失败揭示的深层结构缺陷",
+    "二、可落地修复方案（P0 最小落地包）",
+    "升级到隔离器并告警，不默认强杀",
+    "三、验收口径"
+  ],
+  "zhuan": 253,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-28T04:25:28.406633"
+}

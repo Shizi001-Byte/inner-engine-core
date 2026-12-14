@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-10-07T06:52:08.279437",
+  "title": "GitHub Trending概览（12项目，10个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-10-07T06:52:06.064633\n- 提取项目数: 12\n- AI相关项目: 10\n- 技术趋势关键词: typescript(3), python(2)\n\n热门项目TOP10：\n1. tester-army/e2e [TypeScript]: Next generation e2e testing framework for web and mobile apps.\n2. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n3. earthtojake/text-to-cad [Python]: Give your agent CAD superpowers.\n4. boykopovar/AnyPS5 [C]: Tool for automatic PS5 executables porting to Linux and Windows\n5. pbakaus/impeccable [JavaScript]: The design language that makes your AI harness better at design.\n6. thedotmack/claude-mem [TypeScript]: Persistent Context Across Sessions for Every Agent – Captures everything your ag\n7. ayghri/i-have-adhd [Python]: A skill to stop your coding agent from burying the answer. ADHD-friendly output.\n8. morluto/rea [TypeScript]: Reverse engineer anything with agents, from app behavior down to native binaries\n9. deepseek-ai/DeepGEMM: DeepGEMM: clean and efficient BLAS kernel library on GPU\n10. msitarzewski/agency-agents [Shell]: A complete AI agency at your fingertips - From frontend wizards to Reddit commun\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 12,
+  "ai_project_count": 10
+}

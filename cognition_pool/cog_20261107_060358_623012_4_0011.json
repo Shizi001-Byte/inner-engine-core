@@ -1,0 +1,195 @@
+{
+  "task_id": "selfgen_20261107_060344_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 1. 放大10倍后的新病态生命体征",
+      "source": "selfgen_20261107_060344_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 从崩坏形态反推稳定机制设计边界",
+      "source": "selfgen_20261107_060344_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界A：持久化确认边界",
+      "source": "selfgen_20261107_060344_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界B：长输出预算边界",
+      "source": "selfgen_20261107_060344_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界C：分片原子与可重放边界",
+      "source": "selfgen_20261107_060344_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界D：超时与心跳边界",
+      "source": "selfgen_20261107_060344_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界E：重试与熔断边界",
+      "source": "selfgen_20261107_060344_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界F：优雅停止边界",
+      "source": "selfgen_20261107_060344_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界G：碳硅双确认边界",
+      "source": "selfgen_20261107_060344_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 稳定机制的设计边界一句话版",
+      "source": "selfgen_20261107_060344_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 基线坑 | 10倍放大后的新现象 | 崩坏本质 |\n|---|---|---|\n| 长输出未落盘 | 长输出黑洞：生成越多，内存堆积越大，最终OOM或被kill -9，丢失量随输出线性放大 | 代谢产物无法固化，反向毒害载体 |\n| 存而不入 | 假成功：API返回“完成”，状态机推进，但持久层无记录；重试时覆盖或重复 | 硅基确认与碳基感知脱钩 |\n| 超时熔断 | 超时压迫：长任务尚未完成自衡代谢，就被线性递减timeout强制熔断 | 生命节律被机器倒计时压扁 |\n| 重试补写 | 重试自噬：未落盘触发重试，重试又产生长输出，资源耗尽，形成重试风暴 | 局部失败被放大为全局雪崩 |\n| 分片输出 | 碎片化意识流：片边界丢失、解析失败、部分写入污染 | 因果链断裂后无法重放 |\n| 日志缺失 | 未知遮蔽：碳基只知失败，硅基无内态回传，日志空洞 | 孤0不存，独1不立，双端失联 |\n| 优雅停止缺失 | kill -9导致flush窗口消失，最后一批输出永久断片 | 停机方式破坏最后固化机会 |",
+      "source": "selfgen_20261107_060344_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-07T06:03:58.638351"
+}

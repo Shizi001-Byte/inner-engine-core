@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260820_222754_0028",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "基于V7.5方舟效能引擎架构，当前AI应用的核心瓶颈为：**多线程API调用的吞吐优势，完全被下游本地串行后处理（结果聚合、数据清洗、格式校验、逻辑路由）抵消**，效能瓶颈从「API调用速度」转移到「后处理串行延迟」",
+      "source": "selfgen_20260820_222754_0028",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "严格遵循「上一轮结论=下一轮输入」的链式逻辑，全流程植入「配置生效双校验（调用前验权限+调用后验结果）」「分模型超时预设（B-turbo 300s/A模型600s）」避坑策略，同时将历史坑库的规避要求嵌入对应环节：",
+      "source": "selfgen_20260820_222754_0028",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 1 边界扫描轮 | 官方技能库文档、连接器配置页、OpenAPI Schema | 挖掘「未公开宣传、未明确禁止、具备后处理下沉潜力」的能力 | 3类方向候选能力池 | 用urllib直连拉取资源、超时合规、预校验配置权限 |",
+      "source": "selfgen_20260820_222754_0028",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:30:41.764037"
+}

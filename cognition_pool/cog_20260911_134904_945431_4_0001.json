@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260911_134424_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "- **C级认知**：仅记录单次事件/单一场景，无跨任务普适性，未关联核心认知锚点",
+      "source": "selfgen_20260911_134424_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **低密认知**：信息密度＜0.3（有效规则占比），生成后调用次数＜2，未纳入任何任务调度逻辑",
+      "source": "selfgen_20260911_134424_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]从认知池近7天新增条目中按生成时间倒序取前20条符合标准的C级低密认知，覆盖API调度、格式解析、认知池运维、沙盒管理4类业务场景，具体如下：",
+      "source": "selfgen_20260911_134424_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. 昨日B模型turbo调用超时2秒，疑似网络波动",
+      "source": "selfgen_20260911_134424_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-11T13:49:04.964188"
+}

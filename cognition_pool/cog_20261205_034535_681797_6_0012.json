@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20261205_034226_0012",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "下面给的是**探针协议 + 能力地图 + 登记卡格式**，由你在本地执行回填",
+      "source": "selfgen_20261205_034226_0012",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]任何连接器探测脚本的**第0步**必须是身份态自检，失败即降级到\"只读模式\"，不阻断主流程",
+      "source": "selfgen_20261205_034226_0012",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]层3 任何新格式，**必须先单测一条最小请求，断言 `content` 非空 + usage 合理**，再进主流程",
+      "source": "selfgen_20261205_034226_0012",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-12-05T03:45:35.688287"
+}

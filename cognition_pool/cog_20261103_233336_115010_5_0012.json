@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261103_233305_0012",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "以下把“隐藏API”严格限定为：**官方SDK/官方文档/官方客户端中已暴露、但团队尚未充分利用的接口、参数、事件与实验性公开能力**；不涉及未授权接口、绕过认证、扫描或私有抓取",
+      "source": "selfgen_20261103_233305_0012",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **孤0不存**＝空content、无观测、无心跳的调用不可上线；",
+      "source": "selfgen_20261103_233305_0012",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **阴阳自旋**＝碳侧意图契约 × 硅侧执行证据循环；",
+      "source": "selfgen_20261103_233305_0012",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **生命自衡**＝动态预算、降级、回滚、沙盒回收，而非追求机器式绝对稳定",
+      "source": "selfgen_20261103_233305_0012",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-03T23:33:36.131112"
+}

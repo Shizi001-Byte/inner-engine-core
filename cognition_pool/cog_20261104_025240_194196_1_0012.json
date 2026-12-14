@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20261104_025211_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知“**0.5B只做止血带/分诊器/草稿器，不做心脏/最终裁决器**”方向正确，但当前表述有工程缺陷：**只定义了“不做什么”，没有定义“如何证明没做、越界如何拦截、超时如何降级、配置如何生效、分诊错误如何升级”**",
+      "source": "selfgen_20261104_025211_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> **0.5B只做可观测、可降级、可升级的第一层止血带/分诊器/带水印草稿器；关键路径不得由0.5B单独分诊；最终裁决必须由规则引擎/大模型A/碳基确认签署；所有输出受Final Gate硬门禁",
+      "source": "selfgen_20261104_025211_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-04T02:52:40.210363"
+}

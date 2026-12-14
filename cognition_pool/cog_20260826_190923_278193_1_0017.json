@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260826_190821_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "修复目标不是猜业务逻辑，而是先建立一道**空名即异常**的工程防线",
+      "source": "selfgen_20260826_190821_0017",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T19:09:23.314717"
+}

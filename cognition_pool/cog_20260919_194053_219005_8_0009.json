@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260919_193208_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]1. **硬编码漏配**：引擎探测逻辑的默认搜索根仅写入`/home/user`（碳基操作区），完全遗漏硅基算力标准挂载点`/sandboxdata`",
+      "source": "selfgen_20260919_193208_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **配置同步断层**：无统一路径读取入口，若历史新增沙箱配置仅改了配置文件、未同步修改探测函数的读取点，会直接导致配置不生效（对应历史避坑点2）",
+      "source": "selfgen_20260919_193208_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **无容错兜底**：单路径扫描失败直接返回「引擎不存在」，无动态挂载发现、深度遍历降级能力，把静态硬编码的稳定当成了系统自衡",
+      "source": "selfgen_20260919_193208_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **返回格式无约束**：异常时直接抛出栈信息/混合日志，易导致上层解析失败（对应历史避坑点1）",
+      "source": "selfgen_20260919_193208_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-19T19:40:53.237521"
+}

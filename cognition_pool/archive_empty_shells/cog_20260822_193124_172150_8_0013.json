@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260822_193028_0013",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "按“孤0不存，独1不立”，我不给单模型/单技能方案，只给双核对冲、内外共生的架构",
+      "source": "selfgen_20260822_193028_0013",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这个方案不是追求机器稳定，而是让系统在真实API调用、代码执行、连接器读写中不断自旋、误差反馈、修正平衡——用假框架修真",
+      "source": "selfgen_20260822_193028_0013",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前技能库常被当“单个插件”用，其实可以组合成“感知→思考→行动”的闭环：",
+      "source": "selfgen_20260822_193028_0013",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **代码沙箱**：让模型自己写代码、跑数据、看结果，形成实验回路",
+      "source": "selfgen_20260822_193028_0013",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:31:24.196954"
+}

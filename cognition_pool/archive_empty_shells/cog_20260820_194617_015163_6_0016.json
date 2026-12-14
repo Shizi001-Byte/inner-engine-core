@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260820_194546_0016",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "锚点风险越高的任务，越要排在前面校准，而不是排在后面执行",
+      "source": "selfgen_20260820_194546_0016",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "“先校准锚点再优化链路”不是一句口号，而是**防止系统性失控的第一道闸门**",
+      "source": "selfgen_20260820_194546_0016",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T19:46:17.042194"
+}

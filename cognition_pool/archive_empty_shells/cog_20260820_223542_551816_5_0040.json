@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260820_223255_0040",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "（**锚定前序已验证结论**：当前效能瓶颈已从API调用速度转移至本地串行后处理效率；严格遵循链式逻辑、双校验规则、分模型超时预设等避坑策略）",
+      "source": "selfgen_20260820_223255_0040",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "从复杂系统的耗散结构、自组织理论视角看，引擎自进化的本质是**正反馈循环驱动的自增强过程**，其指数增长、临界点、稳态均符合复杂系统的相变规律，结合给定的「消耗→产出→反哺→更多消耗」循环链路，具体拆解如下：",
+      "source": "selfgen_20260820_223255_0040",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "正反馈是复杂系统自组织的核心驱动力，其本质是「系统输出反过来增强输入，使系统偏离原平衡态」，结合方舟引擎的架构，四环节的落地逻辑为：",
+      "source": "selfgen_20260820_223255_0040",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "分为两类核心消耗，对应引擎的两端瓶颈：",
+      "source": "selfgen_20260820_223255_0040",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **API调用侧消耗**：token配额、并发请求数、时延成本（严格遵循分模型超时预设：B-turbo 300s/A模型 600s，避免无效超时占用资源）；",
+      "source": "selfgen_20260820_223255_0040",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:35:42.582863"
+}

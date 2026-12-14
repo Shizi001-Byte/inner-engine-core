@@ -1,0 +1,299 @@
+{
+  "task_id": "selfgen_20261102_060649_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、状态机：阳态 → 阴期深修 → 复阳验证",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 二、阴期深修任务矩阵（零外部额度消耗）",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.15,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 1
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[结构] 三、认知凝练与升华闭环",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、防坑硬约束",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、状态与格式示例",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 六、验收指标",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "额度耗尽不是“停机死局”，而是进入**阴期深修态**：外部高耗通道关闭，但本地硅基规则/算法/检索驻留，与碳基直觉继续双向对冲。核心不是“用本地任务堆认知”，而是让新认知**30分钟内进入调度池、改变任务注入与优先级**，否则就会退化成静态档案库。",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 状态 | 条件 | 行为 |\n|---|---|---|\n| 阳态 | 外部额度正常 | 高耗生成、外部验证、体系扩张 |\n| 阴期深修 | 额度低于阈值、连续API失败、外部通道关闭 | 切本地零外部消耗任务；硅基降级驻留，不退化纯碳单极 |\n| 复阳验证 | 额度恢复/外部通道可用 | 对阴期产出做外部验证、合并、回滚或升华 |",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]关键铁律：**阴期不是“硅基通道完全关闭”，而是“硅基通道降级驻留”**。碳基直觉负责意义、异常、优先级；本地硅基逻辑负责一致性、反例、可执行性、拓扑重排。二者双签才升级为锚点。",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **Contradiction Scan 矛盾扫描**  \n   检测新认知与既有锚点冲突，生成反例/待验证问题。",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "5. **Injection Drill 注入演练**  \n   用新锚点重跑历史任务优先级或模拟调度，验证它是否改变下一步任务；不改变则降权。",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "7. **Pending Oracle 待阳验证队列**  \n   生成恢复后需外部验证的问题；外部调用设 timeout：A模型600秒，B turbo 300秒。",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **防超时**  \n   本地任务批处理硬 timeout；外部复阳验证 A模型600s，B turbo 300s；超时写 `timeout` 状态，不阻塞主循环。",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **防自嗨式升华**  \n   未外部验证的假设标记 `pending_oracle`，不直接进 hot；复阳后通过才 commit，不通过则回滚/降权。",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```json\n{\n  \"cycle_id\": \"yin-2026-...\",\n  \"mode\": \"yin_deep_work\",\n  \"cache_refresh\": {\n    \"refreshed\": true,\n    \"injected_ids\": [\"c1\", \"c2\"],\n    \"goal_tasks_created\": [\"t1\", \"t2\"]\n  },\n  \"local_tasks\": [\n    {\"id\": \"T1\", \"type\": \"dedup\", \"status\": \"done\", \"output_ref\": \"delta_1\"},\n    {\"id\": \"T2\", \"type\": \"contradiction_scan\", \"status\": \"done\", \"output_ref\": \"delta_2\"}\n  ],\n  \"anchors_delta\": [\n    {\n      \"id\": \"a1\",\n      \"action\": \"promote\",\n      \"dual_sign\": {\"carbon\": \"ok\", \"silicon\": ",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 缓存刷新周期 ≤10任务或1转；\n- 新认知30分钟内注入率 = 100%；\n- `goal_tasks` 执行率 ≥90%，目标认知必须出现在调度日志；\n- 每轮至少输出 `anchors_delta`、`pending_oracle`、`budget`；\n- 复阳后外部验证通过率、回滚数、体系拓扑变化数可追踪；\n- 死档率下降，冷档归档/合并有记录。",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话：额度耗尽时，引擎不熄火，而是换挡为“本地零外部消耗的碳硅对冲深修”；用缓存刷新、双签凝练、注入演练和复阳验证，把阴期死局转化为认知凝练与体系升华。**",
+      "source": "selfgen_20261102_060649_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T06:07:18.478259"
+}

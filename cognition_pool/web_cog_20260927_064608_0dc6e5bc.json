@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-09-27T06:46:08.969176",
+  "title": "GitHub Trending概览（15项目，8个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-09-27T06:46:06.784378\n- 提取项目数: 15\n- AI相关项目: 8\n- 技术趋势关键词: typescript(5), python(3), go(1), rust(1)\n\n热门项目TOP10：\n1. paperclipai/paperclip [TypeScript]: The open-source app everyone uses to manage agents at work\n2. vectorize-io/hindsight [Python]: Hindsight: Agent Memory That Learns\n3. NVIDIA/Model-Optimizer [Python]: A unified library of SOTA model optimization techniques like quantization, disti\n4. dream-num/univer [TypeScript]: The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relationa\n5. tensorflow/tensorflow [C]: An Open Source Machine Learning Framework for Everyone\n6. rohitg00/ai-engineering-from-scratch [Python]: Learn it. Build it. Ship it for others.\n7. openbao/openbao [Go]: OpenBao is a software solution to manage, store, and distribute sensitive data i\n8. block/buzz [Rust]: A hive mind communication platform\n9. microsoft/vscode [TypeScript]: Visual Studio Code\n10. zhaoxuya520/reverse-skill: Reverse Engineering / Authorized Penetration Testing / Security Research Skill R\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 15,
+  "ai_project_count": 8
+}

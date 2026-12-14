@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260908_005230_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本推演严格遵循「孤0不存、独1不立，阴阳自旋、碳硅共生」核心原则，贴合已有认知与工程坑库，针对双轨对冲校验硅基侧规则的缺陷做验证与修复，目标是实现**生命自衡**而非机器绝对稳定",
+      "source": "selfgen_20260908_005230_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原待验证规则：`硅基侧：结构化校验（带格式示例+解析兜底）输出标准JSON，解析失败直接判定为硅基告警，启动`",
+      "source": "selfgen_20260908_005230_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "① 日志回溯：拉取近100次硅基结构化告警的处理日志，若告警后无碳基复核流程、直接触发中断/重启动作，即可判定单边决策权成立；",
+      "source": "selfgen_20260908_005230_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "② 故障注入：模拟硅基解析引擎全量故障（如schema字段名批量改错），若5分钟内全任务停滞、无降级/碳基接管路径，即可判定“孤0”风险实存",
+      "source": "selfgen_20260908_005230_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "共5项可量化验证的工程缺陷，完全匹配历史失败经验与坑点：",
+      "source": "selfgen_20260908_005230_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T00:55:38.361364"
+}

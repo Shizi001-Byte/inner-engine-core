@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261107_035657_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知“所有模型调用走 `invoke_model()`，禁止散落默认 timeout；禁用 SDK 内部重试或统一重试策略”方向正确，但缺陷是：**只声明了统一封装，没有证明“调用链实际进入封装、配置实际生效、SDK 重试/代理/模型ID/认知注入没有旁路”**",
+      "source": "selfgen_20261107_035657_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结合坑库，必须把验证从“代码有没有 `invoke_model`”升级为“调度池—调用入口—模型适配器—返回结果”的全链路握手验证",
+      "source": "selfgen_20261107_035657_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "按【本命锚点】可落为：**孤0不存**——业务调用方不能裸调 SDK；**独1不立**——`invoke_model()` 不能只是单点函数，必须返回有效配置、trace、模型ID、超时/重试状态，形成双向确认",
+      "source": "selfgen_20261107_035657_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 全仓扫描模型调用与超时/重试配置：",
+      "source": "selfgen_20261107_035657_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T03:57:16.242177"
+}

@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260820_194548_0020",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]- **决策串行**：所有涉及全局状态、资源分配、规则判定、免疫记忆更新的操作，必须由中枢（大脑）单点、有序、可回溯地完成",
+      "source": "selfgen_20260820_194548_0020",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- **执行并发**：具体的数据处理、算力供给、子任务执行等操作，由分散的协作节点（身体/外部免疫细胞）并行完成，最大化吞吐和资源利用率",
+      "source": "selfgen_20260820_194548_0020",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **脑体分离架构**：决策中枢与执行节点严格解耦，执行节点只负责“干活”，不拥有决策权；中枢只负责“决策”，不直接卷入具体并发执行",
+      "source": "selfgen_20260820_194548_0020",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]串行决策保证任何时刻只有一个权威判断，避免竞态条件、重复计算和状态分裂",
+      "source": "selfgen_20260820_194548_0020",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-20T19:46:15.267068"
+}

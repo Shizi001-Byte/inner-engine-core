@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261026_215534_0028",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**质检边界说明**：未提供最近10转逐转日志与`state.goal_tasks`明细，以下不伪造逐条统计，而以“已有认知锚定 + 坑库预警 + 避坑提醒 + 同类任务失败经验”作为等效样本做复盘质检",
+      "source": "selfgen_20261026_215534_0028",
+      "type": "cog",
+      "density": 0.646,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.99,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若需逐转审计，应补充任务执行日志、认知注入记录、解析失败记录与timeout记录",
+      "source": "selfgen_20261026_215534_0028",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]认知方向基本正确，但“有生于无、以无驭有”的闭环尚未完全打通，主要风险仍是：**认知只进不出、结构化输出不稳定、阳亢堆量而阴面沉淀不足**",
+      "source": "selfgen_20261026_215534_0028",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-10-26T21:56:00.476672"
+}

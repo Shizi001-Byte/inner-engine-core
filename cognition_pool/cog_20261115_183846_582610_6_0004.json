@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261115_183816_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**质检范围**：引擎最近10转认知产出与调度闭环",
+      "source": "selfgen_20261115_183816_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**数据边界**：本次未接入逐转原始日志，不虚构逐转统计；采用已有认知锚定与历史坑库做元复盘",
+      "source": "selfgen_20261115_183816_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**总体判断**：认知方向正确，核心矛盾不在“产出多少”，而在“是否闭环”",
+      "source": "selfgen_20261115_183816_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前最大风险仍是：**认知池只进不出、认知不注入调度、失败不复用**",
+      "source": "selfgen_20261115_183816_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "质检评级：**B+**（方向A，证据B，闭环B-）",
+      "source": "selfgen_20261115_183816_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-15T18:38:46.600642"
+}

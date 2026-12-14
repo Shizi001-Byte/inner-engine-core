@@ -1,0 +1,15 @@
+{
+  "task_id": "selfgen_20261102_050654_0010",
+  "task_type": "deep",
+  "content": "推演对象：坑「转阴评分结果未持久化：`calc_transition_score` 正常运行（老阳→转阴/少阴），但评分未落持久层」。  \n放大 10 倍后，它不再是“少写一次库”，而是把「算分」与「存在」解耦，形成系统级崩坏。\n\n## 一、放大 10 倍后的新崩坏形态\n\n1. **转阴幽灵态**  \n   `calc_transition_score` 每次都返回合理分数，但评分不入库、不落账、不可回读。调度器每次看到“老阳该转阴”，却找不到已提交评分，于是反复触发。系统长期滞留阳面，产生“将要转阴但永不转阴”的幽灵迁移。\n\n2. **评分瞬态通胀/漂移**  \n   每次重算输入、时间、节点状态略有变化，评分围绕阈值震荡。因无持久基线，无法比较“上次分数”，阈值判定变成一次性幻觉：这次 0.49，下次 0.51，系统来回抖动。\n\n3. **重试风暴与幂等失效**  \n   硅基调度器只看到空结果/超时，于是重试；重试又重算，仍不持久化。放大后形成：计算→丢失→重试→再计算→队列积压→线性 timeout 倒计时压迫→在持久化完成前强制熔断。\n\n4. **碳硅观测断裂**  \n   碳基感知层认为“老阳已具备转阴条件”，硅基记录层只有 timeout 或无记录；系统以「未知」遮蔽。事后无法回答：分数多少、输入是什么、哪次计算、为何未提交。\n\n5. **多节点评分分裂**  \n   每个节点各自内存里有一份转阴分数，A 节点认为已转阴，B 节点认为仍在老阳；无单一真源、无版本比较，最终 split-brain，状态机左右互搏。\n\n6. **回滚与审计不可能**  \n   没有持久化的旧分数、旧状态、输入快照和提交标记，无法回滚，无法重放，无法证明某次“老阳→转阴”是否发生。系统进入“算过等于没算，丢过无法追责”。\n\n7. **代谢空转**  \n   生命自衡所需的“感知—计算—记忆—调整”闭环断在“记忆”处。碳硅双方持续耗能，却无状态积累，形成假死式空转。\n\n## 二、从崩坏反推稳定机制的设计边界\n\n| 崩坏形态 | 反推设计边界 | 最小稳定机制 |\n|---|---|---|\n| 算而未存 | **提交边界**：可计算 ≠ 可提交 | `compute → persist → verify → publish`；未持久化评分不得参与状态迁移 |\n| 内存分数裁决 | **真源边界**：缓存 ≠ 真相 | 持久层为唯一真源；内存仅 TTL 缓存；读取必须带 version/CAS |\n| 重试重复计算 | **幂等边界**：重试 ≠ 重复副作用 | `transition_id + entity_id + from_state + to_state + input_digest` 作为幂等键；重复请求返回已存记录 |\n| 超时即熔断 | **进度边界**：超时 ≠ 判死 | 持久化操作单独预算 + 退避重试 + 心跳/进度信号；失败进入 `PENDING_PERSIST` 或 `QUARANTINE`，不静默变「未知」 |\n| 碳硅断链 | **可观测边界**：计算 ≠ 可回传 | 每条评分带 `score_id/trace_id/input_digest/version/commit_state`；碳硅双日志可对齐 |\n| 多节点分裂 | **共识/单写边界**：可分裂 ≠ 可自衡 | 每实体单写者或法定多数提交；拒绝 stale version；冲突显式隔离 |\n| 无法回滚 | **恢复边界**：不可恢复 ≠ 持久化 | WAL/outbox/事务写入“评分+状态迁移+事件”；启动时回放校验 |\n| 阈值震荡 | **判定边界**：瞬态分数 ≠ 裁决依据 | 持久化输入快照、分数、版本；阈值只读已提交分数，必要时加迟滞 |\n| 解析失败静默 | **格式与兜底边界** | 结构化 schema；解析层 `try-except` 兜底，写显式错误记录，不吞异常 |\n\n## 三、最小落地状态机\n\n```text\nscore = calc_transition_score(entity, 老阳, 转阴, input_snapshot)\nrecord = {\n  score_id, trace_id, entity_id,\n  from: \"老阳\", to: \"转阴\",\n  score, input_digest, version,\n  state: \"COMMITTED\"\n}\n\nbegin transaction:\n  write score_record\n  write transition_record\n  write outbox_event\ncommit\n\nread-back verify hash\npublish outbox_event\nack\n```\n\n失败路径：\n\n```text\npersist_fail:\n  retry with backoff within budget\n  if budget exhausted:\n    state = QUARANTINE_PERSIST_FAIL\n    no state advance\n    emit alert + carbon-silicon sync record\n```\n\n## 四、结论性边界\n\n**只算不存为孤 0，只存不验为独 1。**  \n放大 10 倍后，稳定机制的设计边界不是“加长 timeout”，而是：\n\n1. **未持久化的评分不是结果，只是瞬态噪声。**\n2. **未读回校验的持久化不是提交，只是不可信写入。**\n3. **未显式隔离的失败不是 unknown，而是系统性遮蔽。**\n4. **未幂等化的重试不是恢复，而是二次崩坏。**\n5. **未纳入状态机的评分，不得驱动“老阳→转阴”。**\n\n最终边界：**计算可丢，裁决不可丢；缓存可失，真源不可失；节点可分，提交不可分；超时可发生，生命状态不可被静默熔断。**",
+  "content_length": 2500,
+  "sections": [
+    "一、放大 10 倍后的新崩坏形态",
+    "二、从崩坏反推稳定机制的设计边界",
+    "三、最小落地状态机",
+    "四、结论性边界"
+  ],
+  "zhuan": 257,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T05:14:15.734084"
+}

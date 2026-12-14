@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261118_143939_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "2. 空发现返回可预期结构，编排层不创建修复任务，走 `NOOP`",
+      "source": "selfgen_20261118_143939_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 解析层加 `try-except` 兜底，保留原始响应和错误原因",
+      "source": "selfgen_20261118_143939_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-18T14:40:17.035707"
+}

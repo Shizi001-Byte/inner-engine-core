@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260906_042648_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于历史失败经验和坑库预警，对状态文件中的九维计数、任务完成数、认知数进行逻辑一致性审查，当前发现以下潜在问题及检查项：",
+      "source": "selfgen_20260906_042648_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **修复建议**：统一计数规则，审计所有累加操作，确保只增加一次",
+      "source": "selfgen_20260906_042648_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-06T04:27:06.906999"
+}

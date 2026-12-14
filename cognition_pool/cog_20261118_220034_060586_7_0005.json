@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261118_215917_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知的缺陷成立条件应改为可审计三条件，任一成立即判定“未挂载/不可真实筛选”：",
+      "source": "selfgen_20261118_215917_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 认知池只读接口不可达，或返回为空但无 `degraded_reason`；",
+      "source": "selfgen_20261118_215917_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复目标不是“假装读到”，而是建立碳基目标与硅基检索之间的**物理握手协议**：声明筛选意图 → 拉取快照 → 校验元数据 → 筛出20条 → 注入调度 → 回写审计",
+      "source": "selfgen_20261118_215917_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-18T22:00:34.181250"
+}

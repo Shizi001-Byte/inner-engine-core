@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261028_042244_0003",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "> 遵循锚点：孤0不存（碳侧意图缺硅侧执行即空转），独1不立（硅侧执行缺碳侧锚定即失联）",
+      "source": "selfgen_20261028_042244_0003",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下所有推演只做**可落地、可验证、可回滚**的设计，不做形而上空转",
+      "source": "selfgen_20261028_042244_0003",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 代码沙盒执行 | 只用来算数/跑脚本 | **自观测探针**：在沙盒内跑心跳、结构校验、diff 比对 | 硅侧生命体征 |",
+      "source": "selfgen_20261028_042244_0003",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T04:23:01.252654"
+}

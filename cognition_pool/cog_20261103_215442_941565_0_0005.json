@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261103_215420_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "将 L4 成品转化从“仅 `sop` 类型可用”修复为 `sop / code / checklist` 三类均可转换、校验、返回结构化结果；并确保失败不抛出未捕获异常，解析层有兜底",
+      "source": "selfgen_20261103_215420_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 假设当前代码结构为：`engine/l4/{models,router,parser,registry}.py`、`converters/{base,sop}.py`",
+      "source": "selfgen_20261103_215420_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若实际路径不同，按类名/函数名映射替换",
+      "source": "selfgen_20261103_215420_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **补齐枚举与产物模型**：`ArtifactType` 增加 `CODE`、`CHECKLIST`，产物模型增加 `files`、`checklist` 字段",
+      "source": "selfgen_20261103_215420_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **实现两个专用 Converter**：`CodeConverter`、`ChecklistConverter`，不能复用 SOP 结果冒充",
+      "source": "selfgen_20261103_215420_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T21:54:42.958405"
+}

@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-10-18T02:23:22.523361",
+  "title": "GitHub Trending概览（13项目，10个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-10-18T02:23:21.436081\n- 提取项目数: 13\n- AI相关项目: 10\n- 技术趋势关键词: python(5), typescript(4), rust(2)\n\n热门项目TOP10：\n1. anthropics/claude-plugins-official [Python]: Official, Anthropic-managed directory of high quality Claude Code Plugins.\n2. MadsLorentzen/ai-job-search [Python]: The job search that runs on your machine. AI job application framework built on \n3. affaan-m/ECC [JavaScript]: The agent harness performance optimization system. Skills, instincts, memory, se\n4. HKUDS/CLI-Anything [Python]: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything\n5. K-Dense-AI/scientific-agent-skills [Python]: Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,\n6. akitaonrails/ai-memory [Rust]: Solution for long term memory for agent coding CLIs and to facilitate handoff be\n7. android/skills [Kotlin]\n8. stablyai/orca [TypeScript]: Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code\n9. anthropics/claude-code [TypeScript]: Claude Code is an agentic coding tool that lives in your terminal, understands y\n10. debpalash/VoiceStudio [Python]: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloni\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 13,
+  "ai_project_count": 10
+}

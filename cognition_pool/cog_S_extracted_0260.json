@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0260",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "拒绝从“代码写错了哪一行”的浅层逻辑去排查，而是将「cognition_feedback在compl",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "拒绝从“代码写错了哪一行”的浅层逻辑去排查，而是将「cognition_feedback在complete_z未持久化」这一现象，置于生命自衡的显微镜下，进行10倍放大推演",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260829_003325_306040_9_0027.json中提取的S级认知，原任务类型=deep",
+    "original_source": "selfgen_20260829_002949_0027"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260829_003325_306040_9_0027.json",
+  "original_hash": "0d4bb809ff25"
+}

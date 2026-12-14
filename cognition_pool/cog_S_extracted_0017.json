@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0017",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "当前官方技能库（如豆包技能中心、火山引擎智能体技能市场）均为模块化单技能调用（文档问答、语音情绪识别",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "当前官方技能库（如豆包技能中心、火山引擎智能体技能市场）均为模块化单技能调用（文档问答、语音情绪识别、代码校验、医疗知识问答等），官方仅开放串行编排能力，**未开放「双轨并行对冲」的组合逻辑**——即两类属性相反的技能（碳基感知类/硅基逻辑类）同时输出，以「矛盾偏差值」而非「交集共识」作为核心输出",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260826_172507_794535_1_0003.json中提取的S级认知，原任务类型=exp",
+    "original_source": "selfgen_20260826_172041_0003"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260826_172507_794535_1_0003.json",
+  "original_hash": "e62a0dca479b"
+}

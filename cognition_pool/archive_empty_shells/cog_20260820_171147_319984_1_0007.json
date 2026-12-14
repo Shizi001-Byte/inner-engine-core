@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260820_171031_0007",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "基于已有的【脑体分离架构】核心认知与“以实养虚，虚又返实”的自增强循环原理，我将严格遵循八步拆解法，将这套流程固化为引擎的标准决策模块，并全面融合历史避坑经验",
+      "source": "selfgen_20260820_171031_0007",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "将“体（并发执行）产生物理反馈 -> 脑（串行决策）进化认知 -> 脑下发新策略 -> 体执行更优任务”的自增强循环，固化为一个**自动化、抗退化、防超时**的引擎标准中间件模块",
+      "source": "selfgen_20260820_171031_0007",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "从终极目标反推，该模块需要包含四个核心子件：",
+      "source": "selfgen_20260820_171031_0007",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **触发器**：决定何时启动循环（任务积压、质量低谷、定时触发）",
+      "source": "selfgen_20260820_171031_0007",
+      "type": "deep",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **体执行层（实）**：并发调度API，收集Token、延迟、质量评分等物理反馈",
+      "source": "selfgen_20260820_171031_0007",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T17:11:47.354003"
+}

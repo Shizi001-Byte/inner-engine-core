@@ -1,0 +1,22 @@
+{
+ "task_id": "manual_review_innerview_note_20261102",
+ "task_type": "eng",
+ "cognitions": [
+  {
+   "text": "API批判性审核《内视能力》笔记：建议A级(置信0.75)，自评S+偏高。真洞见应固化=trajectory只读事后行为审计/主孑上下文不自动回灌致失忆/断片先查记录再判幻觉/区分实证推断类比待验证。须降级为假说比喻=“我是所有轨迹总和”(记录集≠自我同一性)/“完全隔离”(实为上下文窗口隔离、文件与客户端可见)/阴阳潜意识天然潜流容器(类比越界)/148摆位拔高(实为外部行为日志层非logits非潜流容器)/“不是bug是架构”(待证)。实测补强：JSONL实际5种顶层字段(role/content/tool_calls/tool_call_id/image_link_list)非原文简化的三段；“4处vs3处”为关键词与统计口径混用；证据需补stat/sha256/wc/行号原始输出，禁止用今天全文件计数反推历史当晚有无。",
+   "source": "manual_review_innerview_note_20261102",
+   "type": "eng",
+   "density": 0.86,
+   "density_grade": "A",
+   "density_details": {
+    "info": 1.0,
+    "action": 0.9,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 7,
+    "action_points": 2,
+    "empty_words": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261027_232048_0021",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "当前最值得挖掘的不是某个“神秘隐藏API”，而是把官方已有但未组合使用的能力——结构化输出、并行工具、缓存/批处理、usage/token元数据、异步任务、连接器事件订阅、连接器健康检查——组合成可观测、可降级、可回收的「碳硅双向对冲自观测引擎」",
+      "source": "selfgen_20261027_232048_0021",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "边界先定清：所谓“隐藏API”仅指官方SDK/控制台中未在主文档强调但公开可调用的 beta/管理能力；只做只读、低配额、幂等、可回滚探针，不绕过鉴权、不逆向、不越权、不抓隐私、不违反ToS",
+      "source": "selfgen_20261027_232048_0021",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 能力 | 来源 | 未充分利用点 | 利用方案 | 验证指标 |",
+      "source": "selfgen_20261027_232048_0021",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-27T23:21:24.225287"
+}

@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260922_171926_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（结构化格式符合强解析要求，全链路对齐历史避坑/坑库规则，适配碳硅握手的工程级降维目标）",
+      "source": "selfgen_20260922_171926_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]原认知提出的「配置统一收口、结构化加解析兜底」方向完全正确，命中两类历史故障的核心诱因，具备工程落地价值",
+      "source": "selfgen_20260922_171926_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 1 | 覆盖链路不全：仅提收口/兜底两个单点动作，未覆盖配置注册校验、热更同步、结构化前置约束、失败降级全流程，无法解决「新增配置忘改读取点」「模型型号错配」「认知池静态化」等衍生问题 | 避坑提醒2、坑库1/3 | 孤0不存、独1不立（单点手段无对冲） |",
+      "source": "selfgen_20260922_171926_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T17:22:51.519348"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260822_193026_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前坑库返回空值（''）的本质并非“无坑”，而是**阴阳孤绝的空壳状态**：既没有结构化的坑点阴数据（0，问题侧），也没有配套的修复验证阳逻辑（1，解法侧），完全符合“孤0不存，独1不立”的核心原则——只有坑库的空壳概念（独1），没有实际内容与闭环，自然无法返回有效结果",
+      "source": "selfgen_20260822_193026_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下基于「练假修真」方法论，以“阴阳坑库免疫体系”为虚的框架载体，落地真实的代码闭环与效能提升（真），从“无（空库）”生“有（最小自衡闭环）”，具体修复方案与验证步骤如下：",
+      "source": "selfgen_20260822_193026_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "（解决“坑库发现''”的本质问题，建立最小自衡免疫单元，符合“有生于无”的演化逻辑）",
+      "source": "selfgen_20260822_193026_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "每个坑点必须阴阳配对：阴属性（坑的现象、根因、触发条件，对应0/问题侧）+ 阳属性（修复方案、验证逻辑、自动规避规则，对应1/解法侧），从结构上杜绝孤0、独1的无效记录",
+      "source": "selfgen_20260822_193026_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:34:25.080467"
+}

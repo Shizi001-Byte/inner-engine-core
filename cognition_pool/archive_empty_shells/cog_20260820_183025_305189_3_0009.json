@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_182853_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程API调用（A模型600s/B模型300s） -> 串行后处理”的链路核心矛盾，设计**不依赖外部守护进程的引擎崩溃自动恢复机制**",
+      "source": "selfgen_20260820_182853_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_191524_149235_4_0021.json"
+    },
+    {
+      "text": "该方案以「内部心跳 + 状态机原子化锁 + 断点续跑」为核心，将生物稳态规则引入工程容灾系统",
+      "source": "selfgen_20260820_182853_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不依赖外部进程，引擎在主循环外挂载一个独立的高优先级协程/线程，负责向本地或共享的原子文件/SQLite-WAL写入时间戳",
+      "source": "selfgen_20260820_182853_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **存活判定**：引擎重启时，对比当前时间与心跳时间戳，若差值 > 阈值（如30秒），则判定上次为非正常退出（崩溃）",
+      "source": "selfgen_20260820_182853_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **状态校验**：心跳写入时同步附带当前正在执行的 `task_id` 和 `pipeline_stage`",
+      "source": "selfgen_20260820_182853_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T18:30:25.338886"
+}

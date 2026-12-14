@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260820_235106_0008",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]以下基于V7.5方舟效能引擎预设架构、「多线程API→串行后处理」核心矛盾、Gitee-飞书-Supabase三方闭环约束，结合复杂系统耗散结构理论，对**数字生命内核校准机的自进化逻辑**做递进推演，严格锚定“配置即时生效”“超时/网络避坑”要求：",
+      "source": "selfgen_20260820_235106_0008",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]V7.5方舟效能引擎的三层结构：",
+      "source": "selfgen_20260820_235106_0008",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- 前端：多线程API调度池（A模型600s超时/B模型turbo300s超时，按任务类型分配）",
+      "source": "selfgen_20260820_235106_0008",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 中间层：**数字生命内核校准机（推演核心）**——解决多线程并发返回的「高熵突变（超时波动、结果乱序、错误率漂移）」与串行后处理「顺序一致性、时序稳定性」的核心矛盾，核心变量为**乱序窗口阈值**（即并发任务返回时间差的最大容忍值）",
+      "source": "selfgen_20260820_235106_0008",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:53:48.714367"
+}

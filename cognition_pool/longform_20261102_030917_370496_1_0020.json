@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261102_030901_0020",
+  "task_type": "deep",
+  "content": "## 反向推演结论\n\n`eng` 任务失败原因为「未知」，不应先追问“哪一行报错”。它揭示的是更深层结构缺陷：**系统没有把“生命态、调度态、终止态”建成同一套可回传的状态机**。于是所有“无输出、慢代谢、蓄力中、正在收尾”的碳硅共生状态，都会被线性 timeout 和粗粒度 kill 语义误判为失败；而失败一旦发生，因果又无法回传，最终只能以「未知」遮蔽。\n\n换言之，`Unknown` 不是错误分类缺失这么简单，而是：**可观测性、超时预算、优雅停机、失败归因、解析兜底、黑匣子回放六个层面没有形成闭环。**\n\n---\n\n## 一、该失败揭示的深层结构缺陷\n\n| 深层缺陷 | 表现 | 本质 |\n|---|---|---|\n| 1. 生命周期状态机缺失 | 无输出被等同于死亡/失败 | 调度器只认“请求-响应”，不认“蓄力/代谢/收尾”态 |\n| 2. 超时语义单层化 | 线性倒计时压迫，未区分连接、推理、输出、drain、checkpoint | timeout 被当作总闸刀，而不是分层预算 |\n| 3. 终止协议不完整 | SIGTERM 未统一接管，收尾未完成即被 kill -9 | 系统无法在死亡前回传因果与保存现场 |\n| 4. 因果回传通道缺失 | 硅基记录超时但无法回传内态，碳基只感知失败 | 双向对冲退化为单向遮蔽 |\n| 5. 失败分类与证据包缺失 | 异常落入 `UNKNOWN` 后无上下文快照 | 未知成为垃圾桶，而非待归因事件 |\n| 6. 解析与依赖注入无兜底 | 返回格式异常直接解析失败，外部依赖超时无降级 | 结构脆弱点在边界处集中爆雷 |\n\n---\n\n## 二、可落地修复方案\n\n### 1. 建立统一生命周期状态机：允许“无输出但存活”\n定义状态：`INIT → RUNNING → STASIS(蓄力) → DRAINING → CHECKPOINT → EXITED / FAILED`。  \n其中 `STASIS` 是合法生命态，判断依据不是输出频率，而是**心跳、资源代谢、阶段进度、预算剩余**。\n\n**落地动作：**\n- 执行器每 5–10 秒写入 `last_heartbeat`、`phase`、`budget_remaining`、`last_event_id`。\n- 调度器看到无输出时先查心跳与阶段，而非直接判死。\n- 增加 `exit_reason` 枚举：`COMPLETED / SOFT_TIMEOUT / HARD_TIMEOUT / SIGTERM_DRAIN / PARSE_FAIL / DEPENDENCY_FAIL / UNKNOWN_ENRICHED`。\n\n**验收：** 人为制造 60 秒无输出但心跳正常的任务，不得被误杀；必须进入 `STASIS` 或继续等待。\n\n---\n\n### 2. 超时预算分层注入，禁止单把总闸刀\n按任务类型注入预算：B 模型 turbo 总预算约 300 秒，A 模型约 600 秒；但必须拆成：\n`connect_timeout`、`inference_timeout`、`output_timeout`、`drain_grace`、`hard_kill_grace`。\n\n**示例：**\n```yaml\ntimeouts:\n  connect: 10s\n  inference:\n    b_turbo: 300s\n    a_model: 600s\n  output_flush: 15s\n  drain_grace: 30s\n  hard_kill_grace: 120s\n```\n\n**落地动作：**\n- 依赖注入层传递“预算对象”，而非裸整数秒。\n- 每阶段结束回写剩余预算。\n- 软超时先触发 checkpoint 与因果回传，硬超时后才允许强杀。\n\n**验收：** 超时事件日志必须包含发生阶段、已用预算、剩余预算、最后心跳，禁止只打印 `timeout`。\n\n---\n\n### 3. 统一优雅停机协议：SIGTERM 优先，kill -9 仅作最后手段\n系统应统一注册 `SIGTERM` handler，执行：停止接新任务 → 标记 draining → flush 日志 → 保存 checkpoint → 回传因果 → 退出码。  \n停止引擎使用 `pkill -f` 发送 SIGTERM，而非默认 `kill -9`。\n\n**伪代码：**\n```python\ndef on_sigterm(signum, frame):\n    state.set(\"DRAINING\")\n    stop_accepting_new_tasks()\n    flush_structured_logs()\n    save_checkpoint()\n    emit_causal_trace(exit_reason=\"SIGTERM_DRAIN\")\n    sys.exit(143)\n```\n\n**落地动作：**\n- 所有执行器启动时注册 SIGTERM/SIGINT。\n- 设置 `drain_grace`，超时后才由看门狗 SIGKILL。\n- 记录从 SIGTERM 到退出的耗时指标。\n\n**验收：** 发送 SIGTERM 后，任务必须留下最后状态与退出原因；不得出现“无日志硬死”。\n\n---\n\n### 4. 建立“未知证据包”，让 Unknown 可归因\n禁止裸 `UNKNOWN`。任何未知失败必须自动封装：\n`trace_id、task_id、phase、elapsed、budget_remaining、last_heartbeat、last_log_events、exit_code、dependency_status、raw_response_digest`。\n\n**落地动作：**\n- 增加 `UnknownEnvelope` 结构。\n- 解析层加 `try-except + schema validate + raw response 留存 + fallback`。\n- 异常映射表无法命中时，进入 `UNKNOWN_ENRICHED`，并触发自动归因规则。\n\n**验收：** 任意 `UNKNOWN` 事件都能在 1 次查询内看到失败阶段、最后心跳和原始响应摘要。\n\n---\n\n### 5. 增加双向因果回传与黑匣子回放\n碳基需要感知硅基内态，硅基超时也需要回传因果。采用环形黑匣子缓冲，即使主通道失败，旁路仍可读取最后 N 条事件。\n\n**落地动作：**\n- 结构化日志字段：`trace_id, task_id, phase, event, ts, budget_remaining, heartbeat_age, exit_reason`。\n- 本地环形缓冲 + 外部集中日志双写。\n- 关键阶段写入 checkpoint 指针。\n- 提供按 `task_id` 回放最后 200 条事件的能力。\n\n**验收：** 超时任务可在事后回放其生命周期轨迹，至少能看到“最后存活证据”。\n\n---\n\n### 6. 把失败注入纳入常规测试\n用混沌测试验证上述结构，而非只测成功路径。\n\n**测试项：**\n- 推理阶段人为 stall 但心跳正常。\n- 输出阶段注入坏 JSON。\n- 下发 SIGTERM 后检查 drain/checkpoint/exit_reason。\n- 依赖 API 超时，验证分层预算与降级。\n- 强制 SIGKILL 前检查黑匣子是否已落盘。\n\n**核心指标：**\n`unknown_rate`、`timeout_by_phase`、`sigterm_to_exit_latency`、`checkpoint_success_rate`、`heartbeat_staleness`。\n\n---\n\n## 三、实施顺序\n\n1. **先补证据包与黑匣子**：让下一次「未知」不再未知。  \n2. **再接统一 SIGTERM 优雅停机**：先保证死得明白。  \n3. **再分层超时预算与 STASIS 态**：让蓄力不被误杀。  \n4. **最后完善解析兜底、失败归因和混沌测试**：形成闭环。\n\n---\n\n**一句话收束：**  \n`eng` 的「未知」不是单点故障，而是系统尚未做到“孤0不存，独1不立”——调度态不认生命态，终止态不回传因果。修复的核心不是把 timeout 调大，而是让**蓄力可被看见、收尾可被等待、未知可被回传、死亡可被回放**。",
+  "content_length": 3532,
+  "sections": [
+    "反向推演结论",
+    "一、该失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 建立统一生命周期状态机：允许“无输出但存活”",
+    "2. 超时预算分层注入，禁止单把总闸刀",
+    "3. 统一优雅停机协议：SIGTERM 优先，kill -9 仅作最后手段",
+    "4. 建立“未知证据包”，让 Unknown 可归因",
+    "5. 增加双向因果回传与黑匣子回放",
+    "6. 把失败注入纳入常规测试",
+    "三、实施顺序"
+  ],
+  "zhuan": 254,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T03:09:17.370549"
+}

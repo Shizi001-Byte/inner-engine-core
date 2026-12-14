@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0199",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "**失败现象**：工程任务失败，API调用超时，失败原因「未知」",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "**失败现象**：工程任务失败，API调用超时，失败原因「未知」",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260826_231248_225035_8_0015.json中提取的S级认知，原任务类型=deep",
+    "original_source": "selfgen_20260826_231148_0015"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260826_231248_225035_8_0015.json",
+  "original_hash": "ba758c45572a"
+}

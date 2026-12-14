@@ -1,0 +1,144 @@
+{
+  "task_id": "selfgen_20261119_122226_0026",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 1. 十倍放大后的新现象",
+      "source": "selfgen_20261119_122226_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 从崩坏形态反推稳定机制设计边界",
+      "source": "selfgen_20261119_122226_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 止血修复要点",
+      "source": "selfgen_20261119_122226_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 结构化输出示例（可直接解析）",
+      "source": "selfgen_20261119_122226_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以【孤0不存，独1不立】为锚：该坑的本质不是“少搜一个目录”，而是把**可见域**误当**存在域**。放大10倍后，系统会从“漏搜”质变为“本体论错误”：看不见即不存在，不存在即重建，重建即破坏循环。以下为放大推演与边界反推。",
+      "source": "selfgen_20261119_122226_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 放大维度 | 新现象 | 崩坏形态 |\n|---|---|---|\n| 搜索域教条化 | 所有探针默认只扫 `/home/user`，`/sandboxdata` 被系统性判空 | 路径原教旨主义：观察域=世界全域 |\n| 不存在先验化 | 一次漏搜后，后续只做“确认不存在”的搜索，不再证伪 | 认知闭环：搜索即证明不存在 |\n| 重建风暴 | 误判引擎不存在→启动新实例→端口冲突、双写、脑裂、误回收 | 以机器稳定压制生命自衡 |\n| 权限误判 | `EACCES`、未挂载、命名空间隔离被当作“没有引擎” | 不可见与不存在混同 |\n| 跨实例污染 | 错误结论写入认知锚定，后代实例继承盲区 | 教条跨实例繁殖 |\n| 墓碑缺失 | 误杀后无快照、无日志、无覆盖域记录 | 寂灭循环断链，毁灭失去记忆 |\n| 告警雪崩 | 反复告警“引擎不存在”，触发重试/重建/删除风暴 | 重试无退避，告警无覆盖缺口 |\n| 操作越界 | 在未确认前 `kill -9`、删除沙盒卷、越过隔离边界 | 把“不可判定”当“可清除” |",
+      "source": "selfgen_20261119_122226_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **观察边界**：搜索域不得默认单一路径。至少覆盖 `/home/user`、`/sandboxdata`、挂载点、进程 `cwd`、容器卷、环境变量声明路径、临时/内存文件系统；未覆盖项必须显式列出。\n2. **判定边界**：“不存在”只能是覆盖域内多源验证均阴性且无不可判定项。否则输出“不可判定”，不是“不存在”。\n3. **证据边界**：存在性判断需交叉文件系统、进程表、端口、cgroup、日志、IPC、mountinfo、符号链接/inode。单证据不构成否定。\n4. **权限边界**：严格区分 `ENOENT`、`EACCES`、未挂载、命名空间不可见。权限不足/隔离不可见→升级为不可判定，禁止越界补搜或删除。\n5. **操作边界**：未判定前禁止 `kill -9`、删除、重建。默认先观察→快照/墓碑→`SIGTERM`→按生命周期回收；异常保留可回溯证据。\n6. **记忆边界**：任何“不存在”结论写入锚定前，必须附覆盖范围、置信度、时间戳、检查项、反证记录、未覆盖路径。跨实例继承需二次复核。\n7. **告警边界**：重试退避、熔断、去重；告警必须附“覆盖缺口”，不",
+      "source": "selfgen_20261119_122226_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.678,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.6,
+        "action": 0.538,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 7,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```json\n{\n  \"pit\": \"只搜/home/user不搜/sandboxdata，反复声称引擎不存在\",\n  \"amplification\": \"10x\",\n  \"core_shift\": \"可见域被误当存在域，漏搜质变为本体论错误\",\n  \"new_phenomena\": [\n    \"路径原教旨主义\",\n    \"不存在先验化\",\n    \"重建风暴与脑裂\",\n    \"权限不可见误判为不存在\",\n    \"跨实例认知污染\",\n    \"墓碑缺失导致循环断链\",\n    \"告警雪崩与重试风暴\",\n    \"未判定前越界清理\"\n  ],\n  \"collapse_forms\": [\n    \"搜索即证明不存在\",\n    \"不可判定被当作可清除\",\n    \"机器稳定压制生命自衡\",\n    \"寂灭循环失去记忆\"\n  ],\n  \"design_boundaries\": [\n    \"观察域必须显式声明并覆盖沙盒域与挂载域\",\n    \"不存在需多源阴性且无不可判定项\",\n    \"权限不足与未挂载不得判为不存在\",\n    \"未判定前禁止kill -9/删除/重建\",\n  ",
+      "source": "selfgen_20261119_122226_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.8,
+        "action": 0.087,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-19T12:22:55.550307"
+}

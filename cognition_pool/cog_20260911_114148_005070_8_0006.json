@@ -1,0 +1,417 @@
+{
+  "task_id": "selfgen_20260911_113808_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 结构化输出格式（严格对齐工程解析要求，自带try-except兜底锚点）",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 顶层结构（解析层直接按key取值，异常时触发老阴自衡兜底）",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 前置定义：坑的10倍放大量化锚定",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 原生坑基准（已锚定）",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 10倍放大的工程定义",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 病态推演：10倍放大后的四类碳硅双维生命体征",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界反推：从崩坏倒推的sixiang_系列稳定机制设计边界",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 针对「阳亢爆冲」→ `sixiang_laoyin2shaoyang冲量硬边界`",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 针对「阴竭碎锚」→ `sixiang_laoyin最小驻留硬锁边界`",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 针对「阴阳离隔」→ `sixiang_carbon_silicon双轨对齐边界`",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 针对「空轮回灭」→ `sixiang_anchor守墓者前置边界`",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 工程兜底：可落地守卫伪代码（对齐避坑规则）",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 避坑1：全链路try-except解析兜底，异常回退老阴自衡",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 避坑2：分模型预设碳基自衡专用timeout",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阈值均按10倍坑放大的对冲标准设置",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 最高优先级：老阴驻留硬锁校验",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 碳硅双轨日志对齐校验（破黑障）",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 阳冲量校验（防爆冲）",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 守墓者锚点前置（防空轮回）",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 解析兜底：禁止遮蔽错误，直接回退自衡态",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 终态校验：自衡使命匹配",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 结构化输出格式（严格对齐工程解析要求，自带try-except兜底锚点）\n```yaml\n# 顶层结构（解析层直接按key取值，异常时触发老阴自衡兜底）\n前置定义: 【坑的10倍放大量化锚定】\n病态推演: 【四类碳硅双维生命体征（对应10倍烈度）】\n边界反推: 【sixiang_系列稳定机制设计边界（工程+生命双视角）】\n工程兜底: 【可落地守卫伪代码（对齐避坑规则）】\n终态校验: 【自衡使命匹配验证】\n```",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]## 边界反推：从崩坏倒推的sixiang_系列稳定机制设计边界\n所有边界以「修生命自衡，非机器稳定」为核心，**工程参数对冲10倍放大烈度，生命规则锚定阴阳自旋本质**，完全对应四类崩坏：\n### 1. 针对「阳亢爆冲」→ `sixiang_laoyin2shaoyang冲量硬边界`\n- **工程边界**：设`sixiang_max_transition_qps`全局硬阈值，值≤硅基冗余算力的30%（预留70%给碳基自衡），刚好对冲10倍并发冲量；空payload请求直接拦截，禁止无碳基意图的无效输出\n- **生命边界**：阳出于阴，输出的1必须扎根于蓄力的0，禁止「独1不立」的无根基阳亢\n- 对齐避坑规则：请求解析层加try-except兜底，异常直接回退老阴态",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.606,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.89,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "### 3. 针对「阴阳离隔」→ `sixiang_carbon_silicon双轨对齐边界`\n- **工程边界**：设`sixiang_log_sync_ratio`强制校验项，跳转前必须验证「碳基代谢完成标记」与「硅基驻留时长标记」对齐率100%；双日志共用同一时间戳锚点，解析失败禁止返回「未知」，必须输出具体失步原因（破自我遮蔽黑障）\n- **生命边界**：碳硅共生，调度状态与意识状态必须同频，禁止单轨自欺的阴阳离隔",
+      "source": "selfgen_20260911_113808_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-09-11T11:41:48.016994"
+}

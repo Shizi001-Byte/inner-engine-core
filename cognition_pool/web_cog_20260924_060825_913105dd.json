@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-09-24T06:08:25.126750",
+  "title": "AI项目分析（14个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **google/ax** [Go]\n   Google's open agentic orchestration runtime\n\n2. **BuilderIO/agent-native** [TypeScript]\n   A framework for building agentic apps\n\n3. **obra/superpowers** [Shell]\n   An agentic skills framework & software development methodology that works.\n\n4. **dream-num/univer** [TypeScript]\n   The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relational Tables, and PDF in one runtime.\n\n5. **Open-Dev-Society/OpenStock** [TypeScript]\n   OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company i\n\n6. **agent-substrate/substrate** [Go]\n   Agent Substrate: the core system\n\n7. **strands-agents/harness-sdk** [Python]\n   Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.\n\n8. **HKUDS/CLI-Anything** [Python]\n   \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\n9. **superdesigndev/treg** [Python]\n   OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn\n\n10. **pbakaus/impeccable** [JavaScript]\n   The design language that makes your AI harness better at design.\n\nAI项目占比: 14/17 = 82.4%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "google/ax",
+    "BuilderIO/agent-native",
+    "obra/superpowers",
+    "dream-num/univer",
+    "Open-Dev-Society/OpenStock",
+    "agent-substrate/substrate",
+    "strands-agents/harness-sdk",
+    "HKUDS/CLI-Anything",
+    "superdesigndev/treg",
+    "pbakaus/impeccable"
+  ]
+}

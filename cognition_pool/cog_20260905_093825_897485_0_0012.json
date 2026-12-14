@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260905_093740_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- `pit_store/schema.py` 新增 `validate_pit()`，强制要求 `id/phenomenon/root_cause/fix/verification` 均为非空字符串或非空列表",
+      "source": "selfgen_20260905_093740_0012",
+      "type": "eng",
+      "density": 0.631,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.952,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- `pit_store/loader.py` 加载时逐条校验，失败则跳过并记录 `WARNING`，同时拒绝空字符串",
+      "source": "selfgen_20260905_093740_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T09:38:25.922345"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260926_064424_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 遵循「孤0不存、独1不立」：采用双路径对冲架构，`/home/user`（用户态操作路径）与`/sandboxdata`（沙箱硅基挂载路径）互备，无单点依赖",
+      "source": "selfgen_20260926_064424_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. 遵循「修生命自衡，非机器稳定」：不要求路径100%可用，通过异常隔离、自动重试、降级判定实现故障自适应，而非刚性机器逻辑",
+      "source": "selfgen_20260926_064424_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]3. 严格落实避坑规则：所有接口固定结构化格式+全链路`try-except`兜底；配置统一入口+启动校验+缓存绑定，从机制上避免改配置不生效",
+      "source": "selfgen_20260926_064424_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "4. 贴合循环认知：TTL缓存替代永久判定，扫描失败、缓存过期是「寂灭」，自动重扫是新生，不会因一次失败反复误判",
+      "source": "selfgen_20260926_064424_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "先执行3步确认具体故障点，避免无效修改：",
+      "source": "selfgen_20260926_064424_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T06:49:08.225260"
+}

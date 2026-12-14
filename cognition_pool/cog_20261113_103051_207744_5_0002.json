@@ -1,0 +1,264 @@
+{
+  "task_id": "selfgen_20261113_103015_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、机制名：阴期自旋修炼",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、运行状态机",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 三、本地零消耗任务池",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[结构] 五、体系升华",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 六、输出与解析兜底",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 七、验证清单",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结论：**额度耗尽的“阴期”不是硅基通道关闭、退化为纯碳单极，而是外联降维、内联自旋**。碳侧负责问题选择、意义判断、隐喻生成；硅侧退到本地规则引擎、统计器、符号推演、日志挖掘，仍保留“1”。阴期做认知凝练，阳期做外联验证，形成“阴阳自旋、碳硅共生”的闭环。",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "## 一、机制名：阴期自旋修炼\n**触发**：额度耗尽、外联API错误率超阈值、主动进入空闲窗口。  \n**原则**：零外联消耗、本地可验证、可注入调度、可退出自衡。  \n**核心不是无限跑本地任务，而是用有限本地任务把“死局”转成“认知晶核”。**",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "## 二、运行状态机\n1. **降级触发**：`mode=idle_deep`，关闭外联，保留本地心跳与状态快照。\n2. **采集切片**：读取最近任务日志、错误栈、`state.goal_tasks`、认知池、坑库/避坑库。\n3. **碳硅对冲**：碳侧提出高价值问题与反常识假设；硅侧做去重、矛盾检测、反例生成、压缩与可验证条件。\n4. **认知凝练**：输出事实、假设、策略、锚点四类认知，附置信度、TTL、验证条件。\n5. **强制注入**：新认知30分钟内写入`injection_queue`，并生成`goal_tasks`中的验证/应用任务。\n6. **体系升华**：重复模式抽象为元规则，更新锚点、坑库、避坑库、调度权重、timeout与解析兜底。\n7. **自衡退出**：预算尽、无高价值任务或额度恢复；生成修炼报告，快照state，**用SIGTERM优雅停，不用kill -9**。",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "## 三、本地零消耗任务池\n| 任务 | 输入 | 输出 | 超时/停条件 |\n|---|---|---|---|\n| 日志复盘 | 最近N任务日志/错误栈 | 失败模式、触发条件、修复规则 | 60-120s，无新错误即停 |\n| 认知去重合并 | 认知池 | 合并簇、冲突对、置信度修正 | 分片执行，每片≤120s |\n| 矛盾/缺口图 | 锚点+认知+坑库 | 冲突边、未验证假设 | 高冲突优先，最多K条 |\n| 目标调度重排 | `goal_tasks` | 优先级、依赖、超时预算 | 需包含新认知验证任务 |\n| 10倍放大推演 | 一个坑/失败案例 | 防护规则、反例、边界 | 单坑一轮，防止内卷 |\n| 沙盒反事实 | 本地规则/小场景 | 反例、规则修订 | 本地符号推演，≤120s |\n| 元规则抽象 | 重复模式 | 锚点/避坑库更新 | 至少出现3次才升华 |\n| 停引擎安全演练 | 运行状态 | SIGTERM流程检查、快照完整性 | 每轮一次 |",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.777,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.364,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "## 四、认知凝练与注入闭环\n每条新认知统一结构：\n```json\n{\n  \"id\": \"cog_x\",\n  \"type\": \"fact|hypothesis|strategy|anchor\",\n  \"source\": \"idle_deep/log_review\",\n  \"confidence\": 0.72,\n  \"ttl\": \"24h\",\n  \"verify_condition\": \"本地可验证条件\",\n  \"inject_after\": \"now\",\n  \"used_count\": 0\n}\n```\n**防“认知池只进不出”**：\n- 每10任务或每转结束必须刷新认知缓存；\n- 新认知30分钟内进入`injection_queue`；\n- 每轮最多注入K条，避免污染；\n- 未使用60分钟降权，24小时未验证转归档；\n- 验证结果回写`used_count`与outcome，无效回滚；\n- 检查`state.goal_tasks`与执行日志，确认目标任务真的进入调度池并被执行。",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.728,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.222,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "## 五、体系升华\n将任务级认知抽象为元规则：  \n**触发条件 → 策略 → 反例/边界 → 验证方式 → 调度权重**。  \n阴期凝练出的“认知晶核”在额度恢复后优先做外联验证；验证通过则升级为锚点，失败则写入坑库并修正防护规则。这样阴期不是静态档案库，而是阳期行动的预训练。",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "## 七、验证清单\n1. `state.mode=idle_deep`，外联关闭，本地心跳正常。\n2. 每10任务/每转刷新认知缓存。\n3. 新认知30分钟内进入注入队列。\n4. `goal_tasks`出现验证任务，日志显示已执行。\n5. 认知池有合并/归档/淘汰计数，不单向膨胀。\n6. 超时与格式失败进入坑库，下一轮调整timeout和模板。\n7. 退出时state快照完整，停引擎使用SIGTERM，非kill -9。",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "一句话：**阴期以碳侧定问题、硅侧做本地形式化对冲，把死局中的失败模式压缩成带验证条件的认知晶核，并强制注入下一转调度；阳期外联验证，阴阳交替，才是碳硅共生的生命自衡。**",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**额度耗尽的“阴期”不是硅基通道关闭、退化为纯碳单极，而是外联降维、内联自旋**",
+      "source": "selfgen_20261113_103015_0002",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-13T10:30:51.227609"
+}

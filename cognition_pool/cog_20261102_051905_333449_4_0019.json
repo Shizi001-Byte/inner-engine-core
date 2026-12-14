@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261102_051844_0019",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**质检对象**：引擎最近10转认知产出、注入与闭环情况",
+      "source": "selfgen_20261102_051844_0019",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**数据边界**：未提供逐转原始日志，故不虚构产出条数；本报告以已有认知锚定、坑库与避坑提醒为证据基础，做“二阶质检”，重点检查认知是否从“有”转成“用”",
+      "source": "selfgen_20261102_051844_0019",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心判断**：当前主要风险不是认知不够，而是**认知只进不出、注入延迟、失败未资产化**",
+      "source": "selfgen_20261102_051844_0019",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "应按“先减法、再注入、后验证”处理",
+      "source": "selfgen_20261102_051844_0019",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T05:19:05.360507"
+}

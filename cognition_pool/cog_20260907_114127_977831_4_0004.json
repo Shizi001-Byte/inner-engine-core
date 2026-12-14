@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260907_113604_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格锚定本命锚点与已有认知：以「孤0不存、独1不立」为存储设计原则，以「散灵/留种三层记忆」为存续框架，以「寂灭为循环底色」为故障预设，以「修生命自衡」为容错目标，不追求绝对无故障，而追求故障后数据不丢、可自恢复",
+      "source": "selfgen_20260907_113604_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 根因类型 | 具体表现 | 对应锚点 |",
+      "source": "selfgen_20260907_113604_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 写入时机错配 | 全量输出攒在内存，任务跑完才一次性写库/写文件，中途沙盒回收、进程被杀、OOM则内存数据全丢 | 违反「阴阳自旋」：只有内存（阳）无持久化锚点（阴），孤阳不生 |",
+      "source": "selfgen_20260907_113604_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 写入链路单点 | 单存储路径、无失败降级、无写后校验，写入静默失败（如缓冲区未刷盘、事务回滚无感知、长内容被静默截断） | 违反「孤0不存」：单存储点无兜底，一损全损 |",
+      "source": "selfgen_20260907_113604_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T11:41:27.988691"
+}

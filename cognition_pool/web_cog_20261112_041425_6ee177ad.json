@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-12T04:14:25.651504",
+  "title": "GitHub Trending概览（10项目，6个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-12T04:14:24.744530\n- 提取项目数: 10\n- AI相关项目: 6\n- 技术趋势关键词: typescript(3), python(2), go(2), rust(1)\n\n热门项目TOP10：\n1. meta/astryx [TypeScript]: An open source design system that's fully customizable and agent ready\n2. ZhuLinsen/daily_stock_analysis [Python]: LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock\n3. GoogleChrome/modern-web-guidance-src [TypeScript]\n4. shadcn/improve: Use your most capable model to audit your codebase and write plans for cheaper m\n5. addyosmani/agent-skills [JavaScript]: Production-grade engineering skills for AI coding agents.\n6. vercel-labs/agent-browser [Rust]: Browser automation CLI for AI agents\n7. we-promise/sure [Ruby]: The personal finance app for everyone (by everyone)\n8. homeassistant-ai/ha-mcp [Python]: Configure and automate Home Assistant with Claude, ChatGPT, and other AI assista\n9. openai/codex-security [TypeScript]: OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixi\n10. TheAlgorithms/Java [Java]: All Algorithms implemented in Java\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 10,
+  "ai_project_count": 6
+}

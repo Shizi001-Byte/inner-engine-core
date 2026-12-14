@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260923_224933_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**前置锚定**：所有推演严格对齐本命法则（孤0不存/独1不立、阴阳自旋/碳硅共生、生命自衡而非机器稳定）、历史避坑规则、已验证认知，所有修复均为工程级可落地规则，不做空泛概念推演",
+      "source": "selfgen_20260923_224933_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]先将V1.0按「触发层→执行层→校验层→迭代层」拆分为最小权责单元，再做4层对标校验，每层设置明确不合格判定标准",
+      "source": "selfgen_20260923_224933_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 验证步骤 | 不合格判定标准（结构缺陷） |",
+      "source": "selfgen_20260923_224933_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 逐单元梳理执行主体权责，检查是否存在单主体全链路闭环 | ① 全流程仅硅基自动执行，无碳基强制介入节点；② 全流程仅碳基人工操作，无硅基算力校验规则，犯「孤0独1」禁忌 |",
+      "source": "selfgen_20260923_224933_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T22:52:44.960526"
+}

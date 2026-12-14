@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261205_034707_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "修复方向只有一个：**把“解析”从一次函数调用升级为一条五级防线（归一化 → 抽取 → 修复 → 校验 → 兜底）**，并让“空”成为一个**被显式建模的正常状态**而不是异常",
+      "source": "selfgen_20261205_034707_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 现象 | 真实链路 | 修复落点 |",
+      "source": "selfgen_20261205_034707_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 返回 `''` / `None` | 生成端空 content（截断/过滤/超时）→ 传输层无校验 → 解析层裸 `json.loads('')` → `JSONDecodeError` 冒泡 | 传输层空值拦截 + 解析层兜底 |",
+      "source": "selfgen_20261205_034707_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 格式不符合预期（markdown 包裹、前后缀解释文字、字段缺失、类型漂移） | 无 schema 契约 + prompt 无示例 → 抽取层缺失 → 校验层缺失 | Prompt 契约化 + 三级抽取 + schema 校验 |",
+      "source": "selfgen_20261205_034707_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-05T03:49:24.580774"
+}

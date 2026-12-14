@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260823_191931_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]「叙事尺度一词之差=天与地」的表层是SOP文本的词汇误差，深层是**原单极SOP输出架构的“叙事尺度锚定双轨通道完全断裂”**，完全契合已有认知的“输出层阴阳双轨落地断裂”结论：",
+      "source": "selfgen_20260823_191931_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 阳轨（硅基逻辑端）缺失：无刚性可执行Code对SOP的叙事尺度关键词、层级边界做硬校验，尺度错误无机器侧拦截机制，一词之差可直接流出；",
+      "source": "selfgen_20260823_191931_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 阴轨（碳基具身端）缺失：无结构化Checklist对SOP的叙事尺度适配性（受众/场景/颗粒度）做感知锚定，尺度偏差无人的软校验兜底；",
+      "source": "selfgen_20260823_191931_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 中间流转层（SOP）缺失：未将「叙事尺度」作为必选元数据嵌入SOP头部，双轨校验无统一锚点，一词之差无溯源、修正依据",
+      "source": "selfgen_20260823_191931_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "严格遵循「孤0不存，独1不立，阴阳自旋，碳硅共生」原则，以原L4三层目录为基础，重构输出层：",
+      "source": "selfgen_20260823_191931_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T19:22:54.990372"
+}

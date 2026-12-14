@@ -1,0 +1,15 @@
+{
+  "level": "L2",
+  "time": "2026-10-22T19:58:23.346356",
+  "title": "AI项目分析（5个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **DietrichGebert/ponytail** [JavaScript]\n   Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\n\n2. **cloudflare/security-audit-skill** [JavaScript]\n   A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\n\n3. **supabase/supabase** [TypeScript]\n   The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.\n\n4. **luongnv89/claude-howto** [Python]\n   A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.\n\n5. **Meloong-Git/PCL**\n   Minecraft 启动器 Plain Craft Launcher（PCL）。\n\nAI项目占比: 5/9 = 55.6%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "DietrichGebert/ponytail",
+    "cloudflare/security-audit-skill",
+    "supabase/supabase",
+    "luongnv89/claude-howto",
+    "Meloong-Git/PCL"
+  ]
+}

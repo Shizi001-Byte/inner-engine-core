@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260830_212823_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【格式说明】（解析层参考，对应避坑提醒「结构化任务给格式示例」要求）",
+      "source": "selfgen_20260830_212823_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. 所有模块以【模块名】为起始标记，可通过正则「【(.*?)】」匹配模块边界",
+      "source": "selfgen_20260830_212823_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. 核心生效配置位于【修复后核心锚定（正式版）】模块内，加粗内容为强制生效项",
+      "source": "selfgen_20260830_212823_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 解析失败触发try-except兜底时，直接提取【修复后核心锚定（正式版）】模块的全部内容作为默认配置，忽略其余模块",
+      "source": "selfgen_20260830_212823_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "基于本命锚点、已有认知锚定与坑库经验，当前待验证核心锚定存在三层可验证缺陷：",
+      "source": "selfgen_20260830_212823_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:31:35.299411"
+}

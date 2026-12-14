@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260822_211912_0010",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "基于已验证的认知锚点，针对「链式调用上下文断裂」这一坑的10倍放大推演，我将从崩坏现象反推生命自衡的机制边界",
+      "source": "selfgen_20260822_211912_0010",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "系统在阶段二被要求“读取阶段一文件”，但文件已被物理删除",
+      "source": "selfgen_20260822_211912_0010",
+      "type": "deep",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T21:20:28.843996"
+}

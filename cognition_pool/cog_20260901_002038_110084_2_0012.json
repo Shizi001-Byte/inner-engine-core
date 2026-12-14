@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260901_001932_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]这不是“模块没跑”的小故障，而是调度系统的价值标尺断了：99.8%无密度标记，等价于所有认知都被判为同一个默认值——0",
+      "source": "selfgen_20260901_001932_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "“孤0”实相化，调度失去了区分度",
+      "source": "selfgen_20260901_001932_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复原则：**先用“有”破“无”，再用真实反馈炼“真”**",
+      "source": "selfgen_20260901_001932_0012",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T00:20:38.129443"
+}

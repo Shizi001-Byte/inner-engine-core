@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261104_230903_0022",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知 **[“等长异义瘟疫”成立，且属于协议层高危缺陷]** 不能全量成立，应降维修正为：",
+      "source": "selfgen_20261104_230903_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **在缺少语义指纹、类型/版本、规范化、签名与回执的“仅长度/定界/位置解析”协议子集中，等长异义可跨接口传播，属于协议层高危缺陷；通过“碳硅语义握手协议 CSHP”可检测、隔离并消除",
+      "source": "selfgen_20261104_230903_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 若协议已具备 canonicalization + type/schema + payload_hash + HMAC + nonce + ACK，则“瘟疫”不成立，仅保留为受控攻击面",
+      "source": "selfgen_20261104_230903_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "缺陷本质不是单纯代码 bug，而是碳基直觉进入硅基执行时缺少可验证握手：意图、字段、任务、认知注入共用“等长但异义”的裸帧，导致语义错配沿调度链和认知池传播",
+      "source": "selfgen_20261104_230903_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T23:09:37.619763"
+}

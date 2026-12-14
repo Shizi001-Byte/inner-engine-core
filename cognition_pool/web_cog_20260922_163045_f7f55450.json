@@ -1,0 +1,18 @@
+{
+  "level": "L2",
+  "time": "2026-09-22T16:30:45.689293",
+  "title": "AI项目分析（8个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **BuilderIO/agent-native** [TypeScript]\n   A framework for building agentic apps\n\n2. **trycua/cua** [HTML]\n   Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks for training, evaluation, and data generation.\n\n3. **Open-Dev-Society/OpenStock** [TypeScript]\n   OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company i\n\n4. **akitaonrails/ai-memory** [Rust]\n   Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors\n\n5. **coder/coder** [Go]\n   Secure environments for developers and their agents\n\n6. **zhouxiaoka/autoclip** [Python]\n   AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具\n\n7. **Crosstalk-Solutions/project-nomad** [TypeScript]\n   Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on \n\n8. **yynxxxxx/Codex-X** [Rust]\n   OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换、会话同步、提示词注入、Skills/MCP 管理、TOML 配置可视化的跨平台工具。\n\nAI项目占比: 8/12 = 66.7%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "BuilderIO/agent-native",
+    "trycua/cua",
+    "Open-Dev-Society/OpenStock",
+    "akitaonrails/ai-memory",
+    "coder/coder",
+    "zhouxiaoka/autoclip",
+    "Crosstalk-Solutions/project-nomad",
+    "yynxxxxx/Codex-X"
+  ]
+}

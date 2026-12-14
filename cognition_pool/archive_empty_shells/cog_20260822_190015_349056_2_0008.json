@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260822_185812_0008",
+  "task_type": "yangshen",
+  "cognitions": [
+    {
+      "text": "不伪造“已同步”，而是按锚点原则：**缺则标0，有则标1，未知标待验证",
+      "source": "selfgen_20260822_185812_0008",
+      "type": "yangshen",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]同步不是强制“完全一致”，而是让差异可见、可判、可修",
+      "source": "selfgen_20260822_185812_0008",
+      "type": "yangshen",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-22T19:00:15.390672"
+}

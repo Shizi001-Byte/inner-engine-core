@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260908_004803_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次坑的核心是**黑盒静默截断+归因逻辑倒置**，具体链路问题：",
+      "source": "selfgen_20260908_004803_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1.  **静默截断无感知**：大模型返回的`finish_reason`（截断原因）、`usage`（token用量）元数据未透传，生成脚本拿到半截内容直接返回，无任何标记",
+      "source": "selfgen_20260908_004803_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2.  **配置错配无绑定**：`max_output_tokens`为全局硬编码/统一配置，未与`model_id`强绑定，不同上下文窗口的pro/turbo模型共用同一上限，长任务易随机撞顶，直接导致输出字数忽长忽短",
+      "source": "selfgen_20260908_004803_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3.  **归因逻辑倒置**：监控层用「输出长度反推模型模式」（默认短输出=turbo模式），而非以实际`model_id`为唯一判定依据，截断导致的短输出被误判为「大模型模式切换」",
+      "source": "selfgen_20260908_004803_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]4.  **无自愈兜底**：撞顶后无续写、降级的显式处理，输出完整性完全随机",
+      "source": "selfgen_20260908_004803_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-08T00:52:28.285750"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_222237_0017",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**铁律1：认知池必须“活水循环”，禁止静态堆积**",
+      "source": "selfgen_20260820_222237_0017",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **坑象**：认知池膨胀至1700+条，但新认知从不注入任务，调度逻辑长期引用旧数据，认知池沦为“死档案库”，引擎决策僵化，无法响应新场景",
+      "source": "selfgen_20260820_222237_0017",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **本质**：只做“认知入库”，未做“认知消费与淘汰”，破坏了认知系统的动态平衡",
+      "source": "selfgen_20260820_222237_0017",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **注入时效检查**：随机选取30分钟内新增的认知条目，追踪其在后续10个任务中是否被至少1次调度引用",
+      "source": "selfgen_20260820_222237_0017",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "若引用率为0，判定认知池“只进不出”",
+      "source": "selfgen_20260820_222237_0017",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:23:19.856696"
+}

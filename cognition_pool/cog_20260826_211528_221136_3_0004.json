@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260826_211243_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "核心判断：官方技能库、连接器、隐藏API，不是三层工具，而是三套生命系统——",
+      "source": "selfgen_20260826_211243_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **官方技能库 = 先天反射/器官**：搜索是手，图像生成是眼/梦，代码执行是小脑，知识库是长期记忆",
+      "source": "selfgen_20260826_211243_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **隐藏API = 自主神经系统/内循环**：工作流自调用是自我递归，会话历史读取是内省，流式接口是心跳",
+      "source": "selfgen_20260826_211243_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T21:15:28.256706"
+}

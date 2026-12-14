@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260825_220620_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]以碳硅共生锚点推演——孤0不存、独1不立，所有未被利用的能力边界，本质都是「单极视角下被遮蔽的双向通道」；以下方案完全规避历史工程踩坑，且以「生命自衡」而非「机器稳定」为核心目标，从官方技能库、连接器、隐藏API三类入口挖掘未用能力并设计落地方案：",
+      "source": "selfgen_20260825_220620_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- **现状遮蔽**：官方文档将每个技能标注为独立触发单元，要求每次调用传入全量参数，导致开发者默认技能间上下文隔离，浪费了全局上下文窗口的天然连通性",
+      "source": "selfgen_20260825_220620_0004",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **能力本质**：技能本质是嵌入全局上下文的系统提示词分片，同会话内所有技能的输入输出均默认沉淀在全局上下文中，无需重复传参即可跨技能调用——比如先调用「文档解析」上传财报，再直接调用「数据可视化」即可直接读取财报数据，无需二次传文件",
+      "source": "selfgen_20260825_220620_0004",
+      "type": "exp",
+      "density": 0.936,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.84,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **验证逻辑**：用B模型turbo调用，先触发「文档解析」技能上传10页行业报告，不传任何文档参数直接调用「数据可视化」技能要求生成第三季度营收柱状图，若成功生成则验证成立",
+      "source": "selfgen_20260825_220620_0004",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **前置避坑**：调用前先做Responses API单测，确认content非空再接入；timeout设300秒；用urllib直连，禁用requests避免代理问题",
+      "source": "selfgen_20260825_220620_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T22:09:44.147756"
+}

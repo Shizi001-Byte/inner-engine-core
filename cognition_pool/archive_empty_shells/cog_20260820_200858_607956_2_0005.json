@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260820_200732_0005",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "观察期结束的标准不是“感觉懂了”，而是能回答：**这里谁在为什么问题痛苦？我能否用最小成本跑通“痛点→方案→反馈”的闭环？**",
+      "source": "selfgen_20260820_200732_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 平台明令禁止的红线：哪些行为会被限流、封号、永久拉黑（如导流方式、敏感词、诱导互动）",
+      "source": "selfgen_20260820_200732_0005",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 流量分发机制：推荐/搜索/关注/私域各自权重，新号是否有扶持期或冷启动限制",
+      "source": "selfgen_20260820_200732_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T20:08:58.645788"
+}

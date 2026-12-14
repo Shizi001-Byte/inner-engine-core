@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261104_071206_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向正确，但作为工程约束不完整，存在“职责边界、权限、置信度校准、水印/TTL/trace 定义、降级路由、候选隔离、配置生效、超时与解析兜底”等缺陷；其中“tra”应按上下文补全为 `trace_id + audit_trail`，若原意为透明性则并入审计水印",
+      "source": "selfgen_20261104_071206_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T07:12:39.232136"
+}

@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260901_011738_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]> 避坑复用：全链路落地2项避坑（格式结构化+try-except兜底、按模型预设超时）、3项工程踩坑规避（urllib直连关代理、连接器绑定前置校",
+      "source": "selfgen_20260901_011738_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "该认知是“半成品清单”，不是可执行、可验证的工程基线",
+      "source": "selfgen_20260901_011738_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **分类混乱**：按原表述，2项避坑 + 3项规避 = 5条，但实际只有4个条目（格式结构化+try-except、按模型预设超时、urllib直连关代理、连接器绑定前置校），第5条缺失",
+      "source": "selfgen_20260901_011738_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- 没有定义“全链路”的边界（是全部外部API调用？还是仅模型调用？）",
+      "source": "selfgen_20260901_011738_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T01:18:08.307742"
+}

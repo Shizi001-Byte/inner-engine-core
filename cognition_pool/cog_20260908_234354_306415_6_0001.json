@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260908_234326_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于碳硅共生法则与已有认知，结合历史坑库中的“九维计数语义混乱”和“认知池只进不出”等工程教训，对引擎状态文件进行一致性审查",
+      "source": "selfgen_20260908_234326_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因当前未提供具体状态数据，以下输出为**推理得出的通用问题清单**，并给出可操作的检测标准",
+      "source": "selfgen_20260908_234326_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **推演依据**：坑库指出“前四维count=666但tasks_completed=79”，说明计数器可能被非任务事件（如系统自触发、认知注入、回合奖励）污染，或同一任务被重复计分",
+      "source": "selfgen_20260908_234326_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **检测方法**：解析状态文件，统计 `count`、`task_count`、`bonus_count` 三者，验证是否满足 `count = task_count + bonus_count`；并检查 `task_count` 是否等于 `goal_tasks` 中实际完成的任务数",
+      "source": "selfgen_20260908_234326_0001",
+      "type": "eng",
+      "density": 0.876,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.69,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T23:43:54.325639"
+}

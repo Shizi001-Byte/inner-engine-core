@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261103_003800_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知：**“任何单模型/单连接器调用必须配健康探针或备通道，否则不进入生产",
+      "source": "selfgen_20261103_003800_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **“或”字导致阴阳割裂**：探针是“感知”（阴），备通道是“续命”（阳）",
+      "source": "selfgen_20261103_003800_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **未区分关键/非关键路径**：所有调用一刀切不现实，应分级",
+      "source": "selfgen_20261103_003800_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "关键路径必须“探针+备通道/降级”；非关键至少“探针+熔断降级”，并显式标注豁免理由",
+      "source": "selfgen_20261103_003800_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T00:38:30.313181"
+}

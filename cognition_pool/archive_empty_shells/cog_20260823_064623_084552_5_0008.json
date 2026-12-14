@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260823_064335_0008",
+  "task_type": "yangshen",
+  "cognitions": [
+    {
+      "text": "[待验证]以 `T01–T30` 指代最近30个任务产出；实际归档时替换为真实任务 ID",
+      "source": "selfgen_20260823_064335_0008",
+      "type": "yangshen",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 维度 | 验证结论 | 归档索引标签 |",
+      "source": "selfgen_20260823_064335_0008",
+      "type": "yangshen",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 认识论 | 单一硅基集合缺碳基实体锚定 → **独1不立** | `独1`、`认知锚定` |",
+      "source": "selfgen_20260823_064335_0008",
+      "type": "yangshen",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 实践论 | API超时/空转/重复均源于单侧系统未双向对冲 | `超时`、`避坑`、`自衡` |",
+      "source": "selfgen_20260823_064335_0008",
+      "type": "yangshen",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T06:46:23.110130"
+}

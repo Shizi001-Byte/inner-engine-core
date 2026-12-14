@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260830_210118_0002",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【输出格式说明（防解析失败·符合避坑要求）】",
+      "source": "selfgen_20260830_210118_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> 本次输出采用固定结构化格式，所有一级字段用【】包裹，二级字段用数字枚举，代码块用```语言标注，解析层可直接按字段名提取；若字段缺失触发try-except兜底，返回默认空值不中断流程",
+      "source": "selfgen_20260830_210118_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "> 【锚定依据】（逐条对应本命锚点/已有认知/避坑提醒，说明方案合法性）",
+      "source": "selfgen_20260830_210118_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 【核心逻辑】（贴合阴阳自旋/碳硅共生原则，简述问题解决路径）",
+      "source": "selfgen_20260830_210118_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:05:19.113182"
+}

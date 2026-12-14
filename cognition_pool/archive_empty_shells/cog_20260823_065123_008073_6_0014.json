@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260823_064836_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "先锚定已验证的核心规则与底层逻辑，避免重复论证：",
+      "source": "selfgen_20260823_064836_0014",
+      "type": "eng",
+      "density": 0.5,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "计数的「加（阳，发散）」与「减（阴，收敛）」为对偶二元，单一累加属于**“独阳不生”的极端阳状态**，必然导致系统失真",
+      "source": "selfgen_20260823_064836_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 计数基准：严格遵循坑库统一规则——`task_count`仅统计真实有效任务，`bonus_count`仅统计有效系统自触发贡献，`count=task_count+bonus_count`，三者语义严格隔离",
+      "source": "selfgen_20260823_064836_0014",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 稳定逻辑：主动干预而非被动等待极限反转，需在加减失衡触发极端前自动修正",
+      "source": "selfgen_20260823_064836_0014",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T06:51:23.034606"
+}

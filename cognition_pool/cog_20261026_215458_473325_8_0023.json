@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261026_215428_0023",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知**方向正确但定义过粗**，应修正为：",
+      "source": "selfgen_20261026_215428_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 经归一化后的“空发现”一律不触发定向修复；按类型分流：真空/伪空走默认防御 + 自动补录到**隔离候选坑池**；异常空走默认防御 + 告警 + 至多一次重试；只有带证据的 `OK` 发现才进入定向修复",
+      "source": "selfgen_20261026_215428_0023",
+      "type": "eng",
+      "density": 0.992,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.98,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **空发现未分类**：`''`、`None`、`[]`、`{}`、空白串、`\"null\"`、HTTP 200 但 payload 空、API 超时异常空被混为一类",
+      "source": "selfgen_20261026_215428_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **自动补录无隔离/幂等/证据门槛**：容易把空发现直接写入主坑库，造成坑库污染，并加剧“认知池只进不出”",
+      "source": "selfgen_20261026_215428_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **默认防御若静默放行异常空**，会掩盖 API 超时、解析失败、配置未生效等真实故障",
+      "source": "selfgen_20261026_215428_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T21:54:58.491224"
+}

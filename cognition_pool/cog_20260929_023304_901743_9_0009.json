@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260929_022959_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案完全对齐本命锚点、已有认知与历史踩坑规则，针对原待验证认知的落地缺陷做工程级补全，同时解决「碳基直觉-硅基算力无物理握手」的根因问题",
+      "source": "selfgen_20260929_022959_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **有硬编码风险**：直接写死10%会重蹈「熔断配置不读state、硬编码生效」的历史坑",
+      "source": "selfgen_20260929_022959_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T02:33:04.929811"
+}

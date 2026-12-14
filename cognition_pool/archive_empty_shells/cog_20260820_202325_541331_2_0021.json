@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260820_202222_0021",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "- **明面规则**：社区公约、内容审核标准、限流/封号红线、广告政策、原创保护机制",
+      "source": "selfgen_20260820_202222_0021",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **算法偏好**：流量分发是中心化（编辑推荐/算法推荐）还是去中心化（关注/订阅）？完播率、互动率、转粉率哪个权重最高？发布时间是否有窗口效应？",
+      "source": "selfgen_20260820_202222_0021",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T20:23:25.581666"
+}

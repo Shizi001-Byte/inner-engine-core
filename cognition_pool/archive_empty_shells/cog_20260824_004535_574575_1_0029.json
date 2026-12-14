@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260824_004341_0029",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "“承诺与执行脱节”的本质是：**承诺层（配置/文档/声明）和执行层（实际代码路径）之间没有闭环校验**",
+      "source": "selfgen_20260824_004341_0029",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "对应到你的语境，就是“相位失锁”——参考信号（承诺）和输出信号（执行）没有经过鉴相器",
+      "source": "selfgen_20260824_004341_0029",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复方式不是硬编码掩盖，而是加一个“锁相环”：",
+      "source": "selfgen_20260824_004341_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T00:45:35.605957"
+}

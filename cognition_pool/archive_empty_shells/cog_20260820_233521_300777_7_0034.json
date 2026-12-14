@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260820_233407_0034",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "反者道之动 → 三方并发同步达到阈值/失败率时，自动退化为串行+排队",
+      "source": "selfgen_20260820_233407_0034",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "弱者道之用 → 单方失败不阻断他方；失败任务入\"重试细胞\"而非丢弃",
+      "source": "selfgen_20260820_233407_0034",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "万物并作，吾以观复 → sync_id作为\"复\"的锚点，使重复触发幂等收敛",
+      "source": "selfgen_20260820_233407_0034",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:35:21.343500"
+}

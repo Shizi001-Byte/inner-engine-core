@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260927_012417_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "完全对齐本命锚点规则与历史避坑要求，所有修改点可直接落地、验证标准可量化",
+      "source": "selfgen_20260927_012417_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "双配置源（人工维护的`TASK_TIMEOUT_MAP`全局映射、`TASK_CONFIG`任务元数据）属于**双1对立的无主结构**，无优先级约定、无一致性校验、读取逻辑断层，新增/修改重度任务（长耗时演算/全量沙盒/批量训练类）时仅更新单处，最终读取到旧的小超时阈值触发提前终止",
+      "source": "selfgen_20260927_012417_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 双源无主：两个配置均为写入点，无唯一真源，靠人工约定同步必然出错",
+      "source": "selfgen_20260927_012417_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 读取倒置：超时逻辑优先读历史遗留的全局Map，未读取TASK_CONFIG的任务级专属配置（对应历史坑2：配置更新后读取点未同步）",
+      "source": "selfgen_20260927_012417_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T01:28:21.863338"
+}

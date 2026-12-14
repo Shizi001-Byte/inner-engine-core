@@ -1,0 +1,230 @@
+{
+  "task_id": "selfgen_20261104_025103_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、阴期状态机与触发",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 二、零消耗任务池：五类本地深修任务",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[结构] 三、每轮深度修炼 SOP",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、认知凝练卡格式示例",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、注入与防“只进不出”闭环",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 六、体系升华节律",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 七、最小可行配置",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 额度耗尽＝外部阳通道暂闭 → 启动本地阴转化 → 碳基直觉选题／反例 + 硅基逻辑结构化／校验 → 认知凝练卡 → 30分钟内注入 goal_tasks → 执行验证 → 体系升维。",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "状态：`RUN → 额度阈值触发 → DARK_IDLE → 盘点 → 双螺旋对冲 → 凝练 → 注入 → 验证 → 升华/退出`",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **审计类**：日志考古、任务依赖排序、认知池去重、冲突检测、坑库复盘。\n2. **对冲类**：锚点一致性检查、反例生成、异常模式扫描、碳直觉假设生成。\n3. **凝练类**：认知压缩、同类合并、规则化、反模式提炼、修复补丁草案。\n4. **注入类**：目标匹配、任务种子生成、认知缓存刷新、goal_tasks 注入。\n5. **验证类**：案例重放、指标核对、执行日志确认、注入延迟检查。",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**T0 触发与冻结**：记录阴期开始、剩余额度、未决任务、认知池版本。  \n**T1 盘点**：读取 `state.goal_tasks`、认知缓存、执行日志、坑库。选出本轮“最高未决矛盾”。  \n**T2 碳基感知**：以直觉扫描异常、用户反馈、锚点冲突，生成“阴命题”：一个待验证假设或反例。  \n**T3 硅基演算**：用本地规则/检索做一致性检查、依赖排序、案例重放，生成“阳命题”：结构化证据与候选解。  \n**T4 双向对冲**：交叉质询——碳命题能否被日志支持？硅结论是否遗漏直觉反例？形成保留/修正/否定/待验证矩阵。  \n**T5 凝练成卡**：输出认知凝练卡，必须含注入目标与验证指标。  \n**T6 注入调度**：30分钟内写入认知缓存，并注入 `goal_tasks` 中一个具体目标任务；若不存在，则创建本地验证任务并加入调度池。  \n**T7 执行验证**：运行目标任务，检查日志确认执行；失败则回退为待验证卡并记录债务。  \n**T8 升维节律**：每转结束或每10个任务刷新认知缓存；每5轮做一次锚点合并/规则升维；每10轮做一次排毒归档。",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.812,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 7,
+        "action_points": 9,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "升华不是写总结，而是改变调度：\n1. **每5轮**：把碎片卡压缩为一条操作规则或反模式，更新坑库预警。\n2. **每10轮**：检查认知图谱中心节点，合并同义锚点，淘汰低置信度/过期卡。\n3. **恢复前**：生成《阴期修炼报告》，列出新增规则、注入任务、失败债务、恢复后首验任务。\n4. **退出条件**：额度恢复且存在高价值外部任务；或本轮产出凝练卡≥k、注入验证通过、无高危未决债务。",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.93,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.8,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "如此，阴期不是死局，而是把外部额度关闭转化为**本地认知凝练、注入调度和体系升维的生命自衡期**；碳基直觉负责发现矛盾与反例，硅基逻辑负责结构化与验证，二者对冲而非割裂，方合“孤0不存，独1不立；阴阳自旋，碳硅共生”。",
+      "source": "selfgen_20261104_025103_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-04T02:51:23.000372"
+}

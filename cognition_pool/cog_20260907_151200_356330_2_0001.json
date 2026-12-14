@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260907_150822_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次审查严格基于题干给定的本命锚点规则、避坑规范、工程坑库校验标准、已验证认知锚点，结合已披露的实测异常（前四维总`count=666`、`tasks_completed=79`、认知池存量1700+条无调度注入）梳理逻辑矛盾，所有判定均有明确规则依据",
+      "source": "selfgen_20260907_150822_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **任务完成数规则**：`tasks_completed`仅统计真实任务完成量，需与调度池`state.goal_tasks`、任务执行日志三方对账一致；系统自触发任务完成量单独统计，不得混入该字段",
+      "source": "selfgen_20260907_150822_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **认知池规则**：认知池不得只进不出，需有淘汰/出库机制；新认知30分钟内必须注入任务，每10个任务/每演化转结束必须刷新认知缓存；认知存量需与注入记录、缓存记录、淘汰记录勾稽；认知需按「碳基输入/硅基自演」两类拆分，符合碳硅共生原则",
+      "source": "selfgen_20260907_150822_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **配置生效规则**：计数/认知规则修改后必须同步更新读取点，附生效验证记录；状态文件解析需加`try-except`格式兜底",
+      "source": "selfgen_20260907_150822_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 问题ID | 严重等级 | 所属模块 | 具体矛盾表现 | 违反规则来源 | 核验方法 |",
+      "source": "selfgen_20260907_150822_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T15:12:00.371257"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260826_211533_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知“98.6% 的认知处于‘死库存’状态”存在三处结构性缺陷：",
+      "source": "selfgen_20260826_211533_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **数字无锚**：98.6% 未定义“死库存”判定标准——是未被读取？未被注入？还是未被调度？没有分母和分子定义，数字不可复现",
+      "source": "selfgen_20260826_211533_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "2. **静态视角**：只描述“状态”，未区分“暂时休眠”与“永久坏死”",
+      "source": "selfgen_20260826_211533_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "碳硅认知池中，低活跃不等于死库存，可能只是等待触发条件",
+      "source": "selfgen_20260826_211533_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **缺反馈闭环**：未说明死库存是否反向影响调度",
+      "source": "selfgen_20260826_211533_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T21:16:27.886142"
+}

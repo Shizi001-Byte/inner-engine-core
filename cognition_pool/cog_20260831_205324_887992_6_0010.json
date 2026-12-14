@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260831_205256_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "明白，先基于历史避坑经验中的两个核心坑，设计可落地的修复方案",
+      "source": "selfgen_20260831_205256_0010",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "解析层直接信任外部返回结构，未兜底，导致字段缺失、类型错误、JSON非法时程序崩溃",
+      "source": "selfgen_20260831_205256_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **定义返回格式规范**（示例）：",
+      "source": "selfgen_20260831_205256_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-31T20:53:24.909189"
+}

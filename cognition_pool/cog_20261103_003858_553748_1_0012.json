@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261103_003841_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "是**空值返回 + 解析层静默失败**风险，同时叠加历史坑库中的两类问题：**API 超时无预算**、**返回格式不符合预期导致解析失败**",
+      "source": "selfgen_20261103_003841_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T00:38:58.567793"
+}

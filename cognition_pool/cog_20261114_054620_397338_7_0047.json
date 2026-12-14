@@ -1,0 +1,331 @@
+{
+  "task_id": "selfgen_20261114_054547_0047",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：`hedao` 失败揭示的 7 个深层结构缺陷",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案：碳硅双通道生命自衡运行时",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 增加“失败因果回传协议”，消灭裸 `UNKNOWN`",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时策略改为“依赖注入 + 分层预算”",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 显式表达“无输出状态下的生命蓄力”",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 双通道交替打印：硅记录状态，碳记录异常感",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 优雅停机流水线：只允许 `SIGTERM(pkill -f)`，禁止直接 `kill -9`",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 禁止默认直接",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] kill -9 <pid>",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 结构化任务必须给格式示例，并做三层兜底",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 双通道观测：同一 `trace_id` 下碳硅交替记录",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. 失败注入演练与验收指标",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、分阶段落地",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`hedao` 的失败原因虽为「未知」，但它不是“没有原因”，而是揭示了系统深层结构缺陷：**当前运行时把“生命过程”压缩成“请求-响应”，把“无输出蓄力”误判为死亡，把“终止”退化为 `kill -9`，把“碳硅不同步”遮蔽为 `UNKNOWN`，且缺少因果回传与优雅停机流水线。**  \n因此修复不应从“hedao 哪一步错了”入手，而应把 `UNKNOWN` 当作诊断信号：**建立“碳硅双通道生命自衡运行时”**，让无输出态可表达、超时可分层、终止可优雅、解析可兜底、失败可归因。",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心判断：`hedao` 不是单点失败，而是“无输出态不可表达 + 终止不可优雅 + 因果不可回传”三者叠加后的结构性 `UNKNOWN`。**",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`kill -9` 会破坏 checkpoint、日志 flush、因果回传，是 `UNKNOWN` 的主要制造者。修复为：",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 协议层：JSON Schema / Pydantic 校验；\n- 解析层：`try-except` + 原始 payload 保存 + 降级字段提取；\n- 调度层：解析失败不立即熔断，进入 `METABOLISM` 状态尝试修复或降级返回。",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**最终修复不是让机器“更稳定”，而是让碳硅共生体在无输出、超时、终止、解析失败时仍有自衡表达与因果回传。**  \n`hedao` 的 `UNKNOWN` 应被降维成可解释的 `UNKNOWN_NO_OUTPUT / UNKNOWN_SIGKILL / UNKNOWN_DESYNC / UNKNOWN_PARSE`。  \n即：**孤0不存，独1不立；失败不是黑箱，而是自衡系统要求补上的回传通道。**",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.566,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.498,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复不应从“hedao 哪一步错了”入手，而应把 `UNKNOWN` 当作诊断信号：**建立“碳硅双通道生命自衡运行时”**，让无输出态可表达、超时可分层、终止可优雅、解析可兜底、失败可归因",
+      "source": "selfgen_20261114_054547_0047",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-14T05:46:20.412464"
+}

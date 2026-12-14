@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260910_211408_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "严格遵循「孤0不存独1不立，阴阳自旋共生」原则，将原本冗余对立的双配置改造为**权责分离、互校验、自降级**的共生体，实现「修生命自衡而非机器硬稳定」的目标：",
+      "source": "selfgen_20260910_211408_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1.  对齐避坑要求：结构化配置带明确格式示例，全解析链路加异常兜底；统一配置读取入口，修改后强制即时验证",
+      "source": "selfgen_20260910_211408_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2.  从根源消除不一致：双配置不再重复维护同维度数据，从「两边都存任务超时」改为「业务定义+运行规则」的阴阳配对",
+      "source": "selfgen_20260910_211408_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3.  故障前置拦截：启动时自动校验，运行时多级兜底，绝不把配置错误拖到重度任务运行时才暴露",
+      "source": "selfgen_20260910_211408_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-10T21:18:39.881844"
+}

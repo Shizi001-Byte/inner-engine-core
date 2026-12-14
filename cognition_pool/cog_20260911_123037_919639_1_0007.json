@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260911_122721_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原规则仅提出方向性要求，存在**5项落地级缺陷**，完全无法覆盖历史踩坑风险，验证不通过",
+      "source": "selfgen_20260911_122721_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 1 | 未覆盖urllib原生会自动嗅探环境变量代理的特性，仅声明「用urllib直连」仍会触发ProxyError | 坑库1【全局代理导致ProxyError】根因漏防 |",
+      "source": "selfgen_20260911_122721_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-11T12:30:37.934113"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261118_181857_0010",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]> 设计约束：孤0不存（无持久化即归零）、独1不立（单向信息流即失联）、阴阳自旋（对冲而非择优）、碳硅共生（外部真实观测输入）",
+      "source": "selfgen_20261118_181857_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "以下所有能力均标注**验证状态**，未验证项按\"未知=缺乏自观测\"处理，先单测后接入",
+      "source": "selfgen_20261118_181857_0010",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 能力 | 当前常见用法 | 未利用点 | 验证状态 |",
+      "source": "selfgen_20261118_181857_0010",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 函数调用（并行） | 串行触发单工具 | **并行触发多工具，返回值构成对冲信号** | 待单测并行上限 |",
+      "source": "selfgen_20261118_181857_0010",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-18T18:20:09.641978"
+}

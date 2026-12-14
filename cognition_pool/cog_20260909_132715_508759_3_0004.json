@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260909_132653_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- `TASK_TIMEOUT_MAP`（任务超时映射）与`TASK_CONFIG`（任务配置）存在两处定义源，但缺少同步校验机制",
+      "source": "selfgen_20260909_132653_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 重度任务往往超时时间较长，但`TASK_TIMEOUT_MAP`可能使用默认短超时，导致任务被过早终止",
+      "source": "selfgen_20260909_132653_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 直接修改`TASK_TIMEOUT_MAP`但未更新`TASK_CONFIG`，或反之，会造成行为不一致",
+      "source": "selfgen_20260909_132653_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在任务调度模块（假设为`task_scheduler.py`）中添加配置读取函数，确保所有超时时间从单一数据源获取：",
+      "source": "selfgen_20260909_132653_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T13:27:15.523576"
+}

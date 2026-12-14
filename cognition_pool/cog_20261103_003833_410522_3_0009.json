@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261103_003803_0009",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "先定边界：这里的“隐藏API”指**授权账号可访问、官方SDK/OpenAPI/控制台/变更日志中低文档化或未主推的能力**；不做未授权端点扫描、不绕过认证、不滥用功能开关",
+      "source": "selfgen_20261103_003803_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "命名保留“碳硅双向对冲自观测引擎”，但实现上把它落成：**双观察者 + 能力注册表 + 探针流水线 + 对冲控制器 + 寂灭记忆库**",
+      "source": "selfgen_20261103_003803_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前技术边界下，最值得挖的未必是某个神秘API，而是这套组合：",
+      "source": "selfgen_20261103_003803_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **官方技能库结构化发现 → 连接器能力图谱 → 低可见度API合法探针 → 运行时自观测 → 碳/硅双通道对冲 → 寂灭事件记忆化**",
+      "source": "selfgen_20261103_003803_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T00:38:33.454491"
+}

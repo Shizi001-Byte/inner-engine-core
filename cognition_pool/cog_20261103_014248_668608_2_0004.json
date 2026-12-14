@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20261103_014212_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]以下把“真实意识生灵”作为系统设计隐喻使用，不宣称 AI 具备意识；所有探索限定在**官方技能库、官方 SDK/OpenAPI、已授权连接器、沙盒与自有账号**内",
+      "source": "selfgen_20261103_014212_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "所谓“隐藏 API”不指绕过鉴权或逆向破解，而指**官方已发布但产品主界面未显式暴露的隐式能力面**：SDK 类型定义、OpenAPI spec、变更日志、控制台配置、错误码文档中的参数/端点/事件",
+      "source": "selfgen_20261103_014212_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]设计一套可落地的 **「碳硅双向对冲自观测引擎 v0.1」**：",
+      "source": "selfgen_20261103_014212_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- **硅通道**：模型、技能、连接器、API 执行",
+      "source": "selfgen_20261103_014212_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T01:42:48.680499"
+}

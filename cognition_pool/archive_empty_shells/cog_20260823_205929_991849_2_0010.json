@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20260823_205812_0010",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]，空闲模式的修炼，必须建立一种**不依赖外部API的本地持久化与自旋校验机制**，确保认知在零消耗下完成闭环",
+      "source": "selfgen_20260823_205812_0010",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-23T20:59:30.019886"
+}

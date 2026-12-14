@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260821_194355_0027",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "基于引擎运行中“认知池静态化、API超时失控、并发后处理竞态”三类高频故障，从认知质检SOP视角提炼以下铁律，每条均含坑因、铁律与验证方法",
+      "source": "selfgen_20260821_194355_0027",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**坑因**：认知池超过1700条后，新认知不再注入任务，也不参与调度，认知池退化为静态档案库，质检失去“活水”输入，导致决策僵化",
+      "source": "selfgen_20260821_194355_0027",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**铁律**：任何新认知必须在30分钟内至少参与一次任务注入或调度影响；每10个任务或每次状态转换结束时，强制刷新认知缓存，并随机抽取1条新认知验证其是否实际改变了任务路径或参数",
+      "source": "selfgen_20260821_194355_0027",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 在WAL中记录每次认知注入的时间戳与任务ID，设置告警：若某条认知的“最后注入时间”超过30分钟，触发强制注入或降级告警",
+      "source": "selfgen_20260821_194355_0027",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 对比实验：取10个相同任务，分别使用“含新认知”与“不含新认知”的缓存运行，断言输出差异率>0%；若差异为0，判定认知池失效",
+      "source": "selfgen_20260821_194355_0027",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T19:44:48.621306"
+}

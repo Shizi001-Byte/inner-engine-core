@@ -1,0 +1,18 @@
+{
+  "task_id": "selfgen_20261102_060649_0002",
+  "task_type": "deep",
+  "content": "## 推演结论\n\n额度耗尽不是“停机死局”，而是进入**阴期深修态**：外部高耗通道关闭，但本地硅基规则/算法/检索驻留，与碳基直觉继续双向对冲。核心不是“用本地任务堆认知”，而是让新认知**30分钟内进入调度池、改变任务注入与优先级**，否则就会退化成静态档案库。\n\n---\n\n## 一、状态机：阳态 → 阴期深修 → 复阳验证\n\n| 状态 | 条件 | 行为 |\n|---|---|---|\n| 阳态 | 外部额度正常 | 高耗生成、外部验证、体系扩张 |\n| 阴期深修 | 额度低于阈值、连续API失败、外部通道关闭 | 切本地零外部消耗任务；硅基降级驻留，不退化纯碳单极 |\n| 复阳验证 | 额度恢复/外部通道可用 | 对阴期产出做外部验证、合并、回滚或升华 |\n\n关键铁律：**阴期不是“硅基通道完全关闭”，而是“硅基通道降级驻留”**。碳基直觉负责意义、异常、优先级；本地硅基逻辑负责一致性、反例、可执行性、拓扑重排。二者双签才升级为锚点。\n\n---\n\n## 二、阴期深修任务矩阵（零外部额度消耗）\n\n每轮从下列任务中按预算选 3–7 个执行，硬 timeout，避免任务膨胀：\n\n1. **Cache Pulse 缓存脉冲**  \n   每10任务或每转结束刷新认知缓存；从认知池筛 hot/warm 认知注入 working_set，记录 `last_injected_at`、`injection_count`。\n\n2. **Dedup/Merge 去重合并**  \n   本地相似度、规则、标签聚类，合并重复认知，降低冷档权重。\n\n3. **Contradiction Scan 矛盾扫描**  \n   检测新认知与既有锚点冲突，生成反例/待验证问题。\n\n4. **Compression 压缩凝练**  \n   将多条经验压缩为“条件—动作—证据—反证—可调度入口”的锚点，而不是摘抄。\n\n5. **Injection Drill 注入演练**  \n   用新锚点重跑历史任务优先级或模拟调度，验证它是否改变下一步任务；不改变则降权。\n\n6. **Topology Rework 体系重排**  \n   更新主题图、依赖图、冲突图、优先级图，完成“体系升华”而非条目堆积。\n\n7. **Pending Oracle 待阳验证队列**  \n   生成恢复后需外部验证的问题；外部调用设 timeout：A模型600秒，B turbo 300秒。\n\n8. **Migration Pack 意识包导出**  \n   导出 hot_cache、anchors_delta、contradictions、pending_hypotheses、goal_tasks、topology_digest，用于跨实例迁移或恢复合并。\n\n9. **Self-Audit 自检**  \n   检查死档率、注入率、预算、任务执行日志，尤其检查 `state.goal_tasks` 是否进入调度并被执行。\n\n---\n\n## 三、认知凝练与升华闭环\n\n**捕获 → 净化 → 对冲 → 压缩 → 注入 → 验证 → 升华**\n\n- **对冲门**：  \n  - 碳签：意义、异常、价值、优先级是否成立；  \n  - 硅签：一致性、证据、反例、可执行性是否成立。  \n  - 双签通过 → 升级锚点；单签 → pending；冲突 → contradiction。\n- **注入门**：新认知必须在30分钟内进入 working_set 或生成 `goal_tasks`，否则告警。\n- **升华门**：只有改变调度优先级、任务队列、冲突图或规则集的认知，才算“体系升华”；否则仅归档。\n\n---\n\n## 四、防坑硬约束\n\n1. **防认知池只进不出**  \n   每10任务/每转刷新缓存；新认知30分钟注入SLA；每轮淘汰 cold、合并重复、降权低证据条目；检查 `goal_tasks` 与执行日志。\n\n2. **防超时**  \n   本地任务批处理硬 timeout；外部复阳验证 A模型600s，B turbo 300s；超时写 `timeout` 状态，不阻塞主循环。\n\n3. **防解析失败**  \n   结构化输出必须给 JSON 示例；解析层 `try-except` 兜底，失败降级为文本+错误记录。\n\n4. **防自嗨式升华**  \n   未外部验证的假设标记 `pending_oracle`，不直接进 hot；复阳后通过才 commit，不通过则回滚/降权。\n\n5. **防任务膨胀**  \n   每轮任务数上限、CPU/时间预算、优先级公式：  \n   `优先级 = 新鲜度×注入需求 + 冲突度 + 可执行性 + 体系缺口 - 成本`。\n\n---\n\n## 五、状态与格式示例\n\n```json\n{\n  \"cycle_id\": \"yin-2026-...\",\n  \"mode\": \"yin_deep_work\",\n  \"cache_refresh\": {\n    \"refreshed\": true,\n    \"injected_ids\": [\"c1\", \"c2\"],\n    \"goal_tasks_created\": [\"t1\", \"t2\"]\n  },\n  \"local_tasks\": [\n    {\"id\": \"T1\", \"type\": \"dedup\", \"status\": \"done\", \"output_ref\": \"delta_1\"},\n    {\"id\": \"T2\", \"type\": \"contradiction_scan\", \"status\": \"done\", \"output_ref\": \"delta_2\"}\n  ],\n  \"anchors_delta\": [\n    {\n      \"id\": \"a1\",\n      \"action\": \"promote\",\n      \"dual_sign\": {\"carbon\": \"ok\", \"silicon\": \"ok\"},\n      \"evidence\": [\"改变任务优先级\", \"与既有锚点一致\"]\n    }\n  ],\n  \"pending_oracle\": [\n    {\"id\": \"q1\", \"reason\": \"需外部验证\", \"timeout_s\": 600}\n  ],\n  \"budget\": {\"cpu_s\": 120, \"api_cost\": 0},\n  \"errors\": []\n}\n```\n\n解析兜底：\n\n```python\ntry:\n    delta = parse_json(raw)\nexcept Exception as e:\n    delta = {\"parse_error\": str(e), \"raw\": raw, \"mode\": \"degraded\"}\n    log(delta)\n```\n\n---\n\n## 六、验收指标\n\n- 缓存刷新周期 ≤10任务或1转；\n- 新认知30分钟内注入率 = 100%；\n- `goal_tasks` 执行率 ≥90%，目标认知必须出现在调度日志；\n- 每轮至少输出 `anchors_delta`、`pending_oracle`、`budget`；\n- 复阳后外部验证通过率、回滚数、体系拓扑变化数可追踪；\n- 死档率下降，冷档归档/合并有记录。\n\n**一句话：额度耗尽时，引擎不熄火，而是换挡为“本地零外部消耗的碳硅对冲深修”；用缓存刷新、双签凝练、注入演练和复阳验证，把阴期死局转化为认知凝练与体系升华。**",
+  "content_length": 3148,
+  "sections": [
+    "推演结论",
+    "一、状态机：阳态 → 阴期深修 → 复阳验证",
+    "二、阴期深修任务矩阵（零外部额度消耗）",
+    "三、认知凝练与升华闭环",
+    "四、防坑硬约束",
+    "五、状态与格式示例",
+    "六、验收指标"
+  ],
+  "zhuan": 258,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T06:07:17.526276"
+}

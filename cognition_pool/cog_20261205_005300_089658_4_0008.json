@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261205_005114_0008",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "方案按“通用 Agent 平台（官方技能库 + 连接器 + 控制台/网关只读 API）”给出，字段名与路径需按实际平台替换",
+      "source": "selfgen_20261205_005114_0008",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-05T00:53:00.095813"
+}

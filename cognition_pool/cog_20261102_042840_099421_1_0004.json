@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261102_042821_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "> 说明：未接入逐转原始日志，以下基于已有认知锚定、坑库、失败经验与任务历史特征做可复核的抽象复盘；具体数值需从 `state.goal_tasks` 与任务执行日志回填，避免伪精确",
+      "source": "selfgen_20261102_042821_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "质检目标不是增加认知条目，而是检验认知是否进入调度、影响执行、形成闭环",
+      "source": "selfgen_20261102_042821_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "最近10转认知产出呈现“阳盛阴不足”：概念推演与增量任务偏多，注入闭环、验证闭环、减法沉淀偏弱",
+      "source": "selfgen_20261102_042821_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "认知池存在“只进不出、只存不注”的风险，工程层存在超时与结构化解析不稳的风险",
+      "source": "selfgen_20261102_042821_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "下一转应收阳转阴：少加功能，多打通闭；少堆认知，多验证注入；先做工程自衡，再做认知表达",
+      "source": "selfgen_20261102_042821_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T04:28:40.117346"
+}

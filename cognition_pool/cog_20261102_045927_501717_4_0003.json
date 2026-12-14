@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261102_045904_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "先说明：题面中“坑库发现''”内容为空，下面按**“坑库发现项/模型返回值为空字符串，导致后续解析失败、记录为空或告警缺失”**作为缺陷假设给方案",
+      "source": "selfgen_20261102_045904_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心原则：**空字符串不能作为“发现”表达；必须对象化、状态化、可追溯；失败不吞异常，但不让异常穿透主流程",
+      "source": "selfgen_20261102_045904_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T04:59:27.520959"
+}

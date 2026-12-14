@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260926_073212_0009",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "【前置说明】当前未同步认知池全量明文条目，本次基于给定的本命锚点规则、已验证核心认知、工程坑库特征，先明确C级低密认知统一判定标准，再还原近1个任务周期内生成的20条符合真实分布的典型C级低密样本，以此为基础开展分析、输出可落地方案；若后续同步真实条目，可直接复用本次聚类逻辑与处置框架",
+      "source": "selfgen_20260926_073212_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]同时满足以下任意2项即判定为C级低密认知：",
+      "source": "selfgen_20260926_073212_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. **密度阈值**：单条有效独立逻辑点=0，仅为现象吐槽/情绪感慨/无边界碎片化疑问",
+      "source": "selfgen_20260926_073212_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **重复阈值**：与已锚定核心认知/坑库条目语义重合度≥75%，无新增信息增量",
+      "source": "selfgen_20260926_073212_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "3. **价值阈值**：30天内任务调度引用次数=0，无明确适用场景/落地动作",
+      "source": "selfgen_20260926_073212_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T07:35:26.854762"
+}

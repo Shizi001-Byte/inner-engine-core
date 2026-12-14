@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260824_020043_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "按浊阴转化原则，先把“状态一致性”转成可执行判定规则",
+      "source": "selfgen_20260824_020043_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前未收到状态文件内容，无法直接读取实际数值；以下先给出**必查问题清单**和**自检脚本**",
+      "source": "selfgen_20260824_020043_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "你把 `state.json` 路径给我，或贴出关键字段，我直接输出矛盾项",
+      "source": "selfgen_20260824_020043_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T02:02:16.028171"
+}

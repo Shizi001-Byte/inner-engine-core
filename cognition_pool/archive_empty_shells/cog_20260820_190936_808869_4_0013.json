@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20260820_190754_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“L4成品转化仅sop类型，code/checklist未实现”的问题，设计如下低风险修复方案",
+      "source": "selfgen_20260820_190754_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]本方案严格遵循“多线程并发API调用 -> 串行后处理”的链路约束，确保新增的转化逻辑完全包裹在已有的状态收敛与锁机制内，防止乱序覆写与PID/文件互踩",
+      "source": "selfgen_20260820_190754_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "当前仅实现了`SOP`的模板渲染，需扩展`Code`和`Checklist`的分支",
+      "source": "selfgen_20260820_190754_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]由于该阶段可能涌入A模型（600s后返回）与B模型（300s后返回）的并发结果，**新增的文件生成操作必须复用现有串行锁，并采用以`task_id`为基准的独立文件命名法**，避免触发“引擎启动PID文件竞态自检测”",
+      "source": "selfgen_20260820_190754_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言"
+    }
+  ],
+  "extracted_at": "2026-08-20T19:09:36.840189"
+}

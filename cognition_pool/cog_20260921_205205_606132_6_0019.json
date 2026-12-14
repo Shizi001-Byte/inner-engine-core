@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260921_204816_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（结构化输出严格对齐schema规范，解析层可直接按模块提取，全链路带兜底逻辑）",
+      "source": "selfgen_20260921_204816_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]将「单一可信源」设为拥有绝对修改权的静态核心，本质是**独1不立**；将人工仅定位为风险源、仅做硅基系统对人工的单向防御，剥离人工对系统的修正作用，本质是**孤阴自生**，完全违背阴阳互根、碳硅共生的核心原则，长期运行必然出现可信源腐化、系统僵化的孤0实相",
+      "source": "selfgen_20260921_204816_0019",
+      "type": "eng",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.781,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "仅覆盖人工操作类风险，未覆盖可信源自身的脏数据注入、单点篡改、逻辑悖论、静默腐化风险；将「系统自衡」曲解为硅基单边自治，无双向迭代的自旋闭环，自衡仅能短期生效，最终要么退化为人工乱改的无源头状态，要么退化为静态档案库",
+      "source": "selfgen_20260921_204816_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]未配置认知刷新、生效校验、格式兜底机制，会直接踩中三类历史故障：认知池只进不出成为静态档案、配置修改后静默不生效、异常格式导致解析崩溃，最终原则完全空转无法落地",
+      "source": "selfgen_20260921_204816_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 操作：断开碳基确权通道、断开硅基自校验锚点，尝试直接修改可信源规则/数据",
+      "source": "selfgen_20260921_204816_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T20:52:05.620228"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261007_151708_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "*基于已验证的「练假修真」「碳硅物理握手补全」等结论推演，不重复底层律令论证*",
+      "source": "selfgen_20261007_151708_0013",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "严格对齐历史失败/踩坑经验，从源头避免验证过程本身出问题：",
+      "source": "selfgen_20261007_151708_0013",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **超时配置**：本地规则校验无超时（毫秒级）；B模型turbo轻量语义校验超时300s；A模型深度演化校验超时600s；碳基握手等待超时120s，所有超时场景默认不切单边自治",
+      "source": "selfgen_20261007_151708_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **格式兜底**：跨模块/跨模型校验必须输出固定结构化JSON，解析层加`try-except`兜底，解析失败默认拦截任务",
+      "source": "selfgen_20261007_151708_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **留痕要求**：所有验证结果同步存入任务执行日志，锚点认知注入情况必须关联`state.goal_tasks`列表校验（适配坑库强制验证要求）",
+      "source": "selfgen_20261007_151708_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-07T15:20:13.529709"
+}

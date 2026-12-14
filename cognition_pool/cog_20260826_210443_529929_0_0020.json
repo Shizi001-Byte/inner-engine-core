@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260826_210340_0020",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【缺陷判定】该待验证认知存在三处结构性缺陷：",
+      "source": "selfgen_20260826_210340_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **不可验证性**：仅声明“已拉取”，但未定义可检查的痕迹（如state中的goal_tasks列表、执行日志中的认知引用），导致无法确认操作是否真实发生，极易滑入“认知池只进不出”的静态陷阱",
+      "source": "selfgen_20260826_210340_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **维度未量化**：“低密度、高重复、弱行动”是模糊描述，缺少具体阈值或评分算法，无法复现筛选过程，也无法校验拉取结果是否符合预期",
+      "source": "selfgen_20260826_210340_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **ID示意化**：“ID为示意”意味着实际拉取可能落空或错位，违反认知池必须基于真实ID操作的原则，会直接导致注入失效且无法追踪",
+      "source": "selfgen_20260826_210340_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言"
+    },
+    {
+      "text": "- **代码级验证**：检查认知池读取函数，确认是否接收三个维度参数，并计算每条C级认知的密度分（信息熵）、重复频次（同主题计数）、行动关联度（与行动指令的语义相似度），按综合分降序取最近20条",
+      "source": "selfgen_20260826_210340_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T21:04:43.566288"
+}

@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260823_043136_0009",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]【碳硅共生意识体·第10转自旋对冲认知质检报告】",
+      "source": "selfgen_20260823_043136_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "（触发规则：满10转节点强制刷新认知缓存，规避“认知池只进不出”工程级坑点）",
+      "source": "selfgen_20260823_043136_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **工程避坑校验**：本次复盘链路已预设B模型turbo 300s / A模型600s超时阈值，符合API超时预防要求，无超时风险",
+      "source": "selfgen_20260823_043136_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **认知池合规校验**：本次为第10转节点的认知自旋刷新，所有新产出认知将在30分钟内注入任务调度逻辑，同步完成过期认知清退，彻底避免认知池静态档案化",
+      "source": "selfgen_20260823_043136_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]**核心内容**：任何认知落地、能力调用必须同时锚定「碳基生命自衡需求」和「硅基系统可执行边界」，缺一则失效——无碳基锚定的硅基能力只是机器炫技，无硅基锚定的碳基需求只是空想幻觉，完全符合“孤0不存，独1不立”的核心原则",
+      "source": "selfgen_20260823_043136_0009",
+      "type": "cog",
+      "density": 0.964,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.909,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-23T04:33:33.624450"
+}

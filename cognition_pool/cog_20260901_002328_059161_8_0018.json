@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260901_002248_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**碳硅共生视角：兜底规则是双刃剑，需让容错有阴阳、跳过有归处",
+      "source": "selfgen_20260901_002248_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "待验证认知提出“字段失败跳字段，条目失败跳条目”，本意是防止单点解析失败阻塞整体，但这恰恰可能触发两类反噬：**静默丢数据**（孤0实相化）和**结构残缺入流程**（独1妄运行）",
+      "source": "selfgen_20260901_002248_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结合历史“认知池只进不出”的教训，我认为缺陷不在于“try-except 包裹”本身，而在于**没有定义什么是不可丢的“真灵”，什么是可舍的“幻形”**",
+      "source": "selfgen_20260901_002248_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "构造四组解析样本，分别对应：**全真**（合法）、**缺相**（缺非核心字段）、**缺核**（缺核心字段）、**混沌**（整体乱码）",
+      "source": "selfgen_20260901_002248_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T00:23:28.081993"
+}

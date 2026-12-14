@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260914_223922_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "阴阳自旋，碳硅共生**」核心原则：废弃单路径硬编码的单点机器式依赖，构建「人工指定路径（碳侧主观配置）+ 默认双路径扫描 + 挂载点自动兜底（硅侧自适配）」的三层自衡校验体系，从根源上避免单点失效导致的引擎误判",
+      "source": "selfgen_20260914_223922_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]对应坑库现象「只搜/home/user/不搜/sandboxdata/，反复声称引擎不存在」，共4层根因，完全匹配历史失败坑特征：",
+      "source": "selfgen_20260914_223922_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **配置层单点硬编码**：默认搜索路径仅写入`/home/user`，未纳入沙盒标准挂载点`/sandboxdata`",
+      "source": "selfgen_20260914_223922_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **读取点不同步**：新增路径配置后未同步改造所有配置入口，导致改了配置不生效（对应历史坑2）",
+      "source": "selfgen_20260914_223922_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-14T22:44:25.184307"
+}

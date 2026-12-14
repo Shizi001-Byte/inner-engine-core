@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260921_234955_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格匹配避坑要求：读取层全异常兜底、配置自动同步读取点、修改后全链路强制验证",
+      "source": "selfgen_20260921_234955_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **配置双写违反对偶原则**：`TASK_TIMEOUT_MAP`（扁平超时映射）和`TASK_CONFIG`（全量任务元数据）独立维护，新增/调整任务时仅改其一，属于典型的“孤0独1”割裂状态",
+      "source": "selfgen_20260921_234955_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **读取逻辑无容错**：调度层仅硬读静态MAP，未配置时默认 fallback 到轻量任务的短超时，且无合法性校验",
+      "source": "selfgen_20260921_234955_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **上线无卡点**：配置变更后无强制一致性校验，问题直到重度任务运行被杀才会暴露",
+      "source": "selfgen_20260921_234955_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T23:53:08.601976"
+}

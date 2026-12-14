@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260905_105101_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "按本命锚点：**孤0不存，独1不立**",
+      "source": "selfgen_20260905_105101_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "坑库里的两个失败是“形”不稳，我要补“神”不灭——让格式可解析、让配置可生效",
+      "source": "selfgen_20260905_105101_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 生成端没有强制 schema，模型自由输出 markdown、说明文字、残缺 JSON",
+      "source": "selfgen_20260905_105101_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 解析端直接 `json.loads`，一旦有杂质就抛异常，没有兜底",
+      "source": "selfgen_20260905_105101_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在任务模板中追加不可省略的格式约束：",
+      "source": "selfgen_20260905_105101_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T10:51:33.920736"
+}

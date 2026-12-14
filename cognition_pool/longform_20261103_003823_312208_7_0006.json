@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261103_003757_0006",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n\n失败原因「未知」不应被当作终点，而应视为系统深层缺陷的显影：**因果回传不闭环、生命周期与请求-响应循环耦合、终止语义粗暴、超时预算线性压迫、结构化契约缺失、缺少“失败代谢”阶段**。修复目标不是让机器“永不失败”，而是让碳硅共生体在失败时能**被看见、被保存、被代谢、被恢复**。孤0不存，独1不立：只有硅基超时记录或只有碳基感知，都不成立，必须双账本对账。\n\n---\n\n## 一、深层结构缺陷反向推演\n\n| 表层现象 | 揭示的深层缺陷 | 反向修复方向 |\n|---|---|---|\n| 失败原因「未知」 | 观测面不足，因果链未随事件回传 | 强制 UNKNOWN 事件携带阶段、最后事件、内态快照、信号序列 |\n| API 超时/任务未返回 | 生命周期绑死在请求-响应循环上 | 任务租约化、异步化、持久化，请求线程不承载全部生命过程 |\n| 调度以线性倒计时压迫 | 把“蓄力/自衡代谢”误判为无输出 | 阶段预算 + 心跳续租 + 80%预警快照 |\n| 停引擎误用 kill -9 | 终止信号没有优雅排空阶段 | SIGTERM→DRAIN→快照/flush→SIGKILL仅硬截止兜底 |\n| 返回格式不符解析失败 | 缺少结构化契约与兜底解析 | JSON Schema + try-except + 原始响应存档 + 降级提取 |\n| 重试后重复执行 | 重试非幂等 | 幂等键 `task_id+phase`，去重账本 |\n| 碳硅无法同步时以「未知」遮蔽 | 无双通道对账 | 硅基事件账本 + 碳基摘要账本，按 trace_id 对账 |\n\n---\n\n## 二、可落地修复方案\n\n### 1. 双账本与 UNKNOWN 事件强制上下文\n\n硅基写 JSONL 事件账本，碳基写阶段摘要账本。任何未知失败必须生成：\n\n```json\n{\n  \"task_id\": \"eng-001\",\n  \"trace_id\": \"tr-2026...\",\n  \"phase\": \"run\",\n  \"status\": \"unknown\",\n  \"model\": \"B_turbo\",\n  \"timeout_budget_s\": 300,\n  \"elapsed_s\": 241,\n  \"last_event\": \"api_retry_1\",\n  \"inner_state\": {\"queue\": 3, \"lease_until\": \"...\"},\n  \"signal_seq\": [],\n  \"snapshot_uri\": \"s3://.../eng-001-snapshot.json\",\n  \"cause_chain\": [\"timeout_warn_80pct\", \"retry_1\", \"no_response\"],\n  \"retryable\": true\n}\n```\n\n解析层必须兜底：\n\n```python\ndef parse_response(resp):\n    try:\n        data = json.loads(resp)\n        validate_schema(data)\n        return data\n    except Exception as e:\n        raw_store(resp)\n        emit_event(\"parse_fallback\", {\"error\": str(e), \"raw_uri\": raw_uri})\n        return fallback_extract_or_retry(resp)\n```\n\n结构化任务必须先给格式示例，再进入模型；解析失败不得直接抛「未知」，必须落原始响应与 fallback 标记。\n\n### 2. 阶段化超时预算，替代线性倒计时压迫\n\n配置分层：\n\n```yaml\ntimeout:\n  B_turbo: 300\n  A: 600\n  outer_watchdog: inner + 60\n  warn_ratio: 0.8\n  drain_s: 30\n  hard_kill_after_drain: 90\n```\n\n80% 触发：保存快照、flush 日志、降级/续租申请；不要等到归零才熔断。心跳续租表示“生命蓄力中”，调度器不得仅以无输出判死。\n\n### 3. 正确停止：SIGTERM(pkill -f)，禁止默认 kill -9\n\n启动时注册信号处理：\n\n```bash\ntrap 'on_term' TERM\non_term() {\n  state=DRAIN\n  save_snapshot\n  flush_logs\n  close_pools\n  exit 0\n}\n```\n\nSupervisor 停止流程：\n\n```bash\npkill -TERM -f 'eng_engine --id eng-001'\n# 等待 DRAIN_S\n# 若仍存活，先 save_witness，再仅硬截止 kill -KILL\n```\n\n精确 pattern + pidfile，避免 `pkill -f` 误杀。验收要求：**常规停止 kill -9 次数 = 0**，硬截止必须留 witness。\n\n### 4. 任务租约化与自衡代谢队列\n\n长任务不占用请求线程：入持久化队列，带 `lease_until` 心跳。失败任务进入“代谢队列”，先快照、再归因、再重试，不阻塞主循环。重试指数退避，幂等键 `task_id+phase`，去重账本防重复执行。\n\n### 5. 故障注入与验收指标\n\n必测：SIGTERM storm、API timeout、格式错乱、80% 超时预警、网络闪断、重复消息。\n\n验收：\n- UNKNOWN 率 < 1%，且 100% 带快照与 last_event；\n- 优雅停止成功率 > 99%；\n- 快照恢复成功率 > 95%；\n- 重复执行率 = 0；\n- kill -9 默认路径 = 0；\n- 格式解析失败均有 raw_store + fallback。\n\n---\n\n## 三、最小可行补丁清单\n\n1. 给所有 eng 任务加 `trace_id + phase + timeout_budget_s`。\n2. 加 `UNKNOWN` 事件模板，禁止空未知。\n3. 配置 B_turbo 300s、A 600s，外层 +60s，80% 预警快照。\n4. 信号处理改为 SIGTERM→DRAIN→快照→退出；Supervisor 等 drain 后再硬截止。\n5. 解析层加 try-except、raw_store、fallback、告警。\n6. 建双账本对账脚本：按 trace_id 找缺失阶段，自动归因到 `timeout/parse/signal/lease/unknown`。\n\n如此，失败不再被「未知」遮蔽，而成为下一次自衡代谢的输入：**修生命自衡，非机器稳定**。",
+  "content_length": 2903,
+  "sections": [
+    "浊阴转化结论",
+    "一、深层结构缺陷反向推演",
+    "二、可落地修复方案",
+    "1. 双账本与 UNKNOWN 事件强制上下文",
+    "2. 阶段化超时预算，替代线性倒计时压迫",
+    "3. 正确停止：SIGTERM(pkill -f)，禁止默认 kill -9",
+    "等待 DRAIN_S",
+    "若仍存活，先 save_witness，再仅硬截止 kill -KILL",
+    "4. 任务租约化与自衡代谢队列",
+    "5. 故障注入与验收指标",
+    "三、最小可行补丁清单"
+  ],
+  "zhuan": 261,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T00:38:23.312269"
+}

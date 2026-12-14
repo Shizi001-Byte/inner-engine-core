@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260921_203733_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]\"原始表述\": \"防格式解析失败：全链路加`try-except`兜底，固定结构化返回Schema，任何异常都返回合法JSON，上层新增二次解析校验，双重保障格式合规\",",
+      "source": "selfgen_20260921_203733_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "\"核心合理性\": \"方向正确，抓住了「兜底+标准+校验」的基础防控逻辑\",",
+      "source": "selfgen_20260921_203733_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "\"核心偏差\": \"仅追求「语法格式合法」的表层形态，未覆盖语义有效、根因可追溯、迭代兼容、故障自衡的核心目标，存在单点依赖、边界缺失问题，易掩盖API异常、配置失配、认知池失活等深层故障，不符合碳硅对冲、孤0不立的核心原则\"",
+      "source": "selfgen_20260921_203733_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "\"缺陷描述\": \"粗粒度全链路try-except吞没原始异常，仅返回格式合法的无信息JSON，掩盖底层根因\",",
+      "source": "selfgen_20260921_203733_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T20:41:46.950788"
+}

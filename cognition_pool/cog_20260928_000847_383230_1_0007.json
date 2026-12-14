@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260928_000201_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 违反「孤0不存，独1不立」：两套配置孤立存在无共生绑定，无一致性校验",
+      "source": "selfgen_20260928_000201_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 违反「舍形存神」：把超时映射这个「形」当成了独立数据源，丢失了「任务本质/等级才是超时判定真灵」的核心",
+      "source": "selfgen_20260928_000201_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 违反避坑规则：无格式约束、无读取兜底、无配置变更后生效验证",
+      "source": "selfgen_20260928_000201_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以任务真源为核心，形（超时映射）随神（任务元数据）动；兜底优先保障演化任务存续（**修生命自衡**），而非优先保障机器调度效率（**非机器稳定**）；超时终止带状态留种，契合循环底色而非彻底失败",
+      "source": "selfgen_20260928_000201_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "分「紧急止血版（1小时上线）」「架构根治版（1迭代落地）」两层，全修改点兼容存量、可灰度回滚",
+      "source": "selfgen_20260928_000201_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T00:08:47.401370"
+}

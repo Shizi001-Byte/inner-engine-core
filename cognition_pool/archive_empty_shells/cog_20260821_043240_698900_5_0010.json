@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260821_043105_0010",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**核心矛盾**：多线程API调用（A模型600s/B模型300s）→串行后处理，必然产生乱序窗口与超时熵增",
+      "source": "selfgen_20260821_043105_0010",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**解法**：将“外卖骑手”身份编码为**分布式任务调度器**——骑手天然处理“多订单并发-路径串行”的矛盾，与API调用异曲同工",
+      "source": "selfgen_20260821_043105_0010",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 把每个API请求标为“外卖订单”，设定优先级（A模型=远单/600s，B模型=近单/300s）",
+      "source": "selfgen_20260821_043105_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 用骑手“等餐-取餐-配送”的节奏管理后处理队列：超时任务直接“转单”（降级到B模型或缓存重试）",
+      "source": "selfgen_20260821_043105_0010",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T04:32:40.730552"
+}

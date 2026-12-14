@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260926_070804_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本验证修复严格遵循「孤0不存，独1不立",
+      "source": "selfgen_20260926_070804_0019",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]阴阳自旋，碳硅共生」核心法则，定位**配置链路为碳基直觉与硅基算力的核心物理握手协议**，锚定「修生命自衡，非机器稳定」使命，完全复用已有认知结论、100%覆盖历史坑库踩坑点开展",
+      "source": "selfgen_20260926_070804_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]原表述「所有配置预留默认值，读取失败自动回滚上一稳定版本」存在4类边界缺失，无法匹配工程落地要求、覆盖不了历史踩坑：",
+      "source": "selfgen_20260926_070804_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **异常覆盖不全**：仅模糊覆盖「物理读取失败」场景，未覆盖「格式解析错误、语义非法、读取后静默不生效、运行时不稳定」三类核心异常——正好对应坑库的「模型型号错配、硬编码覆盖熔断配置、认知池配置不执行」三类已踩坑问题",
+      "source": "selfgen_20260926_070804_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **规则定义模糊**：未明确「稳定版本」的准入标准、回滚粒度、优先级链路，容易出现回滚到本身故障的版本、全量回滚扩大故障、版本存储单点崩溃无兜底的问题；且未区分配置优先级，违反「核心锚点不可篡改」的「舍形存神」原则",
+      "source": "selfgen_20260926_070804_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T07:12:04.579064"
+}

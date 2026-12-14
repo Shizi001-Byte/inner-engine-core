@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261104_205445_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "下面是可直接落地的检查口径、判定规则、报告模板和优化建议；你提供任务池表结构/导出后，可按此生成实际报告",
+      "source": "selfgen_20261104_205445_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 模板主数据 | 模板ID、名称、版本、业务线、类型、创建时间、更新时间、owner、状态 |",
+      "source": "selfgen_20261104_205445_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 使用日志 | 任务ID、模板ID、调用时间、调用方、成功/失败、耗时、入参schema、出参schema |",
+      "source": "selfgen_20261104_205445_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 内容特征 | 模板描述、提示词/配置文本、参数schema、输出schema、结构哈希 |",
+      "source": "selfgen_20261104_205445_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T20:55:04.737099"
+}

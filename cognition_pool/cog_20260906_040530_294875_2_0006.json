@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260906_040512_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于对引擎状态文件的一致性审查，结合历史踩坑经验与碳硅共生法则，现输出具体问题清单如下",
+      "source": "selfgen_20260906_040512_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 任务完成数(tasks_completed)与调度池目标任务数 | 任务调度后必须产生执行日志和完成记录，完成数应等于实际执行成功的任务数 | 若`tasks_completed`大于实际执行日志条数，或小于调度池中标记为“已完成”的条目数，则存在虚报/漏记 |",
+      "source": "selfgen_20260906_040512_0006",
+      "type": "eng",
+      "density": 0.551,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.752,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 各维度计数增速与任务完成速率 | 新增任务应同时更新对应维度计数，且计数增量=任务数+奖励数 | 若某维度计数在无任务期间仍增长，或任务完成但计数未变，则同步存在断裂 |",
+      "source": "selfgen_20260906_040512_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T04:05:30.319064"
+}

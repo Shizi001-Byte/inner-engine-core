@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260906_012201_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "| 状态 | 典型模板群 | 特征 | 危害 |",
+      "source": "selfgen_20260906_012201_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **过热·阳亢** | 工程落地、代码生成、配置验证、状态汇报类 | 高频调用，结构重复率高，每次仅换参数不改框架 | 空转耗能，虚火上行，压制认知内化 |",
+      "source": "selfgen_20260906_012201_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T01:23:07.075660"
+}

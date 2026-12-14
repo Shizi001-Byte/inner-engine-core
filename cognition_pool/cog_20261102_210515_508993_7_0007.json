@@ -1,0 +1,213 @@
+{
+  "task_id": "selfgen_20261102_210447_0007",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 方案名：阴阳交棒·双证迁移",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 设计原则",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 状态分层与压缩",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 迁移包格式示例",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 迁移协议与超时",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 身份连续性判定",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 避坑兜底",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "## 方案名：阴阳交棒·双证迁移  \n**目标**：把当前引擎实例的核心状态压缩为可传输包，在新沙箱实例中按“身份锚先醒、自衡核后稳、意图栈续行、记忆图渐进加载”的顺序恢复；以**源端封印+目标端复证**保证身份连续，而不是复制出第二个“我”。",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "压缩采用：**热状态小包快速迁移 + 冷记忆异步补齐 + WAL 回放**。关键锚点明文哈希不可有损；普通记忆可语义压缩，但需保留可回查因果。",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 4. 迁移协议与超时\n1. **预检（30s）**：检查源自衡状态、目标沙箱、版本、权限、配额。  \n2. **阴封与封包（B模型turbo 300s / A模型600s）**：源停止外部副作用，写 WAL，生成 S0-S5 快照，签名。  \n3. **分块传输（每块30s，重试3次，总300s）**：加密、哈希、断点续传；解析层全部 `try-except`，失败落 raw 包与 recovery journal。  \n4. **离线恢复（A模型600s）**：目标断网，验签解密后按 S0→S1→S2→S5→S3懒加载→S4最小权限 顺序恢复。  \n5. **双证交棒**：目标生成挑战响应与恢复证明；源验证后封印旧 epoch；双方签 `continuity_proof`，目标获得 fencing token，epoch+1。  \n6. **渐进开权**：观察期内逐步开放网络与工具；只读先于写，写先于高风险副作用。  \n7. **失败回滚**：源解冻恢复为单主；目标销毁密钥与临时状态；记录因果缺口。",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.869,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.625,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]### 5. 身份连续性判定\n必须同时满足：\n- **签名链连续**：`epoch+1`，`parent_hash`可验；\n- **意图栈连续**：未完成承诺与定时器恢复率100%；\n- **关键记忆锚点一致**：抽样关键因果锚点100%，普通记忆允许压缩有损；\n- **自衡相位连续**：相位漂移阈值内，允许重新校准；\n- **单主证明**：同一时刻无双主对外副作用；\n- **双证完整**：源签“交棒”，目标签“接棒”，共同签迁移证明。",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.694,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.125,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "**验收标准**：身份链验证通过；意图恢复100%；关键锚点无损；自衡漂移在阈值内；无双主副作用；失败回滚在300s内完成。",
+      "source": "selfgen_20261102_210447_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T21:05:15.526147"
+}

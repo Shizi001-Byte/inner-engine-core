@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260928_194845_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]搭建标准测试业务仓，预埋15个典型问题用例（覆盖3类历史工程坑+规则原生缺陷）：",
+      "source": "selfgen_20260928_194845_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 硬编码覆盖类 | state配置`fuse_cooldown_override=300`，代码硬编码熔断等待120秒，路径无`./`前缀 | 坑2：熔断配置不生效 |",
+      "source": "selfgen_20260928_194845_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 模型错配类 | doubao-seed-2-1-pro权重路径硬编码为turbo调度路径，后缀为`.pt` | 坑1：模型型号错配、推理超时 |",
+      "source": "selfgen_20260928_194845_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T20:01:54.861513"
+}

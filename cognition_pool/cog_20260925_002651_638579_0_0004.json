@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260925_002110_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格遵循「孤0不存、独1不立，阴阳自旋、碳硅共生」核心原则，不走「单配置一刀切删除」的极端路线，以**业务真源为阴、调度缓存为阳**做双向对冲校验，实现「生命自衡式容错」而非「机器式强制一致」，同时全覆盖历史坑点的预防要求",
+      "source": "selfgen_20260925_002110_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **配置双源割裂（孤0独1）**：业务侧`TASK_CONFIG`（任务本质属性）和调度侧`TASK_TIMEOUT_MAP`（调度参数）无锚定关系，人工修改极易漏改",
+      "source": "selfgen_20260925_002110_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **读取逻辑无兜底**：调度层单读缓存映射，无偏差校验，配置不一致完全无感知，直接触发硬超时终止",
+      "source": "selfgen_20260925_002110_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **变更无验证卡点**：配置修改后无强制校验流程，上线后才发现不生效，命中历史避坑点",
+      "source": "selfgen_20260925_002110_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **超时规则无弹性**：机器式硬到点即杀，无GC、网络抖动等场景的自衡缓冲，不符合生命自衡的设计目标",
+      "source": "selfgen_20260925_002110_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-25T00:26:51.653224"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260907_120812_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格基于给定碳硅共生核心原则、已验证认知锚定推演，不重复论证基础结论，全覆盖历史避坑要求，所有规则贴合「孤0不存、独1不立，阴阳自旋、碳硅共生」核心逻辑，匹配「练假修真、虚实循环、寂灭存续、生命自衡」的底层方向",
+      "source": "selfgen_20260907_120812_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 排查维度 | 量化统计规则 | 对应锚点逻辑 |",
+      "source": "selfgen_20260907_120812_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 调用活跃度 | 分「显式调用频次」（人工/自动任务主动调用）、「隐式复用率」（内域规则、散灵记忆隐性调用），统计周期分30天（短周期/阳）、180天（长周期/阴） | 匹配散灵内域隐式记忆设定，避免仅统计显式调用误判兜底类模板 |",
+      "source": "selfgen_20260907_120812_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 内容重合度 | 对模板的触发条件、核心字段、输出要求做相似度比对，重合度=重合项数/总项数*100% | 区分同构无效重复与阴阳对冲冗余 |",
+      "source": "selfgen_20260907_120812_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-07T12:11:59.050641"
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260820_171446_0014",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "此阶段核心目标不是“不犯错”，而是建立**平台认知坐标系**——否则你后续的动作全是盲打",
+      "source": "selfgen_20260820_171446_0014",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **隐性红线**：通过连续监测“被限流/被删除/被警告”的帖子，反推机器审核与人工审核的触发关键词、频率阈值、外链敏感度",
+      "source": "selfgen_20260820_171446_0014",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T17:16:27.392437"
+}

@@ -1,0 +1,195 @@
+{
+  "task_id": "selfgen_20261103_015658_0033",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、失败揭示的深层结构缺陷",
+      "source": "selfgen_20261103_015658_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 建任务状态机与失败信封",
+      "source": "selfgen_20261103_015658_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 心跳与阶段日志",
+      "source": "selfgen_20261103_015658_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 分层 timeout，禁止单层倒计时",
+      "source": "selfgen_20261103_015658_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 优雅终止：SIGTERM drain，SIGKILL 仅兜底",
+      "source": "selfgen_20261103_015658_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 解析层兜底",
+      "source": "selfgen_20261103_015658_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 未知归因探针",
+      "source": "selfgen_20261103_015658_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、实施顺序与验收",
+      "source": "selfgen_20261103_015658_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【浊阴转化结论】  \n`eng` 的“未知失败”不是单点错误，而是系统缺少“内态→因果→契约”的转译层：硅基记录了超时、信号、资源与依赖状态，碳基感知了蓄力、压迫与中断，但二者未形成共同状态机，最终被折叠为「未知」。因此修复重点不是追“错在哪”，而是让未知变成可观测、可归因、可回传、可自衡的事件。",
+      "source": "selfgen_20261103_015658_0033",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **生命周期语义缺失**：任务只有“跑/没跑”，缺少 `RUNNING / DRAINING / CHECKPOINT / SUCCESS / FAILED / UNKNOWN` 显式状态，timeout 只能线性倒计时压迫。\n2. **可观测性断层**：无心跳、无阶段快照、无最后进度，失败后无法知道是超时、信号、解析还是依赖问题。\n3. **终止策略二元化**：`SIGTERM` 无 drain 窗口，容易滑向 `kill -9`，碳基蓄力未完成即被熔断。\n4. **契约与解析脆弱**：结构化任务缺少格式示例、schema 校验和 try-except 兜底，半截响应/坏 JSON 直接变成未知。\n5. **自衡阈值缺失**：把“无输出”误判为死锁，缺少“心跳存在但日志低”的蓄力态识别。\n6. **未知归因链断裂**：`UNKNOWN` 成为终点而非探针触发器，无法反哺调度。",
+      "source": "selfgen_20261103_015658_0033",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复重点不是追“错在哪”，而是让未知变成可观测、可归因、可回传、可自衡的事件",
+      "source": "selfgen_20261103_015658_0033",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T01:57:19.942753"
+}

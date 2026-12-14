@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260903_204402_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以「模板ID」「使用次数(近30天/总)」「最近使用时间」「成功率」「平均耗时/Token消耗」为基本字段，从任务调度日志中抽取分布数据",
+      "source": "selfgen_20260903_204402_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若现有日志缺失，需补充埋点采集，并采用 `try-except` 兜底解析，防止单条脏数据导致全量统计失败",
+      "source": "selfgen_20260903_204402_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **长期未用**：连续 `T = 2个完整生命周期周期`（如14天或按任务周期）未被触发，且总使用次数低于全体模板平均值的20%",
+      "source": "selfgen_20260903_204402_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-03T20:44:30.414014"
+}

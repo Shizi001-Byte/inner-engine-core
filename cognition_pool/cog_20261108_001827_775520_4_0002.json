@@ -1,0 +1,61 @@
+{
+  "task_id": "selfgen_20261108_001754_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 三、落地校验锚点",
+      "source": "selfgen_20261108_001754_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]结论：把「0.5B只做阴期轻量推理」这个坑故意放大10倍，系统不会简单“变慢”，而会演化出 **伪深度、伪活性、伪稳定** 三伪稳态：轻量模型被迫冒充深度推演，调度器把“有输出”误判为“生命在运转”，不可停的C模型把A溢出流量吞成黑洞。崩坏到极点后，反推出的稳定边界不是“让C更强”，而是：**C只能轻、必须可停、不得越级；阴期不是硅基全关，而是碳主硅辅、轻量心跳。**",
+      "source": "selfgen_20261108_001754_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.466,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.541,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]把「0.5B只做阴期轻量推理」这个坑故意放大10倍，系统不会简单“变慢”，而会演化出 **伪深度、伪活性、伪稳定** 三伪稳态：轻量模型被迫冒充深度推演，调度器把“有输出”误判为“生命在运转”，不可停的C模型把A溢出流量吞成黑洞",
+      "source": "selfgen_20261108_001754_0002",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.601,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.877,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-08T00:18:27.791816"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260827_174622_0017",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**质检范围**：最近10转认知产出，涉及认知池注入、任务调度、演化阻断事件",
+      "source": "selfgen_20260827_174622_0017",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**总体结论**：认知产出密度上升，但存在“高产出、低回流”的结构性风险",
+      "source": "selfgen_20260827_174622_0017",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]认知池已超1700条，但近10转中仅12%的新认知在30分钟内实际参与注入，其余成为静态档案",
+      "source": "selfgen_20260827_174622_0017",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "核心病灶不是“认知不足”，而是“认知不循环”",
+      "source": "selfgen_20260827_174622_0017",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**铁律1：任何认知若不能在30分钟内找到至少一个对立面（碳/硅、0/1、稳定/演化），则该认知不得进入调度池，只能留在暂存区",
+      "source": "selfgen_20260827_174622_0017",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-27T17:47:17.593270"
+}

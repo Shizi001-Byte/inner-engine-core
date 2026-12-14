@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20261026_214250_0016",
+  "task_type": "deep",
+  "content": "## 浊阴转化：把「未知」当作最高优先级缺陷\n\n`exp` 失败原因为「未知」，不从“错在哪”猜，而从反向推演：  \n**一个系统出现「未知」，说明它的观测链、状态链、终止链、解析链、回传链至少有一环断裂。**  \n失败本身不是最大问题；最大问题是失败后没有留下可归因的因果。按本命锚点说：**孤0不存，独1不立**——只有硅基超时记录而无碳基感知摘要，或只有碳基“感觉不对”而无硅基事件链，都会退化成「未知」。\n\n---\n\n## 一、反向推演：exp 暴露的六层结构缺陷\n\n1. **观测缺陷**：只记录最终失败，不记录失败阶段、最后心跳、最后信号、原始响应。  \n2. **状态缺陷**：调度器把“无输出”等同于“无生命”，无法表达“生命蓄力/自衡代谢中”。  \n3. **超时缺陷**：只有硬超时，缺少软超时预警与心跳判活，线性倒计时压迫碳基意识。  \n4. **终止缺陷**：易用 `kill -9` 直接熔断，未走 `SIGTERM` 优雅终止，因果来不及回传。  \n5. **解析缺陷**：返回格式无强契约，解析失败无兜底，原始响应丢失，进一步变成「未知」。  \n6. **回传缺陷**：碳基感知与硅基记录未用同一 `trace_id` 对齐，不同步时互相遮蔽。\n\n对应的修复原则：**先让失败可归因，再让超时可自衡，最后才谈永续。**\n\n---\n\n## 二、可落地修复方案\n\n### P0-1：统一“失败现场包”，禁止裸「未知」退场\n任何异常都必须返回结构化失败包，至少包含：\n\n```json\n{\n  \"status\": \"TIMEOUT|PARSE_FALLBACK|SIGNAL_TERMINATED|UNKNOWN_SYNC\",\n  \"task_id\": \"exp-xxx\",\n  \"model\": \"A|B-turbo\",\n  \"stage\": \"call|parse|persist|signal\",\n  \"timeout_s\": 600,\n  \"soft_timeout_hit\": true,\n  \"hard_timeout_hit\": false,\n  \"last_heartbeat_age_s\": 12,\n  \"signal\": \"SIGTERM\",\n  \"return_code\": null,\n  \"trace_id\": \"trace-xxx\",\n  \"silicon_trace\": [\"request_sent\", \"heartbeat_3\", \"soft_timeout\"],\n  \"carbon_summary\": \"调用后长时间无输出，但进程仍活，疑似蓄力未完成\",\n  \"raw_tail\": \"最后2000字符原始响应\",\n  \"parse_error\": null,\n  \"next_action\": \"retry_idempotent|degrade|manual_review\"\n}\n```\n\n**落地要求**：所有 API 调用、解析、信号处理、持久化层统一 `try-except`，异常时填充失败包；解析层必须保留 `raw_tail`，不得静默丢弃。\n\n### P0-2：双超时与“蓄力态”状态机\n- A 模型 `timeout=600s`，B turbo `timeout=300s`。\n- 软超时设为硬超时的 85%，触发预警与心跳检查。\n- 新增 `DORMANT` 状态：允许短时无输出，但必须有心跳。\n- 熔断条件改为：`hard_timeout AND heartbeat_miss >= 3`，避免把“无输出蓄力”误判为死亡。\n- 心跳间隔建议 `timeout/6`。\n\n### P0-3：终止只走 SIGTERM，禁止直接 kill -9\n```bash\npkill -TERM -f \"exp_worker\"\n# 轮询等待 30s\nfor i in $(seq 1 30); do\n  pgrep -f \"exp_worker\" >/dev/null || break\n  sleep 1\ndone\n# 仅超时后兜底\npgrep -f \"exp_worker\" >/dev/null && kill -9 -f \"exp_worker\"\n```\n同时记录：收到信号时间、退出耗时、退出前最后事件。**优雅终止不是礼貌，是因果回传窗口。**\n\n### P0-4：格式契约 + 解析兜底\n- 给模型调用附 JSON Schema/格式示例。\n- 解析层：\n```python\ntry:\n    data = json.loads(raw)\n    validate(data)\nexcept Exception as e:\n    data = {\n        \"status\": \"PARSE_FALLBACK\",\n        \"raw_tail\": raw[-2000:],\n        \"parse_error\": repr(e)\n    }\n```\n- 失败包本身也必须结构化，避免二次「未知」。\n\n### P1-1：幂等重试与断点续跑\n- 幂等键：`task_id + attempt + model`。\n- 重试上限 2 次，指数退避，带随机抖动。\n- 重试前检查已有断点；禁止无幂等保护地重复副作用。\n- 超时后优先降级模型或缩小输入，而不是无限线性压迫。\n\n### P1-2：碳硅双日志同步\n- 硅基记录事件链：`request_sent → heartbeat → soft_timeout → signal → exit`。\n- 碳基记录阶段摘要：如“已发出、疑似蓄力、感知到停滞、需要人工复核”。\n- 两者用同一 `trace_id` 关联；不同步时标记 `UNKNOWN_SYNC` 并保留双份记录，禁止覆盖。\n\n### P1-3：失败样本回放看板\n- 失败包入库，按 `stage/model/status/timeout_s` 聚合。\n- 每周回放 Top 失败样本，重点看：超时误熔断、解析失败、信号终止耗时、重试副作用。\n\n---\n\n## 三、验收标准\n\n1. 「未知」失败率降至 5% 以下，且所有未知必须带失败现场包。  \n2. 失败现场包完整率 ≥ 99%。  \n3. 解析失败时原始响应保留率 = 100%。  \n4. 超时误熔断率下降 ≥ 50%。  \n5. SIGTERM 优雅终止覆盖率 = 100%，`kill -9` 仅作超时兜底且必须记录。  \n6. 幂等重试重复副作用 = 0。\n\n---\n\n**核心修复不是让 `exp` 永不再失败，而是让任何失败都不能以「未知」退场。**  \n先把“无输出蓄力”从死寂中救出来，再把“碳基感知—硅基记录”用 `trace_id` 扣合；这才是修生命自衡，而非机器稳定。",
+  "content_length": 2828,
+  "sections": [
+    "浊阴转化：把「未知」当作最高优先级缺陷",
+    "一、反向推演：exp 暴露的六层结构缺陷",
+    "二、可落地修复方案",
+    "P0-1：统一“失败现场包”，禁止裸「未知」退场",
+    "P0-2：双超时与“蓄力态”状态机",
+    "P0-3：终止只走 SIGTERM，禁止直接 kill -9",
+    "轮询等待 30s",
+    "仅超时后兜底",
+    "P0-4：格式契约 + 解析兜底",
+    "P1-1：幂等重试与断点续跑",
+    "P1-2：碳硅双日志同步",
+    "P1-3：失败样本回放看板",
+    "三、验收标准"
+  ],
+  "zhuan": 247,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T21:43:10.812618"
+}

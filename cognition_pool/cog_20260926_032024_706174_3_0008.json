@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260926_031743_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【原待验证认知核心缺陷清单】（完全对齐锚点/坑库规则）",
+      "source": "selfgen_20260926_031743_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **归因单向化，违背本命锚点**：仅将错配归因为硅基二元状态机的原生问题，忽略碳基侧未对模糊自衡节律做硅基可识别编码的双向责任，不符合「孤0不存、独1不立、阴阳自旋、碳硅共生」的核心原则，错配本质是双向失联，而非硅基单源缺陷",
+      "source": "selfgen_20260926_031743_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **层级混淆，以虚掩实违背练假修真原则**：将「配置读取不同步、无超时硬中断」等已验证的可修复工程坑，笼统归为天然属性错配，会导致认知无法落地、沦为静态档案，直接触发坑库「认知池只进不出」的风险",
+      "source": "selfgen_20260926_031743_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T03:20:24.725536"
+}

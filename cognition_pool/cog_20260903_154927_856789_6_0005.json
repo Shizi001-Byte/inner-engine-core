@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260903_154816_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "软熔断与硬熔断不是两套独立开关，而是同一个状态场的两种触发相位",
+      "source": "selfgen_20260903_154816_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前 `select_engine` 在“模型超支”时直接跳过该引擎，但没有把跳过动作写入 `fuse_status`，导致：",
+      "source": "selfgen_20260903_154816_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 软熔断发生了，但状态层看不见；",
+      "source": "selfgen_20260903_154816_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 硬熔断只认自己的标志位，不知道软熔断已经生效；",
+      "source": "selfgen_20260903_154816_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 冷却时间如果硬编码 `120`，则 `fuse_cooldown_override=300` 形同虚设；",
+      "source": "selfgen_20260903_154816_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-03T15:49:27.879610"
+}

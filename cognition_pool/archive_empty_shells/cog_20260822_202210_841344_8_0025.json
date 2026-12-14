@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260822_202008_0025",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "基于你的锚点，我不重复论证“练假修真”和“有生于无”，直接进入推演",
+      "source": "selfgen_20260822_202008_0025",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前 AI 引擎的边界不在模型智商，而在“工具生态的可见性”",
+      "source": "selfgen_20260822_202008_0025",
+      "type": "exp",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "官方技能库是显性技能；连接器是半显性经脉；隐藏 API 是未写进丹方但实际存在的药引",
+      "source": "selfgen_20260822_202008_0025",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 用 API/UI 拉取技能清单，生成 `skill_map.json`",
+      "source": "selfgen_20260822_202008_0025",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T20:22:10.867157"
+}

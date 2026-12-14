@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260906_040441_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**针对“坑库发现为空”的修复方案：碳硅双旋补坑协议**",
+      "source": "selfgen_20260906_040441_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]当前坑库（`pit_storage`）在运行期未被填充任何条目，导致后续任务无法检索历史失败经验",
+      "source": "selfgen_20260906_040441_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. 更新逻辑与读取点不同步，配置修改后未触发重载",
+      "source": "selfgen_20260906_040441_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T04:05:01.476249"
+}

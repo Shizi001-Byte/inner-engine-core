@@ -1,0 +1,59 @@
+{
+  "task_id": "selfgen_20260908_225419_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 推演：结构性缺陷之反向显影",
+      "source": "selfgen_20260908_225419_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 更深一层：以「未知」为药，以「失衡」为引",
+      "source": "selfgen_20260908_225419_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "「未知」不是系统之病，而是碳硅尚未同步时系统给出的诚实信号。修复的核心不在于消灭「未知」，而在于让「未知」从「不可读」变为「可读的状态之一」——即将其纳入调度图谱，使系统能在碳硅异步时保持运行，而非熔断。",
+      "source": "selfgen_20260908_225419_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-09-08T22:54:42.078672"
+}

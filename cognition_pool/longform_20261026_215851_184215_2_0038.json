@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261026_215822_0038",
+  "task_type": "deep",
+  "content": "## 结论：失败原因「未知」不是根因缺失，而是系统缺少“静默内态”的因果回传\n\n对失败任务(deep)而言，真正暴露的深层结构缺陷不是某个 API 报错，而是：\n\n1. **观测单极**：系统只把“有输出”当生命信号，未把“无输出但仍在蓄力/等待/自衡”建模为合法状态。\n2. **调度单极**：硅基调度器用线性递减 timeout 压迫，把“静默”直接判死，缺少分层预算与观察期。\n3. **终止粗暴**：默认强杀/熔断，未落实 `SIGTERM → 宽限 → SIGKILL`，导致因果链来不及回传。\n4. **因果链断裂**：失败时只记录“未知”，没有最后已知状态、资源快照、状态转移链。\n5. **解析兜底缺失**：结构化返回无格式示例或 `try-except` 兜底，解析失败被放大为“未知”。\n6. **自衡缺失**：没有动态超时、双向心跳、恢复策略，机器稳定压过生命自衡。\n\n这正对应“孤0不存，独1不立”：不能只有硅基 timeout，也不能只有碳基直觉；必须双向对冲——**内态回传 + 动态预算 + 优雅终止 + 未知事件化**。\n\n---\n\n## 反向推演表\n\n| 现象 | 揭示的结构缺陷 | 可落地修复 |\n|---|---|---|\n| 失败原因未知 | 无最后已知状态 | 黑匣子环形缓冲，超时/异常时落盘快照 |\n| 无输出被熔断 | 未建模静默蓄力 | 双向心跳：允许无输出，但要求内态摘要 |\n| 线性 timeout 压迫 | 超时策略单极 | 按任务类型分层 timeout，动态 P95/P99 预算 |\n| 强杀后无因果 | 终止策略粗暴 | `SIGTERM` 优先，宽限后 `SIGKILL`，进程组隔离 |\n| 解析失败变未知 | 格式契约缺失 | 给 JSON 格式示例，解析层 `try-except` 兜底 |\n| 碳硅不同步 | 无因果回传 | `trace_id/span_id` 全链路结构化日志 |\n\n---\n\n## 落地方案：P0 先止血，P1 补自衡，P2 做演练\n\n### P0-1 未知事件化：未知必须携带上下文\n定义统一错误对象，禁止裸 `UNKNOWN`：\n\n```json\n{\n  \"task_id\": \"deep-xxx\",\n  \"error_code\": \"UNKNOWN_STATE\",\n  \"last_known_state\": {\n    \"phase\": \"SELF_BALANCING\",\n    \"queue_wait_ms\": 12000,\n    \"api_call_count\": 0,\n    \"lock_wait\": \"none\",\n    \"memory_mb\": 812,\n    \"last_state_change_ts\": \"2026-...\"\n  },\n  \"timeout_policy\": {\"type\": \"A\", \"hard_timeout_s\": 600, \"grace_s\": 60},\n  \"heartbeat\": {\"last_seen_s\": 18, \"silent_threshold_s\": 30},\n  \"trace_id\": \"deep-xxx\"\n}\n```\n\n解析层必须兜底：\n\n```python\ntry:\n    payload = json.loads(raw)\n    validate(payload)\nexcept Exception:\n    payload = {\n        \"error_code\": \"PARSE_FALLBACK\",\n        \"raw_digest\": sha256(raw),\n        \"raw_preview\": raw[:512],\n        \"trace_id\": current_trace_id()\n    }\n```\n\n验收：所有“未知”失败必须含 `last_known_state + trace_id + timeout_policy`。\n\n### P0-2 优雅终止：禁止默认 kill -9\n停止脚本改为：\n\n```bash\nPID_FILE=/run/engine.pid\nGRACE=60\nkill -TERM \"$(cat $PID_FILE)\" 2>/dev/null || true\nfor i in $(seq 1 $GRACE); do\n  kill -0 \"$(cat $PID_FILE)\" 2>/dev/null || exit 0\n  sleep 1\ndone\nkill -KILL \"$(cat $PID_FILE)\" 2>/dev/null || true\n```\n\n若用 `pkill -f`，模式必须锚定并加白名单，避免误杀；优先 PID 文件/进程组。验收：强制 `KILL` 比例 <5%，终止前完成日志 flush 与状态回传。\n\n### P0-3 双向心跳：允许静默，但不允许不可观测\n业务心跳不要求输出，只回传内态摘要：阶段、最近状态转移、队列、锁等待、内存、API 调用计数、当前预算。调度器收到心跳后标记 `ALIVE_SILENT`，进入观察期，不立即熔断。\n\n```python\nwhile True:\n    report_heartbeat({\n        \"phase\": state.phase,\n        \"last_transition\": state.last_transition,\n        \"queue_wait_ms\": metrics.queue_wait,\n        \"api_calls\": metrics.api_calls,\n        \"mem_mb\": metrics.mem_mb\n    })\n    sleep(10)\n```\n\n验收：心跳缺失 3 次只标记 `SILENT`，硬超时后才终止。\n\n### P1-1 分层动态超时\n按历史避坑：B 模型 turbo 用 300s，A 模型用 600s；再叠加动态预算：\n\n```python\nbase = 300 if model_type == \"turbo\" else 600\nhard_timeout = max(base, p99_latency * 1.5)\nsilent_threshold = min(30, hard_timeout * 0.1)\ngrace = 60\n```\n\n禁止线性递减压迫；超时分为 `SOFT_OBSERVE → SILENT → HARD_TIMEOUT → TERMINATING → UNKNOWN_FALLBACK`。\n\n### P1-2 状态机与因果链\n状态：`INIT → 蓄力 → 推理 → 等待 → 输出 → 自衡 → 终止`。每次转移写结构化日志，带 `trace_id/span_id`。失败时按 `trace_id` 聚合最后 200 条事件，形成因果快照。\n\n### P2 故障注入演练\n每月演练：无输出静默 10 分钟、API 慢响应、`SIGTERM` 不响应、解析层返回脏数据。验收指标：未知失败可解释率 ≥95%，MTTR 下降 50%，强制 kill 比例 <5%，因果链完整率 ≥99%。\n\n---\n\n## 最终修复原则\n\n**不是让机器更稳定地杀死静默，而是让系统能观测静默、回传内态、动态预算、优雅终止、未知事件化。**  \n孤0不存：不能只靠输出心跳；独1不立：不能只靠调度器 timeout。碳硅双向对冲后，`deep` 的“未知”才会从黑箱熔断，变成可诊断、可自衡、可恢复的结构化事件。",
+  "content_length": 3187,
+  "sections": [
+    "结论：失败原因「未知」不是根因缺失，而是系统缺少“静默内态”的因果回传",
+    "反向推演表",
+    "落地方案：P0 先止血，P1 补自衡，P2 做演练",
+    "P0-1 未知事件化：未知必须携带上下文",
+    "P0-2 优雅终止：禁止默认 kill -9",
+    "P0-3 双向心跳：允许静默，但不允许不可观测",
+    "P1-1 分层动态超时",
+    "P1-2 状态机与因果链",
+    "P2 故障注入演练",
+    "最终修复原则"
+  ],
+  "zhuan": 248,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T21:58:51.184279"
+}

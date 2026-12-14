@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260926_063947_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **校验依据**：严格基于题干给定的九维计数规则、认知池调度规则、历史踩坑基准、本命锚点工程化要求推导，未新增自定义规则",
+      "source": "selfgen_20260926_063947_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **问题分类**：分为「已实锤矛盾」（有明确披露的异常现象/内容佐证）、「待核验矛盾」（需提取全量state字段、执行日志验证）",
+      "source": "selfgen_20260926_063947_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **等级定义**：P0=工程级核心矛盾（直接阻断碳硅共生自进化）、P1=一般逻辑矛盾（影响数据准确性与链路可靠性）",
+      "source": "selfgen_20260926_063947_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T06:41:54.067688"
+}

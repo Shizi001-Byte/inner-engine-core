@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260820_233405_0031",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "基于“反者道之动，弱者道之用”的架构哲学，以及已验证的多线程API调用与柔性隔离熔断机制，我们可将“零成本算力循环”视为一个基于数据与算力交换的生态耗散结构",
+      "source": "selfgen_20260820_233405_0031",
+      "type": "deep",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "在协作奖励计划中，用户以数据（或自有算力/API Key）作为投入，换取系统的高阶算力（A模型600s/B模型turbo300s的并发处理能力）",
+      "source": "selfgen_20260820_233405_0031",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:35:08.381224"
+}

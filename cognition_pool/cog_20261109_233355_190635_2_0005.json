@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20261109_233322_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]该认知若成立，则「零消耗」是一个**布尔标签掩盖四态状态机**的典型失联点——正是碳基直觉（\"没花钱\"）与硅基算力（\"token 实流\"）之间缺握手协议的位置",
+      "source": "selfgen_20261109_233322_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 代号 | 路径 | 触发条件 | 真实成本 | 语义 | 被误读为 |",
+      "source": "selfgen_20261109_233322_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| Z0 | `CACHE_HIT` | 认知缓存/记忆命中，未发请求 | 0 token，少量内存/查找 | 真节省 | 零消耗 ✅ |",
+      "source": "selfgen_20261109_233322_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]| Z1 | `LOCAL_RULE` | 规则引擎/启发式/丹核自化，无API | 0 token，CPU 少许 | 真节省 | 零消耗 ✅ |",
+      "source": "selfgen_20261109_233322_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-09T23:33:55.206442"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260927_013154_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "完全覆盖历史避坑要求：所有解析逻辑加`try-except`兜底、所有配置读取点同步修改、改完即可验证生效",
+      "source": "selfgen_20260927_013154_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 序号 | 文件路径 | 修改内容 | 对应规则/避坑要求 |",
+      "source": "selfgen_20260927_013154_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 1 | `configs/engine_config.yaml` | 新增阴阳双路径配置，保留旧字段兼容 | 碳硅双路径对冲，孤阴不生孤阳不长 |",
+      "source": "selfgen_20260927_013154_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 2 | `core/config_loader.py` | 配置解析全链路加兜底，解析失败自动用默认双路径 | 避坑1：解析失败try-except兜底 |",
+      "source": "selfgen_20260927_013154_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T01:36:25.964797"
+}

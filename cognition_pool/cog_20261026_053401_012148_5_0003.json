@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261026_052055_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "下面按当前任务已暴露的两条历史失败经验落地：**API 调用超时**、**结构化返回解析失败**；同时补一个“坑库发现为空”的数据质量修复，避免空发现项继续入库",
+      "source": "selfgen_20261026_052055_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 编号 | 修改点 | 文件/模块建议 | 目标 |",
+      "source": "selfgen_20261026_052055_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| M1 | 模型超时配置化：A=600s，B-turbo=300s，默认120s | `config/llm_profiles.py` | 避免硬编码与错误超时 |",
+      "source": "selfgen_20261026_052055_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T05:34:01.028357"
+}

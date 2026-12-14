@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260821_201024_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "按锚点推演：补三类，不补热闹，补缺位",
+      "source": "selfgen_20260821_201024_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前任务池只有“调用 → 后处理 → 写WAL → 状态机”的机械循环，缺的是三个生命功能：",
+      "source": "selfgen_20260821_201024_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**archive = 0态（藏/记忆）**，**asset = 1态（用/资源）**，**image = 0/1之间的相位（观/感知）**",
+      "source": "selfgen_20260821_201024_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "孤0不存，独1不立；缺了 image，0和1无法互相转化；缺了 archive/asset，状态机只是无根之木",
+      "source": "selfgen_20260821_201024_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T20:13:15.270581"
+}

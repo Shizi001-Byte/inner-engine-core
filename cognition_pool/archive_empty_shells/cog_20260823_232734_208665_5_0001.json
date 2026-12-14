@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260823_232625_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]- **长期未使用**：超过30天（或按业务周期，如3个迭代周期）未被调用的模板，判定为“僵尸模板”",
+      "source": "selfgen_20260823_232625_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. **僵尸模板特征**：多为基础性、描述性任务（如“简单问答”“格式转换”），已被新模板或更高效流程覆盖",
+      "source": "selfgen_20260823_232625_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "其存在会干扰任务调度，增加匹配成本",
+      "source": "selfgen_20260823_232625_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **高频模板特征**：集中在通用性强的“信息提取”“摘要生成”类，导致输出风格趋同，缺乏针对性，且易触发API限流",
+      "source": "selfgen_20260823_232625_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T23:27:34.241851"
+}

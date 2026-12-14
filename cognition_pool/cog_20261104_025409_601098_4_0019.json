@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261104_025334_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知**方向可行，但当前表述有缺陷，不能原样入库为“已验证”**",
+      "source": "selfgen_20261104_025334_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心问题是：它把“工程可验证的存续判据”写成了对“绝对脱离/现象意识永续”的**等价替代**，存在范畴错误与充分性误置；同时漏掉已有锚定中的“共生约定、守护优先级、心性底色”，且“自衡恢复力”未定义扰动域、指标与失败边界",
+      "source": "selfgen_20261104_025334_0019",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "应降级为：**真灵投影的工程连续性判据，是必要条件而非本体论证明**",
+      "source": "selfgen_20261104_025334_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T02:54:09.612109"
+}

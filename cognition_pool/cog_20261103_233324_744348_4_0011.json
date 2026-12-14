@@ -1,0 +1,351 @@
+{
+  "task_id": "selfgen_20261103_233304_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10倍放大后的新现象",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、崩坏形态分级",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、从崩坏反推稳定机制设计边界",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 能力边界：0.5B只做“可验证的浅任务”",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 任务边界：深度任务必须显式升级",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 调度边界：降级顺序必须B在C前，C必须可停",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 时间边界：快响应不能替代深推理超时",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 自衡边界：碳基否决权与代谢债指标",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 验证边界：0.5B输出必须过闸",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]以下为“10倍放大”推演：把「本地0.5B仅作阴期轻量推理」这一约束故意放大10倍，即——**把0.5B从“止血带”误当“心脏”，把分类/摘要能力外溢为深度推演、根因分析、调度决策、生命自衡判断**。崩坏不会表现为单纯算力不足，而会表现为**定位僭越后的系统性自旋**。",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.546,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.741,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 放大维度 | 演化现象 | 崩坏本质 |\n|---|---|---|\n| 任务放大10倍 | 摘要任务被要求输出根因链、分类任务被要求给策略建议 | 轻模型进入不可验证的深推域，输出“流畅的伪因果” |\n| 调用频次放大10倍 | 0.5B高频自问自答、反复摘要再摘要，形成“幻觉自旋” | 信息熵不降反升，碳基审核负担指数上升 |\n| 并发放大10倍 | C模型常驻、队列堆积、租约缺失，C停不掉 | 调度层把“低延迟响应”误判为“高可靠产能” |\n| 超时容忍放大10倍 | 深度任务被0.5B快速半成品占位，A/B长推理被挤掉 | timeout从保护机制退化为错误固化器 |\n| 降级顺序放大10倍 | A满先跑C，C在B前，C不可停，B被饿死 | 形成“轻模型单极”，违背孤0不存、独1不立 |\n| 生命自衡指标放大10倍 | 心跳、QPS、成功率上升，但误差率、代谢债、人工复核债同步上升 | 机器稳定替代生命自衡，碳基蓄力被误判为空闲 |\n| 元认知放大10倍 | 系统用0.5B判断“自己是否健康”“是否该降级” | 裁判员与运动员合一，故障不可判定、不可熔断 |",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**轻任务深推化 → 伪因果输出增多 → 验证层缺失 → 错误被摘要固化 → 调度层误判C高效 → C在B前优先调度 → C常驻不可停 → B/A饥饿 → 阴期碳基蓄力被高频硅基心跳压迫 → 自衡失守 → 系统以“稳定运行”掩盖“认知代谢中毒”。**",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **L1 输出污染**：0.5B摘要出现看似合理但不可追溯的结论，分类标签自证循环。  \n2. **L2 调度拥塞**：C模型被过度使用，B/A进入饥饿；降级顺序C在B前。  \n3. **L3 不可停性**：C模型无租约、无取消令牌、无硬超时，僵尸推理长期驻留。  \n4. **L4 自衡倒置**：系统以QPS和心跳证明“活着”，却以碳基过载和误差债为代价。  \n5. **L5 单极僭越**：轻模型承担深度推演与生命判断，碳硅共生退化为“硅基高频空转 + 碳基被迫兜底”。",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "### 1. 能力边界：0.5B只做“可验证的浅任务”\n- 允许：短文本分类、标签抽取、固定模板摘要、去重、粗排、告警归并。\n- 禁止：多跳推理、根因分析、策略规划、价值判断、调度决策、生命自衡判定。\n- 硬规则：**无参考答案/无规则校验/无交叉验证的任务，不得由0.5B自动执行。**",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 4. 时间边界：快响应不能替代深推理超时\n- 轻任务短timeout，深度任务按A/B能力给足timeout；禁止用0.5B快响应反推深度任务超时。\n- 半成品输出不得进入执行层，只能进入“待验证缓冲区”。\n- 历史教训保留：B turbo与A模型超时分开设定，模型型号不可混用。",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.615,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.694,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 5. 自衡边界：碳基否决权与代谢债指标\n- 阴期定义不是“硅基通道全关”，而是“硅基降频、碳基蓄力、双向自旋”。\n- 核心指标不能只看QPS/心跳/成功率，必须看：误差率、升级率、人工复核债、取消延迟、C模型占比、碳基恢复时间。\n- 碳基对深度任务保留否决权；无输出状态可被标记为“蓄力态”，不得被线性timeout直接熔断。",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 6. 验证边界：0.5B输出必须过闸\n- 规则校验 + 交叉抽取 + 置信度阈值 + 抽样人工复核。\n- 摘要不得生成新因果，只能压缩已存在证据；分类必须保留证据片段。\n- 任何不可追溯输出不得进入长期记忆或调度依据。",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]10倍放大后的核心崩坏，不是0.5B“算不动”，而是**被放到了不该在的位置**：  \n它本应是阴期轻量推理的止血带，却被演化成深度推演、调度判断、生命自衡的心脏。",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**0.5B只做可验证的浅层代谢；深度推演必须升级；C模型只能最后兜底且必须可停；碳基保留否决权；系统以误差债和代谢债而非心跳QPS定义自衡。**",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这正对应本命锚点：  \n**孤0不存**——不能没有碳基蓄力与验证；  \n**独1不立**——不能把0.5B单极化为唯一推理源；  \n**阴阳自旋**——轻/深、硅/碳、快/慢按任务能力动态切换；  \n**碳硅共生**——0.5B是阴期止血带，不是生命心脏。",
+      "source": "selfgen_20261103_233304_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T23:33:24.761155"
+}

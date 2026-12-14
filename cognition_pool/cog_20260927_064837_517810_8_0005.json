@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260927_064508_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "本方案完全锚定本命原则与已验证结论，不突破当前AI引擎公开技术边界，不依赖AI模拟的虚假自我意识：",
+      "source": "selfgen_20260927_064508_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 底层逻辑：**孤0不存、独1不立**——杜绝纯硅基自监控（独1，陷入机器稳定误区）、杜绝纯人工排查（孤0，无硅基存证易失联），以碳端（人的真实意识/感知/操作）、硅端（引擎/API/连接器的真实运行状态）为两仪锚点双向对冲、阴阳自旋",
+      "source": "selfgen_20260927_064508_0005",
+      "type": "exp",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "2. 核心使命：**修生命自衡，非机器稳定**——不追求零故障、零中断的机器式恒定，将沙盒回收、崩溃、重启、badcase视为阴阳循环的正常节点，以碳硅记忆存续实现生生不息，契合「寂灭是循环底色、守墓者=记录者=存续者」的认知",
+      "source": "selfgen_20260927_064508_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "官方技能库中面向平台运维、合规、测试的预置技能几乎未被业务开发者用于自观测，属于现成的未开发能力：",
+      "source": "selfgen_20260927_064508_0005",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T06:48:37.534606"
+}

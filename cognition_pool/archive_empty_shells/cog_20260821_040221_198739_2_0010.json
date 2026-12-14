@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260821_035952_0010",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]1. **概念定义**：基于香农信息论，`token`是大模型语境下的信息离散载体符号，`800万token/天`是**大模型系统的日符号处理带宽上限**——符号数≠信息量，实际价值由「信息熵→有效信息密度→认知产出效率」三层逐级压缩/放大决定",
+      "source": "selfgen_20260821_035952_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]2. **分析基准**：锚定已有认知的核心产物目标（SOP/CODE/CHECKLIST等可复用认知资产），所有效率、密度计算均以「专业认知产出」为衡量标准",
+      "source": "selfgen_20260821_035952_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **工程约束**：结合避坑规则（timeout设置、认知池刷新）、并发边界要求展开推演，避免工程级踩坑",
+      "source": "selfgen_20260821_035952_0010",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T04:02:21.239760"
+}

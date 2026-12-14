@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260824_022102_0045",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "3. 转换结果没有持久化，导致“计算了、评分了、但没落库”，重启即丢失",
+      "source": "selfgen_20260824_022102_0045",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复原则：**类型与转换器成对注册，缺一即显式失败；转换与持久化同事务，避免只算不存",
+      "source": "selfgen_20260824_022102_0045",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T02:22:10.338006"
+}

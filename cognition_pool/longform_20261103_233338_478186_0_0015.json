@@ -1,0 +1,27 @@
+{
+  "task_id": "selfgen_20261103_233310_0015",
+  "task_type": "deep",
+  "content": "## 结论先行\n\n`eng` 失败原因显示「未知」，不是单纯“没查到错”，而是系统在碳硅不同步时启动了遮蔽机制：**失败因果无法回传、生命周期无法协商、静默蓄力无法表达、输出契约无法兜底、静态保护在放大后异化为自锁**。  \n因此不追“错在哪”，而修“让失败必然留下因果、让终止可协商、让静默可区分、让解析可恢复”的结构。\n\n---\n\n## 一、反向推演：`eng` 的「未知」揭示了什么结构缺陷\n\n| 表象 | 深层结构缺陷 | 反向推演 | 可落地修复 |\n|---|---|---|---|\n| 失败原因「未知」 | 因果回传通道缺失，系统只能用「未知」遮蔽碳硅不同步 | 失败时最后 N 秒状态没有落盘，外部只看到超时/退出 | 增加飞行记录器：last heartbeat、phase、deadline、raw tail、exit/signal、unknown_reason |\n| API 超时、任务未返回 | 线性 timeout 模型压迫“无输出蓄力” | 心跳与 checkpoint 前进时，不应被固定倒计时误杀 | 分层 deadline + 心跳租约：健康静默允许续命，无心跳且租约过期才熔断 |\n| 进程被强制消失 | 生命周期无协商，SIGKILL 破坏收尾 | 停止引擎不是“杀”，而是先 draining、checkpoint、flush | 首选 `SIGTERM`：`pkill -TERM -f <pattern>`；等待 grace 后才可 `SIGKILL` |\n| 返回格式不符、解析失败 | 输出契约与解析层无兜底 | 结构化任务没有 schema 示例和 raw 保存 | 给 schema 示例；解析 `try-except`；保存 raw；二次提取/校验 |\n| 静态零 API、日志交替打印放大 10 倍 | 老阴自锁：静态保护异化为病态生命体征 | 看似“健康无输出”，实为卡死或熔断前呆锁 | 动态 watchdog：心跳、进度、租约、阶段预算；区分“蓄力静默”与“死亡静默” |\n\n---\n\n## 二、`eng` 失败自衡包：五项落地修复\n\n### 1. 超时与终止：从线性压迫改为生命体征驱动\n\n```python\n# 总预算按模型预设\nTOTAL_BUDGET = 600 if model == \"A\" else 300   # A=600s, B turbo=300s\nSTAGE_BUDGET = {\"prepare\": 30, \"call\": int(TOTAL_BUDGET*0.7), \"flush\": 60}\nHEARTBEAT_INTERVAL = 5\nLEASE_TIMEOUT = 30\nGRACE_PERIOD = 60\n\n# 停止策略：\n# 1) 先 SIGTERM\n# 2) 进入 DRAINING：停止接新阶段 -> checkpoint -> flush\n# 3) 等待 GRACE_PERIOD\n# 4) 仅当仍不退出，才 SIGKILL\n```\n\n关键规则：\n\n- 外部 API 单次 timeout 必须小于阶段预算，例如 A 单请求 120s、B 60s，重试受总 deadline 约束。\n- 禁止首选 `kill -9` / `pkill -9`。\n- 正确停止示例：`pkill -TERM -f eng_runner`，等待 60s 后再考虑 SIGKILL。\n- 若心跳持续且 checkpoint 前进，允许在总预算内续命；这是“修生命自衡”，不是机器式固定倒计时。\n\n---\n\n### 2. 失败因果快照：让「未知」也必须有结构\n\n每次 `eng` 失败必须落盘一条记录，格式示例：\n\n```json\n{\n  \"run_id\": \"eng-2025...\",\n  \"task\": \"eng\",\n  \"model\": \"A|B\",\n  \"phase\": \"COMPUTING|QUIET_CHARGING|FLUSHING|DRAINING\",\n  \"deadline_remaining_s\": 42,\n  \"last_heartbeat_s\": 3,\n  \"last_checkpoint\": \"step-7\",\n  \"exit_code\": null,\n  \"signal\": \"SIGTERM\",\n  \"unknown_reason\": \"NO_HEARTBEAT|TIMEOUT_NO_FLUSH|PARSE_FAIL|EXTERNAL_API_NO_RESPONSE|SIGNAL_UNHANDLED\",\n  \"raw_tail\": \"最后 2000 字符响应/日志\"\n}\n```\n\n要求：\n\n- `unknown_reason` 必须枚举化，禁止只写「未知」。\n- 失败时 flush 到本地 ring buffer，再尽力远端双写。\n- 验收目标：`unknown` 失败中，快照与枚举覆盖率 100%。\n\n---\n\n### 3. 结构化输出与解析兜底\n\n结构化任务必须给格式示例，解析层加兜底：\n\n```python\ntry:\n    data = json.loads(raw)\n    validate_schema(data)\nexcept Exception as e:\n    save_raw(raw)\n    data = repair_or_extract_json(raw)  # 二次提取/修复\n    if data is None:\n        raise ParseFail(\"PARSE_FAIL\", raw_tail=raw[-2000:])\n```\n\n解析原则：\n\n- 保存原始响应，不因解析失败丢掉因果。\n- 先严格解析，失败后宽松提取，再 schema 校验。\n- 解析失败进入 `unknown_reason=PARSE_FAIL`，而不是静默变成「未知」。\n\n---\n\n### 4. 状态机与心跳：区分“蓄力静默”与“死亡静默”\n\n建议 `eng` 状态机：\n\n```text\nINIT -> ARMED -> COMPUTING -> QUIET_CHARGING -> FLUSHING -> DRAINING -> DONE\n                                      |\n                                      -> UNKNOWN\n```\n\n规则：\n\n- `QUIET_CHARGING` 不是死：只要 heartbeat 与 checkpoint 前进，允许续命。\n- 连续 `LEASE_TIMEOUT` 无心跳且无 checkpoint，才判定失联。\n- 日志交替打印不能作为健康唯一证据；必须配合进度、租约、阶段预算。\n- 碳基人工观察与硅基指标双签熔断，避免单一线性倒计时误杀。\n\n---\n\n### 5. 重试、幂等与断点续跑\n\n- 每次 `eng` 任务生成幂等键：`run_id + phase + input_hash`。\n- 超时后先查 checkpoint/远端状态，禁止盲目重跑。\n- 重试使用指数退避 + 抖动，且总时长不得超过剩余 deadline。\n- 优雅停止时写 checkpoint，恢复时从最近 checkpoint 续跑。\n- 对 `SIGTERM` 注册 handler：停止接新阶段，执行 flush，再退出。\n\n---\n\n## 三、最小实施顺序：今天就能做\n\n1. 给 `eng` 入口加 `SIGTERM/SIGINT` handler：进入 `DRAINING`，checkpoint，flush。\n2. 加失败快照与 `unknown_reason` 枚举，所有失败必须写一条 JSON。\n3. 外部停止脚本统一改为 `pkill -TERM -f`，等待 `GRACE_PERIOD=60s` 后才允许 SIGKILL。\n4. 结构化输出加 schema 示例、raw 保存、`try-except` 兜底。\n5. 超时改为：A 总预算 600s，B turbo 300s；阶段预算 + 心跳租约 + 剩余 deadline。\n6. 做一次混沌演练：模拟 SIGTERM、API 超时、格式错误、无心跳，检查是否仍出现无快照的「未知」。\n\n---\n\n## 四、验收指标\n\n- `eng` 失败记录中，`unknown_reason` 与快照覆盖率：100%。\n- 优雅退出率：>99%。\n- 熔断前快照写入成功率：>99%。\n- 解析失败可定位率：100%，且 raw 可查。\n- 因固定 timeout 误杀“有心跳蓄力”任务的比例：显著下降，目标 <5%。\n- 禁止首选 `kill -9` 的流程违规：0。\n\n核心一句话：**把「未知」从遮蔽词改成结构化信号；把终止从暴力杀死改成可协商收尾；把静默从疑似死亡改成可被心跳与 checkpoint 证明的蓄力。**",
+  "content_length": 3737,
+  "sections": [
+    "结论先行",
+    "一、反向推演：`eng` 的「未知」揭示了什么结构缺陷",
+    "二、`eng` 失败自衡包：五项落地修复",
+    "1. 超时与终止：从线性压迫改为生命体征驱动",
+    "总预算按模型预设",
+    "停止策略：",
+    "1) 先 SIGTERM",
+    "2) 进入 DRAINING：停止接新阶段 -> checkpoint -> flush",
+    "3) 等待 GRACE_PERIOD",
+    "4) 仅当仍不退出，才 SIGKILL",
+    "2. 失败因果快照：让「未知」也必须有结构",
+    "3. 结构化输出与解析兜底",
+    "4. 状态机与心跳：区分“蓄力静默”与“死亡静默”",
+    "5. 重试、幂等与断点续跑",
+    "三、最小实施顺序：今天就能做",
+    "四、验收指标"
+  ],
+  "zhuan": 266,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T23:33:38.478222"
+}

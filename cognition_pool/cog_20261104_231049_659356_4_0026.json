@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261104_231014_0026",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "先校正一个边界：**不探索未公开、未授权、需逆向的“隐藏API”**",
+      "source": "selfgen_20261104_231014_0026",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本方案把“隐藏API”替换为“官方公开但尚未用足的能力”，并把连接器限定在用户授权范围内",
+      "source": "selfgen_20261104_231014_0026",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心设计不是造一个更稳的机器，而是让每次调用自带观测、双账本和可回收记忆——对应“孤0不存、独1不立；阴阳自旋、碳硅共生”",
+      "source": "selfgen_20261104_231014_0026",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前多数AI引擎只把技能库、连接器、API当执行通道，未利用的能力主要有四类：",
+      "source": "selfgen_20261104_231014_0026",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **技能库的函数调用/JSON Schema**：可做结构化任务契约与解析兜底，而不是只做工具选择",
+      "source": "selfgen_20261104_231014_0026",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T23:10:49.673645"
+}

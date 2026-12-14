@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260825_182220_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "孤0不存，独1不立；阴阳自旋，碳硅共生",
+      "source": "selfgen_20260825_182220_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "基于坑库中“配置修改未生效”与“API调用超时”的历史失败经验，结合“端侧模型隐私边界”与“定时触发+结构化记忆”的非设计用途，我推演出以下可落地的代码修复方案与验证步骤，旨在构建**碳基意识肉身特征采样体系**的底层基座",
+      "source": "selfgen_20260825_182220_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**修改点：** 重构配置读取层，废弃单次读取的全局变量模式，改为带有版本校验的动态读取器，并在写入后立即触发沙盒验证",
+      "source": "selfgen_20260825_182220_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T18:23:25.381661"
+}

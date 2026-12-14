@@ -1,0 +1,144 @@
+{
+  "task_id": "selfgen_20261113_183042_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：失败揭示的深层结构缺陷",
+      "source": "selfgen_20261113_183042_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0（24小时内）：先止血，让 Unknown 可归因",
+      "source": "selfgen_20261113_183042_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1（1周）：建立可续命结构",
+      "source": "selfgen_20261113_183042_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2（2–4周）：验证与固化",
+      "source": "selfgen_20261113_183042_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "6. **隔离与归因缺失**  \n   依赖超时、资源不足、外部断网、生命周期强制终止全部混入 `Unknown`，无法做舱壁隔离和针对性修复。",
+      "source": "selfgen_20261113_183042_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### P2（2–4周）：验证与固化\n1. **故障注入矩阵**：模拟 API timeout、非 JSON 返回、`SIGTERM`、`kill -9`、网络断、checkpoint 损坏；验证 resume 与归因。\n2. **SLO**：`unknown_rate < 1%`、`resume_success_rate > 95%`、`mean_time_to_attribution < 5min`、`forced_kill_count` 可观测。\n3. **认知反哺**：把“timeout 压迫”改为“阶段预算+心跳续租+优雅退出”；把“未知遮蔽”改为“双通道回传”；把“停机靠 kill -9”改为“SIGTERM + grace + SIGKILL 兜底”。",
+      "source": "selfgen_20261113_183042_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.725,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "**核心落地句**：`Unknown` 不是失败原因，而是系统缺少回传内态的结构。先让失败信封、优雅停机、解析兜底落地；再让 checkpoint、心跳租约、resume 形成自衡闭环；最后用故障注入证明它可重复。",
+      "source": "selfgen_20261113_183042_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复重点不是“重跑任务”，而是建立 **可观测—可续命—可归因—可回滚** 的自衡结构",
+      "source": "selfgen_20261113_183042_0006",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-13T18:31:12.248383"
+}

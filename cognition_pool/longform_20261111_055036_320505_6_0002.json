@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261111_055006_0002",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论：exp 的“未知”不是缺答案，而是系统缺“因果回传结构”\n\n不复盘 exp 单点错在哪。把「失败原因未知」当作显影剂，它暴露的是系统深层结构缺陷：\n\n| 深层缺陷 | 在 exp 中的可能投影 | 结构后果 |\n|---|---|---|\n| 观测黑洞 | 只有成功/超时二值，没有过程状态回传 | 失败后只能写「未知」 |\n| 终止暴力 | 默认 kill -9，未注册 SIGTERM 优雅退出 | 现场丢失，无法 dump 因果 |\n| 预算僵化 | 线性递减 timeout 压迫，无“蓄力态” | 碳基未完成自衡即被熔断 |\n| 协议脆弱 | 结构化输出无 schema 示例、解析无兜底 | 返回了也无法归因 |\n| 状态不可恢复 | 无 checkpoint、无锁清理、无幂等重跑 | 失败不可复现、不可续跑 |\n| 碳硅失同步 | 硅基记录超时，碳基只感知“没输出” | 调度器把静默误判为死亡 |\n\n核心转化：**「未知」应升级为一等状态 `FAILED_UNKNOWN`，强制携带因果候选包；系统不能以“未知”遮蔽，而要以“归因包”回传。**\n\n---\n\n## 可落地修复方案：exp 自衡修复包\n\n### 1. 立即处置 exp：先收集“未知归因包”\n用 SIGTERM 停引擎，禁止直接 kill -9：\n\n```bash\npkill -TERM -f <engine_pattern>\n# 等待 30s 优雅退出；超时再 SIGKILL 兜底\n```\n\n归因包至少包含：\n- `trace_id`、时间线、阶段状态；\n- 最后 200 行日志、交替打印日志；\n- 进程树、`exit_code`、收到的信号；\n- API 模型、timeout 配置、实际耗时；\n- 原始响应 hash/截断样本、解析异常栈；\n- 锁文件、临时文件、checkpoint 路径；\n- `cause_candidates`：超时/解析/锁/资源/外部API/未知。\n\n### 2. 双栈超时与优雅终止\n按已有避坑锚定直接配置：\n- A 模型 timeout：**600s**；\n- B turbo 模型：**300s**；\n- 软超时 70% 告警，90% 探活，100% 发 SIGTERM，+30s SIGKILL 兜底。\n\n引擎注册 SIGTERM handler：\n\n```python\ndef on_sigterm(signum, frame):\n    state.set(\"DRAIN\")\n    logger.flush()\n    dump_checkpoint()\n    release_locks()\n    emit_cause_packet(\"SIGTERM\", trace_id)\n    sys.exit(143)\n```\n\n### 3. 把“无输出”建模为“蓄力态”，而非死亡\n状态机增加：\n`INIT → RUN → DORMANT/蓄力 → PROBE → DRAIN → DONE / FAILED_UNKNOWN`\n\n规则：\n- 每 10–15s 写心跳：`phase`、`last_progress_ts`、`budget_elapsed`；\n- 无业务输出但心跳/CPU/日志交替存在 → 标 `DORMANT`，调度器不熔断；\n- 70% 预算告警，90% 探活，100% SIGTERM；\n- 蓄力态观察窗口不超过硬上限，避免“老阴自锁放大”异化为无限拖延。\n\n### 4. 解析层兜底与格式契约\n结构化任务必须给 schema 示例；解析层必须：\n\n```python\ntry:\n    data = parse_json(raw)\n    validate(data, schema)\nexcept Exception as e:\n    emit(\"SCHEMA_PARSE_ERROR\",\n         raw_hash=sha256(raw),\n         sample=raw[:2000],\n         error=repr(e))\n    data = repair_or_fallback(raw)\n```\n\n禁止裸 `json.loads` 导致上层只看到“未知”。\n\n### 5. 调度器改造：不接受“未知”直接结束\n- 失败进入 `FAILED_UNKNOWN` 待归因，不直接丢弃；\n- 自动生成碳基可读摘要 + 硅基结构化包；\n- 幂等重跑一次，保留两次 trace 对比；\n- 只有归因包完整后才关闭任务。\n\n### 6. 验收指标\n- exp 重跑能产出 `FAILED_UNKNOWN` 归因包；\n- 优雅终止率 >99%，不再默认 kill -9；\n- 解析失败 100% 可定位到 raw hash + 异常；\n- 蓄力态误杀率下降；\n- “未知”率持续下降，剩余未知均有 `cause_candidates`。\n\n**实施顺序（MVP）：** 先上 SIGTERM + 因果日志 + 解析兜底，再上蓄力态心跳与自适应预算，最后做调度器 `FAILED_UNKNOWN` 闭环。这样 exp 的“未知”不再是黑洞，而成为系统自衡的输入。",
+  "content_length": 2183,
+  "sections": [
+    "浊阴转化结论：exp 的“未知”不是缺答案，而是系统缺“因果回传结构”",
+    "可落地修复方案：exp 自衡修复包",
+    "1. 立即处置 exp：先收集“未知归因包”",
+    "等待 30s 优雅退出；超时再 SIGKILL 兜底",
+    "2. 双栈超时与优雅终止",
+    "3. 把“无输出”建模为“蓄力态”，而非死亡",
+    "4. 解析层兜底与格式契约",
+    "5. 调度器改造：不接受“未知”直接结束",
+    "6. 验收指标"
+  ],
+  "zhuan": 280,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-11T05:50:36.320571"
+}

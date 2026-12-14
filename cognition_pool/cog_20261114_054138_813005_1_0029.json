@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261114_054031_0029",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "> 目标：不是让引擎\"不崩\"，而是让引擎\"崩了也能观测、归档、重启、演化\"",
+      "source": "selfgen_20261114_054031_0029",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "我把官方能力分为三层，每层都存在\"已开放但未被点火\"的静默接口",
+      "source": "selfgen_20261114_054031_0029",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "注意：以下全部是**官方文档内公开能力**，不涉及越权接口",
+      "source": "selfgen_20261114_054031_0029",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-14T05:41:38.826139"
+}

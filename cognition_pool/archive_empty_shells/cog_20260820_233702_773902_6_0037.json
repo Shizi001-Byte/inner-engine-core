@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260820_233526_0037",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "│                        自动归档引擎                              │",
+      "source": "selfgen_20260820_233526_0037",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "│  │ 任务入口  │───→│  分类引擎    │───→│  标签引擎   │───→│ 路由  │ │",
+      "source": "selfgen_20260820_233526_0037",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:37:02.810340"
+}

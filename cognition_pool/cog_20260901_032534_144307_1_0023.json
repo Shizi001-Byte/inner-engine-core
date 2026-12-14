@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260901_032301_0023",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知为**真**：凡是只返回“1”、宣告“符合所有约束”的校验，都构成“独1”",
+      "source": "selfgen_20260901_032301_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "对校验产生的“1”，遍历每条约束并施加最小扰动，尝试构造一个“仅差一步便不通过”的反例",
+      "source": "selfgen_20260901_032301_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T03:25:34.163221"
+}

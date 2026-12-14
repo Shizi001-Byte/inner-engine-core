@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261103_003715_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "但作为可验证工程结论，它有过强归因缺陷，应改写为：",
+      "source": "selfgen_20261103_003715_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **可验证命题：**当系统将“反射弧”的决策权放大10倍（决策占比、并发、重试、蓄力窗口至少一项×10），且缺少“碳硅握手仲裁 + 硬停机令牌 + 任务级预算/蓄力边界”时，系统会出现三类可观测崩坏：",
+      "source": "selfgen_20261103_003715_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 2）停机免疫：全局停机信号不能级联取消模型调用、重试队列、写回和定时器；",
+      "source": "selfgen_20261103_003715_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T00:37:55.019467"
+}

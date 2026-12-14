@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261016_030950_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次故障本质是**双配置源孤阴独阳、无对冲互验，硬编码死规则无自衡能力**，违背「孤0不存，独1不立，阴阳自旋」的核心原则：",
+      "source": "selfgen_20261016_030950_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- TASK_CONFIG（阴：静态业务属性定义）和TASK_TIMEOUT_MAP（阳：硬编码超时规则）全量双写、维护不同步，无一致性校验",
+      "source": "selfgen_20261016_030950_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 超时取值单源独裁（优先读MAP），缺项默认给300s小阈值，重度任务无守护优先级",
+      "source": "selfgen_20261016_030950_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 无异常兜底、无真实运行数据返哺，属于追求「机器绝对稳定」的死规则，而非「生命式自衡」的活机制",
+      "source": "selfgen_20261016_030950_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "严格对齐避坑要求：B-Turbo基准超时300s、A模型基准超时600s，结构化配置强校验+全链路try-except兜底",
+      "source": "selfgen_20261016_030950_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-16T03:14:44.192732"
+}

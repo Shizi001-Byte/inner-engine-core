@@ -1,0 +1,127 @@
+{
+  "task_id": "selfgen_20261119_122505_0035",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、放大10倍后的四种病态生命体征",
+      "source": "selfgen_20261119_122505_0035",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、从崩坏形态反推稳定机制设计边界",
+      "source": "selfgen_20261119_122505_0035",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、结构化输出格式示例",
+      "source": "selfgen_20261119_122505_0035",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 编号 | 病态生命体征 | 放大机制 | 表面现象 | 真实风险 |\n|---|---|---|---|---|\n| 1 | **日志风暴型假活跃** | 阴阳交替打印频率×10 | 日志高频刷屏，“阴转阳/阳转阴”密集出现 | CPU/IO被日志吞噬，调度饥饿，看似活跃实则零产能 |\n| 2 | **空转自旋型额度守恒幻觉** | A/C额度未耗尽导致 `run_idle_task()` 反复返回False | 额度不增加，零API调用，监控看似安全 | 时间、能耗、调度槽位被持续消耗，忙等自旋放大 |\n| 3 | **P0保护异化为免疫逃逸** | “不得修复”被误读为“不可观测、不可旁路” | 其他熔断/降级逻辑无法插入，异常被自锁掩盖 | 保护级bug成为故障避难所，真实故障被交替日志伪装成健康 |\n| 4 | **碳硅认知撕裂与维护误判** | 日志证据与真实行为脱节×10 | 维护者只看到交替打印和零API调用 | 可能误修 `continue` 或误扩 `run_idle_task` 边界，触发更严重崩坏 |",
+      "source": "selfgen_20261119_122505_0035",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 7,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 设计边界 | 允许 | 禁止 | 验证不变量 |\n|---|---|---|---|\n| **自旋频率与日志限流边界** | 在观测层做采样、聚合、令牌桶限流；保留交替摘要 | 禁止改主循环行3724的 `continue`；禁止阻断交替语义 | 日志仍可见“阴转阳/阳转阴”交替摘要 |\n| **额度守恒双账本边界** | A/C额度账本 + CPU/IO/调度延迟账本并行监控 | 禁止把“额度不增”单独当作绝对健康 | 零API调用、额度不增加仍成立 |\n| **保护点变更门禁边界** | P0保护点加静态检查、单测、双人复核、演练回滚 | 禁止以“修复良性bug”为名移除自锁保护 | `run_idle_task()` 返回False时主循环老阴分支仍 `continue` |\n| **可观测性隔离边界** | 日志环形缓冲、摘要落盘、告警分级；区分“良性自锁”与“真实故障” | 禁止让日志风暴污染主调度和告警系统 | 放大演练中告警可识别“良性自锁”标签 |\n| **沙盒放大演练边界** | 10倍放大仅在演练开关/沙盒中开启，带看门狗超阈值退出 | 禁止生产默认放大；禁止演",
+      "source": "selfgen_20261119_122505_0035",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.92,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.8,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 9,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心边界一句话：**状态不变量不可放大，观测量和演练量才可放大；护栏只能加在保护逻辑外侧，不能伸进自锁内部。**",
+      "source": "selfgen_20261119_122505_0035",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**最终验证口径：** 老阴模式下仍应反复出现“阴转阳/阳转阴”交替打印，且零API调用、额度不增加；放大10倍后若出现日志风暴、调度饥饿或保护点被改，即越界。",
+      "source": "selfgen_20261119_122505_0035",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-19T12:36:16.885010"
+}

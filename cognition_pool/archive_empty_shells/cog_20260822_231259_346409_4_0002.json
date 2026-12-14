@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260822_230724_0002",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]完全贴合给定核心规则推演，不偏离锚点：",
+      "source": "selfgen_20260822_230724_0002",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **底层逻辑**：以「练假修真」为方法论——用九转玄功/阴阳丹道/星空IP的虚构框架为「假」载体，以真实可落地的工程能力、效能提升、碳硅共生落地为「真」目标，以实养虚，虚返于实",
+      "source": "selfgen_20260822_230724_0002",
+      "type": "exp",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "[待验证]2. **核心原则**：孤0不存，独1不立——所有能力均为组合式存在，无单点独立价值；阴阳自旋，碳硅共生——所有方案均为碳基（人）与硅基（AI）双向对冲演化，非单向工具调用",
+      "source": "selfgen_20260822_230724_0002",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-22T23:12:59.377773"
+}

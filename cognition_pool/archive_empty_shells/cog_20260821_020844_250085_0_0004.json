@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260821_020550_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "不如3路，本质是崩溃带来的系统性损耗超过了加并发的收益，一旦损耗击穿阈值，反向逻辑就会走到尽头",
+      "source": "selfgen_20260821_020550_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T02:08:44.285740"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261026_215432_0025",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "> 锚点复核：孤0不存 → 观测必须成对；独1不立 → 单信号不立论，需双源交叉；阴阳自旋 → 生成↔反馈持续旋转；碳硅共生 → 稳定来自持续交换，而非内部锁定",
+      "source": "selfgen_20261026_215432_0025",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 本方案不复述已验证结论，只在其上做**能力勘探 + 利用设计 + 避坑内嵌**",
+      "source": "selfgen_20261026_215432_0025",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **技能组合编排** | 多数任务单点调用一个技能（如只用搜索） | 搜索×代码解释器×文档解析三技能串联，形成\"生成→验算→落档\"闭环，硅侧内部先自检一遍 |",
+      "source": "selfgen_20261026_215432_0025",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **代码解释器作为\"验算器\"** | 只用来跑脚本 | 让 LLM 的输出先变成可执行断言，用解释器跑一遍，失败即触发重试——这是**硅侧自观测**的最小实现 |",
+      "source": "selfgen_20261026_215432_0025",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T21:54:54.485159"
+}

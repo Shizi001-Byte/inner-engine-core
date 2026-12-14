@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_171032_0008",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]**铁律1：所有外部调用必须预设分级超时，超时即降级，禁止无限等待**",
+      "source": "selfgen_20260820_171032_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- **踩坑**：B模型turbo用300秒、A模型用600秒，但未按任务类型区分，导致API调用超时后任务悬挂，整个调度链阻塞",
+      "source": "selfgen_20260820_171032_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **复用**：物理执行层（体）的每一次API调用、Token消耗、代码生成、测试反馈，都必须视为“实”操作，强制携带timeout参数",
+      "source": "selfgen_20260820_171032_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "超时后立即走降级策略（重试一次/返回缓存/标记失败），绝不占用脑的串行决策时间",
+      "source": "selfgen_20260820_171032_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **验证方法**：在引擎埋点统计所有外部调用的P99耗时与超时率；每100次调用检查一次是否存在未设置timeout的裸调用；故障注入测试——人为模拟5秒延迟，确认任务能在预设阈值内完成降级",
+      "source": "selfgen_20260820_171032_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 7,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T17:11:32.418532"
+}

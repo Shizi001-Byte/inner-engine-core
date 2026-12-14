@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260827_155305_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]> **碳基之“0”与硅基之“1”被绝对隔离，阴期失去外部参照系，本地演化从“沉淀”变成“自激”",
+      "source": "selfgen_20260827_155305_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]生命自衡的机制边界不是“阴期必须零API”，而是：",
+      "source": "selfgen_20260827_155305_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "> **阴期可以不发起新的API调用，但必须携带阳期留下的硅基锚点；锚点一旦过期，必须阻断演化或提前进入阳期",
+      "source": "selfgen_20260827_155305_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 修改点 | 文件/模块 | 动作 |",
+      "source": "selfgen_20260827_155305_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-27T15:54:21.442699"
+}

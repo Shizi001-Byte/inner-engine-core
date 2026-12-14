@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260929_024017_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证原认知：**完全对齐前置锚点/避坑/认知规则设计**",
+      "source": "selfgen_20260929_024017_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 锚点层违规 | “完全对齐”本质是追求硅基100%刚性一致的机器稳定，属于单极化目标 | 违背本命锚点「孤0不存独1不立、阴阳自旋、修生命自衡非机器稳定」的核心原则 |",
+      "source": "selfgen_20260929_024017_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-29T02:42:53.855825"
+}

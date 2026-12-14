@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260823_040138_0010",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]所有能力均符合「官方已开放、文档有迹可循、前端未重点宣传、90%以上用户未使用」的标准，对应你给出的「官方技能库、连接器、隐藏API」三类来源：",
+      "source": "selfgen_20260823_040138_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "| 明面上的技能定位 | 未被利用的暗能力 | 验证路径 |",
+      "source": "selfgen_20260823_040138_0010",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "豆包连接器的权限scope实际已覆盖字节生态的PaaS能力，只是前端只做了最常用的入口，高级能力可通过「自定义连接器动作」直接调用对应OpenAPI路径，无需单独申请开放平台权限：",
+      "source": "selfgen_20260823_040138_0010",
+      "type": "exp",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "| 明面上的连接器功能 | 未被利用的暗能力 | 验证路径 |",
+      "source": "selfgen_20260823_040138_0010",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T04:06:39.374652"
+}

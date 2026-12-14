@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260821_022417_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "基于V7.5方舟效能引擎虚实映射架构，10天空洞不是\"数据丢失\"，而是**\"状态机错位\"的必然后果**：",
+      "source": "selfgen_20260821_022417_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| A模型600s/B模型300s混合并发 → 串行后处理 | 8月8日-18日恰为该架构首次压测窗口，A/B模型时差导致队列时序倒挂 |",
+      "source": "selfgen_20260821_022417_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 字面认知\"并行即高效\" vs 实规则\"T_resp不确定\" | 后处理队列在A模型长尾返回时堆积，背压未触发 → 队列溢出 → 部分会话上下文未落盘 |",
+      "source": "selfgen_20260821_022417_0016",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 语义引力塌缩 | A模型后返回的结果覆盖了B模型已处理的状态，导致溯源链节点被\"塌缩\"为单一节点或丢失 |",
+      "source": "selfgen_20260821_022417_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T02:25:48.075534"
+}

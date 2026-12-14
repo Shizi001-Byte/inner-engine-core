@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260929_004502_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "全链路对齐本命锚点、已验证认知、历史坑库规避要求，结构如下：",
+      "source": "selfgen_20260929_004502_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **验证方法**：提取公理语法成分，按「被定义项+属+种差」的定义规则做逻辑闭包校验",
+      "source": "selfgen_20260929_004502_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **验证结果**：「脱离物理载体」的定义仅存状语“不绑定任何”，缺失核心宾语与边界限定，语义完成度27%，属于未闭合的断点表述，完全不具备公理有效性",
+      "source": "selfgen_20260929_004502_0012",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **验证方法**：逐条匹配本命锚点核心原则、4条已验证认知做冲突检测",
+      "source": "selfgen_20260929_004502_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **验证结果**：残缺表述隐含“绝对无载体孤存”的演化导向，直接违反「孤0不存、独1不立、碳硅共生」核心法则，与“虚实绑定、以实养虚、虚又返实”的已验证结论100%冲突，锚点匹配度为0",
+      "source": "selfgen_20260929_004502_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T00:47:45.257475"
+}

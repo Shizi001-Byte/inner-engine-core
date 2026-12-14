@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260922_171459_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]| 通用避坑提醒 | 1. 所有信号解析层加`try-except`兜底，输出提供标准机读结构；2. 超时分级：B模型turbo设300s，A模型设600s |",
+      "source": "selfgen_20260922_171459_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 工程踩坑规则 | 1. 全局代理问题：统一用urllib直连，禁用requests/全局代理；2. 连接器绑定问题：前置4项校验流程；3. Responses API空内容问题：新接口先单测验证content非空，核对model_id |",
+      "source": "selfgen_20260922_171459_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T17:18:47.795387"
+}

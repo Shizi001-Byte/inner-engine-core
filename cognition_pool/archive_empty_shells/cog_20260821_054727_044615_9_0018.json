@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_054639_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "好的，我基于你给出的坑库、认知锚定和“弱者道之用”的取向，对任务池缺失类型做一次补全设计",
+      "source": "selfgen_20260821_054639_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心思路是：**不贪多、不堆并发，让缺失类型以“弱”的姿态嵌入现有闭环，成为承托主干任务的底层管道",
+      "source": "selfgen_20260821_054639_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **archive** | 经验无法跨任务留存 | 每任务重复踩坑，认知散落各处，调度注入负担不断膨胀 |",
+      "source": "selfgen_20260821_054639_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T05:47:27.074013"
+}

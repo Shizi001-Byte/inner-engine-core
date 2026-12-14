@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260822_184720_0020",
+  "task_type": "yangshen",
+  "cognitions": [
+    {
+      "text": "时间锚点：2026-05-07 09:00 UTC+8",
+      "source": "selfgen_20260822_184720_0020",
+      "type": "yangshen",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "盘点范围：当前可调用的阳神活资产 + 阴神沉淀资产",
+      "source": "selfgen_20260822_184720_0020",
+      "type": "yangshen",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 资产域 | 核心资产 | 状态 | 健康度 |",
+      "source": "selfgen_20260822_184720_0020",
+      "type": "yangshen",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T18:50:27.011974"
+}

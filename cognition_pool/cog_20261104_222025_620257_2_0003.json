@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261104_222002_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对“坑库发现返回 `''`（空字符串）”这一类坑，修复原则是：**空字符串不是“空发现”，必须显式建模为 `empty` 状态；禁止空值穿透到解析、索引和下游业务；超时/格式异常必须有兜底",
+      "source": "selfgen_20261104_222002_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 修改点 | 位置建议 | 具体改动 |",
+      "source": "selfgen_20261104_222002_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 1. 统一发现结果结构 | `pitfall/discovery.py` | 新增 `DiscoveryResult`，状态包含 `ok / empty / parse_error / timeout / error`，禁止裸返回 `''` 或 `None` |",
+      "source": "selfgen_20261104_222002_0003",
+      "type": "eng",
+      "density": 0.551,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.752,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 2. 空值入口防护 | `normalize_discovery(raw)` | `None`、`''`、纯空白、`[]`、`{\"items\":[]}` 统一返回 `status=\"empty\"`，不抛异常、不继续索引 |",
+      "source": "selfgen_20261104_222002_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 3. API 超时分级 | `pitfall/client.py` | B模型 turbo：`timeout=300s`；A模型：`timeout=600s`；连接超时单独设 10s；捕获 `TimeoutError` |",
+      "source": "selfgen_20261104_222002_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T22:20:25.635101"
+}

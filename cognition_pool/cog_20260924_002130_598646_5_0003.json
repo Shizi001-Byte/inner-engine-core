@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260924_001805_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 核心原则：双路径阴阳对冲，单路径为「孤0」必然漏判，覆盖`/home/user`（阳：碳侧用户操作域）+`/sandboxdata`（阴：硅沙持久存续域），符合孤0不存、碳硅共生",
+      "source": "selfgen_20260924_001805_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 避坑要求：统一结构化返回+解析层全兜底（防格式解析失败）；配置与读取点强绑定+启动即验（防配置改了不生效）",
+      "source": "selfgen_20260924_001805_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 舍形存神：不绑定固定文件名，通过真灵特征码识别引擎",
+      "source": "selfgen_20260924_001805_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 有生于无：初始双路径无权重，通过真实命中正反馈优化扫描效率",
+      "source": "selfgen_20260924_001805_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 练假修真：丹核、真灵等虚构命名为方法论载体，真实扫描命中、算力校验为实际产出",
+      "source": "selfgen_20260924_001805_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-24T00:21:30.617778"
+}

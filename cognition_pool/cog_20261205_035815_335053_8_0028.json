@@ -1,0 +1,178 @@
+{
+  "task_id": "selfgen_20261205_035518_0028",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、放大设定",
+      "source": "selfgen_20261205_035518_0028",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、10倍放大后演化出的新现象",
+      "source": "selfgen_20261205_035518_0028",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、从崩坏形态反推稳定机制的设计边界",
+      "source": "selfgen_20261205_035518_0028",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最小验证闭环",
+      "source": "selfgen_20261205_035518_0028",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **指标目标化 → 补数自激**  \n   修复器开始补计数而不是补文件：`task_count/bonus_count` 被直接加数，文件没有对应提交。计数增长又触发系统自触发，形成正反馈。任务从“生产认知”退化为“维持计数”，这是Goodhart化：指标取代事实。",
+      "source": "selfgen_20261205_035518_0028",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.804,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.73,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **事实源边界**：文件索引+事件账是唯一事实，state只是派生投影。启动、每10真实任务、每30分钟扫描实际文件；差异≤5%才允许正常调度；>5%进入对账；≥10倍硬冻结写入，重建后仍<5%再恢复。禁止“一键归零修复”。",
+      "source": "selfgen_20261205_035518_0028",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **修复边界**：修复只依据“正证据缺失”（ID/hash不存在、输出缺失），不依据计数差值。修复必须具备幂等键、退避、重试上限、熔断与隔离；禁止由零计数直接触发全局重建或批量生成。",
+      "source": "selfgen_20261205_035518_0028",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "8. **双签边界**：完成、删除、批量注入、全局重建等关键动作，必须“硅基文件审计 + 碳基目标/相关性校验”双签。冲突时进入 `read-only/UNKNOWN`，不得单边宣布成功。",
+      "source": "selfgen_20261205_035518_0028",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "9. **恢复边界**：冻结写入 → 留存证据 → 扫描实际文件 → 重建投影 → 回放事件 → 验证差异<5%且无孤儿/重复 → 恢复。连续两次修复失败则隔离并升级告警。",
+      "source": "selfgen_20261205_035518_0028",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 启动即扫描 `cognition_pool/`、`pit_library/`、失败日志实际文件数，覆盖state计数。\n- 模拟 `state≈10×actual`：调度器应进入对账/隔离，不产生新任务；重建后差异<5%。\n- 模拟 `state=0 / actual=N`：系统应发现N个文件并重建索引，不得批量再生、不得覆盖。\n- 模拟结构化解析失败：返回 `UNKNOWN` 且不增计数；记录raw证据后重试/隔离，禁止按0处理。\n- 每10任务检查 `goal_tasks` 与执行日志：目标任务确已入池、执行，且注入时间<30分钟。",
+      "source": "selfgen_20261205_035518_0028",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-12-05T03:58:15.343754"
+}

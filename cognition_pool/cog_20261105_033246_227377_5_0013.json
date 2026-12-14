@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261105_033215_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证项方向正确，但原表述作为“认知”不可直接验收——它只写了目标，没定义解析顺序、截断修复边界、schema失败路径、raw留存口径和超时兜底",
+      "source": "selfgen_20261105_033215_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-05T03:32:46.239865"
+}

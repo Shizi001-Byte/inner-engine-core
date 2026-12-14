@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_052929_0003",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**核心结论**：基建脚本不是“写完就跑”的临时工具，而是**可重复执行、可审计、可回滚**的工程产物",
+      "source": "selfgen_20260821_052929_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "简化版 SQL（如 `INSERT INTO t VALUES (...)`、`SELECT *`、省略列名）看似高效，实际是把“列结构契约”从显式变成了隐式，一旦表结构变化，就会发生列不匹配，且往往在运行到一半时才暴露",
+      "source": "selfgen_20260821_052929_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 依赖列顺序而不是列名，表结构一调整就错位；",
+      "source": "selfgen_20260821_052929_0003",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T05:29:55.612779"
+}

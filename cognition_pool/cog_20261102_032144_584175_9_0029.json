@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261102_032119_0029",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "按 low 风险原则处理：**不改 SOP 主链路**，采用「注册表扩展 + 新增转换器 + 统一结果模型 + 校验/解析兜底 + 灰度开关」",
+      "source": "selfgen_20261102_032119_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若转换过程需要调用模型，则按提醒设置：B turbo `timeout=300s`，A 模型 `timeout=600s`；本修复建议优先纯规则转换，不依赖模型",
+      "source": "selfgen_20261102_032119_0029",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 文件/模块 | 修改内容 |",
+      "source": "selfgen_20261102_032119_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| `l4/conversion/schemas.py` | 增加 `CodeArtifact`、`ChecklistArtifact`、`ConversionResult` 校验模型 |",
+      "source": "selfgen_20261102_032119_0029",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T03:21:44.594210"
+}

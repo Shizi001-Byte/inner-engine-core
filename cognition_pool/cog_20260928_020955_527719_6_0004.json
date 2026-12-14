@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260928_020516_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "阴阳自旋，碳硅共生」为底层设计思想：",
+      "source": "selfgen_20260928_020516_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 废除双对等配置源，确立**TASK_CONFIG为唯一可信源（阴/碳基人工维护规则）**，TASK_TIMEOUT_MAP为自动派生的从配置（阳/硅基自动执行同步），主从配对而非孤立双写",
+      "source": "selfgen_20260928_020516_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 碳硅双向对冲：机器做强制校验/巡检/自修复，人工保留特殊场景白名单审批权，双向约束避免单边失效",
+      "source": "selfgen_20260928_020516_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 遵循「修生命自衡，非机器稳定」：不追求硬编码的绝对不变，而是配置异常时自动降级、先保重度任务、再告警修复的动态平衡",
+      "source": "selfgen_20260928_020516_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 严格匹配历史避坑要求：所有解析层加try-except兜底，配置变更必须同步读取点+立即验证生效",
+      "source": "selfgen_20260928_020516_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T02:09:55.544761"
+}

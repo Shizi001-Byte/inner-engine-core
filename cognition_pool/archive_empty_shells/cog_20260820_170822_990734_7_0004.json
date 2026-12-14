@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_170727_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**锚点** = 任务执行前必须核验的、不可变更的基准事实",
+      "source": "selfgen_20260820_170727_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**链路** = 基于锚点展开的后续所有操作流程",
+      "source": "selfgen_20260820_170727_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "项目ID、环境地址、目标变量名、接口版本、用户身份、时间窗口、资金数值——均属锚点",
+      "source": "selfgen_20260820_170727_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "锚点错，则链路全错；锚点校准成本极低，链路返工成本极高",
+      "source": "selfgen_20260820_170727_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**优先级排序不是按“重要/紧急”四象限直接排，而是先做“锚点核验”这一前置动作",
+      "source": "selfgen_20260820_170727_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T17:08:23.022593"
+}

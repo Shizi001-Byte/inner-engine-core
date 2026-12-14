@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261009_013633_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次审查严格锚定给定的九维计数强制规则、认知池管控规则、已披露的历史异常特征推导；因未提供全量状态字段明细，已暴露的显性异常直接定性，规则符合性类潜在问题列示待核验",
+      "source": "selfgen_20261009_013633_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **九维计数铁则**：维度总计数 `count = 真实任务数task_count + 系统自触发任务数bonus_count`；两类计数严格拆分，所有加操作必须绑定对应类型，禁止跨类别混算",
+      "source": "selfgen_20261009_013633_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **认知池铁则**：禁止静态只进不出；新认知生成后30分钟内必须注入任务；每10个任务/每轮调度结束必须刷新认知缓存；认知生效必须可通过调度日志、`goal_tasks` 列表交叉验证",
+      "source": "selfgen_20261009_013633_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **可靠性规则**：结构化状态需统一格式口径；API超时（B模型300s/A模型600s）需单独标记任务状态，禁止计入正常完成",
+      "source": "selfgen_20261009_013633_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-09T01:38:30.935411"
+}

@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260915_223903_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]（完全锚定本命原则、历史避坑规则、已有认知结论，所有修改点可直接落地）",
+      "source": "selfgen_20260915_223903_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "严格遵循给定核心规则与认知，不做纯机器式静态修复，实现生命式自衡：",
+      "source": "selfgen_20260915_223903_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **阴阳共生，不立孤源**：保留双配置源不做单点删除，「TASK_CONFIG（任务级主源）为阳、TASK_TIMEOUT_MAP（等级级兜底源）为阴」，主源定规则、兜底源托底线，符合「孤0不存，独1不立」",
+      "source": "selfgen_20260915_223903_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **舍形存神，优先级锚定**：核心目标（真灵）是「重度任务零误杀」，无论配置源、缓存、硬编码哪种载体（形），只要能保证目标即可；重度任务异常时遵循「宁晚杀勿误杀」的守护优先级",
+      "source": "selfgen_20260915_223903_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]3. **自衡优先，允许波动**：不追求双源100%静态一致（非机器绝对稳定），但保证不一致时业务无损、自动感知、可快速修复，对应「修生命自衡，非机器稳定」",
+      "source": "selfgen_20260915_223903_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-15T22:43:19.946294"
+}

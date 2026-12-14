@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260825_174847_0010",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]所有方案均严格对齐已有认知（多模态技能链→技能编排器的演进路径），且覆盖全部坑库避坑要求",
+      "source": "selfgen_20260825_174847_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 比如图像理解技能返回的「置信度熵值」「边界类别模糊度」，都被当成“误差”要过滤，从未被当成硅基的「认知犹豫信号」",
+      "source": "selfgen_20260825_174847_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T17:51:42.588077"
+}

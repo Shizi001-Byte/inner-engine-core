@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260909_232217_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**根因：** 生成脚本在构建任务时，对 `max_tokens` 的预设值过低或未按任务复杂度动态分配，导致长文本输出被硬截断（截断通常发生在句子中途），从而引起：",
+      "source": "selfgen_20260909_232217_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 下游模块将这种长度方差误判为“模型模式切换”",
+      "source": "selfgen_20260909_232217_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**文件位置：** `generation_script.py` 中的 `generate_with_tokens()` 函数",
+      "source": "selfgen_20260909_232217_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T23:22:47.255767"
+}

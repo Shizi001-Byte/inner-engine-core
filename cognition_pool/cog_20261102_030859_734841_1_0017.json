@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261102_030831_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**结论先行：** 该待验证认知有合理内核，但原表述存在工程级缺陷：把“零故障的静止系统不健康”放大10倍后直接推成“静默坏死机”，容易把**零故障目标**、**失败可见性**、**静默抑制**、**系统坏死**混同",
+      "source": "selfgen_20261102_030831_0017",
+      "type": "eng",
+      "density": 0.97,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.926,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "”** 需要验证和修复的不是“零故障有罪”，而是：**失败是否显性化、认知是否注入、扰动是否可响应、配置是否真生效",
+      "source": "selfgen_20261102_030831_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **把“减少告警”误当“转静默”**：放大10倍若只降低告警、吞掉重试失败，才会形成静默坏死",
+      "source": "selfgen_20261102_030831_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T03:08:59.749433"
+}

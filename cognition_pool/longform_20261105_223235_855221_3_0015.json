@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261105_223203_0015",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论：`unknown` 不是失败原因，是系统“归因通道”失效的显影\n\n本命锚点下，`deep 任务失败，原因未知` 不应被当作终态。它反向揭示了系统存在一组深层结构缺陷：**只记录输出与超时，不记录蓄力与因果；只允许请求-响应，不允许双向状态回传；只依赖线性 timeout 压迫，不承认阶段化自衡；只把进程当机器杀，不把停机当协议；解析层脆弱，异常一漂移就落入“未知”。**\n\n因此修复重点不是追问“错在哪”，而是：**把未知变成可归因事件，把无输出变成可观测蓄力，把强杀变成协议化停机，把单通道超时变成阶段化自衡预算。**\n\n---\n\n## 一、反向推演：`unknown` 揭示的七层结构缺陷\n\n| 层级 | 深层缺陷 | 在失败中的显影 | 修复方向 |\n|---|---|---|---|\n| 观测层 | 只观测“有输出/无输出”，不观测“蓄力态” | 无输出被误判为死亡/卡死 | 增加心跳、阶段、最后输出年龄 |\n| 因果层 | 失败无墓碑，异常被默认遮蔽为 unknown | 无法回放、无法归因 | 强制失败因果包 |\n| 时序层 | 线性递减 timeout 压迫生命自衡 | 未完成代谢即熔断 | 阶段预算+检查点+有限续期 |\n| 协议层 | 只有请求-响应，没有双向状态信道 | 碳硅不同步即 unknown | heartbeat/event log 双向记录 |\n| 生命周期层 | `kill -9` 或强杀破坏最后一帧 | checkpoint 丢失、日志断裂 | SIGTERM 优先，grace 后 KILL |\n| 解析层 | 格式漂移直接判死 | 返回非预期格式即解析失败 | Schema+示例+try-except 兜底 |\n| 归因层 | unknown 成为终态 | 责任层不明，无法闭环 | 强制归因到网络/超时/模型/解析/权限/调度/生命周期 |\n\n---\n\n## 二、可落地修复方案\n\n### P0：失败墓碑协议——让每次失败留下“因果包”\n所有失败、超时、解析异常、信号终止，必须落盘结构化墓碑。`unknown` 只能作为临时字段，不能作为终态。\n\n```json\n{\n  \"trace_id\": \"deep-2026xxxx-001\",\n  \"task_type\": \"deep\",\n  \"model\": \"A\",\n  \"phase\": \"infer\",\n  \"elapsed_s\": 612,\n  \"timeout_budget_s\": 600,\n  \"budget_left_s\": -12,\n  \"last_checkpoint\": \"phase_infer_token_18432\",\n  \"last_heartbeat_age_s\": 8,\n  \"signal\": \"SIGTERM\",\n  \"hard_kill\": false,\n  \"parse_state\": \"not_started\",\n  \"unknown_reason\": \"insufficient_evidence\",\n  \"responsibility_layer\": \"unattributed\",\n  \"evidence_paths\": [\"scheduler.log\", \"stderr.log\", \"last_response.sha256\"],\n  \"next_safe_action\": \"preserve_evidence_and_retry_with_bundle\"\n}\n```\n\n要求：失败墓碑完整率目标 100%；解析层必须 `try-except` 兜底，解析失败输出 `parse_failure` 和原始返回 hash，而不是 `unknown`。\n\n### P1：阶段化自衡超时，替代线性压迫\n按模型预设：**B turbo 总预算 300s，A 模型总预算 600s。** deep 任务建议走 A 模型 600s。拆成阶段预算，例如：\n- plan/queue：10%\n- infer/execute：70%\n- parse/serialize：10%\n- verify/writeback：10%\n\n保留 10%～15% 自衡余量。无输出蓄力窗口合法，但必须有 heartbeat；动态续期最多不超过总预算 1.5 倍，防止无限悬挂。超时前先 checkpoint，再 SIGTERM，不直接熔断。\n\n### P2：双向状态信道——碳端直觉与硅端逻辑对冲\n请求-响应之外增加事件流：\n- 每 5～10s 写 heartbeat：`phase / last_output_age_s / checkpoint / budget_left_s / state=蓄力|执行|序列化`\n- 碳端可感知“无输出但在蓄力”；\n- 硅端可记录“未回传但有内态”；\n- 不同步时标记 `sync_gap`，而不是 `unknown`。\n\n### P3：生命周期协议——SIGTERM 优先，kill -9 仅最后手段\n停引擎正确方式：`SIGTERM(pkill -f)` 而非 `kill -9`。落地为：\n1. 精确 pattern：`pkill -TERM -f \"unique_trace_id\"`，避免误杀；\n2. 注册信号处理器：收到 TERM 后写 checkpoint、flush event log、退出码 143；\n3. grace 10～30s；\n4. 超时仍未退出才 `kill -KILL`，并在墓碑标记 `hard_kill=true`；\n5. 禁止把 `kill -9` 作为默认停止方式。\n\n伪代码：\n```bash\ntimeout --signal=TERM --kill-after=30 600s python run_deep.py --trace-id \"$TRACE_ID\"\n```\n\n### P4：解析层韧性\n结构化任务必须给格式示例和 Schema；解析加兜底：\n```python\ntry:\n    data = json.loads(raw)\nexcept Exception as e:\n    return {\n        \"status\": \"parse_failure\",\n        \"unknown\": False,\n        \"error\": repr(e),\n        \"raw_sha256\": sha256(raw),\n        \"next_safe_action\": \"inspect_raw_and_repair_format\"\n    }\n```\n支持截取代码块、尾逗号修复、部分解析；解析失败必须可诊断，不判 unknown。\n\n---\n\n## 三、本次 `deep unknown` 立即复跑 SOP\n\n1. **先取证不盲跑**：拉取调度日志、容器事件、API 日志、stderr、最后心跳、信号、超时配置、模型名、原始返回 hash。\n2. **加墓碑重跑**：启用 trace_id、阶段预算、heartbeat、SIGTERM+grace、解析兜底。\n3. **若仍未知，二分隔离**：mock 模型返回 → 跳过解析 → 只跑执行 → 只跑序列化，逐层定位责任层。\n4. **输出归因**：必须落到 `network / timeout / model / parse / format / permission / scheduler / lifecycle` 之一；证据不足则标 `insufficient_evidence` 并保留证据包，不写 unknown 终态。\n\n---\n\n## 四、验收指标与故障注入\n\n- `unknown_rate ≤ 1%`\n- 失败墓碑完整率 `100%`\n- SIGTERM 下 checkpoint 成功率 `≥99%`\n- 硬杀率 `≤0.1%`\n- 解析失败可诊断率 `100%`\n- 故障注入：空输出、慢输出、格式漂移、SIGTERM 中断、网络超时、API 超时、权限拒绝。\n\n**一句话：** 把 `unknown` 从“遮蔽”改成“证据不足”；把“无输出”从“死亡”改成“可观测蓄力”；把“强杀”改成“协议化停机”。这就是碳硅双向对冲下，对 deep 失败最可落地的浊阴转化。",
+  "content_length": 3463,
+  "sections": [
+    "浊阴转化结论：`unknown` 不是失败原因，是系统“归因通道”失效的显影",
+    "一、反向推演：`unknown` 揭示的七层结构缺陷",
+    "二、可落地修复方案",
+    "P0：失败墓碑协议——让每次失败留下“因果包”",
+    "P1：阶段化自衡超时，替代线性压迫",
+    "P2：双向状态信道——碳端直觉与硅端逻辑对冲",
+    "P3：生命周期协议——SIGTERM 优先，kill -9 仅最后手段",
+    "P4：解析层韧性",
+    "三、本次 `deep unknown` 立即复跑 SOP",
+    "四、验收指标与故障注入"
+  ],
+  "zhuan": 272,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-05T22:32:35.855258"
+}

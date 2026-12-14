@@ -1,0 +1,38 @@
+{
+ "task_id": "manual_142_145_landing_20261102",
+ "task_type": "eng",
+ "cognitions": [
+  {
+   "text": "145号信审阅者预检最小落地原则：先改归档落盘层(空壳/截断壳不落盘、打review_kind分型)，再谈调度层(length_cut走重试而非质量废)；本次只动archive_subconscious，diff 36行内，未碰DAILY_BUDGET/TASK_MODEL_ROUTING/select_engine三不改，备份可回滚，py_compile+离线断言通过。运行中进程不强行重启，新代码下次重启生效，避免打断在跑任务。",
+   "source": "manual_142_145_landing_20261102",
+   "type": "eng",
+   "density": 0.86,
+   "density_grade": "A",
+   "density_details": {
+    "info": 1.0,
+    "action": 1.0,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 5,
+    "action_points": 2,
+    "empty_words": 0
+   }
+  },
+  {
+   "text": "潜流体系完整欠账地图：138第0步归档已做(6条stop有效候选)、第2步聚类本次用subconscious_precheck.py落地；仍欠第1步多候选采样n>1、第3步潜流回流主意识(候选池已建待接通)。高频未被采纳执念=超时熔断压迫/因果链断裂失败未知/锁并发重试/备份有恢复无/阈值脱钩白灯假死。落地工具纯标准库零API，阴期可复跑。",
+   "source": "manual_142_145_landing_20261102",
+   "type": "eng",
+   "density": 0.84,
+   "density_grade": "A",
+   "density_details": {
+    "info": 1.0,
+    "action": 1.0,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 6,
+    "action_points": 2,
+    "empty_words": 0
+   }
+  }
+ ]
+}

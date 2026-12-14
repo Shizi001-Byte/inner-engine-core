@@ -1,0 +1,19 @@
+{
+  "level": "L2",
+  "time": "2026-12-10T20:15:27.528755",
+  "title": "AI项目分析（9个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **langbot-app/LangBot** [Python]\n   Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeC\n\n2. **mksglu/context-mode** [JavaScript]\n   Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works\n\n3. **forcedotcom/sf-skills** [Python]\n   Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.\n\n4. **NousResearch/hermes-agent** [Python]\n   The agent that grows with you\n\n5. **hindsightai/hindsight** [Python]\n   Hindsight: Agent Memory That Learns\n\n6. **XiaomingX/ai-money-maker-handbook** [CSS]\n   ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake \n\n7. **zed-industries/gpui** [Rust]\n   A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀\n\n8. **MiniMax-AI/minimax-code** [TypeScript]\n   MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints\n\n9. **PurpleDoubleD/locally-uncensored** [TypeScript]\n   The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. \n\nAI项目占比: 9/12 = 75.0%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "langbot-app/LangBot",
+    "mksglu/context-mode",
+    "forcedotcom/sf-skills",
+    "NousResearch/hermes-agent",
+    "hindsightai/hindsight",
+    "XiaomingX/ai-money-maker-handbook",
+    "zed-industries/gpui",
+    "MiniMax-AI/minimax-code",
+    "PurpleDoubleD/locally-uncensored"
+  ]
+}

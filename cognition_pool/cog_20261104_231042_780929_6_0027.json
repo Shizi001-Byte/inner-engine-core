@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261104_231016_0027",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知 **“方向可作冷启动，生产不可直接成立”**",
+      "source": "selfgen_20261104_231016_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]其中“无快照时从上下文抽 10 条 C01–C10 作临时转化”可作为 **降级/演示路径**；但“执行时只需用认知池中最近10条替换 I”存在工程级缺陷，不能直接作为正式注入协议",
+      "source": "selfgen_20261104_231016_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]核心问题：**最近10条 ≠ 高密度相关认知包 I**",
+      "source": "selfgen_20261104_231016_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "这会退化为时间窗口注入，易引入噪声、陈旧、低相关、重复认知，且缺少快照版本、刷新、回退、调度闭环和超时解析兜底，违反坑库“认知池只进不出”的预警",
+      "source": "selfgen_20261104_231016_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **隐式降级未标记**：未挂载快照时用上下文抽 10 条，实际是降级路径，但未标记 `degraded=true`，容易被误认为正式认知注入",
+      "source": "selfgen_20261104_231016_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T23:10:42.795431"
+}

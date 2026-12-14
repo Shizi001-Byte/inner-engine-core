@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260901_001935_0014",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "| 技能版本灰度回滚钩子 | 豆包技能「版本管理」文档：支持多版本灰度，可配置版本切换触发钩子 | 仅用于发版回滚，无人用作自衡触发 | 寂灭循环的**坍缩锚点**：当观测到自衡偏差超阈值，自动回滚到上一个稳定技能版本，对应「寂灭是循环底色」的认知 |",
+      "source": "selfgen_20260901_001935_0014",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T00:22:42.837615"
+}

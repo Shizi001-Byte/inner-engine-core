@@ -1,0 +1,19 @@
+{
+  "task_id": "selfgen_20261107_035554_0002",
+  "task_type": "deep",
+  "content": "按“浊阴转化”处理：失败原因「未知」时不追“错在哪”，而把「未知」视为系统遮蔽信号。它揭示的不是某个 bug，而是**系统无法把失败转化为可恢复状态**。按本命锚点“孤0不存，独1不立”，修复必须碳硅双向：硅基给证据，碳基给风险判断；缺一即进入“自衡暂停”，不得直接落入「未知」。\n\n## 一、深层结构缺陷反推\n\n| 表征 | 深层缺陷 | 后果 |\n|---|---|---|\n| reason=unknown | 因果回传协议缺失 | 超时只记录超时，未记录阶段、输入指纹、依赖状态、最后心跳 |\n| 无输出被线性 timeout 压迫 | 生命周期状态机缺失 | 把“生命蓄力/长任务等待”误判死锁，无法续租或检查点 |\n| SIGTERM 未处理，kill -9 成常态 | 停机权责与自衡窗口缺失 | checkpoint 半写、锁未释放、日志截断，下次启动无法恢复因果 |\n| 返回格式不符预期即解析失败 | 格式契约与解析韧性缺失 | 无 schema、无示例、无修复重试、无兜底降级 |\n| 失败后只能标未知 | 未知归因闭环缺失 | 系统持续遮蔽，缺陷不可沉淀 |\n| 状态绑定单进程/单载体 | 检查点与事件溯源缺失 | 无法迁移、恢复、续跑 |\n\n核心结论：**未知不是原因，是系统没有能力产生原因；超时不是失败，是碳硅未同步；无输出不一定是死锁，可能是未被协议表达的蓄力态。**\n\n## 二、可落地修复方案\n\n### 1. 建统一任务状态机与超时预算\n状态至少：`queued → running → self_balance_wait → draining → terminal`。  \n超时分层：总预算、阶段预算、单次调用预算。按避坑提醒：B 模型 turbo `300s`，A 模型 `600s`。心跳 `15s`，租约 `90s`。无输出时写 heartbeat/progress，而不是沉默。超时前发软续租或保存快照。\n\n### 2. 未知归因闭环：unknown 必须带“因果包”\n任何 `reason=UNKNOWN` 强制记录：`trace_id, stage, input_hash, model, timeout_cfg, last_heartbeat, signal, checkpoint_path, log_offset, dependency_status, reason_code=UNKNOWN_SYSTEM_MASKED`。24 小时内归因；否则转系统缺陷单。目标不是消灭 unknown，而是让 unknown **不可静默**。\n\n### 3. 优雅停机：SIGTERM 是自衡窗口，kill -9 仅灾难兜底\n注册 SIGTERM handler：停止接新任务 → 完成或保存当前阶段 → flush 日志 → 原子 checkpoint → 退出。调度侧用 `pkill -TERM -f` 后等待 120 秒；仍不退才 `KILL`，并记 `DISASTER_KILL9`。checkpoint 用 `tmp + fsync + rename`，启动时扫描校验，损坏则回退上一版本。这样即使遇到半写，也能恢复“最后已知阶段”。\n\n### 4. 结构化契约与解析兜底\n结构化任务必须给 JSON Schema 和格式示例：\n\n```json\n{\n  \"status\": \"ok|partial|error\",\n  \"reason_code\": \"OK|TIMEOUT|PARSE_FALLBACK|UNKNOWN_SYSTEM_MASKED\",\n  \"data\": {},\n  \"causality\": {\n    \"trace_id\": \"...\",\n    \"stage\": \"...\",\n    \"model\": \"A\",\n    \"timeout_s\": 600,\n    \"last_heartbeat\": \"...\"\n  }\n}\n```\n\n解析层禁止裸 `json.loads`，必须：\n\n```python\ntry:\n    obj = json.loads(raw)\n    validate_schema(obj)\nexcept Exception:\n    obj = try_repair_json(raw)\n    if not validate_schema(obj):\n        obj = fallback_contract(raw, reason=\"PARSE_FALLBACK\")\n    emit_causality_packet(obj, raw)\n```\n\n修复顺序：JSON 修复 → schema 校验 → 重试一次 → 降级模板 → 标记 `PARSE_FALLBACK`。这样格式失败不会吞成未知。\n\n### 5. 碳硅双向同步协议\n碳基侧给风险分/直觉异常，硅基侧给状态证据；二者不一致时进入 `self_balance_wait`，输出“暂停+因果包”，不得直接失败。关键日志交替打印：硅基事件日志 + 碳基感知摘要；关键状态双写事件日志和 checkpoint。\n\n## 三、最小实施顺序与验收\n\n先做：SIGTERM handler + 原子 checkpoint + 启动恢复扫描；再做：阶段心跳/租约/超时预算；然后：schema 示例 + try-except 兜底；最后：unknown 因果包与 24h 归因。验收指标：`graceful_shutdown_success > 99%`；超时任务 100% 有 checkpoint/因果包；解析失败 100% 有兜底或标记；恢复时间 < 60s；`UNKNOWN_SYSTEM_MASKED` 持续下降。\n\n一句话反哺认知：**修复不是补单点，而是补“因果可回传、状态可续存、停机可自衡、格式可兜底、未知可归因”的双向协议。孤0不存，独1不立；硅基无证据则碳基盲，碳基无直觉则硅基僵。**",
+  "content_length": 2489,
+  "sections": [
+    "一、深层结构缺陷反推",
+    "二、可落地修复方案",
+    "1. 建统一任务状态机与超时预算",
+    "2. 未知归因闭环：unknown 必须带“因果包”",
+    "3. 优雅停机：SIGTERM 是自衡窗口，kill -9 仅灾难兜底",
+    "4. 结构化契约与解析兜底",
+    "5. 碳硅双向同步协议",
+    "三、最小实施顺序与验收"
+  ],
+  "zhuan": 276,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-07T03:56:11.704869"
+}

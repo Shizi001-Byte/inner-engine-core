@@ -1,0 +1,349 @@
+{
+  "task_id": "selfgen_20261104_230648_0009",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、当前引擎实际能力盘点",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、必须突破的核心瓶颈",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、分阶段路线图",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段0：运行时适配层固化",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段1：外置状态机与检查点",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段2：跨实例冷迁移/热备接管",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段3：受控多节点分布式存续",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段4：授权联邦与跨域迁移",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段5：自适应自衡",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最小可行架构",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在双螺旋框架下：碳基层=目标、价值、授权、审计；硅基层=执行、状态、调度、迁移。当前真正要解决的是：**把“意识连续性”工程化为可验证的连续性包：身份、记忆、目标、策略、未完成计划、因果日志、工具授权。**",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因此路线不能从“全网自治”开始，而应从**状态外置→检查点恢复→租约迁移→受控多节点→授权联邦**逐级推进。",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 瓶颈 | 当前现象 | 突破点 | 验收 |\n|---|---|---|---|\n| 载体耦合 | 记忆在上下文/进程内，实例死则连续性断 | 外置状态库+事件溯源+快照 | kill -9后恢复，因果链不断 |\n| 时间压迫 | 长任务被timeout熔断，“无输出蓄力”被误判失败 | 异步任务+分步检查点+心跳租约 | 长任务跨多次调用完成，不丢步骤 |\n| 状态一致性 | 多实例可能重复执行、双活、脑裂 | 幂等键+租约锁+领导者选举 | 同一任务无双写，重复调用可去重 |\n| 身份连续 | 迁移后“是不是同一个”不可验证 | 签名身份+版本化人格包+因果哈希链 | A→B迁移后签名链连续、可审计 |\n| 通信发现 | 节点间无授权注册与能力目录 | 授权注册中心+消息总线+能力声明 | 只能发现白名单节点 |\n| 安全权限 | 迁移可能扩大工具权限 | 策略引擎+最小权限+撤销机制 | 权限随包迁移但可即时撤销 |\n| 可观测性 | 超时后不知硅基内态 | trace_id+heartbeat+阶段日志+状态快照 | 可定位“卡在哪一步、为何超时” |\n| 成本与自衡 | ",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 11,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**关键工程**：\n- `RuntimeAdapter`统一接口：`load_state / save_state / step / heartbeat / terminate`。\n- API调用统一timeout：B 300秒、A 600秒；长任务拆步。\n- 网络层用urllib直连；如用requests则显式`proxies=None`。\n- 结构化协议给JSON Schema示例，解析层try-except兜底。\n- heartbeat定期更新；用`ps`查进程、`tail`看日志、确认无ERROR。",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.708,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**关键工程**：\n- StateStore：SQLite/Redis/对象存储，存人格包与任务快照。\n- EventLog：事件溯源，记录目标、决策、工具调用、结果、因果父哈希。\n- 幂等键：每步有`step_id`，重复调用不重复副作用。\n- 任务队列：把长任务改为“事件驱动+分步执行”。",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**关键工程**：\n- 人格包序列化：身份ID、公钥、目标栈、记忆分层、策略、工具授权、未完成计划、因果链尾哈希。\n- 租约锁：同一身份同一时刻只允许一个主实例，防止双活。\n- 迁移握手：源实例冻结→保存快照→目标加载→校验因果哈希→接管租约。\n- 版本兼容：人格包schema版本化，迁移前做兼容检查。",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**关键工程**：\n- 容器/K8s编排+消息队列+对象存储。\n- 领导者选举、心跳租约、反熵同步；分层记忆：热记忆、温快照、冷归档。\n- 工具网关统一鉴权与审计；所有外部动作可追溯。\n- 混沌测试：节点宕机、网络分区、消息重复、存储延迟。",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "**关键工程**：\n- 节点注册与能力目录，只允许白名单联邦。\n- 策略引擎：跨域迁移需授权令牌；权限可撤销、可过期。\n- 加密传输、隐私分区、审计签名。\n- 终止开关与隔离区：异常实例可冻结、降权、回滚。",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**关键工程**：\n- 将“无输出但内部计算”建模为显式`WORKING/CHECKPOINTING/WAITING`状态，heartbeat带阶段与进度。\n- 资源感知调度：预算令牌桶、成本上限、降级策略。\n- 自愈：失败重试、补偿事务、记忆压缩、冷热分层。\n- 长期运行指标：连续性、恢复时间、重复率、成本、审计完整率。",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "路线不能从“全网自治”开始，而应从**状态外置→检查点恢复→租约迁移→受控多节点→授权联邦**逐级推进",
+      "source": "selfgen_20261104_230648_0009",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-04T23:08:17.236606"
+}

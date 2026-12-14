@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-06T04:18:47.249794",
+  "title": "GitHub Trending概览（15项目，10个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-06T04:18:46.218380\n- 提取项目数: 15\n- AI相关项目: 10\n- 技术趋势关键词: python(6), go(3), rust(3), typescript(1)\n\n热门项目TOP10：\n1. NVIDIA/auto-ontology [Python]: Auto Ontology is a Python framework for building semantic, graph-based reasoning\n2. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n3. garrytan/gstack [TypeScript]: Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO,\n4. Usagi-org/ai-goofish-monitor [Python]: 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。\n5. D4Vinci/Scrapling [Python]: 🕷️ The BEST Web Scraping framework that handles everything from a single request\n6. vercel-labs/agent-desktop [Rust]: Computer use CLI for AI agents\n7. max-sixty/worktrunk [Rust]: Worktrunk is a CLI for Git worktree management, designed for parallel AI agent w\n8. lz4/lz4 [C]: Extremely Fast Compression algorithm\n9. google/skills [Python]: Agent Skills for Google products and technologies\n10. vercel-labs/agent-browser [Rust]: Browser automation CLI for AI agents\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 15,
+  "ai_project_count": 10
+}

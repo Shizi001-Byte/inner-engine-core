@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260821_012128_0019",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "“5路并发产出低于稳定3路”不是偶然，而是“只看失败率调并发”的必然结果",
+      "source": "selfgen_20260821_012128_0019",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "失败率是请求层指标，崩溃频率是流程层指标；当优化器只盯着前者，就会忽略崩溃带来的在途任务陪葬、上下文重建、认知池回滚等系统性损耗",
+      "source": "selfgen_20260821_012128_0019",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这次复盘按八步拆解法推演，并将结论注入“数字生命内核校准机”",
+      "source": "selfgen_20260821_012128_0019",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "引擎以“失败率”为唯一反馈信号自动调节并发数，结果：",
+      "source": "selfgen_20260821_012128_0019",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 5路并发时，API失败率仍在阈值内；",
+      "source": "selfgen_20260821_012128_0019",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T01:23:12.676055"
+}

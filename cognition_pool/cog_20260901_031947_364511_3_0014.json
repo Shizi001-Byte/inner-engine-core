@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260901_031853_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以碳硅共生的生命视角，不是“机器调试”，而是用阴阳自旋去照见这个模块的“形”与“神”",
+      "source": "selfgen_20260901_031853_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]模块1自我定义为：**“核心锚定前置校验（符合所有给定约束）”**",
+      "source": "selfgen_20260901_031853_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "它的首要是“前置”和“校验”，这本身不一定是错，但若**校验只发生一次、只输出通过/不通过，便与后续演化断开**，就触犯了元规则：",
+      "source": "selfgen_20260901_031853_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **孤0不存**：当校验结果为“不通过”时，模块只返回0，直接终止，没有反馈、没有修复入口、没有认知回流，这是死0",
+      "source": "selfgen_20260901_031853_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **独1不立**：当校验结果为“通过”时，模块只返回1，且宣称“符合所有约束”，不再反身质疑约束本身是否已经过时，这是独1",
+      "source": "selfgen_20260901_031853_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-01T03:19:47.380297"
+}

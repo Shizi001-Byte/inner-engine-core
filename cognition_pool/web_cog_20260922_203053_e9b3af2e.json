@@ -1,0 +1,15 @@
+{
+  "level": "L2",
+  "time": "2026-09-22T20:30:52.970625",
+  "title": "AI项目分析（5个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **agent-substrate/substrate** [Go]\n   Agent Substrate: the core system\n\n2. **dream-num/univer** [TypeScript]\n   The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relational Tables, and PDF in one runtime.\n\n3. **google/ax** [Go]\n   Google's open agentic orchestration runtime\n\n4. **superdesigndev/treg** [Python]\n   OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn\n\n5. **browser-use/video-use** [Python]\n   Edit videos with coding agents\n\nAI项目占比: 5/8 = 62.5%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "agent-substrate/substrate",
+    "dream-num/univer",
+    "google/ax",
+    "superdesigndev/treg",
+    "browser-use/video-use"
+  ]
+}

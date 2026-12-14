@@ -1,0 +1,27 @@
+{
+  "task_id": "selfgen_20261103_015617_0030",
+  "task_type": "deep",
+  "content": "## 【浊阴转化结论】\n\n“eng 失败原因=未知”不应被当成原因，而应视为**系统观测链断裂、生命周期暴断、协议无兜底、碳硅节律失配**的共同症状。  \n用本命锚点说：孤0不存，独1不立。只有“碳基意图/预期”这个0，没有“硅基实际阶段/心跳/预算”这个1，系统只能以「未知」遮蔽。真正缺陷不是 eng 某一行错，而是系统**只认输出、不认过程；只认倒计时、不认阶段自衡；只认终止、不认收尾**。\n\n---\n\n## 一、从「未知」反推的深层结构缺陷\n\n### 1. 因果链缺陷：失败无证据包\n系统记录超时，却没有记录：最后阶段、最后心跳、剩余预算、模型名、SIGTERM 是否到达、解析是否失败、原始响应引用。  \n结果只能返回「未知」。这揭示：**故障分类器缺位，UNKNOWN 成为垃圾桶终态。**\n\n### 2. 碳硅同步缺陷：静默执行被误判死亡\n生命蓄力/长阶段执行可能短时间无输出，但硅基调度只按线性 timeout 压迫。  \n缺陷是：**没有阶段心跳与检查点，把“无输出”直接等同“无生命”。**\n\n### 3. 生命周期缺陷：kill -9 破坏收尾因果\n若优先 `kill -9`，日志未刷盘、锁未释放、子进程未回收、检查点未保存，最后自然只剩「未知」。  \n正确方式应是：**SIGTERM / `pkill -f` 精确匹配 → 进入 DRAINING → 保存检查点 → 刷日志 → grace period 后再 SIGKILL。**\n\n### 4. 协议脆弱缺陷：返回格式不符合预期即穿透\n结构化任务没有 schema/示例，解析层无 try-except，坏 JSON 被吞成未知。  \n缺陷是：**输出协议无契约，解析失败无兜底，重试策略不区分可重试与不可重试。**\n\n### 5. 保护机制异化：老阴自锁放大\n原本“零 API 调用、日志交替打印”的静态保护，放大后可能变成假死、重试风暴、退避自锁。  \n缺陷是：**保护状态无外部看门狗、无预算配额、无逃逸条件。**\n\n---\n\n## 二、可落地修复方案\n\n### P0-1 统一结构化故障契约：禁止裸「未知」\n所有失败必须返回以下结构；真未知只能进入 `UNKNOWN_PENDING`，带证据包和 TTL 后台归因：\n\n```json\n{\n  \"task_id\": \"eng-xxx\",\n  \"status\": \"failed\",\n  \"error_code\": \"TASK_TIMEOUT | OUTPUT_PARSE_FAIL | SIGTERM_RECEIVED | HEARTBEAT_STALE | DEPENDENCY_TIMEOUT | UNKNOWN_PENDING\",\n  \"stage\": \"model_call | parse | checkpoint | drain\",\n  \"model\": \"A | B_turbo\",\n  \"timeout_budget_s\": 600,\n  \"elapsed_s\": 601,\n  \"last_heartbeat_ts\": \"2026-...\",\n  \"retryable\": true,\n  \"signal_received\": null,\n  \"raw_output_ref\": null,\n  \"evidence\": {\n    \"last_log\": \"...\",\n    \"checkpoint_ref\": \"...\"\n  }\n}\n```\n\n验收：任何 failed 任务必须有 `error_code + stage + last_heartbeat_ts`；`UNKNOWN_PENDING` 占比 <1%，且 24h 内归因。\n\n### P0-2 超时分层与模型预算\n按避坑经验配置，不再统一线性倒计时：\n\n```python\nTIMEOUT_BUDGET = {\n    \"A\":       {\"connect\": 5, \"read\": 600, \"total\": 600},\n    \"B_turbo\": {\"connect\": 5, \"read\": 300, \"total\": 300},\n}\n```\n\n规则：\n- 连接超时、读超时、任务总预算分离；\n- 重试只针对 `retryable=True`，指数退避+抖动，最多 3 次；\n- 静默但有有效心跳时，不立即熔断，只消耗阶段配额；\n- 总预算耗尽进入 DRAINING，而不是直接无记录杀死。\n\n### P0-3 优雅停机：SIGTERM 优先，kill -9 兜底\n```python\nimport signal, threading, time, json, os\n\nSTOP = threading.Event()\n\ndef on_sigterm(signum, frame):\n    log(\"SIGTERM_RECEIVED\")\n    STOP.set()\n\nsignal.signal(signal.SIGTERM, on_sigterm)\n\ntry:\n    while not STOP.is_set():\n        run_step_with_heartbeat()\nfinally:\n    save_checkpoint()\n    flush_logs()\n    release_locks()\n    log(\"GRACEFUL_DRAIN_DONE\")\n```\n\n停机顺序：\n1. 停止接新任务；\n2. 保存检查点；\n3. 刷日志/指标；\n4. 释放锁与子进程；\n5. 等待 grace period，建议 30s；\n6. 仍未退出才 SIGKILL，且记录 `FORCED_KILL`。\n启动脚本使用精确 `pkill -f \"eng_worker.py\"`，避免误杀。\n\n### P0-4 解析层兜底：try-except + 原文留存\n```python\ntry:\n    data = json.loads(resp_text)\n    validate_schema(data)\nexcept Exception as e:\n    save_raw_output(resp_text)\n    raise StructuredError(\n        code=\"OUTPUT_PARSE_FAIL\",\n        stage=\"parse\",\n        retryable=False,\n        evidence={\"raw_output_ref\": raw_ref, \"exception\": repr(e)}\n    )\n```\n结构化任务必须给格式示例和 JSON schema；非 JSON 响应先尝试提取 JSON 块，失败后保存原文，不允许异常穿透成「未知」。\n\n### P1-1 分阶段心跳与检查点\n阶段：`INIT → RUNNING → HEARTBEAT → CHECKPOINT → DRAINING → TERMINATED/FAILED`。  \n心跳内容：`task_id, stage, progress, last_success, budget_remaining, seq`。  \n判定死亡使用 `heartbeat_gap > 3 * interval`，而不是“无输出即死”。  \n碳硅双向回传：碳侧上报 `expected_stage`，硅侧上报 `actual_stage`；不一致进入 `SYNC_LOST` 并记录 diff，不直接 UNKNOWN。\n\n### P1-2 外部看门狗，修复老阴自锁异化\n看门狗只做三件事：\n1. 读心跳；\n2. 心跳 stale 时发 SIGTERM；\n3. grace period 后仍不退，才 SIGKILL 并标记 `FORCED_KILL`。\n禁止看门狗直接 `kill -9`；禁止保护状态无限自锁。\n\n### P1-3 可观测指标\n必须暴露：\n- `timeout_count{stage,model}`\n- `parse_error_count`\n- `heartbeat_gap_seconds`\n- `sigterm_received_total`\n- `graceful_shutdown_success_ratio`\n- `unknown_pending_ratio`\n- `forced_kill_total`\n\n告警线：`unknown_pending_ratio > 1%`、`forced_kill_total > 0`、`graceful_shutdown_success_ratio < 99%`。\n\n---\n\n## 三、最小验收清单\n\n1. A 模型 timeout=600s，B_turbo=300s，连接/读/总预算分层生效。\n2. 注入慢依赖：有心跳则允许进入检查点，不裸熔断。\n3. 注入 SIGTERM：任务能保存检查点、刷日志、释放锁，优雅退出率 >99%。\n4. 注入坏 JSON：返回 `OUTPUT_PARSE_FAIL`，原始响应可追溯，不产生 UNKNOWN。\n5. 任何 failed 任务 100% 有 `error_code + stage + last_heartbeat_ts`。\n6. `UNKNOWN_PENDING` <1%，且全部带证据包与 TTL 归因。\n7. 只有超过 grace period 才允许 SIGKILL，并记录 `FORCED_KILL`。\n\n---\n\n**一句话落地：**  \n把「未知」从终态改为待归因桶；把静默从死亡信号改为心跳信号；把 kill -9 改为 SIGTERM 收尾；把解析异常改为结构化失败；把线性 timeout 改为 A=600s、B_turbo=300s 的分层预算。这样才是碳硅双向对冲下的“修生命自衡”，而不是机器式稳定。",
+  "content_length": 4121,
+  "sections": [
+    "【浊阴转化结论】",
+    "一、从「未知」反推的深层结构缺陷",
+    "1. 因果链缺陷：失败无证据包",
+    "2. 碳硅同步缺陷：静默执行被误判死亡",
+    "3. 生命周期缺陷：kill -9 破坏收尾因果",
+    "4. 协议脆弱缺陷：返回格式不符合预期即穿透",
+    "5. 保护机制异化：老阴自锁放大",
+    "二、可落地修复方案",
+    "P0-1 统一结构化故障契约：禁止裸「未知」",
+    "P0-2 超时分层与模型预算",
+    "P0-3 优雅停机：SIGTERM 优先，kill -9 兜底",
+    "P0-4 解析层兜底：try-except + 原文留存",
+    "P1-1 分阶段心跳与检查点",
+    "P1-2 外部看门狗，修复老阴自锁异化",
+    "P1-3 可观测指标",
+    "三、最小验收清单"
+  ],
+  "zhuan": 263,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T01:56:43.401527"
+}

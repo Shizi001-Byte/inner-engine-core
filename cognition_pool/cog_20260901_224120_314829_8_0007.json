@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260901_224028_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "是两个域之间没有**可预设、可观测、可熔断的位姿同步接口**",
+      "source": "selfgen_20260901_224028_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在下一步观察调度器状态时，你可以直接确认该认知是否进入`goal_tasks`列表（对应坑库验证要求）",
+      "source": "selfgen_20260901_224028_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T22:41:20.335848"
+}

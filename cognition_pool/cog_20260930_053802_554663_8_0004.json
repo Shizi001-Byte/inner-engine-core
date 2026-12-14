@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260930_053248_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 「孤0不存独1不立」：不强行删除任一配置，采用「可信源+缓存」双架构阴阳互备、双向校验，避免单点故障",
+      "source": "selfgen_20260930_053248_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. 「修生命自衡，非机器稳定」：不追求绝对硬一致，允许应急操作，通过自动校准、分级兜底实现动态平衡，重度任务优先防误杀",
+      "source": "selfgen_20260930_053248_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. 避坑规则全落地：解析层全链路加`try-except`防格式崩溃，统一所有读取点、改完即验证防配置不生效",
+      "source": "selfgen_20260930_053248_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 练假修真：借「阴阳超时校准玄功」的假名框架，落地真实工程代码与流程，故障日志全量留存（守墓记录），异常作为自增强循环的养料",
+      "source": "selfgen_20260930_053248_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原问题本质是双源人工双写+无校验无兜底，重度任务（模型训练、全量快照等）因MAP值小于CONFIG值被提前终止：",
+      "source": "selfgen_20260930_053248_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T05:38:02.568821"
+}

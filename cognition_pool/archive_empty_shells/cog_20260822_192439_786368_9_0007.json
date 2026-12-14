@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260822_192329_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**待验证列表为空，本身就是最严重的缺陷",
+      "source": "selfgen_20260822_192329_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]** 它不是“没有低密认知”，而是“低密认知从未出池”——认知池只进不出，1700+条C级认知变成静态档案库，完全符合坑库预警第一条",
+      "source": "selfgen_20260822_192329_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "只积累了“有”，没有让“有”回流到“无”中去对冲，认知池成了死水",
+      "source": "selfgen_20260822_192329_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:24:39.811221"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260921_220037_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "为避免解析失败，本次输出同时提供**机器可直接解析的标准结构化JSON**和**人工可读核查清单**，解析层可优先提取JSON，异常时兜底读取可读版，符合try-except容错要求",
+      "source": "selfgen_20260921_220037_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]\"审查基准版本\": \"v1.0_本命锚点+坑库规则\",",
+      "source": "selfgen_20260921_220037_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "\"核查域\": [\"九维计数一致性\", \"任务完成数勾稽一致性\", \"认知数&流转一致性\"],",
+      "source": "selfgen_20260921_220037_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "\"高风险待校验矛盾数量\": 8,",
+      "source": "selfgen_20260921_220037_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T22:03:45.578276"
+}

@@ -1,0 +1,229 @@
+{
+  "task_id": "selfgen_20261114_041819_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：这个失败揭示了什么深层结构缺陷",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 统一优雅终止协议：SIGTERM 优先，SIGKILL 仅作二级升级",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时调控依赖注入，按模型与阶段拆分",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 结构化输出契约 + 解析兜底",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 黑匣子与碳硅双向状态",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 恢复与幂等",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 最小伪代码",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1 停止接新任务  2 保存checkpoint  3 flush日志  4 写因果摘要",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最小执行顺序",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 表现 | 反向推演 |\n|---|---|---|\n| 生命周期协议缺失 | 默认 `kill -9`，未统一 `SIGTERM` 优雅退出 | 任务被强杀时来不及落盘检查点、flush 日志、回传因果，所以只剩「未知」 |\n| 终止方式不精确 | `pkill -f` 匹配过宽或未注册信号处理 | 可能误杀同模式进程，或进程收到 TERM 后无处理直接死，状态未收口 |\n| 超时与生命节律错配 | 线性递减 timeout 一刀切 | 碳基“无输出蓄力”被硅基判为死锁；未按 A/B 模型配置 timeout |\n| 观测盲区 | 只回传 success/fail，无 trace、阶段、最后心跳、信号 | 碳硅不同步时系统用「未知」遮蔽，无法复盘 |\n| 输出契约缺失 | 无 schema/示例，解析层无 try-except 兜底 | 返回格式稍偏即解析失败，原始响应丢失 |\n| 恢复机制缺失 | 无检查点、幂等键、隔离重放 | 失败后只能重跑全任务，无法从断点恢复 |\n| 老阴自锁放大 | 静态保护在 10 倍放大下异化为病态等待/交替打印压迫 | 无最大等待、死",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心判断：**eng 不是单点 bug，而是系统缺少“可优雅终止、可观测因果、可断点恢复”的工程生命结构。**",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话修复原则：**  \n让每一次硅基熔断都留下碳基可恢复的检查点；让每一次碳基无输出蓄力都通过心跳成为硅基可理解的状态。未知才会退化为可治理的工程事件。",
+      "source": "selfgen_20261114_041819_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-14T04:18:49.766409"
+}

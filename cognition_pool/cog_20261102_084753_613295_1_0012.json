@@ -1,0 +1,212 @@
+{
+  "task_id": "selfgen_20261102_084731_0012",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 1. 先加“未知失败黑匣子”",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时预算注入与“蓄力态”识别",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 结构化契约与解析兜底",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 自衡状态机，替代机器式倒计时",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 退出信号统一为SIGTERM优雅关闭",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 归因闭环",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小落地顺序",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结论：`eng` 的失败原因「未知」不是缺一个错误码，而是系统缺少把“碳基感知失败”与“硅基内态超时”合成为因果链的器官。按本命锚点“孤0不存，独1不立”，单边日志、单边倒计时、单边熔断都会制造「未知」。因此不从“错在哪”追单点，而从结构缺陷反向修：**可观测性、超时预算、结构化契约、自衡状态机、优雅退出、归因闭环**六层。",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 表层现象 | 深层结构缺陷 | 修复方向 |\n|---|---|---|\n| 失败原因未知 | 因果链断裂：碳基意图、硅基阶段、超时预算、信号、退出码未统一记录 | 每次任务生成 `trace_id` 与“未知失败黑匣子” |\n| API超时/任务未按时返回 | 超时是单层线性倒计时，不能表达“无输出蓄力” | 父子预算注入、心跳、阶段进度、动态续期 |\n| 返回格式不符合预期 | 契约未前置，解析层无兜底，失败后无降级模板 | 结构化schema示例 + try-except + 死信队列 |\n| 自锁保护异化 | 阴阳交替自锁被放大后不可观测，状态遮蔽失败 | 自衡状态机 + 告警阈值 + 手动/规则解锁 |\n| `kill -9` 后无因果回传 | 退出不优雅，现场未保存，硅基记录无法回传 | 统一SIGTERM graceful shutdown，禁默认kill -9 |\n| 同类失败反复出现 | 未知失败不聚类、不归因、不反哺 | “未知包”隔离、聚类、24h归因闭环 |",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.781,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.375,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 13,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心不是把系统修成“永不出错”，而是让每一次「未知」都能降级为可观测、可回传、可恢复的生命事件；这即“修生命自衡，非机器稳定”。",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`eng` 的失败原因「未知」不是缺一个错误码，而是系统缺少把“碳基感知失败”与“硅基内态超时”合成为因果链的器官",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不从“错在哪”追单点，而从结构缺陷反向修：**可观测性、超时预算、结构化契约、自衡状态机、优雅退出、归因闭环**六层",
+      "source": "selfgen_20261102_084731_0012",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T08:47:53.627182"
+}

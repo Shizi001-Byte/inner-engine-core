@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260830_212822_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]1. 核心内容：本次输出采用固定结构化格式，所有一级字段用【】包裹，二级字段用数字枚举，代码块用```语言标注，解析层可直接按字段名提取；若字段缺失触发try-e",
+      "source": "selfgen_20260830_212822_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. 验证结果：存在3类共9项可复现缺陷，覆盖「格式歧义解析失败」「认知静态化只进不出」「配置修改不生效」「Responses API content为空」四类历史踩坑点，需修复后启用",
+      "source": "selfgen_20260830_212822_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 关联踩坑标签：[工程级]认知池只进不出、[工程级]Responses API content为空、[通用级]返回格式解析失败、[通用级]配置修改未生效",
+      "source": "selfgen_20260830_212822_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 符合锚定判断：完全匹配已有认知锚定第5条（无绑定goal_tasks、无刷新机制、无超时验证）的踩坑特征",
+      "source": "selfgen_20260830_212822_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:32:45.621146"
+}

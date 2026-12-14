@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260919_112600_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "完全对齐给定核心规则、避坑要求与已验证认知：",
+      "source": "selfgen_20260919_112600_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **核心原则对齐**：落实「孤0不存，独1不立」——消灭两个对等独立配置源（双真值必然不同步），补全无校验无兜底的裸奔缺口；落实「阴阳自旋，碳硅共生」——人工负责业务语义判断（任务等级、超时合理性，碳基所长），机器负责派生同步、重复校验、兜底止损（硅基所长），二者循环协同而非对立",
+      "source": "selfgen_20260919_112600_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **使命对齐**：以「修生命自衡，非机器稳定」为目标，不做硬编码的刚性死规则，而是构建**自校验、自降级、自回滚、自告警**的配置稳态能力，不靠人工24小时盯防，系统自主维持一致性",
+      "source": "selfgen_20260919_112600_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 结构化配置给标准Schema示例，所有解析逻辑加`try-except`多层兜底，杜绝格式错误导致解析失败",
+      "source": "selfgen_20260919_112600_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 配置修改链路自动绑定读取点，修改后强制即时验证，从机制上避免改了不生效",
+      "source": "selfgen_20260919_112600_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-19T11:30:41.537869"
+}

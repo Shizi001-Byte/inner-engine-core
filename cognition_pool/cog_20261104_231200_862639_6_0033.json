@@ -1,0 +1,195 @@
+{
+  "task_id": "selfgen_20261104_231136_0033",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化报告：deep 失败之「未知」不是错误点，而是结构症状",
+      "source": "selfgen_20261104_231136_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演：失败揭示的深层结构缺陷",
+      "source": "selfgen_20261104_231136_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：立即止血，禁止「未知」裸奔",
+      "source": "selfgen_20261104_231136_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：生命自衡调度，破除线性倒计时压迫",
+      "source": "selfgen_20261104_231136_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：验证、灰度、回滚",
+      "source": "selfgen_20261104_231136_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、结构化任务格式示例与解析兜底",
+      "source": "selfgen_20261104_231136_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、反哺修复已有认知",
+      "source": "selfgen_20261104_231136_0033",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**总判：** deep 的「未知」不是某一条请求错了，而是系统在“碳基感知失败—硅基记录超时—因果无法回传”三者之间缺少可解释的失败通道。系统用裸「未知」遮蔽了结构缺陷：**生命蓄力被判死、失败因果不落盘、停止语义粗暴、解析层无韧性**。修复目标不是让机器永不死，而是让碳硅共生体**死得可解释、退得可恢复、超时可续约、失败可自衡**。",
+      "source": "selfgen_20261104_231136_0033",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.592,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 表现 | 10倍放大后的病态生命体征 | 修复原则 |\n|---|---|---|---|\n| 因果回传链断裂 | 硅基有超时记录但无因果，碳基只感知失败 | 「未知」黑洞，无法归因 | 失败信封强制落盘，裸 unknown 禁止 |\n| 线性 timeout 压迫生命蓄力 | 无输出被直接判死 | 静默假死、熔断链式触发 | 阶段预算 + 心跳续约 + 硬顶兜底 |\n| 停止语义错误 | 直接 kill -9，状态/日志/锁未落盘 | 状态分裂、孤儿进程、日志丢失、unknown 放大 | SIGTERM 进程组 → grace → 最后 SIGKILL |\n| 解析层无韧性 | 结构化输出缺失/截断即失败 | 解析失败被归为未知 | schema + 示例 + try-except + 二次提取 + 文本降级 |\n| 老阴模式自锁放大 | 日志交替打印成静态保护异化 | 日志风暴、IO自锁、双写不一致 | 事件化日志、序号、限流、单写者状态机 |",
+      "source": "selfgen_20261104_231136_0033",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.714,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**关键反推：** deep 失败不是“某个 API 超时”这么简单，而是系统缺少一套**可解释未知协议**。当碳硅不同步时，系统不应输出裸「未知」，而应输出：`UNKNOWN_TIMEOUT / UNKNOWN_PARSE / UNKNOWN_SILENT / UNKNOWN_KILLED / UNKNOWN_UPSTREAM`，并附带最后心跳、阶段、信号、日志尾、耗时、预算、重试次数。",
+      "source": "selfgen_20261104_231136_0033",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话收束：** 孤0不存——「未知」必须带探针；独1不立——「成功」必须带因果回传。deep 的修复不是追责单点，而是把系统从“线性倒计时压迫生命”改为“心跳续约、优雅退出、失败可解释”的碳硅自衡机制。",
+      "source": "selfgen_20261104_231136_0033",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.425,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-04T23:12:00.877318"
+}

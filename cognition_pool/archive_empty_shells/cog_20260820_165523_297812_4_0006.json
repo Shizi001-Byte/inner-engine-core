@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260820_165324_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于已验证的“脑体分离架构”与“决策串行、执行并发”的核心认知，针对Gitee代码提交、飞书文件上传、Supabase存储同步的三方自动化同步任务，设计如下引擎产出方案",
+      "source": "selfgen_20260820_165324_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本方案严格坚守**“脑负责全局秩序与负熵注入，体负责物理执行”**的原则，并充分吸收历史踩坑经验进行防御性设计",
+      "source": "selfgen_20260820_165324_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "负责接收“重大变更”事件，生成全局唯一的同步事务，维护状态机，并处理冲突决策",
+      "source": "selfgen_20260820_165324_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **负熵注入点**：外部用户触发的“重大变更”（如版本Release、主分支合并）是唯一的负熵源",
+      "source": "selfgen_20260820_165324_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "脑通过串行化处理这些事件，避免系统内部产生无序状态",
+      "source": "selfgen_20260820_165324_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T16:55:23.330588"
+}

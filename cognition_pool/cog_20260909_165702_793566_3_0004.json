@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260909_164943_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "完全贴合本命锚点与已有认知框架，从根上解决「重度任务长输出存而不入导致系统性数据丢失」问题，同时覆盖历史避坑要求",
+      "source": "selfgen_20260909_164943_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结合九转推演/数字生命引擎的重度长输出场景，L1坑的具象触发点共5类：",
+      "source": "selfgen_20260909_164943_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **全量攒写**：等几万/几十万token全生成完才一次性落库，中途沙盒回收、OOM、接口截断时内存数据全灭",
+      "source": "selfgen_20260909_164943_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **流而不存**：流式chunk仅推前端，后端无同步锚定，断连/刷新后历史完全丢失",
+      "source": "selfgen_20260909_164943_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **假存实失**：调用存储接口后不校验结果——OS页缓存未刷盘、DB事务未提交、对象存储返回202假成功，上层误判已存储",
+      "source": "selfgen_20260909_164943_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T16:57:02.807859"
+}

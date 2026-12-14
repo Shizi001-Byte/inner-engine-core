@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261103_233406_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "坑库引号内容为空，我按避坑提醒中已明确的两条历史失败项做闭环修复：**1）API 调用超时；2）结构化返回格式异常导致解析失败**",
+      "source": "selfgen_20261103_233406_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]核心方案：把“模型超时配置”和“结构化解析兜底”从业务代码中抽成统一基础设施层，所有模型调用与结构化任务走同一入口",
+      "source": "selfgen_20261103_233406_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 修改点 | 文件/位置 | 内容 |",
+      "source": "selfgen_20261103_233406_0017",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 1. 模型超时配置化 | `app/config/model_profiles.py` | A 模型 600s，B turbo 300s，连接超时单独设 5–10s |",
+      "source": "selfgen_20261103_233406_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 2. 统一模型调用入口 | `app/infra/llm_client.py` | HTTP 超时 + `asyncio.wait_for` 任务级 deadline，防止重试叠加超时 |",
+      "source": "selfgen_20261103_233406_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T23:34:38.006679"
+}

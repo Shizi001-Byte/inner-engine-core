@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260823_043137_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原认知属于典型的「孤0独1」型无效认知，同时命中工程级坑点，具体缺陷如下：",
+      "source": "selfgen_20260823_043137_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 孤0缺陷·空泛无实体 | 仅为定性结论，无量化标准、无验证路径、无落地链路，属于只有概念没有实体的「孤0」状态，无法证伪也无法注入任务 | 违反「孤0不存」原则；命中坑库「认知池只进不出」 |",
+      "source": "selfgen_20260823_043137_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 独1缺陷·绝对无边界 | 用「所有能力」的全称判定，未定义不符合标准的能力边界（无对立集合），属于单一维度无对立的「独1」状态——基础对话、首页推荐的通用技能等显然不符合「90%用户未使用」标准，直接存在反例 | 违反「独1不立」原则 |",
+      "source": "selfgen_20260823_043137_0010",
+      "type": "eng",
+      "density": 0.581,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.826,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-23T04:35:34.410897"
+}

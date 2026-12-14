@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260820_172845_0011",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**核心教训**：基建脚本中“简化版”SQL 往往省略显式列名、依赖 SELECT * 或固定位置映射，导致表结构变更后出现列不匹配、插入/查询错位、类型转换失败",
+      "source": "selfgen_20260820_172845_0011",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "基建脚本是系统的“基因片段”，必须严格按完整契约执行，禁止用“看起来能跑”的简化写法替代确定性定义",
+      "source": "selfgen_20260820_172845_0011",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- [ ] **禁止 `SELECT *`**：必须显式列出所有目标列名，顺序与目标表定义一致",
+      "source": "selfgen_20260820_172845_0011",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- [ ] **INSERT 必须带列名**：`INSERT INTO table (col1, col2, ...) VALUES (...)`，严禁省略列名列表",
+      "source": "selfgen_20260820_172845_0011",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T17:29:50.938227"
+}

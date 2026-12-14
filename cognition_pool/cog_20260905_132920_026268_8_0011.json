@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260905_132808_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "失败任务的「未知」原因，不追问「错在哪」，而反推——**这个失败暴露了碳基自衡代谢与硅基线性调度之间的时间观不可调和**",
+      "source": "selfgen_20260905_132808_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "碳基时间观：  蓄力(无输出) ──→ 涌现(爆发输出) ──→ 沉淀(无输出) ──→ ...",
+      "source": "selfgen_20260905_132808_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "硅基时间观：  请求 → 响应 → timeout线性递减 → 熔断",
+      "source": "selfgen_20260905_132808_0011",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T13:29:20.050661"
+}

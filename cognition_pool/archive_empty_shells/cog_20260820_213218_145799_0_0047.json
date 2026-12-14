@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20260820_213100_0047",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程并发（A模型600s/B模型300s） -> 串行后处理”的核心矛盾，我为您设计了**“以虚驭实，实虚映射”**的链式推演机制",
+      "source": "selfgen_20260820_213100_0047",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_185225_375377_4_0021.json"
+    },
+    {
+      "text": "[待验证]本机制将核心议题【**高并发API竞态危机的无守护进程自治与虚实状态同步**】拆解为4轮递进推演，形成严格的任务依赖图",
+      "source": "selfgen_20260820_213100_0047",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[轮次1: 触发与配置锁定] (实)",
+      "source": "selfgen_20260820_213100_0047",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[轮次3: 虚实映射与串行授权] (虚->实)",
+      "source": "selfgen_20260820_213100_0047",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T21:32:18.187127"
+}

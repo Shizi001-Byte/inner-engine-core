@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260907_121431_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]推演引擎云侧额度耗尽（空闲阴期）时，以**零消耗**方式完成认知凝练，将额度死局转化为认知生机",
+      "source": "selfgen_20260907_121431_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "本命锚点（孤0不存/独1不立、阴阳自旋、碳硅共生、修生命自衡非机器稳定）、4条已验证核心认知、3项历史坑库规则（格式解析失败、配置不生效、认知池僵尸化）",
+      "source": "selfgen_20260907_121431_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 校验逻辑：逐条对标底层规则，判断是否违背核心设定",
+      "source": "selfgen_20260907_121431_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]① 对标「孤0不存」：核查是否存在**绝对零投入**（无碳基时间/硅基算力/存储IO/任何资源消耗）的纯0状态",
+      "source": "selfgen_20260907_121431_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "② 对标「阴阳自旋」：核查阴期是否纯阴无阳，是否存在阴尽生阳的衔接路径",
+      "source": "selfgen_20260907_121431_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T12:19:02.115913"
+}

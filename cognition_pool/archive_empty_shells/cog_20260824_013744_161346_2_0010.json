@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260824_013702_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**承诺存在于提示词/文档里，执行存在于代码路径里，两者没有共享同一个数据结构，因此校验无从发生",
+      "source": "selfgen_20260824_013702_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复方向不是“更用力地记住你是谁”，而是把承诺和执行绑定到同一个结构化对象上，让执行环在运行前、运行中、运行后都能读取并校验同一个契约",
+      "source": "selfgen_20260824_013702_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "promise: str                     # 人类可读的承诺，也是校验依据",
+      "source": "selfgen_20260824_013702_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T01:37:44.195808"
+}

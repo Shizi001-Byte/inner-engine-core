@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261106_235425_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知的**正确部分**是：不能凭空生成 20 条清单，否则会污染认知池",
+      "source": "selfgen_20261106_235425_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "但其**缺陷**是：把“不能凭空生成”误推成“无法直接产出真实清单”，缺少**证据门禁、来源回填、候选隔离、注入调度、淘汰闭环**",
+      "source": "selfgen_20261106_235425_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]结果会从“污染池”走向另一个反向坑——**怕污染而完全不产出、不注入，认知池继续只进不出、静态档案化**",
+      "source": "selfgen_20261106_235425_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "修复方向：不是“生成 20 条”，而是建立 **20 条真实清单的萃取流水线**：",
+      "source": "selfgen_20261106_235425_0013",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**来源可追溯才入主池；不可追溯只入候选池；候选池 30 分钟内参与注入验证；每 10 任务刷新认知缓存；低命中淘汰",
+      "source": "selfgen_20261106_235425_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-06T23:54:40.212954"
+}

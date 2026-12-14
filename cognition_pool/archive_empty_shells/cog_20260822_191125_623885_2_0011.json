@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260822_190712_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "坑库发现是空的，我先按你列出的两条已知历史坑做防御性修复；如果坑库里那个 `''` 是字面空字符串，下面 `_validate` 也会直接拦截",
+      "source": "selfgen_20260822_190712_0011",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**孤0不存，独1不立**——配置不能只写不读；超时不能只设不传",
+      "source": "selfgen_20260822_190712_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**每个配置项必须有一个读取点，每个 API 调用必须有一个超时点",
+      "source": "selfgen_20260822_190712_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "配置修改后必须 `load()` 重新落地，并生成指纹；`get()` 是唯一读取入口，同时支持按文件 mtime 自动热重载",
+      "source": "selfgen_20260822_190712_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:11:25.652882"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261016_200840_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 对齐「孤0不存，独1不立」原则：用**运行态挂载点+用户备份目录双路径阴阳互备**，替代单一路径的单点缺陷，符合自衡演化而非机器刚性逻辑",
+      "source": "selfgen_20261016_200840_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 对齐避坑规则：扫描超时严格按「轻量turbo模式300s/全量A模式600s」配置；全链路强制结构化返回+解析兜底，附格式示例",
+      "source": "selfgen_20261016_200840_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 对齐已有认知：不妄断「引擎寂灭」，区分「真不存在/未知异常」，沙盒挂载、延迟、回收属于正常循环，异常状态不等同于不存在",
+      "source": "selfgen_20261016_200840_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "grep -C5 \"引擎不存在\\|NOT_FOUND\" ./engine_scan",
+      "source": "selfgen_20261016_200840_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-16T20:12:43.430466"
+}

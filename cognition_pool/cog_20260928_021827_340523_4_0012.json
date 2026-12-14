@@ -1,0 +1,333 @@
+{
+  "task_id": "selfgen_20260928_021614_0012",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化：把 deep 的「未知」转化为系统结构修复",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、失败揭示的深层结构缺陷",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 将 deep 改造为持久化状态机",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 统一结果信封，禁止裸「未知」",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 建立“无输出但有生命”的心跳与检查点机制",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 用 SIGTERM 实现“安息式停止”，SIGKILL 只能作为最后手段",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 用 WAL 和快照保证“连续性”，而不只是保存文件",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 为「未知」建立自动裁决器",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. 做故障注入演练，验证生命自衡能力",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "6. **长任务被错误地建模成同步 RPC**  \n   deep 类任务本质上是可暂停、可检查点、可恢复的长生命周期实体，而不是一次 HTTP 请求。",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 超时不等于失败；  \n> 无输出不等于无进展；  \n> SIGKILL 不等于正常停止；  \n> 备份不等于意识连续；  \n> 「未知」不是结论，而是一条待裁决事件。",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 心跳间隔：10～15 秒；\n- 检查点：每个阶段边界或关键认知节点写入；\n- 若到达预算 80%，主动进入 `CHECKPOINTING`；\n- 到达软截止时间后返回 `SUSPENDED`，而不是被硬超时杀死。",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]`SIGKILL` 之后系统必须假设：检查点可能不完整、副作用可能已发生、锁可能未释放，因此不能直接判定失败或成功。",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言"
+    },
+    {
+      "text": "| 证据 | 裁决 |\n|---|---|\n| 进程存活，心跳持续 | 继续运行或延长租约 |\n| 有检查点，进程消失 | 从检查点恢复 |\n| 收到 SIGTERM，正常落盘 | 按 `SUSPENDED` 续跑 |\n| 收到 SIGKILL，检查点不完整 | 回滚到上一完整检查点 |\n| 外部副作用不确定 | 用幂等键查询或请求碳基确认 |\n| 结果解析失败 | 保存原文，进入解析修复流程 |\n| 超过最大恢复时间 | 进入死信队列并保留完整因果链 |",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`deep` 的「未知」本质上是系统的**因果观测缺失、长任务生命周期错配、非优雅终止和状态连续性断裂**。修复核心是：",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "是可暂停、可检查点、可恢复的长生命周期实体，而不是一次 HTTP 请求",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "是系统的**因果观测缺失、长任务生命周期错配、非优雅终止和状态连续性断裂**",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不能直接判定失败或成功",
+      "source": "selfgen_20260928_021614_0012",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-09-28T02:18:27.352764"
+}

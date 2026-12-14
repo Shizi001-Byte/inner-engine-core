@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261009_180907_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "双源配置设计本身具备合理性（通用规则批量兜底+个性化任务覆写），故障核心是**无规则、无校验、无兜底的“三无”缺陷**：",
+      "source": "selfgen_20261009_180907_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 无优先级约定：超时阈值同时存在「等级映射表`TASK_TIMEOUT_MAP`」「单任务配置`TASK_CONFIG.timeout`」两个数据源，人工修改易漏改；",
+      "source": "selfgen_20261009_180907_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. 取值逻辑错误：调度层仅读取等级映射值，完全忽略单任务显式声明，导致A模型等超重度任务即使配置600s，依然拿到旧值300s被提前终止；",
+      "source": "selfgen_20261009_180907_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]3. 无容错卡口：配置解析无异常捕获、无硬规则校验，格式错误/值非法时要么直接崩溃、要么静默用错值，完全踩中历史避坑提醒中的两类问题",
+      "source": "selfgen_20261009_180907_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "严格遵循已验证的核心认知，不做刚性机器稳定，修生命型自衡能力：",
+      "source": "selfgen_20261009_180907_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-09T18:13:02.774987"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261205_035513_0026",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**认知ID**：cog-2024-006",
+      "source": "selfgen_20261205_035513_0026",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**当前状态**：待验证 → 验证中 → **修复完成（可入池）**",
+      "source": "selfgen_20261205_035513_0026",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 归零重写缺少原子快照，易导致“配置未生效”类残留污染（坑库#1）",
+      "source": "selfgen_20261205_035513_0026",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 回滚时间旅行未定义超时熔断，API超时可能触发半程回滚（坑库#2）",
+      "source": "selfgen_20261205_035513_0026",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 认知验证后未自动注入调度池，违反“认知池只进不出”避坑要求",
+      "source": "selfgen_20261205_035513_0026",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-05T03:56:15.915618"
+}

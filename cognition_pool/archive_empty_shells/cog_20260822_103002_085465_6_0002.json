@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260822_102706_0002",
+  "task_type": "tongshen",
+  "cognitions": [
+    {
+      "text": "**阴阳自衡 vs 机器稳定**",
+      "source": "selfgen_20260822_102706_0002",
+      "type": "tongshen",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]框架宣示\"修生命自衡，非机器稳定\"，但在工程实践中，几乎所有架构设计本能地走向\"机器稳定\"——消除方差、压制振荡、收敛固定点",
+      "source": "selfgen_20260822_102706_0002",
+      "type": "tongshen",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-22T10:30:02.112811"
+}

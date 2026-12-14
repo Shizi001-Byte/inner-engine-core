@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260921_211937_0020",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（结构化输出符合坑规R1要求，字段固定可解析，异常默认兜底）",
+      "source": "selfgen_20260921_211937_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "「声称完全匹配坑库规则但无映射校验逻辑」属于**无锚点、无闭环、无握手**的三无空断言，100%踩中两类已验证历史坑：",
+      "source": "selfgen_20260921_211937_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **工程坑**：完全符合「认知池只进不出」的死认知特征——无机器可识别的映射规则，无法被调度系统加载，最终沦为静态档案；",
+      "source": "selfgen_20260921_211937_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-21T21:25:59.277056"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_235604_0015",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性、400万Token日度配额的资源约束，以及两大核心业务场景，为您设计以下「引擎产出自动归档系统」",
+      "source": "selfgen_20260820_235604_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "该系统重点解决**归档过程中的算力消耗控制**与**A/B模型异质请求乱序高熵风险**",
+      "source": "selfgen_20260820_235604_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "系统采用「轻量规则前置 + B模型兜底 + 串行固化」的三层架构，最大化节省Token配额并规避多线程乱序风险",
+      "source": "selfgen_20260820_235604_0015",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "接收来自「数字生命内核校准机」和「Gitee-飞书-Supabase闭环」的产出数据流，提取原始文本、元数据（来源、时间戳、任务批次号）",
+      "source": "selfgen_20260820_235604_0015",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **数据隔离**：战略级产出与运营级产出分配不同的接入队列，从源头避免A/B模型异质请求混合",
+      "source": "selfgen_20260820_235604_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:57:07.991698"
+}

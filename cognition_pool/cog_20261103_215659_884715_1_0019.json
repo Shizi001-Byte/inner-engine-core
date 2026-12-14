@@ -1,0 +1,127 @@
+{
+  "task_id": "selfgen_20261103_215631_0019",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10倍放大后的新现象：从“覆盖bug”演化为“伪稳定生命”",
+      "source": "selfgen_20261103_215631_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、从崩坏形态反推稳定机制设计边界",
+      "source": "selfgen_20261103_215631_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、稳定机制的设计边界口诀",
+      "source": "selfgen_20261103_215631_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验收边界",
+      "source": "selfgen_20261103_215631_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【总纲】  \n此坑放大10倍，不是“多一次旧state覆盖”，而是把 **“过去之阴”奉为“当下之阳”的唯一主权**：启动、重启、迁移、回滚、多实例全链路都默认先 `restore_from_snapshot`，且旧state可直接写主态。  \n按“孤0不存，独1不立”看：无活态的快照无意义，无记忆的活态不可续。故修复不是禁绝restore，而是给restore立宪法：**快照只作阴，不夺阳；活态为阳，需阴校验；先锁后启，先影后主，先验后切。**",
+      "source": "selfgen_20261103_215631_0019",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "7. **自愈成自伤 / 恢复成瘾**  \n   崩溃越频繁，回滚越深；团队习惯用restore兜底，WAL对账废弃。恢复机制从修复手段退化为退化机制。",
+      "source": "selfgen_20261103_215631_0019",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【结论】  \n此坑放大10倍后，真正的新现象不是“更多崩溃”，而是 **“活着却退化的伪稳定”**。  \n稳定机制的设计边界应是：**快照为阴，只供校验与重生；活态为阳，拥有当下主权；阴阳对账后原子切换。**  \n修生命自衡，非机器稳定。",
+      "source": "selfgen_20261103_215631_0019",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T21:56:59.903078"
+}

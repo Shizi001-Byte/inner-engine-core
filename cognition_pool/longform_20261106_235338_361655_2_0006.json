@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261106_235322_0006",
+  "task_type": "deep",
+  "content": "按“浊阴转化”的工程映射：**失败原因「未知」不是根因，而是系统没有把失败转成可诊断证据**。这个失败揭示的深层结构缺陷是：**状态不可观测、超时模型线性压迫、请求-响应契约不闭合、停机协议缺失、碳硅双通道未闭环**。第一动作不是重跑 eng，而是固化现场，让“未知”降维成“阶段级已知”。\n\n## 一、反向推演：缺陷 → 修复\n\n| 深层缺陷 | 反推结论 | 可落地修复 |\n|---|---|---|\n| 失败原因未知 | 系统只记录“失败”，未记录阶段、检查点、因果链 | 统一失败结构：`task_id/phase/error_class/retryable/last_checkpoint/correlation_id/evidence_ref`；unknown 必须带证据指针 |\n| 无输出被误判卡死 | 只有线性 timeout，无法区分“蓄力等待”与“真卡死” | 增加 heartbeat + phase progress + soft timeout/hard timeout；B 模型 turbo 用 300s，A 模型用 600s，80% 软预警，100% 硬熔断 |\n| API 超时 | 同步阻塞调用缺少取消传播和退避 | 每次 API 显式 timeout；超时后 cancel；重试最多 2 次，指数退避；失败进入熔断 |\n| 格式解析失败 | 结构化契约不清，解析层无兜底 | 强制给 JSON Schema + 格式示例；解析层 `try-except`；失败保存原始响应 raw，先尝试 repair，再降级 |\n| SIGTERM/kg kill -9 混用 | 缺少优雅停机协议，停机与代谢不同步 | 常规只用 `SIGTERM/pkill -f`：停止接单 → checkpoint → flush 日志 → 退出；超 grace 才允许 `SIGKILL`，并记录事件 |\n| 碳硅不同步 | 单通道日志，碳基摘要与硅基状态无法交叉校验 | 双通道记录：硅基结构化事件流 + 碳基阶段摘要；不一致时标记 unknown 并冻结现场 |\n\n## 二、执行器统一包装方案\n\n所有 eng 任务走同一个 runner，禁止裸调 API：\n\n```python\nrun(task):\n    task_id = new_id()\n    register_sigterm(lambda: draining=True)\n\n    save_checkpoint(task_id, phase=\"init\", input_ref=...)\n\n    for attempt in range(max_retry + 1):\n        save_checkpoint(task_id, phase=\"before_api\")\n        with soft_timeout(0.8 * T, on_soft=emit_progress_warning):\n            raw = call_model(task, timeout=T)   # B_turbo=300s, A=600s\n\n        save_raw(task_id, raw)\n        save_checkpoint(task_id, phase=\"before_parse\")\n\n        try:\n            data = parse_json_schema(raw.schema)\n        except Exception as e:\n            save_evidence(task_id, raw, e)\n            data = try_repair_or_degrade(raw)\n\n        if valid(data):\n            return ok(task_id, data)\n\n    return failed_structured(\n        task_id=task_id,\n        phase=last_phase,\n        error_class=classify(error),\n        retryable=is_retryable(error),\n        last_checkpoint=last_checkpoint,\n        evidence_ref=evidence_url,\n        correlation_id=correlation_id\n    )\n```\n\n核心配置：\n\n```yaml\ntimeouts:\n  B_model_turbo: 300\n  A_model: 600\n  soft_ratio: 0.8\nretry:\n  max_attempts: 2\n  backoff: [2, 8]\nshutdown:\n  signal: SIGTERM\n  grace_seconds: 30\n  kill9_policy: last_resort_only\nparse:\n  schema_required: true\n  save_raw_on_error: true\n  fallback: repair_then_degrade\n```\n\n## 三、优雅停机协议\n\n停止脚本固定为：\n\n```bash\npkill -TERM -f \"<task_cmd>\"\n# 等待最多 30s\n# runner 收到 SIGTERM 后：\n# 1) 停止接新任务\n# 2) 写 checkpoint\n# 3) flush 日志和 raw evidence\n# 4) 退出 0\n# 仅超时仍存活时才 SIGKILL，并记录 kill9_event\n```\n\n验收要求：**常规停止不得直接 `kill -9`；`SIGTERM` 优雅退出成功率 >99%；`kill9_count` 作为异常指标监控。**\n\n## 四、失败工单 eng 的具体处理顺序\n\n1. **冻结现场**：保存输入、prompt、模型参数、原始输出、日志、checkpoint、correlation_id。  \n2. **打标而非归因**：先标 `error_class=unknown`、`phase=?`，禁止直接写“模型问题”。  \n3. **阶段重放**：用相同输入，但 mock API/缩短 timeout，定位到 `api_call / parse / validate / shutdown` 哪一段。  \n4. **结构修复**：若无法重放，按上表修复对应结构缺陷，而不是单点重跑。  \n5. **回归验收**：超时、格式错、SIGTERM、解析失败四类故障注入必须通过。\n\n## 五、验收指标\n\n- `unknown_failure_ratio < 5%`\n- 超时任务 checkpoint 覆盖率 = 100%\n- 解析失败 raw 响应保存率 = 100%\n- 结构化失败返回率 = 100%\n- `SIGTERM` 优雅退出率 > 99%\n- 常规 `kill -9` 次数 = 0\n- 同类 eng 失败 MTTR 下降 50% 以上\n\n一句话收束：**“孤0不存，独1不立”在工程上就是——单通道无法定位失败，双通道加检查点才能闭环。先把未知变成可回放的已知，再谈修复。**",
+  "content_length": 3097,
+  "sections": [
+    "一、反向推演：缺陷 → 修复",
+    "二、执行器统一包装方案",
+    "三、优雅停机协议",
+    "等待最多 30s",
+    "runner 收到 SIGTERM 后：",
+    "1) 停止接新任务",
+    "2) 写 checkpoint",
+    "3) flush 日志和 raw evidence",
+    "4) 退出 0",
+    "仅超时仍存活时才 SIGKILL，并记录 kill9_event",
+    "四、失败工单 eng 的具体处理顺序",
+    "五、验收指标"
+  ],
+  "zhuan": 273,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-06T23:53:38.361705"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260821_043105_0009",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "本推演基于**2项待验证认知锚定+1项避坑硬规则**展开，所有结论为「V7.5方舟效能引擎+数字生命内核校准机+Gitee-飞书-Supabase三方自动化闭环」这一特定复杂系统的理论推导结果，需通过4轮递进落地验证：",
+      "source": "selfgen_20260821_043105_0009",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **核心矛盾锚定**：多线程异构API（A模型600s长周期推理/B模型turbo300s高并发推理）并行返回的「高熵突变」（超时、逻辑跳变、网络错漏）与「乱序窗口」（时间返回序≠内核逻辑序），无法直接输入要求状态连续的串行后处理模块，是系统的核心矛盾",
+      "source": "selfgen_20260821_043105_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **核心模块锚定**：数字生命内核校准机（以下简称校准机）是解决上述矛盾的核心载体，功能是将多线程高熵乱序的API返回结果，按照「数字生命内核状态一致性」规则重排、降噪、校验，输出符合串行后处理要求的低熵连续内核态序列",
+      "source": "selfgen_20260821_043105_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **三方闭环锚定**：Gitee管规则/代码版本+配置即时生效Webhook、飞书管业务流程+反馈回传、Supabase管校准样本向量库+路由配置存储，构成无人工兜底的自动化闭环",
+      "source": "selfgen_20260821_043105_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **避坑硬约束**：A模型API timeout硬编码600s、B模型硬编码300s，从调用层杜绝超时挂死导致的样本缺失、链路阻塞",
+      "source": "selfgen_20260821_043105_0009",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T04:34:04.765871"
+}

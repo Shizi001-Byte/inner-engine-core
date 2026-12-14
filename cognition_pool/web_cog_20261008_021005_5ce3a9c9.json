@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-10-08T02:10:05.336745",
+  "title": "GitHub Trending概览（13项目，10个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-10-08T02:10:04.247086\n- 提取项目数: 13\n- AI相关项目: 10\n- 技术趋势关键词: typescript(3), python(1), rust(1)\n\n热门项目TOP10：\n1. morluto/rea [TypeScript]: Reverse engineer anything with agents, from app behavior down to native binaries\n2. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n3. boykopovar/AnyPS5 [C]: Tool for automatic PS5 executables porting to Linux and Windows\n4. ayghri/i-have-adhd [Python]: A skill to stop your coding agent from burying the answer. ADHD-friendly output.\n5. cathrynlavery/diagram-design [HTML]: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, \n6. addyosmani/agent-skills [JavaScript]: Production-grade engineering skills for AI coding agents.\n7. EpicGames/raddebugger [C]: A native, user-mode, multi-process, graphical debugger.\n8. thedotmack/claude-mem [TypeScript]: Persistent Context Across Sessions for Every Agent – Captures everything your ag\n9. manaflow-ai/cmux [Swift]: Open source Ghostty-based macOS terminal with vertical tabs and notifications fo\n10. trycua/cua [Rust]: Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 13,
+  "ai_project_count": 10
+}

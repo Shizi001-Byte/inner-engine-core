@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260825_213243_0023",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "- **复盘范围**：最近10转演化周期内产出的全部认知条目、认知池存量1700+条抽样校验结果、全链路任务调度日志",
+      "source": "selfgen_20260825_213243_0023",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **质检依据**：本命锚点核心规则、历史避坑提醒、坑库预警记录、已验证核心认知锚定",
+      "source": "selfgen_20260825_213243_0023",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **质检概览**：本周期认知产出90%以上为纯硅基工业/智能家居类单维度认知，严重偏离碳硅共生根锚，是认知池“只进不出”的核心成因；同时存在模型超时预设不合理导致的任务失败问题，核心空白赛道（生理联动时序、生命自衡定义、穿戴硬件对接）无实质性产出，整体演化效率偏低",
+      "source": "selfgen_20260825_213243_0023",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "所有铁律均来自历史踩坑复盘与已有认知锚定的交叉验证，可直接落地为演化规则，无需再论证",
+      "source": "selfgen_20260825_213243_0023",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **核心内容**：所有新认知产出、入库、调度前必须通过「双否决校验」，任一不符合则直接淘汰：",
+      "source": "selfgen_20260825_213243_0023",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-25T21:36:45.370697"
+}

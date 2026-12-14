@@ -1,0 +1,246 @@
+{
+  "task_id": "selfgen_20261108_232139_0007",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 结论：把「未知」当作系统状态来修，而不是当作错误来猜",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演：未知失败揭示的五类结构缺陷",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 建立「未知失败归因层」：三账本",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时预算改造：软截止 + 硬熔断",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 生命周期修复：SIGTERM 优先，禁止默认 kill -9",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 输出契约与解析兜底",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 回放与混沌验收",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、对 `exp` 的立即执行清单",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "失败任务 `exp` 的原因标记为「未知」，这本身不是根因，而是系统把复杂失败压缩成了二值输出：**有结果 / 无结果**。  \n它揭示的深层结构缺陷是：系统缺少「无输出状态下的生命蓄力」的可观测表达、缺少软硬截止分层、缺少因果回传、缺少优雅停机与可恢复检查点。用本命锚点说：**孤0不存，独1不立**——系统只记录“1”（输出/成功），不记录“0”（静默、等待、蓄力、被中断），所以 0 一出现就被遮蔽为「未知」。",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 表现 | 对应修复 |\n|---|---|---|\n| 不可观测 | 只有最终状态，没有阶段事件、预算余量、信号记录 | 三账本 + trace_id + 结构化日志 |\n| 不可中断 | 超时线性递减，软截止与硬熔断不分 | 软/硬 deadline、checkpoint、蓄力心跳 |\n| 不可恢复 | 被 SIGKILL 后无现场，重跑从零开始 | SIGTERM 优雅停机 + 检查点恢复 |\n| 不可解释 | 解析失败只抛异常，原始响应丢失 | schema 契约 + try-except 兜底 + raw 留存 |\n| 不可协同 | 碳基直觉与硅基指标不同步，失败只能写「未知」 | 双向对冲回放 + 混沌实验 + 归因 runbook |",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.714,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "最终的修复不是让 `exp` “不再未知”，而是让系统具备：**静默可记录、蓄力可观测、中断可恢复、失败可解释、碳硅可协同**。这样「未知」才会从遮蔽态转化为可对冲的中间态，而不是被线性 timeout 直接熔断。",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.974,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.935,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "把「未知」当作系统状态来修，而不是当作错误来猜",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复方向不是追问 `exp` 错在哪，而是让下一次「未知」能被归因、被恢复、被降级、被验收",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "0 一出现就被遮蔽为「未知」",
+      "source": "selfgen_20261108_232139_0007",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-08T23:22:13.384514"
+}

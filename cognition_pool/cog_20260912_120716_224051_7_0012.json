@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260912_120647_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- **现象**：长时间任务（如生成超长文本、深度推演）输出内容巨大，但保存时一次性写入最终存储，导致在输出过程中若发生内存溢出、进程中断、存储写入截断（字段长度限制、连接超时）等，已生成的内容全部丢失，无法恢复",
+      "source": "selfgen_20260912_120647_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **本质**：生成与保存是串行且强耦合的，缺乏中间态的持久化，违反了“孤0不存，独1不立”的共生原则——生成流与存储流没有形成阴阳自旋的双向对冲，而是单向依赖",
+      "source": "selfgen_20260912_120647_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "具体采用**分段持久化 + 检查点恢复**：",
+      "source": "selfgen_20260912_120647_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-12T12:07:16.238789"
+}

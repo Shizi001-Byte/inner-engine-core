@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260820_233408_0035",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于“反者道之动”的架构哲学与历史踩坑经验，设计任务池动态扩充机制",
+      "source": "selfgen_20260820_233408_0035",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本机制以“重复率感知”为触发点，以“认知反哺”为生成源泉，通过柔性隔离层实现任务池的自进化闭环",
+      "source": "selfgen_20260820_233408_0035",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[多线程API调用(A=600s/B=300s)] ──┐",
+      "source": "selfgen_20260820_233408_0035",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[多线程API调用(A=600s/B=300s)] ──┘            ↑                    ↑",
+      "source": "selfgen_20260820_233408_0035",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:35:05.658027"
+}

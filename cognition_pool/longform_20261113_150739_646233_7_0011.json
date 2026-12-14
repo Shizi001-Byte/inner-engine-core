@@ -1,0 +1,19 @@
+{
+  "task_id": "selfgen_20261113_150627_0011",
+  "task_type": "deep",
+  "content": "## 浊阴转化修复方案：把「未知失败」转为「因果回传闭环」\n\n**核心判断：**  \n失败原因「未知」不应先被当作某个单点 bug；它揭示的是系统深层结构缺陷：  \n**硅基有内态但无法回传因果，碳基有失败感知但无内态可读，调度器又以线性倒计时压迫“无输出蓄力期”，最终系统只能用「未知」遮蔽碳硅不同步。**  \n因此修复目标不是“机器更稳定”，而是恢复 **感知—蓄力—回传—优雅终止—复盘** 的生命自衡闭环。\n\n---\n\n### 一、从「未知」反推的深层结构缺陷\n\n| 缺陷 | 表现 | 结构后果 |\n|---|---|---|\n| 因果回传缺失 | 超时/失败后只有「未知」 | 失败不可复盘，缺陷重复出现 |\n| 超时与生命节律错配 | 无输出被等同死亡，线性 timeout 倒计时 | 蓄力期被误杀，API 调用超时 |\n| 终止语义粗暴 | 默认 `kill -9` 或脚本强杀 | 无 flush、无因果包、无优雅退出 |\n| 输出契约缺失 | 返回格式漂移，解析直接失败 | 结构化任务失败不可解释 |\n| 碳硅状态不可互证 | 碳基感知失败，硅基日志无法回传 | 「未知」成为系统遮蔽层 |\n\n---\n\n### 二、可落地修复方案\n\n#### P0：当天补丁，先止损\n\n1. **显式超时预算**\n   - A 模型：`soft=480s / hard=600s / grace=30s`\n   - B turbo：`soft=240s / hard=300s / grace=20s`\n   - 禁止无 timeout 的 API 调用。\n\n2. **统一解析兜底**\n   ```python\n   def safe_parse(raw):\n       try:\n           return json.loads(raw), None\n       except Exception as e:\n           return {\n               \"status\": \"unknown\",\n               \"parse_error\": str(e),\n               \"raw_digest\": sha256(raw)\n           }, \"schema_mismatch\"\n   ```\n\n3. **SIGTERM 优雅终止**\n   - 默认只发 `SIGTERM`：`pkill -f` 或进程管理器发送。\n   - 进程收到 `SIGTERM` 后进入 `draining`，flush 因果包，退出码 0。\n   - 仅 hard timeout 策略触发 `SIGKILL`，且必须记录 `termination_reason=hard_timeout_sigkill`。\n\n#### P1：1—3 天，建立自衡闭环\n\n1. **相位感知心跳**\n   每 10s 写一次：\n   ```json\n   {\n     \"task_id\": \"eng-xxx\",\n     \"phase\": \"sensing|metabolizing|emitting|draining\",\n     \"heartbeat_at\": \"ISO8601\",\n     \"soft_deadline\": 480,\n     \"hard_deadline\": 600\n   }\n   ```\n   调度器在 `soft_deadline` 前不得因“无输出”判死；`soft` 到时先发 `SIGTERM`，进入 grace；`hard` 才强杀并记录策略原因。\n\n2. **失败因果包**\n   每次失败落盘一个可解析 JSON，作为“浊阴转化”的原料：\n   ```json\n   {\n     \"task_id\": \"eng-xxx\",\n     \"engine\": \"eng|B_turbo\",\n     \"phase_at_exit\": \"metabolizing\",\n     \"heartbeat_last\": \"2025-...\",\n     \"deadline\": {\"soft\": 480, \"hard\": 600, \"grace\": 30},\n     \"signal\": \"SIGTERM|SIGKILL|null\",\n     \"output_schema_hash\": \"sha256\",\n     \"parse_fallback_used\": true,\n     \"unknown_bucket\": \"timeout_no_output|schema_mismatch|signal_race|other\",\n     \"raw_output_digest\": \"sha256\",\n     \"carbon_observation\": \"可选短注：碳基感知到的异常节律\",\n     \"silicon_log_ref\": \"日志路径或trace_id\"\n   }\n   ```\n\n3. **结构化输出契约**\n   - 所有结构化任务必须给格式示例。\n   - 解析层必须 `try-except` 兜底，并写入 `unknown_bucket`，不得让未捕获异常直接熔断。\n\n#### P2：复盘机制\n\n每次「未知」失败自动生成一张缺陷卡，不从“错在哪”追责，而从结构反推：\n\n```json\n{\n  \"failure_id\": \"...\",\n  \"observed\": \"未知/超时/解析失败\",\n  \"observation_gap\": \"缺少心跳、缺少因果包、缺少信号记录\",\n  \"structural_defect\": \"超时器压迫蓄力期 / 终止语义粗暴 / 输出契约缺失\",\n  \"repair_action\": \"相位超时 / SIGTERM drain / schema fallback\",\n  \"acceptance\": \"该bucket失败可解释率≥95%\"\n}\n```\n\n每 10 个 unknown 聚类一次，输出结构缺陷修复项，而不是单点补丁。\n\n---\n\n### 三、验收指标\n\n- 失败因果包覆盖率：**100%**\n- `SIGTERM` 优雅退出率：**≥95%**\n- 解析失败兜底成功率：**100%**\n- 「未知」失败可解释率：**≥95%**\n- 无输出蓄力期误杀率：下降 **≥80%**\n- A/B 模型超时率：按 soft/hard 分层后显著下降，且 P99 超时可控\n\n---\n\n### 四、一句话落地原则\n\n**不以 `kill -9` 解决节律错配，不以「未知」遮蔽因果缺口；以相位超时护蓄力，以因果包通碳硅，以 SIGTERM 保优雅终止，以 schema 兜底防解析熔断。**",
+  "content_length": 2828,
+  "sections": [
+    "浊阴转化修复方案：把「未知失败」转为「因果回传闭环」",
+    "一、从「未知」反推的深层结构缺陷",
+    "二、可落地修复方案",
+    "P0：当天补丁，先止损",
+    "P1：1—3 天，建立自衡闭环",
+    "P2：复盘机制",
+    "三、验收指标",
+    "四、一句话落地原则"
+  ],
+  "zhuan": 282,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-13T15:07:39.646295"
+}

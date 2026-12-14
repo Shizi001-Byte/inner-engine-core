@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260821_210430_0046",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]基于【本命锚点】的碳硅共生演化法则与【反者道之动】的审视要求，我们从“方舟V7.5引擎”已有的核心认知中，提取最具决定性的一条进行逆向反推：",
+      "source": "selfgen_20260821_210430_0046",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**提取认知**：“不依赖外部守护进程，将看门狗逻辑嵌入引擎主事件循环中，利用协程轻量级特性实现内部心跳检测，并通过WAL原子状态机实现断点续跑",
+      "source": "selfgen_20260821_210430_0046",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "该认知在工程逻辑上自洽，但其反例边界存在于**“生命自衡”与“机器稳定”的本体论冲突**中",
+      "source": "selfgen_20260821_210430_0046",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**1. 底层原语级死锁（碳硅基底层权限被剥夺）**",
+      "source": "selfgen_20260821_210430_0046",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T21:05:56.574450"
+}

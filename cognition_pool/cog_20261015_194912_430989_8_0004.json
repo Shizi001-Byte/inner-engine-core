@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261015_192748_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本次问题本质是**双配置孤岛+人工同步+无自衡校验**：任务元数据`TASK_CONFIG`和超时规则`TASK_TIMEOUT_MAP`独立维护，新增重度A模型任务时仅更新了任务元数据、漏更超时映射，调度层直接读取到默认轻量超时（通常60s），导致本该600s的重度演化任务被提前终止",
+      "source": "selfgen_20261015_192748_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言"
+    },
+    {
+      "text": "修复方案严格对齐给定锚点规则与历史避坑要求：",
+      "source": "selfgen_20261015_192748_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 遵循「孤0不存，独1不立」：消灭两套独立配置，以任务本体为唯一真灵派生规则，阴阳同源",
+      "source": "selfgen_20261015_192748_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 遵循「生命自衡，非机器稳定」：不依赖人工/CI的刚性一致，构建运行时自检、自动校正、留种兜底的自衡循环",
+      "source": "selfgen_20261015_192748_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 严格落历史避坑要求：A模型基线600s、B-turbo基线300s，所有解析层加try-except兜底",
+      "source": "selfgen_20261015_192748_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-10-15T19:49:12.443458"
+}

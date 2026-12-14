@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-29T02:00:22.645092",
+  "title": "GitHub Trending概览（16项目，11个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-29T02:00:21.488637\n- 提取项目数: 16\n- AI相关项目: 11\n- 技术趋势关键词: python(7), typescript(4), go(3), privacy(2), 开源(1)\n\n热门项目TOP10：\n1. elementalsouls/Claude-BugHunter [Python]: A Claude Code skill bundle for bug hunting and external red-team work - 85 skill\n2. obra/superpowers [Shell]: An agentic skills framework & software development methodology that works.\n3. HKUDS/CLI-Anything [Python]: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything\n4. jingyaogong/minimind [Python]: 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n5. cursor/plugins [TypeScript]: Cursor plugin specification and official plugins\n6. firecrawl/firecrawl [TypeScript]: Knowledge infrastructure to make your agents smarter. Search, scrape and access \n7. nginx/nginx [C]: The official NGINX Open Source repository.\n8. openvinotoolkit/openvino [C]: OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\n9. cathrynlavery/diagram-design [HTML]: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory\n10. mvanhorn/last30days-skill [Python]: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 16,
+  "ai_project_count": 11
+}

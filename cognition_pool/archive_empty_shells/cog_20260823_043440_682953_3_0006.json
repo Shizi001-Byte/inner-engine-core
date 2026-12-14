@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260823_043133_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **字段层面**：仅设计了坑的存储字段（阳/1），未对「发现来源」做对偶约束，导致发现字段无强制数据源，最终全为空；",
+      "source": "selfgen_20260823_043133_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **能力层面**：仅支持人工录入历史坑（碳基单点），无硅基自动探测能力，碳硅割裂无法共生，坑库只能静态存储，不能自我迭代（无生命自衡能力）；",
+      "source": "selfgen_20260823_043133_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **历史坑风险**：现有2条历史坑本身就是「单边逻辑失效」的产物——配置修改只有写入无读取校验（独1）、API调用只有请求无超时兜底（独1），修复时必须避免踩同类坑",
+      "source": "selfgen_20260823_043133_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. **避配置修改不生效**：所有新增配置/规则必须同时修改「写入端（表/配置中心）」和「读取端（服务逻辑）」，修改后立即做dry_run验证，验证不通过自动回滚；",
+      "source": "selfgen_20260823_043133_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T04:34:40.711262"
+}

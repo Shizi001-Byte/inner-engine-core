@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261026_214120_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "坑库标识为空不是一个单点 bug，而是一条**链路上的三处漏口**，必须按“写入端 → 存储端 → 读取端”分段修，否则修了读取端，写入端还会继续产空坑",
+      "source": "selfgen_20261026_214120_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 写入端 | `record_pit(pit_id=None/...)` 上游字段缺失直接透传 | 库中产生 `''` 记录 |",
+      "source": "selfgen_20261026_214120_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T21:41:42.416270"
+}

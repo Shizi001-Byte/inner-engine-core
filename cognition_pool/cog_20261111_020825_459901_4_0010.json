@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261111_020754_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "坑库发现为空串 `''`，按“未知坑”处理：不能让它进入解析/路由导致空规则命中；以历史两条坑（API超时、结构化返回解析失败）为基线做通用防护",
+      "source": "selfgen_20261111_020754_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 编号 | 文件/模块 | 修改点 | 目的 |",
+      "source": "selfgen_20261111_020754_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| M1 | `pit_library.py` | 坑库加载时过滤 `None/''/空白`，记录 `unknown_pit`，返回空策略而非崩溃 | 修复 `坑库发现''` |",
+      "source": "selfgen_20261111_020754_0010",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| M2 | `model_config.py` | B turbo 超时 300s，A 模型超时 600s；任务总预算 900s | 防 API 超时 |",
+      "source": "selfgen_20261111_020754_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-11T02:08:25.474671"
+}

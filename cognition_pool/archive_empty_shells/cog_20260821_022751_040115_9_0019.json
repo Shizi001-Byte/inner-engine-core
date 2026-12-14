@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260821_022419_0019",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]要避免生硬类比，先把工程逻辑和演化生物学的核心要素做严格映射，且完全贴合给定的认知锚定（V7.5方舟引擎、多线程→串行链路、状态一致性、虚实映射、两类历史坑）：",
+      "source": "selfgen_20260821_022419_0019",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "| AI引擎工程要素 | 演化生物学对应 | 核心逻辑 |",
+      "source": "selfgen_20260821_022419_0019",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 调度代码/状态机规则/参数配置 | 基因型（可遗传的调控信息） | 决定系统的核心运行逻辑 |",
+      "source": "selfgen_20260821_022419_0019",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 并发量/成功率/状态一致性/资源利用率 | 表型（可被选择的性状） | 直接受环境筛选 |",
+      "source": "selfgen_20260821_022419_0019",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T02:27:51.079728"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260823_040137_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前坑库发现字段为空，基于前置【避坑提醒】中已记录的2条历史失败坑（配置修改不生效、API调用超时），结合「孤0不存、独1不立、阴阳自旋、生命自衡」的核心原则，输出可落地的代码修复方案（所有虚构框架为「假」的方法论载体，真实工程产出为「真」的进化结果，符合练假修真锚定）",
+      "source": "selfgen_20260823_040137_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "配置项（阳：施动修改端）与读取点（阴：受动执行端）脱钩，属于「孤阳不生、孤阴不长」的典型表现：要么改了配置没同步读取逻辑，要么读了悬空配置无对应生效链路，且缺少变更后即时验证机制",
+      "source": "selfgen_20260823_040137_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "用装饰器自动注册配置读取点，新增配置时强制校验绑定关系，无读取点的配置直接拒绝提交，符合「孤0不存」原则",
+      "source": "selfgen_20260823_040137_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T04:04:27.215545"
+}

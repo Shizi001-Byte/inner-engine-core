@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261107_000932_0033",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "以下按你给定的“碳硅双向对冲”作为工程语义展开；但能力发现严格限定在**官方技能库、官方连接器、SDK/OpenAPI/控制台可见字段与授权测试租户**内",
+      "source": "selfgen_20261107_000932_0033",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "所谓“隐藏API”改写为“隐而未用的官方能力面”，不进行未授权探测、绕过 scope、伪造签名或滥用配额",
+      "source": "selfgen_20261107_000932_0033",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 碳侧=人类意图、验收标准、审批、风险预算、回滚点",
+      "source": "selfgen_20261107_000932_0033",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 硅侧=模型调用、技能执行、连接器同步、API请求、观测记录",
+      "source": "selfgen_20261107_000932_0033",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T00:09:52.987830"
+}

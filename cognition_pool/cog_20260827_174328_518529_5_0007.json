@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260827_174255_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "我基于历史避坑提醒，针对两个高频故障设计通用修复方案：",
+      "source": "selfgen_20260827_174255_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-27T17:43:28.555042"
+}

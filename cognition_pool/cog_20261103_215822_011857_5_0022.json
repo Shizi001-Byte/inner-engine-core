@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20261103_215755_0022",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]以下方案把你的“本命锚点”转译为可落地的工程哲学：**孤0不存＝无观测不行动；独1不立＝任何单点能力必须成对出现；阴阳自旋＝碳侧意图与硅侧执行双向校验；碳硅共生＝人类确认＋机器执行＋可回收记忆；生命自衡＝动态预算、失败快照、回收再入，而非追求机器式永不崩溃",
+      "source": "selfgen_20261103_215755_0022",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "先做边界校准：**“隐藏API”不指逆向、绕过鉴权或调用未公开私有接口**；本方案中的“未被利用能力”限定为：官方文档已公开但低频使用、未充分组合、未纳入自观测与回滚闭环的能力",
+      "source": "selfgen_20261103_215755_0022",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 能力域 | 常见用法 | 未被充分利用的方式 | 对冲/自衡设计 | 验证点 |",
+      "source": "selfgen_20261103_215755_0022",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 官方技能库：函数调用/工具白名单 | 让模型自由选工具 | 能力路由器只放行白名单工具，模型输出“意图”而非直接执行 | 硅侧提议＋碳侧确认；写操作强制回滚点 | 越权拦截率100% |",
+      "source": "selfgen_20261103_215755_0022",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-03T21:58:22.025449"
+}

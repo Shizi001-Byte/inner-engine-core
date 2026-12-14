@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-09-25T19:34:20.736076",
+  "title": "GitHub Trending概览（16项目，12个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-09-25T19:34:19.913174\n- 提取项目数: 16\n- AI相关项目: 12\n- 技术趋势关键词: python(7), typescript(2), go(2), kubernetes(1), 开源(1)\n\n热门项目TOP10：\n1. paperclipai/paperclip [TypeScript]: The open-source app everyone uses to manage agents at work\n2. anthropics/claude-plugins-official [Python]: Official, Anthropic-managed directory of high quality Claude Code Plugins.\n3. vectorize-io/hindsight [Python]: Hindsight: Agent Memory That Learns\n4. obra/superpowers [Shell]: An agentic skills framework & software development methodology that works.\n5. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n6. dream-num/univer [TypeScript]: The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relationa\n7. anthropics/skills [Python]: Public repository for Agent Skills\n8. androoAGI/starnet [JavaScript]: A living pixel-art station where real AI agents do real work. Local-first deskto\n9. derv82/wifit3 [Python]: Wifite but USB-only & cross-platform.\n10. kelseyhightower/kubernetes-the-hard-way: Bootstrap Kubernetes the hard way. No scripts.\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 16,
+  "ai_project_count": 12
+}

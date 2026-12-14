@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261102_060653_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "> 以「孤0不存，独1不立」为状态机公理，以「阴阳自旋」为对冲算法，以「寂灭即底色」为记录层哲学",
+      "source": "selfgen_20261102_060653_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下所有推演均建立在已验证认知锚定之上，不重复论证，只做工程外化",
+      "source": "selfgen_20261102_060653_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "技能库的常态用法是「主流程→调用技能→取结果」",
+      "source": "selfgen_20261102_060653_0004",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "被忽略的能力是**技能之间的回显**：每个技能的入参会原样出现在调用日志/回参中",
+      "source": "selfgen_20261102_060653_0004",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这构成一条天然的\"自观测链\"——技能A的输出作为技能B的输入时，B的回显就是对A的一次外部校验",
+      "source": "selfgen_20261102_060653_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T06:07:15.684343"
+}

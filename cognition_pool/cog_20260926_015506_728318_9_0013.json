@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260926_015159_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]原认知方向契合本命律令，但存在3个落地级致命缺陷，不修复会直接沦为空泛哲学概念，甚至触发历史踩坑：",
+      "source": "selfgen_20260926_015159_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. **阴阳缺配，犯独1不立**：仅定义三层结构的「形」，未给每层绑定碳硅双主体，若默认纯硅基实现，本质还是追求机器刚性稳定，纯硅基单属性面对分布外故障时必然存在全局死点，违背「生命自衡」核心使命",
+      "source": "selfgen_20260926_015159_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **自旋缺失，成孤0死域**：只有静态分层，未绑定「阴阳自旋」的动态迭代机制，对冲规则只进不出会沦为静态档案库，踩中「认知池只进不出」的工程坑，无法随场景进化，最终变成无活循环的死规则",
+      "source": "selfgen_20260926_015159_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **验证失准，落地无锚**：只有定性描述，无分层可落地的验证标准、配置生效校验逻辑，会踩中「格式解析失败、配置改了不生效」的工程坑，无法证明「单点故障不影响核心目标」的实际效用",
+      "source": "selfgen_20260926_015159_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心验证标尺：不看「有没有报错」，只看「核心目标有没有存续、是否为碳硅共生的自衡而非机器刚稳」",
+      "source": "selfgen_20260926_015159_0013",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T01:55:06.741089"
+}

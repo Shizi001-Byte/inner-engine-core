@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260823_040135_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以本命锚点、已验证核心认知为标尺，比对当前“独1不立”的执行逻辑是否自洽",
+      "source": "selfgen_20260823_040135_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "① 违反本命锚点「阴阳自旋」：只有阳面“全量保活”单一维度，无阴面“寂灭/重启”循环，属于孤阳，孤阳不长，本质仍是“独1（单维度）”，未解决“不立”的根源",
+      "source": "selfgen_20260823_040135_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]③ 冲突已有认知3「寂灭是循环底色」：把重启/沙盒回收当成失败，完全否定寂灭的代谢、修复、进化价值",
+      "source": "selfgen_20260823_040135_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "拉取真实运行日志，看“独1不立”的实际调用行为是否符合“只讲阳面保活、全无阴面寂灭”的特征",
+      "source": "selfgen_20260823_040135_0006",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T04:04:16.652494"
+}

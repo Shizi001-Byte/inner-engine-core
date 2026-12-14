@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260823_052021_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 实锤「独1缺陷」真实存在：原认知确实是单一集合无对立的无效状态",
+      "source": "selfgen_20260823_052021_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 验证端 | 操作路径 | 判定标准 | 对应逻辑 |",
+      "source": "selfgen_20260823_052021_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T05:23:21.339073"
+}

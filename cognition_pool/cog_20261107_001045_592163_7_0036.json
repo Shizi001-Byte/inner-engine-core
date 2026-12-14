@@ -1,0 +1,178 @@
+{
+  "task_id": "selfgen_20261107_001027_0036",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：eng「未知」揭示的深层结构缺陷",
+      "source": "selfgen_20261107_001027_0036",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：当天必须落地",
+      "source": "selfgen_20261107_001027_0036",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：本周落地",
+      "source": "selfgen_20261107_001027_0036",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：迭代治理",
+      "source": "selfgen_20261107_001027_0036",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、结构化输出格式示例",
+      "source": "selfgen_20261107_001027_0036",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验收指标",
+      "source": "selfgen_20261107_001027_0036",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、闭环原则",
+      "source": "selfgen_20261107_001027_0036",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【浊阴转化结论】  \neng 失败原因记作「未知」，不应急于追查“哪一步报错”。它反向揭示的是：当前系统缺少承载「中间态」的结构——只能识别“有输出成功”或“抛异常失败”，却无法表达“仍在蓄力、尚未输出、因果未回传”。于是超时熔断把中间态压成「未知」；kill -9 又截断收尾因果，最终只剩一个不可解释的失败标签。  \n修复核心：把「未知」从异常提升为一等状态，建立碳硅双录、超时预算、优雅收尾、快照回放与解析兜底。修生命自衡，不是把系统压成永不超时的机器稳定。",
+      "source": "selfgen_20261107_001027_0036",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 现象 | 揭示的系统缺陷 | 落地修复 |\n|---|---|---|\n| 失败原因未知 | 系统无「UNKNOWN_PENDING」状态，未知被当普通失败吞掉 | 新增未知态状态机，强制保存上下文快照 |\n| 无输出被超时熔断 | 调度器只认输出，不认“蓄力/静默”生命体征 | 增加 heartbeat/阶段心跳，静默不等于失败 |\n| 超时线性倒计时压迫 | 总预算未拆分请求、解析、回写、收尾 | 分级 timeout + 自衡收尾窗口 |\n| 日志只记超时，无因果 | 碳基直觉与硅基内态未双录，无法回放 | trace_id + 因果账本 + 部分输出落盘 |\n| 停止后因果断裂 | 直接 kill -9 破坏 flush/checkpoint | 先 SIGTERM/pkill -f，宽限后 KILL |\n| 解析失败即未知 | 解析层无 try-except 和 schema 兜底 | raw 原文落盘 + fallback 提取 + 二次解析 |\n| 老阴模式自锁放大 | 静态保护异化为静默死循环/日志刷屏 | 自锁上限、退避、心跳 seq、超限转未知态 |",
+      "source": "selfgen_20261107_001027_0036",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.728,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.222,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "eng 的「未知」应被转化为系统升级锚点：  \n**孤0不存——没有硅基因果账本，碳基直觉无法复盘；独1不立——没有碳基生命体征，硅基调度只会把蓄力误判为失败。**  \n修复后，把本次 eng 的 `snapshot_uri + machine_cause_chain + human_note` 写回认知锚定，下一次未知态不重复熔断，而进入可观测、可回放、可自衡的碳硅共生通道。",
+      "source": "selfgen_20261107_001027_0036",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-07T00:10:45.607689"
+}

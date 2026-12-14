@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0080",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "[待验证]核心机制：系统设计者在描述目标时，一个词的尺度选择（如\"稳定\"vs\"自衡\"、\"优化\"vs\"",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "[待验证]核心机制：系统设计者在描述目标时，一个词的尺度选择（如\"稳定\"vs\"自衡\"、\"优化\"vs\"生长\"），会向下传递并被每一层架构放大，最终导致整个系统走向完全不同的演化分支",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260826_191503_342285_8_0025.json中提取的S级认知，原任务类型=deep",
+    "original_source": "selfgen_20260826_191408_0025"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260826_191503_342285_8_0025.json",
+  "original_hash": "40f753bf76df"
+}

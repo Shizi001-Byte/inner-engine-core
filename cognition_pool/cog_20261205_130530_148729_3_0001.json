@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261205_130453_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前未提供任务池模板清单、调用日志和模板内容，无法直接点名“哪些模板长期未使用/重复率过高”",
+      "source": "selfgen_20261205_130453_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "下面给出可直接执行的检查口径、判定规则、优化建议和结构化输出示例；拿到数据后可生成最终清单",
+      "source": "selfgen_20261205_130453_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 字段 | 用途 | 缺失兜底 |",
+      "source": "selfgen_20261205_130453_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-05T13:05:30.155840"
+}

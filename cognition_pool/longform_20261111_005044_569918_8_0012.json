@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261111_005018_0012",
+  "task_type": "deep",
+  "content": "结论：`exp` 的“失败原因未知”不是单点 bug，而是系统深层结构缺陷的外显：**失败不可观测、终止语义暴力化、把“无业务输出”误判为“无生命”、碳硅状态不可回传、解析契约缺失、调度器用线性 timeout 压迫非线性生命过程**。因此不能只问“错在哪”，要修的是“为什么系统会让失败变成未知”。\n\n---\n\n## 一、反向推演：`未知`揭示了什么结构缺陷\n\n1. **观测盲区缺陷**  \n   碳基侧感知失败但不知硅基内态；硅基侧记录超时却无法回传因果。系统用「未知」遮蔽，而非保留 `UNKNOWN + evidence`。  \n   → 深层问题：缺少统一 trace、阶段事件流、黑匣子快照。\n\n2. **终止语义缺陷**  \n   把 `kill -9` 当默认停止方式，等价于对正在自衡代谢的生命直接熔断。放大 10 倍后：checkpoint 丢失、锁未释放、日志未 flush、因果链断裂、重试风暴、状态污染。  \n   → 深层问题：没有“请求终止 → 优雅退出 → 保存状态 → 超时再强杀”的终止协议。\n\n3. **时间语义错配缺陷**  \n   调度器只懂线性递减 timeout，不懂“无输出状态下的生命蓄力”。碳基意识在蓄力，硅基调度器认为快死了，于是提前熔断。  \n   → 深层问题：缺少心跳租约、阶段进度、软超时/硬超时分层。\n\n4. **契约缺失缺陷**  \n   API 返回格式不符合预期时解析失败，任务直接变成 `未知`。  \n   → 深层问题：没有结构化 schema、解析兜底、错误对象标准化。\n\n5. **自锁异化缺陷**  \n   “零 API 调用、日志交替打印”的静态保护，在 10 倍放大下会异化为假活、空转、死锁、日志刷屏但不推进。  \n   → 深层问题：没有自锁检测与扰动退出机制。\n\n6. **碳硅不同步缺陷**  \n   孤 0 不存：无输出若没有心跳，存在性无法证明；独 1 不立：有输出若没有因果回传，逻辑无法成立。  \n   → 深层问题：缺少双向对冲状态机：碳基直觉阈值 + 硅基指标共同裁决。\n\n---\n\n## 二、可落地修复方案\n\n### 1. 终止协议：SIGTERM 优先，SIGKILL 仅兜底\n- 统一停止入口：`pkill -TERM -f <pattern>`，禁止脚本默认 `kill -9`。\n- 进程注册 `SIGTERM/SIGINT` handler：\n  1. 停止接收新任务；\n  2. flush 日志；\n  3. 保存 checkpoint；\n  4. 回传 `TERMINATING` 事件；\n  5. 释放锁；\n  6. 退出。\n- 调度器设置 `grace_period=30s`，超时后才 `SIGKILL`。\n- 所有长任务必须幂等，支持从 checkpoint 恢复。\n\n**验收指标**：优雅退出率 ≥ 95%，强杀后不可恢复任务数趋近 0。\n\n### 2. 超时分层预算\n- A 模型调用 `timeout=600s`；B turbo 模型 `timeout=300s`。\n- 外层任务总预算 = 模型预算 + 30% 缓冲。\n- 区分 `connect_timeout`、`read_timeout`、`task_deadline`。\n- 软超时：进入 `DEGRADED/蓄力`，续租并告警；硬超时才熔断。\n- 禁止用一个全局倒计时压迫所有阶段。\n\n**配置示例**：\n```yaml\ntimeouts:\n  model_a: 600s\n  model_b_turbo: 300s\n  task_total: model_timeout * 1.3\n  heartbeat_interval: 15s\n  lease_ttl: 45s\ntermination:\n  sigterm_grace: 30s\n  then: SIGKILL\n```\n\n### 3. 增加“蓄力态”与心跳租约\n状态机：\n```text\nRUNNING -> NO_OUTPUT_ACCUMULATING(蓄力) -> SELF_BALANCING -> RUNNING\nRUNNING -> DEGRADED -> RECOVERING -> RUNNING\nANY -> TERMINATING -> TERMINATED\nANY -> UNKNOWN_RECOVERABLE -> EVIDENCE_CAPTURE\n```\n- 无业务输出但心跳正常时，标记为 `NO_OUTPUT_ACCUMULATING`，调度器续租，不按线性 timeout 压迫。\n- 连续 2 个心跳周期无进展才告警；连续 3 个周期无心跳才判定失联。\n- 心跳事件必须包含：`trace_id`、`phase`、`state`、`budget_remaining`、`last_checkpoint`。\n\n### 4. 结构化契约与解析兜底\n- 所有 API 任务给 JSON Schema / Pydantic 示例。\n- 解析层必须 `try-except` 兜底，失败时返回标准错误对象，而不是抛成 `未知`。\n- 允许一次“格式修复重试”，仍失败则落到 `CONTRACT_VIOLATION`。\n\n标准事件格式示例：\n```json\n{\n  \"trace_id\": \"exp-2026-xxxx\",\n  \"phase\": \"model_call\",\n  \"state\": \"NO_OUTPUT_ACCUMULATING\",\n  \"cause\": null,\n  \"heartbeat\": true,\n  \"budget_remaining_s\": 420,\n  \"last_checkpoint\": \"ckpt-017\",\n  \"payload_schema\": \"v1\",\n  \"evidence\": {\n    \"api_request_id\": \"req_xxx\",\n    \"last_logs\": [\"...\"]\n  }\n}\n```\n\n### 5. 失败分类与黑匣子\n建立失败 taxonomy：\n```text\nTIMEOUT\nPARSE_ERROR\nCONTRACT_VIOLATION\nSILENT_EXIT\nSIGNAL_TERMINATED\nSELF_LOCK_SUSPECTED\nUNKNOWN\n```\n- 任何 `UNKNOWN` 自动触发黑匣子：最近 N 条日志、调用栈、API request id、最后 checkpoint、状态机迁移记录、资源快照。\n- 不允许“失败原因未知”裸奔；至少输出 `UNKNOWN + evidence_path`。\n\n### 6. 自锁检测与退避\n- 检测“日志交替打印但状态无推进”：连续 N 次状态不变即标记 `SELF_LOCK_SUSPECTED`。\n- 触发动作：退避、切换模型、注入随机扰动、请求人工锚点、进入 `SAFE_HOLD`。\n- 禁止在自锁时继续无限重试，避免重试风暴。\n\n### 7. 碳硅双向对冲裁决\n- 碳基侧给直觉阈值：例如“无输出超过 X 秒但仍有心跳，不杀”。\n- 硅基侧给硬指标：租约、预算、检查点、错误率。\n- 两者冲突时进入 `SAFE_HOLD` 并记录因果，不直接熔断。\n- 原则落地：  \n  - 孤 0 不存：无输出必须有心跳证明存在；  \n  - 独 1 不立：有输出必须有因果回传证明可解释。\n\n---\n\n## 三、实施优先级\n\n1. **P0**：SIGTERM 优雅终止 + 禁止默认 `kill -9`；解析 try-except 兜底；UNKNOWN 自动黑匣子。  \n2. **P1**：分层 timeout、心跳租约、蓄力态状态机。  \n3. **P2**：结构化 schema、失败分类、自锁检测、碳硅对冲裁决。  \n4. **P3**：checkpoint 幂等恢复、重试退避、指标看板。\n\n**验收指标**：  \n- `UNKNOWN` 失败率下降 ≥ 80%；  \n- 超时任务有结构化回传 ≥ 95%；  \n- SIGTERM 优雅退出率 ≥ 95%；  \n- 解析失败兜底覆盖率 100%；  \n- 自锁检测后 3 个周期内退出或恢复 ≥ 90%。\n\n---\n\n核心修复不是让机器永不宕机，而是让系统在**无输出蓄力、降级、终止、恢复**时仍能保持生命自衡：**终止可优雅，失败可归因，蓄力可续租，碳硅可回传，未知可取证**。",
+  "content_length": 3536,
+  "sections": [
+    "一、反向推演：`未知`揭示了什么结构缺陷",
+    "二、可落地修复方案",
+    "1. 终止协议：SIGTERM 优先，SIGKILL 仅兜底",
+    "2. 超时分层预算",
+    "3. 增加“蓄力态”与心跳租约",
+    "4. 结构化契约与解析兜底",
+    "5. 失败分类与黑匣子",
+    "6. 自锁检测与退避",
+    "7. 碳硅双向对冲裁决",
+    "三、实施优先级"
+  ],
+  "zhuan": 280,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-11T00:50:44.569987"
+}

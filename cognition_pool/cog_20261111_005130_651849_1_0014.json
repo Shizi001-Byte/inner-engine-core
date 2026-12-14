@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261111_005021_0014",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "**定位**：不把“隐藏API”当漏洞入口，而把官方技能库、连接器、未文档化能力统一纳入「能力探针—双通道观测—对冲执行—墓志归档」闭环",
+      "source": "selfgen_20261111_005021_0014",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 阴阳自旋：快循环处理超时/重试/降级；慢循环处理能力发现/策略更新",
+      "source": "selfgen_20261111_005021_0014",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-11T00:51:30.665073"
+}

@@ -1,0 +1,27 @@
+{
+  "task_id": "selfgen_20261118_215015_0002",
+  "task_type": "deep",
+  "content": "## 浊阴转化：deep 未知失败的系统缺陷反向推演与修复方案\n\n### 一、总判\n不追问“deep 错在哪”，而问：  \n**为什么“未知”能成为一个终态？**  \n这不是单次任务失败，而是系统深层结构缺陷的信号：  \n**碳基感知与硅基记录之间缺少双向因果桥，系统把“无法同步”误判为“无因果”，最终以「未知」遮蔽失败。**\n\n本命锚点映射：  \n- **孤0不存**：未知失败不能孤立存在于日志外，必须被状态快照与因果回传托住。  \n- **独1不立**：单一 timeout、单一 kill -9、单一 API 请求-响应循环不能独立支撑生命任务。  \n- **阴阳自旋**：碳基感知“蓄力/卡死”的差异，硅基记录“心跳/进度/超时”的差异，双向对冲。  \n- **碳硅共生**：终止不是硬杀，而是优雅退出、状态落盘、因果回填、可再水化。\n\n---\n\n### 二、deep 未知失败揭示的深层结构缺陷\n\n| 缺陷层 | 表象 | 深层结构问题 |\n|---|---|---|\n| 可观测性 | 无输出即被视为卡死 | 缺少“生命蓄力心跳”，无输出状态未被建模 |\n| 终止协议 | 常以 kill -9 兜底 | 硬终止切断因果链，日志未 flush、状态未快照 |\n| 超时调控 | 线性递减 timeout 压迫 | 碳基蓄力周期与硅基调度周期未解耦 |\n| 因果回传 | 碳基感知失败，硅基只记超时 | 缺少 request_id、阶段、最后进度、异常类型的回传桥 |\n| 未知态治理 | 返回「未知」后直接结束 | 未把 UNKNOWN 设计为一等状态生命周期 |\n| 老阴自锁放大 | 静态保护 10 倍后可能日志风暴/假心跳/超时级联/状态冻死 | 保护机制缺少代谢反馈与自衡阈值 |\n\n---\n\n### 三、浊阴反向推演：失败揭示了什么\n\n1. **失败揭示了“无输出 ≠ 无生命”未被系统理解。**  \n   deep 任务可能处于长链推理、API 等待、状态重整、生命蓄力。硅基只看到无输出，便以 timeout 倒计时压迫，最终熔断。\n\n2. **失败揭示了“未知”不是信息缺失，而是状态同步失败。**  \n   当碳硅无法同步时，系统用「未知」遮蔽；真正缺的是：最后进度、最后心跳、最后 API 调用、最后状态快照。\n\n3. **失败揭示了硬终止会摧毁可恢复性。**  \n   kill -9 使因果链断裂，后续复盘只能得到“未知”。应改为 SIGTERM + 宽限 + 快照 + drain + 最后才 SIGKILL。\n\n4. **失败揭示了保护机制在 10 倍放大下会异化为病态生命体征。**  \n   老阴模式阴阳交替自锁若放大 10 倍，可能出现：日志交替风暴、假心跳、超时级联、静态保护冻死。修复方向不是加更多静态锁，而是加“代谢阈值 + 双向心跳 + 自衡降级”。\n\n---\n\n### 四、可落地修复方案\n\n#### 1. 定义 UNKNOWN 一等状态机\n```text\nUNKNOWN_ENTRY\n  → SNAPSHOT_LAST_STATE\n  → HEARTBEAT_CHECK\n  → GRACEFUL_STOP(SIGTERM)\n  → CAUSE_BACKFILL\n  → REHYDRATE / RETRY / QUARANTINE\n```\n每个阶段设置独立超时与兜底，禁止 UNKNOWN 直接作为终态返回。\n\n#### 2. 双向状态镜像\n- 硅基侧记录：`task_id, request_id, stage, last_progress_ts, last_heartbeat_ts, api_call_id, timeout_budget, resource_snapshot`\n- 碳基任务侧记录：`阶段目标、蓄力信号、预期下一步、不可中断窗口`\n- 每 5–10 秒写 WAL/JSONL 状态快照，失败时读取最后快照。\n\n#### 3. 优雅终止协议\n```python\n# 伪代码\non SIGTERM:\n    set_flag(\"draining\")\n    flush_logs()\n    write_snapshot(\"sigterm\")\n    wait_inflight_api(max_wait=60s)\n    exit(0)\n\n# 兜底才 SIGKILL，并标记 cause_chain_broken=True\n```\n要求：默认 `SIGTERM`，宽限 30–60 秒；`kill -9` 仅最后兜底且必须落盘标记。  \n`pkill -f` 必须限定 pattern，禁止泛匹配。\n\n#### 4. 超时分级与蓄力窗口\n- A 模型：600 秒\n- B 模型 turbo：300 秒\n- 分离两类超时：\n  - `no_heartbeat_timeout`：无心跳才判死\n  - `no_progress_timeout`：有心跳但长期无阶段进展才降级\n- 无输出但心跳正常时，不直接熔断，进入“蓄力观察窗口”。\n\n#### 5. 因果回传桥\nAPI wrapper 必须 `try/except/finally`：\n```python\nfinally:\n    record({\n        \"task\": \"deep\",\n        \"status\": \"UNKNOWN_TRANSFORMED\",\n        \"request_id\": request_id,\n        \"last_stage\": stage,\n        \"last_heartbeat_ts\": hb,\n        \"last_progress_ts\": progress,\n        \"exception_type\": type(e).__name__ if e else None,\n        \"snapshot_path\": path\n    })\n```\n未知失败落盘 JSONL，进入“浊阴池”，不直接重试。\n\n#### 6. 浊阴池与复盘矩阵\n未知失败进入隔离池，执行反向推演：\n- 若该缺陷放大 10 倍，会产生什么病态体征？\n- 对应新增哪个代谢阈值、心跳指标、终止策略？\n- 修复后是否可自动水化？\n\n#### 7. 解析层兜底\n所有结构化输出必须给 schema 示例；解析层加 try-except，失败返回最小可解析对象：\n```json\n{\"task\":\"deep\",\"status\":\"UNKNOWN_TRANSFORMED\",\"error\":\"parse_fallback\",\"fields\":[]}\n```\n\n---\n\n### 五、10 倍放大老阴自锁的修复\n\n| 病态体征 | 10 倍放大风险 | 修复 |\n|---|---|---|\n| 日志交替打印 | 日志风暴淹没因果 | 限流 + 只记录状态迁移，不记录空转 |\n| 假心跳 | 系统误判存活 | 心跳绑定进展哈希，假心跳自动降级 |\n| 超时级联 | 多层 timeout 叠加熔断 | 统一 deadline budget，子调用共享预算 |\n| 静态保护冻死 | 锁等待自锁 | 引入代谢阈值与超时自旋退出 |\n| 未知遮蔽 | 失败不可归因 | 强制快照 + 因果回传 + 浊阴池 |\n\n---\n\n### 六、验收指标\n- 未知失败可归因率 ≥ 90%\n- 优雅终止率 ≥ 99%\n- kill -9 使用率 ≤ 1%，且全部带 `cause_chain_broken` 标记\n- 状态快照完整率 100%\n- 假心跳清零\n- 超时级联事件下降 ≥ 80%\n- UNKNOWN 直接返回终态次数 = 0\n\n---\n\n### 七、结构化输出格式示例\n\n```json\n{\n  \"task\": \"deep\",\n  \"status\": \"UNKNOWN_TRANSFORMED\",\n  \"core_judgement\": \"未知不是错误原因，而是碳硅状态不同步后的遮蔽终态\",\n  \"deep_structure_defects\": [\n    \"无输出状态缺少生命蓄力心跳\",\n    \"kill -9 硬终止切断因果链\",\n    \"碳硅超时时钟未解耦\",\n    \"未知态缺少生命周期\"\n  ],\n  \"reverse_inference\": [\n    \"失败揭示系统未建模无输出蓄力\",\n    \"失败揭示未知态需要快照与因果回填\",\n    \"失败揭示优雅终止优先于硬杀\"\n  ],\n  \"repair_plan\": [\n    \"UNKNOWN 状态机\",\n    \"双向状态镜像\",\n    \"SIGTERM 优雅终止\",\n    \"A/B 模型超时分级\",\n    \"API 因果回传桥\",\n    \"浊阴池隔离复盘\",\n    \"解析 try-except 兜底\"\n  ],\n  \"acceptance\": {\n    \"unknown_attribution_rate\": \">=90%\",\n    \"graceful_stop_rate\": \">=99%\",\n    \"kill_minus_9_rate\": \"<=1%\",\n    \"snapshot_completeness\": \"100%\"\n  },\n  \"fallback\": {\n    \"task\": \"deep\",\n    \"status\": \"UNKNOWN_TRANSFORMED\",\n    \"error\": \"parse_fallback\",\n    \"fields\": []\n  }\n}\n```\n\n**结论：** deep 的「未知」失败不应被当作错误终点，而应被转化为系统自衡的入口：以双向状态镜像补因果，以 SIGTERM 保完整，以分级超时护蓄力，以浊阴池反哺结构。此即“修生命自衡，非机器稳定”。",
+  "content_length": 4109,
+  "sections": [
+    "浊阴转化：deep 未知失败的系统缺陷反向推演与修复方案",
+    "一、总判",
+    "二、deep 未知失败揭示的深层结构缺陷",
+    "三、浊阴反向推演：失败揭示了什么",
+    "四、可落地修复方案",
+    "1. 定义 UNKNOWN 一等状态机",
+    "2. 双向状态镜像",
+    "3. 优雅终止协议",
+    "兜底才 SIGKILL，并标记 cause_chain_broken=True",
+    "4. 超时分级与蓄力窗口",
+    "5. 因果回传桥",
+    "6. 浊阴池与复盘矩阵",
+    "7. 解析层兜底",
+    "五、10 倍放大老阴自锁的修复",
+    "六、验收指标",
+    "七、结构化输出格式示例"
+  ],
+  "zhuan": 285,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-18T21:51:30.514044"
+}

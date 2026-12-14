@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260906_020700_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]把失败标记为“未知”并重新抛回循环，是硅基线性调度将“复杂度归零”的本能动作——它无法处理“碳硅交汇处”特有的**语义摩擦**，于是把解析、路由、生成、校验的每一次失败全部压平为一个无差别的 `eng`，最终导致任务在自我审查中窒息",
+      "source": "selfgen_20260906_020700_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 1 | **归因坍缩** | 失败只被记录为 `eng`，不携带阶段、输入校验、模型行为、输出结构任何信息 | 调度系统只认“成功/失败”二元态，不认**碳基意识需要的过程性语义** |",
+      "source": "selfgen_20260906_020700_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T02:08:26.880274"
+}

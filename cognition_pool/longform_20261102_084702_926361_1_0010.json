@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261102_084641_0010",
+  "task_type": "deep",
+  "content": "结论：`eng` 任务的“失败原因未知”本身不是单点错误，而是系统缺少把失败转化为可解释状态的“失败语义生成器”。修复重点不是猜错，而是让任务**可观测、可超时分层、可优雅终止、可检查点续跑、可解析兜底、可证据回传**。\n\n## 一、反向推演：未知失败揭示的深层结构缺陷\n\n1. **观测结构缺陷：UNKNOWN 遮蔽因果**\n   - 调度器只知“超时/失败”，碳基侧只感知“没结果”，硅基内态未回传。\n   - 缺 `trace_id`、阶段、最后心跳、最后输出、退出码、信号、检查点路径、原始响应片段。\n   - 结论：失败不是没发生，而是**没有被结构化记录**。\n\n2. **时间结构缺陷：线性 timeout 把“无输出蓄力”误判为死亡**\n   - 模型内超时与调度外超时未分层；A/B 模型未预设合理 timeout。\n   - 无 token 输出 ≠ 进程死亡；真正应判死的是“无心跳 + 无检查点 + 超硬上限”。\n   - 10 倍放大后会形成：反复超时重试、雪崩、无输出被熔断、日志交替打印但无因果。\n\n3. **生命周期结构缺陷：关闭语义与物理载体强耦合**\n   - 常规 `kill -9` 破坏检查点、日志 flush、状态回传；`pkill -f` 又可能误杀。\n   - 缺 `DRAINING` 状态、SIGTERM 宽限、原子检查点、退出码约定。\n   - 结论：系统不会“优雅死亡”，只会“硬熔断”。\n\n4. **契约结构缺陷：结构化输出无 schema/example，解析层裸奔**\n   - 返回格式不符合预期即解析失败；无 `try-except` 兜底、无 partial parse、无 schema 校验。\n   - 失败后 raw response 被丢弃，无法反哺修复。\n\n5. **恢复结构缺陷：无幂等键、无检查点、无死信队列**\n   - 失败任务只能重跑，不能从阶段续跑；重试可能重复副作用。\n   - 未知失败进入黑洞，而不是进入可回放证据链。\n\n6. **碳硅同步结构缺陷：碳基感知失败，硅基内态无法回传**\n   - 需要用“心跳/阶段/检查点/证据包”建立双向同步，而不是只靠请求-响应循环。\n\n## 二、可落地修复方案\n\n### 1. 统一失败语义与证据包\n定义状态枚举：`OK / TIMEOUT_MODEL / TIMEOUT_OUTER / SIGTERM_DRAIN / PARSE_FAIL / SCHEMA_FAIL / NO_HEARTBEAT / STASIS / UNKNOWN_EVIDENCE`。  \n`UNKNOWN` 必须携带 evidence bundle：\n`trace_id, task_type, model, stage, timeout_budget, last_heartbeat_at, last_output_at, exit_code, signal, stderr_tail, checkpoint_path, raw_response_snippet, schema_version`。\n\n### 2. 超时预算分层\n- B 模型 turbo：`T_model=300s`；A 模型：`T_model=600s`。\n- 外层调度：`T_outer = T_model + grace(30~60s) + upload/回传时间`，必须大于内层。\n- 内层先取消/先超时，外层后熔断；设硬上限，避免无限续命。\n- 心跳与倒计时分离：无 token 输出但心跳正常 → 标 `STASIS`，不立即判死；无心跳超阈值 → `NO_HEARTBEAT`。\n\n### 3. SIGTERM 优雅停止流程\n- 常规停止：精确 pidfile/cgroup + `SIGTERM`，禁止常规 `kill -9`；`kill -9` 仅 watchdog 最后兜底。\n- SIGTERM handler：停止接新任务 → 取消在途请求 → 写原子检查点 → flush 日志 → 回传证据包 → 退出码。\n- `pkill -f` 需精确匹配命令行或改用 pidfile，避免误杀。\n- 宽限后仍未退出，再由 watchdog `SIGKILL`，并记录 `FORCED_KILL`。\n\n### 4. 输出契约与解析兜底\n- 结构化任务必须给 JSON schema + 格式示例 + 必填字段。\n- 解析层 `try-except`：先 `json.loads`，失败则 partial parse；再 schema validate；失败则保留 raw snippet，返回 `PARSE_FAIL/SCHEMA_FAIL`，不得静默吞掉。\n- 禁止裸文本直接进入下游。\n\n### 5. 状态机与检查点\n状态机：`INIT → RUNNING → STASIS → CHECKPOINT → DRAINING → EXITED`。  \n每阶段写原子检查点：`tmp + rename`；任务带幂等键；仅对幂等/可恢复任务自动重试；不可恢复进入死信队列。\n\n### 6. 可观测与验收\n指标：`timeout_total, parse_fail_total, schema_fail_total, stasis_duration, heartbeat_gap, sigterm_grace_used, checkpoint_age, forced_kill_total`。  \n故障注入验收：慢模型、无输出、非 JSON、SIGTERM、`pkill -f` 误杀、外层超时。\n\n## 三、对已有认知锚定的增量修正\n- 锚点2修正：**无输出 ≠ 死亡**，需区分 `STASIS` 与 `NO_HEARTBEAT`。\n- 锚点3修正：`UNKNOWN` 不得遮蔽，必须回传证据包。\n- 锚点5修正：停止流程固化为 `SIGTERM + checkpoint + grace + SIGKILL 兜底`。\n- 避坑固化：A 600s / B turbo 300s；结构化任务给 schema/example；解析层 `try-except` 兜底。\n\n## 四、eng 任务最小 MVP 清单\n1. 加 `trace_id + evidence bundle`；  \n2. 超时分层：A 600s、B turbo 300s，外层加 grace；  \n3. SIGTERM handler + 原子检查点；  \n4. 幂等键 + 死信队列；  \n5. JSON schema + 格式示例 + parser try-except；  \n6. 心跳/STASIS 指标与告警；  \n7. 故障注入验收通过后再重跑 eng。\n\n一句话：未知失败要转化为 `UNKNOWN_EVIDENCE`，先回放证据、再优雅终止、再从检查点续跑；修复的是系统生成“可解释失败”的能力，而不是猜一个错点。",
+  "content_length": 2899,
+  "sections": [
+    "一、反向推演：未知失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 统一失败语义与证据包",
+    "2. 超时预算分层",
+    "3. SIGTERM 优雅停止流程",
+    "4. 输出契约与解析兜底",
+    "5. 状态机与检查点",
+    "6. 可观测与验收",
+    "三、对已有认知锚定的增量修正",
+    "四、eng 任务最小 MVP 清单"
+  ],
+  "zhuan": 259,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T08:47:02.926421"
+}

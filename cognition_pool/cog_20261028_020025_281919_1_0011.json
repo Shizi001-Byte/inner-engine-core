@@ -1,0 +1,229 @@
+{
+  "task_id": "selfgen_20261028_020001_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 二、可落地修复方案",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：立即止血，让「未知」必须携带证据",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 失败信封格式示例",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 解析兜底伪代码",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：碳硅双向状态机，把“无输出”变成“可观测蓄力”",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 终止处理伪代码",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：双向对冲仲裁与回放闭环",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、配置基线",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验收指标",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 放大10倍后的病态体征 | 深层结构缺陷 | 修复方向 |\n|---|---|---|\n| 无输出蓄力被线性倒计时判死 | 时间语义单一：只有 timeout，没有“阶段预算+蓄力窗口+心跳续租” | 阶段化预算与心跳状态机 |\n| 熔断后只留「未知」 | 因果回传链断裂：碳基感知与硅基内态无统一失败信封 | 双视角失败信封，未知强制带证据 |\n| `kill -9` 后无遗言 | 终止协议缺失：未处理 `SIGTERM`，无宽限与半成品落盘 | `SIGTERM` 优雅终止 + 遗言快照 |\n| 日志交替打印但无有效事件 | 观测性空转：日志不是结构化事件，无法回放 | 事件流 + trace_id + 阶段快照 |\n| 结构化返回解析失败即崩 | 输出契约脆断：无 schema、无示例、无兜底 | schema 校验 + `try-except` + fallback |\n| 老阴模式阴阳自锁被放大 | 状态机缺出口：静态保护异化为“不产出、不推进” | 限时蓄力窗口 + 强制同步出口 |\n| 碳硅记录互不承认 | 缺双向对冲仲裁：冲突时直接写「未知」 | 仲裁器保留双方 cl",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**结论：`deep` 失败暴露的是“生命自衡调度器缺位”。系统只会按线性 timeout 压迫，而不会识别“无输出状态下的生命蓄力”。修复目标不是机器永不失败，而是失败可代谢、可回传、可重放。**",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话修复令：把 `deep` 从“请求-响应循环”升级为“蓄力-同步-演算-遗言-回放”的生命自衡状态机；未知必须携带碳硅双视角证据，终止必须走 `SIGTERM`，解析必须先契约后兜底。**",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`deep` 失败暴露的是“生命自衡调度器缺位”",
+      "source": "selfgen_20261028_020001_0011",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-28T02:00:25.295120"
+}

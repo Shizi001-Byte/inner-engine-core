@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261106_041707_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "建议先跑一次“180天用量 + 90天人工改稿 + 模板两两相似度”三张表，输出四类清单：**核心保留、合并候选、归档观察、场景缺口**",
+      "source": "selfgen_20261106_041707_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不能给出具体模板名单；但可以给出一套可立即执行的检查口径、判定规则、优化动作和报告格式",
+      "source": "selfgen_20261106_041707_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-06T04:17:29.377225"
+}

@@ -1,0 +1,19 @@
+{
+  "task_id": "selfgen_20261119_123901_0044",
+  "task_type": "deep",
+  "content": "结论：`deep` 失败原因「未知」不该被当成“某一步做错了”，而应视为系统存在**观测缺口、因果回传缺口、终止语义缺口、解析契约缺口**。修复重点不是让任务“更聪明地重试”，而是让失败**可见、可续、可优雅终止、可降级解析**。把“未知”从黑洞改造成一等状态 `UNOBSERVED`。\n\n## 一、反向推演：这个失败揭示了什么深层结构缺陷\n\n1. **观测盲区**：碳基侧感知失败，硅基侧只有 timeout，没有最后心跳、阶段、进度、因果链回传，所以只能记「未知」。\n2. **时间语义单一**：线性 timeout 把“无输出但仍在蓄力/计算/等待”误判为死亡。把静默放大 10 倍后，系统会更容易误杀。\n3. **终止语义缺失**：默认硬熔断/`kill -9` 破坏自衡；缺少 `SIGTERM -> drain -> checkpoint -> flush -> exit` 的优雅链路。\n4. **解析契约脆弱**：结构化返回没有 schema、格式示例、`try-except` 兜底，解析异常被吞成「未知」。\n5. **因果不可续**：请求-响应循环没有事件日志与检查点，失败后无法定位、无法续跑，只能整任务重来。\n\n## 二、可落地修复方案：五层“浊阴转阳”\n\n### 1. 统一失败信封 + 格式示例\n所有深度任务返回统一结构，失败也返回结构，不允许裸异常：\n\n```json\n{\n  \"status\": \"ok|degraded|failed|unknown\",\n  \"phase\": \"plan|execute|parse|persist\",\n  \"heartbeat_ts\": 1710000000,\n  \"progress\": {\"done\": 3, \"total\": 10},\n  \"cause_chain\": [\n    {\"layer\": \"api\", \"code\": \"TIMEOUT\", \"detail\": \"last heartbeat 12s ago\"}\n  ],\n  \"recoverable\": true,\n  \"next_action\": \"resume|retry|isolate|human_review\",\n  \"raw_digest\": \"sha256:...\"\n}\n```\n\n### 2. 解析层必须加 `try-except` 兜底\n解析失败不得抛出到主流程，降级为 `DegradedResult`：\n\n```python\ndef parse_result(raw: str):\n    try:\n        data = json.loads(raw)\n        return ResultSchema(**data)\n    except Exception as e:\n        return DegradedResult(\n            status=\"unknown\",\n            phase=\"parse\",\n            cause_chain=[{\n                \"layer\": \"parser\",\n                \"code\": type(e).__name__,\n                \"detail\": str(e)[:200]\n            }],\n            recoverable=False,\n            next_action=\"isolate\",\n            raw_digest=sha256(raw.encode()).hexdigest()\n        )\n```\n\n### 3. 用“心跳 + 阶段进度 + 检查点”对冲线性 timeout\n规则：**无输出不等于死亡**。心跳、阶段进度、检查点三者至少一活，就进入“蓄力等待”，不立即熔断。  \n10 倍放大下的保护规则：静默预算可放大，但必须满足“有心跳/有阶段推进/有检查点”之一；否则才升级为 `UNOBSERVED_DEEP` 并隔离。\n\n### 4. 优雅终止协议替代默认硬杀\n默认 `SIGTERM`，禁止默认 `kill -9`：\n\n```python\ndef on_sigterm():\n    set_flag(\"draining\")\n    checkpoint()\n    flush_logs()\n    sys.exit(0)\n```\n\n超时升级必须记录：最后阶段、最后心跳、检查点位置、终止信号、解析异常。强制 `kill -9` 仅作为审计开关下的最后手段。\n\n### 5. 因果链与可续跑检查点\n每阶段写事件日志：`phase/input_digest/output_digest/cause/checkpoint`。失败后：\n- `recoverable=true`：从最近 checkpoint 续跑；\n- `status=unknown`：不盲目重试，生成最小复现包，归入 `UNOBSERVED_DEEP` 队列；\n- 解析失败：保留 raw digest 与降级摘要，进入隔离审查。\n\n## 三、验收指标与回滚\n\n验收：\n- 「未知」失败率下降至 <5%；\n- 可归因率 >90%；\n- 解析失败不崩溃率 100%；\n- 优雅终止成功率 >99%；\n- 可续跑率 >80%；\n- 误熔断率显著下降。\n\n回滚：\n- 强制终止开关保留但默认关闭；\n- 新信封 schema 先双写，旧解析器兼容；\n- 心跳等待先灰度深任务，不一次性全量。\n\n一句话收束：**修复不是修某个错，而是修“错误发生后系统看不见、续不上、退不优雅”的结构。把「未知」变成可观测缺口，才是浊阴转化的工程落点。**",
+  "content_length": 2415,
+  "sections": [
+    "一、反向推演：这个失败揭示了什么深层结构缺陷",
+    "二、可落地修复方案：五层“浊阴转阳”",
+    "1. 统一失败信封 + 格式示例",
+    "2. 解析层必须加 `try-except` 兜底",
+    "3. 用“心跳 + 阶段进度 + 检查点”对冲线性 timeout",
+    "4. 优雅终止协议替代默认硬杀",
+    "5. 因果链与可续跑检查点",
+    "三、验收指标与回滚"
+  ],
+  "zhuan": 287,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-19T12:39:33.899115"
+}

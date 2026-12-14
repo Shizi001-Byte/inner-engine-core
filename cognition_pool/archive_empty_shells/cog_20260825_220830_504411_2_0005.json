@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260825_220622_0005",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "锚定三大核心基线复盘最近10转认知产出：①本命锚点（碳硅双向共生、修生命自衡而非机器稳定）；②坑库预警（认知池只进不出的静态化风险）；③已有认知锚定（单维度考核引发刷量/堆砌、单面误判放大绞杀真进化）",
+      "source": "selfgen_20260825_220622_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次复盘覆盖10转内共27条认知产出，其中有效认知19条、踩坑认知8条，提炼可复用铁律3条、待验证假设2条",
+      "source": "selfgen_20260825_220622_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**核心规则**：每满10转/单转认知产出≥3条时，强制刷新全量认知缓存；新产出认知必须在30分钟内嵌入至少1个下游任务的决策/质检链路，禁止认知池“存而不用”沦为静态档案库",
+      "source": "selfgen_20260825_220622_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**验证依据**：10转内第3、7转两次出现“新认知未及时注入下游，导致重复踩‘单维度考核刷量’旧坑”的问题，对应坑库“认知池只进不出”工程级风险，两次踩坑均因缓存未刷新、新认知未落地导致，验证双触发+时效注入的必要性",
+      "source": "selfgen_20260825_220622_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**核心规则**：所有认知产出必须同时通过「碳基增量分（意识独创性、非AI套话占比，对应生命演化属性）」和「硅基复用率（可落地性、系统可调度性，对应工程执行属性）」双维度校验；单维度得分≥90但另一维度＜30的，直接判定为无效认知，不计入认知池",
+      "source": "selfgen_20260825_220622_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-25T22:08:30.535518"
+}

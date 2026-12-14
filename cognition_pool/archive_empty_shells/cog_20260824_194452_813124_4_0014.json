@@ -1,0 +1,58 @@
+{
+  "task_id": "selfgen_20260824_194344_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]这条「核心资产备份100%合格，重要资产达标率92%，一般资产达标率75%，整体处于健康自衡状态」**不能直接采信**",
+      "source": "selfgen_20260824_194344_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据",
+      "duplicate_of": "cog_20260824_190358_040255_7_0013.json"
+    },
+    {
+      "text": "[待验证]- **92%和75%没有分母、样本量、置信区间、时间窗口、校验方法**，无法判断是真实水平还是偶然波动；",
+      "source": "selfgen_20260824_194344_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- **“整体健康自衡”是一个综合判断**，但三个百分比只是静态快照，没有趋势、没有恢复演练、没有失败案例、没有自衡回路",
+      "source": "selfgen_20260824_194344_0014",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T19:44:52.846469"
+}

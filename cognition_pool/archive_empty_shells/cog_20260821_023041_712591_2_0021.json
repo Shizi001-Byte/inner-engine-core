@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_022752_0021",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "按类型注册“转换器”，用“类型位图 + 状态锁”收口并发返回结果，避免 SOP 先返回/后返回导致 CODE、CHECKLIST 被丢弃或覆盖",
+      "source": "selfgen_20260821_022752_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "锁只放在**状态收口/产物写入**处，不包住模型 API 调用和转换逻辑，避免长锁、超时",
+      "source": "selfgen_20260821_022752_0021",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前只有 SOP，需补上 CODE、CHECKLIST",
+      "source": "selfgen_20260821_022752_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T02:30:41.751576"
+}

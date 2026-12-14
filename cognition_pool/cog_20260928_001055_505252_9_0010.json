@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260928_000929_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**待验证认知**：自定义配置 > 环境变量 > 默认兜底，禁止硬编码绕过，禁止无兜底失控",
+      "source": "selfgen_20260928_000929_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**当前断裂点**（对应坑库#2 熔断冷却不生效）：",
+      "source": "selfgen_20260928_000929_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 读取层断裂 | 部分模块直接引用全局常量/魔数，未经统一解析 | state 改了但运行时不生效 |",
+      "source": "selfgen_20260928_000929_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 优先级倒置 | 硬编码值实际优先级最高，形成\"隐形第四层\" | 自定义配置被静默绕过 |",
+      "source": "selfgen_20260928_000929_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T00:10:55.524582"
+}

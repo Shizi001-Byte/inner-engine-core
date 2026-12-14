@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261103_015612_0027",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知方向正确，但原文存在“绝对化 + 边界未定义 + 责任层错配 + 缺少可验证契约”的缺陷，不能直接作为强制规范",
+      "source": "selfgen_20261103_015612_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **“所有”不可达**：应用层和网关无法保证 DNS/TCP/TLS 失败、网关进程崩溃、连接被 RST、限流前置、认证前置、第三方透传、流式/文件/二进制响应等场景都返回统一 JSON 信封",
+      "source": "selfgen_20261103_015612_0027",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **边界未定义**：“内部跨接口边界”“应用层或网关可返回的 JSON API”没有清单、没有例外白名单，无法做静态扫描和契约测试",
+      "source": "selfgen_20261103_015612_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **责任层错配**：应用层捕获不到网关超时；网关也无法可靠还原上游业务异常码",
+      "source": "selfgen_20261103_015612_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "必须明确“应用异常处理器 + 网关 JSON 错误页 + 客户端解析兜底”三层责任",
+      "source": "selfgen_20261103_015612_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T01:56:50.952321"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260901_011115_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知自身不完整——3项工程踩坑仅列出2项（urllib直连关代理、连接器绑定前置校），且“连接器绑定前置校”表述截断，引发歧义",
+      "source": "selfgen_20260901_011115_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "缺陷根因：认知条目未做到“可执行、可验证、可追溯”，导致复用失效",
+      "source": "selfgen_20260901_011115_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复方向：将每条避坑经验固化为代码级检查点和运维级触发机制",
+      "source": "selfgen_20260901_011115_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T01:11:43.792933"
+}

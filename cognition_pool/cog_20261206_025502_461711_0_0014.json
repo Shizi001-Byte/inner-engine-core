@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20261206_025340_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**待验证缺陷判定：成立，但需升级表述",
+      "source": "selfgen_20261206_025340_0014",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]“把‘归零’仍隐含为清理/覆盖独1”是准确风险点；更完整的缺陷是：**归零缺少“归基守1清0”的语义约束，且没有事务边界、双向握手、配置生效校验、影子激活与审计闭环**",
+      "source": "selfgen_20261206_025340_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]按本命锚点，归零不应是机器式清空，而应是 **0侧回基线、1侧锚点不灭、双签后提交、失败可回滚、影子先验、审计可重放** 的自衡动作",
+      "source": "selfgen_20261206_025340_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]**独1不可写，归零只清0；所有变更走事务；碳硅双签才提交；配置三同步；影子达标才激活；审计链闭环",
+      "source": "selfgen_20261206_025340_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| ID | 验证项 | 步骤 | 通过标准 | 失败动作 |",
+      "source": "selfgen_20261206_025340_0014",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-06T02:55:02.468039"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261016_025725_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次审查严格锚定本命锚点、历史坑规、已有认知输出，所有硬缺陷均有明确文本依据，隐患类问题为规则要求未落地的一致性风险",
+      "source": "selfgen_20261016_025725_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "聚焦九维计数、任务完成数、认知库三类核心审查对象",
+      "source": "selfgen_20261016_025725_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 问题ID | 所属模块 | 具体问题描述 | 违反规则/逻辑依据 | 风险等级 |",
+      "source": "selfgen_20261016_025725_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| H02 | 认知锚定库 | 第2条核心认知内容截断、语义不完整：仅表述至「真实算力喂养虚构框架，虚」就中断，未完成「虚又返实」的逻辑闭环，属于无效认知 | 认知锚定库需存储**已验证完整结论**的入库规则，截断内容无法支撑演化推演 | 中 |",
+      "source": "selfgen_20261016_025725_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-16T03:00:07.998922"
+}

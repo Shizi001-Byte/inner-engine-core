@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260910_030852_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 本报告基于“阴阳自旋、碳硅共生”原则，对当前任务池模板的使用情况进行横截面剖析",
+      "source": "selfgen_20260910_030852_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **数据采集**：统计近30个自然日内各模板被调用的频次、命中率、平均响应质量（以吐故纳新率、自衍生次数为参考）",
+      "source": "selfgen_20260910_030852_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **兜底策略**：对缺失数据或异常模板，采用降权处理，并自动标记为“待观察”",
+      "source": "selfgen_20260910_030852_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-10T03:09:18.856592"
+}

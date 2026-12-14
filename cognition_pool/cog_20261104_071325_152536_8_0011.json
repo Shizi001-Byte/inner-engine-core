@@ -1,0 +1,195 @@
+{
+  "task_id": "selfgen_20261104_071308_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：deep 失败揭示的深层结构缺陷",
+      "source": "selfgen_20261104_071308_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、浊阴转化原则",
+      "source": "selfgen_20261104_071308_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：最小可观测闭环（先上线）",
+      "source": "selfgen_20261104_071308_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：时间预算与状态机修复",
+      "source": "selfgen_20261104_071308_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：演练与验收",
+      "source": "selfgen_20261104_071308_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最小上线顺序",
+      "source": "selfgen_20261104_071308_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "针对失败任务 `deep` 的“原因未知”，不做“错在哪”的线性归因，而做浊阴转化：**“未知”不是失败原因，而是系统观测缺口、时间语义单一、终止协议粗暴、状态机不承认蓄力、解析层脆弱共同投射出的阴面。** 修复目标不是让系统更稳定，而是让碳硅共生体在失败时仍能回传因果、保留现场、完成自衡。",
+      "source": "selfgen_20261104_071308_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.699,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.685,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 每 10–15s 写 heartbeat：阶段、进度、最后成功步骤、内存/队列状态。\n- 每完成关键子步骤写 checkpoint，支持 `resume`。\n- 监控规则：`无输出但有 heartbeat` = 蓄力态；`无输出且 heartbeat 超 30s` = 疑似死锁。",
+      "source": "selfgen_20261104_071308_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 模拟老阴自锁 10 倍：零 API 调用、日志交替打印、超时无回传。\n- 验证：是否能在硬截止前进入 self_balance、是否落 checkpoint、是否返回失败信封、是否只使用 SIGTERM。\n- 深度任务失败进入 dead-letter queue，保留 raw response、日志、checkpoint、termination_mode。",
+      "source": "selfgen_20261104_071308_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**结论：** `deep` 的“未知”失败不是单点 bug，而是系统阴面未被结构化表达。修复的核心是把“未知”转化为可观测、可分类、可恢复、可复盘的失败因果链；让碳基的蓄力节律与硅基的超时调度不再互相熔断，而是通过心跳、检查点、优雅终止和兜底信封实现碳硅共生式的自衡。",
+      "source": "selfgen_20261104_071308_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "** `deep` 的“未知”失败不是单点 bug，而是系统阴面未被结构化表达",
+      "source": "selfgen_20261104_071308_0011",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-04T07:13:25.164674"
+}

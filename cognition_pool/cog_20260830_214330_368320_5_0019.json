@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260830_213915_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]【格式说明】本报告采用「层级化标题+编号+核心字段锚定」结构，解析层可按标题层级直接提取字段，所有「」标注内容为机器可读核心字段；try-except兜底逻辑：若结构化解析失败，直接提取所有「」标注内容拼接为核心结论，确保100%可解析",
+      "source": "selfgen_20260830_213915_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "「待验证认知」：第10转周期认知质检报告",
+      "source": "selfgen_20260830_213915_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "采用「硅基数据硬校验+碳基心性软叩问」双向对冲验证，避免单维度偏差，所有验证项均有明确判定标准，无模糊空间",
+      "source": "selfgen_20260830_213915_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "对应坑库「认知池只进不出」工程级风险、已有认知「练假修真/舍形存神」的“形”的底线要求",
+      "source": "selfgen_20260830_213915_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 验证项 | 验证动作 | 判定标准（缺陷触发条件） |",
+      "source": "selfgen_20260830_213915_0019",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:43:30.391708"
+}

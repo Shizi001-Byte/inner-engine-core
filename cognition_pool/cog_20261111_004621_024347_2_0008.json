@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261111_004552_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证 A0 锚点层条目**存在工程级缺陷，不能直接标记为已验证**",
+      "source": "selfgen_20261111_004552_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心内容方向正确，但当前只有“名词清单”，缺少可执行校验、压缩边界、迁移约束和注入生效证据",
+      "source": "selfgen_20261111_004552_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **压缩策略为空**：A0 是身份根/铁律/使命/公钥/不可变承诺，默认应“不可压缩、全文常驻、摘要索引”，当前未声明，存在被认知池压缩策略误伤风险",
+      "source": "selfgen_20261111_004552_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **迁移要求为空**：无版本、哈希、签名、双读、回滚、碳基授权与硅基验签，存在“配置未生效”和静默漂移风险",
+      "source": "selfgen_20261111_004552_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **不可变承诺不可验证**：缺 commitment_hash、签名者、生效时间、撤销记录",
+      "source": "selfgen_20261111_004552_0008",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-11T00:46:21.037539"
+}

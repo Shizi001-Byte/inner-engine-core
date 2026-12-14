@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-10-08T04:36:24.444040",
+  "title": "AI项目分析（10个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **morluto/rea** [TypeScript]\n   Reverse engineer anything with agents, from app behavior down to native binaries.\n\n2. **mattpocock/skills** [Shell]\n   Skills for Real Engineers. Straight from my .agents directory.\n\n3. **ayghri/i-have-adhd** [Python]\n   A skill to stop your coding agent from burying the answer. ADHD-friendly output.\n\n4. **cathrynlavery/diagram-design** [HTML]\n   Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, and Pi. 42 diagram types. Self-contained HTML + SVG. No shadows. No Me\n\n5. **addyosmani/agent-skills** [JavaScript]\n   Production-grade engineering skills for AI coding agents.\n\n6. **thedotmack/claude-mem** [TypeScript]\n   Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant \n\n7. **manaflow-ai/cmux** [Swift]\n   Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programm\n\n8. **trycua/cua** [Rust]\n   Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks for training, evaluation, and data generation.\n\n9. **cloudflare/security-audit-skill** [JavaScript]\n   A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\n\n10. **DuarteSantos8/openGym** [JavaScript]\n   Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets, warm-ups, cardio), see which muscles are trained, fatigued or detraine\n\nAI项目占比: 10/13 = 76.9%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "morluto/rea",
+    "mattpocock/skills",
+    "ayghri/i-have-adhd",
+    "cathrynlavery/diagram-design",
+    "addyosmani/agent-skills",
+    "thedotmack/claude-mem",
+    "manaflow-ai/cmux",
+    "trycua/cua",
+    "cloudflare/security-audit-skill",
+    "DuarteSantos8/openGym"
+  ]
+}

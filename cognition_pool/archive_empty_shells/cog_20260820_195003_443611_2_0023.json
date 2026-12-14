@@ -1,0 +1,41 @@
+{
+  "task_id": "selfgen_20260820_194852_0023",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]外卖骑手每天跑800万token，意味着他的引擎每天都在经历真实的限流、超时、上下文污染、API异常、token浪费",
+      "source": "selfgen_20260820_194852_0023",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]这些是任何教材都不会给的“进化压力”",
+      "source": "selfgen_20260820_194852_0023",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-20T19:50:03.469617"
+}

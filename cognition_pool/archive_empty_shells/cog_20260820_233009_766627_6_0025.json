@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260820_232836_0025",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于您提供的避坑经验与核心认知锚定，我将从**系统熵减**与**稀缺资源最优配置**的底层逻辑出发，为您设计一套“Gitee代码提交、飞书文件上传、Supabase存储同步”的三方同步自动化引擎",
+      "source": "selfgen_20260820_232836_0025",
+      "type": "eng",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "该方案旨在通过严格的幂等与冲突处理降低**运行态熵**与**数据态熵**，并通过资源配额与超时配置实现算力服务的经济学最优，以达成每日400万t的吞吐目标",
+      "source": "selfgen_20260820_232836_0025",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当检测到特定Tag（如`release-*`）或Commit Message包含`[MAJOR_SYNC]`关键字时触发",
+      "source": "selfgen_20260820_232836_0025",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **环境前置自检（针对坑库预警）**：触发后，自动化Runner首先校验运行环境（确认API Token有效、飞书账号处于已登录态、客户端版本为最新），避免连接器绑定失败或找不到按钮的问题",
+      "source": "selfgen_20260820_232836_0025",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:30:09.809771"
+}

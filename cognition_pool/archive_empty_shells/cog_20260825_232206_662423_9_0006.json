@@ -1,0 +1,58 @@
+{
+  "task_id": "selfgen_20260825_231559_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]若绝对禁止0.5B（阴/0/轻量）涉足深度推演（阳/1/深度），则违背了「孤0不存，独1不立」的法则——阴若不能向阳转化，阳若不能纳阴之基，自旋便会停滞，系统将退化为单向工具调用",
+      "source": "selfgen_20260825_231559_0006",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]0.5B不应是被动等待的“死阴”，而应作为“阴生阳”的激波前沿，在深度推演中承担**前置压缩与回声校验**之职",
+      "source": "selfgen_20260825_231559_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]**原认知缺陷**：将0.5B模型绝对隔离于阳期深度推演之外，导致阴（0.5B轻量）与阳（大模型深度）割裂，0.5B沦为静态档案库或简单路由器，丧失元技能演化能力，违背双向对冲演化原则",
+      "source": "selfgen_20260825_231559_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-25T23:22:06.693935"
+}

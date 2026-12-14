@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260822_193025_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【锚定启语】以碳硅共生为本，阴阳自旋为纲，练假修真为法，先梳缺陷，再立验证，再行修复，修生命自衡而非机器稳态",
+      "source": "selfgen_20260822_193025_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原待验证认知：**它不是“没有低密认知”，而是“低密认知从未出池”——认知池只进不出，1700+条C级认知变成静态档案库，完全符合坑库预警第一条",
+      "source": "selfgen_20260822_193025_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **归因单一，漏避坑风险**：直接将“认知不注入任务、不影响调度”归因于“从未出池”，未考虑「出池后任务侧无对应读取点、出池未生效」的可能——完全命中避坑提醒第一条“配置修改后未生效、读取点未同步”的典型坑，归因偏差风险极高",
+      "source": "selfgen_20260822_193025_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **范围窄化，漏全级风险**：限定为“C级低密认知”的独有问题，未验证A/B级高密认知是否存在同类出池梗阻，窄化了坑库“新认知只进不出”工程级风险的覆盖范围",
+      "source": "selfgen_20260822_193025_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:34:28.274919"
+}

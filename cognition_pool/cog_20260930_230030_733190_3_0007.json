@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260930_225623_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]故障本质是**双配置孤阴独阳、无锚定无自衡**，完全违背共生原则：",
+      "source": "selfgen_20260930_225623_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. 配置层：`TASK_CONFIG`（全量任务元数据，含重度任务长超时）与`TASK_TIMEOUT_MAP`（调度器实际读取的超时映射）为人工独立维护的两套静态配置，无唯一真源，新增/修改任务时漏改必然漂移",
+      "source": "selfgen_20260930_225623_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 读取层：调度器直接硬读MAP，无交叉校验、无容错兜底，配置错误直接生效，属于「孤0不存」（无第二锚点校验）",
+      "source": "selfgen_20260930_225623_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 流程层：配置修改无卡点、无即时验证，错配后无感知，对应历史失败经验第二条",
+      "source": "selfgen_20260930_225623_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T23:00:30.749666"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260930_225625_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "全案锚定本命锚点、已知坑库与已验证认知推演，无重复论证，所有规则直接对接工程落地",
+      "source": "selfgen_20260930_225625_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **落地缺失**：三个核心维度无量化、可自动化校验的标尺，主观判定必然导致分级失准，最终认知池沦为静态档案，踩中「认知池只进不出」的工程级坑",
+      "source": "selfgen_20260930_225625_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **链路断连**：仅定义分级标签，未绑定调度、流转、时效规则，属于无读取点的空配置，即使修改也不会生效，踩中「配置未生效」的工程级坑",
+      "source": "selfgen_20260930_225625_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T22:59:13.577821"
+}

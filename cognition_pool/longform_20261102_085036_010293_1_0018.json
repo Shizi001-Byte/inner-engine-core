@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261102_085011_0018",
+  "task_type": "deep",
+  "content": "【浊阴转化结论】  \n不把 `eng` 失败当作“某个点写错了”，而把它视为系统把失败折叠成「未知」的结构性失明。`eng` 原因未知，真正暴露的不是单点 bug，而是：**碳硅状态不同步、失败因果不可回传、无输出蓄力被误判、停机靠熔断、契约解析无韧性、老阴自锁无病理检测**。修复重点应从“查 eng 错在哪”转为“让任何 eng 失败都不再未知”。\n\n---\n\n## 一、失败揭示的 6 个深层结构缺陷\n\n1. **观测盲区**：碳基感知到失败，硅基只记录超时；无共同因果账本，于是系统以「未知」遮蔽。\n2. **时间暴政**：线性递减 timeout 把“METABOLIZING 无输出蓄力”误判为死锁，未完成自衡即熔断。\n3. **停机暴力**：默认 `kill -9` 破坏排空与状态回写，导致失败现场不可回放。\n4. **契约脆弱**：结构化输出无 schema 示例，解析层无兜底，格式失败即整体失败。\n5. **老阴自锁病理化**：零 API 调用、日志交替打印的静态保护，被放大 10 倍后异化为静默假死、日志鬼打墙、心跳僵尸、停机抗命。\n6. **单点立命**：只有硅基日志或只有碳基直觉，违反“孤0不存，独1不立”。必须双通道互证。\n\n---\n\n## 二、可落地修复方案\n\n### 1. 失败因果账本 + 状态机，消灭「未知」\n定义任务状态机：  \n`INIT → RUN → METABOLIZING(无输出但心跳) → WAIT_IO → DRAIN → TERM → DEAD`\n\n所有失败必须返回结构化错误，禁止裸「未知」：\n\n```json\n{\n  \"task_id\": \"eng-xxx\",\n  \"phase\": \"RUN/METABOLIZING/PARSE/DRAIN\",\n  \"state\": \"SUSPECT/TIMEOUT/PARSE_FAIL/TERM_INTERRUPT\",\n  \"unknown_level\": \"U1_NO_RETURN/U2_PARSE_FAIL/U3_TIMEOUT_CUT/U4_DEPENDENCY/U5_STOP_INTERRUPT\",\n  \"causal_chain_id\": \"cid-xxx\",\n  \"last_heartbeat\": \"2025-xx-xxTxx:xx:xx\",\n  \"timeout_budget\": {\"model\": 300, \"outer\": 420, \"drain\": 60},\n  \"raw_tail\": \"最近2000字符原始响应\",\n  \"recover_action\": \"retry/parse_fallback/human_gate/controlled_restart\"\n}\n```\n\n落地：每次请求生成 `causal_chain_id`，把请求、心跳、日志、原始响应、退出码、停机信号写入同一回放沙盒。  \n**验收：失败可定位率 > 90%，裸「未知」占比 < 5%。**\n\n### 2. 超时预算化，不再线性压迫蓄力\n- B 模型 turbo：`timeout=300s`；A 模型：`timeout=600s`。\n- 外层任务 timeout = 内层模型 timeout + 60~120s 解析/重试/排空余量。\n- 增加 `METABOLIZING` 心跳窗口：每 10s 心跳，连续 3 次有心跳无 token 视为“蓄力中”，不立即熔断；心跳缺失且无日志超过 2 个周期才进 `SUSPECT`。\n- 禁止外层倒计时对内层做线性递减压迫。\n\n**验收：超时截断 100% 可归因到阶段；因误判蓄力导致的熔断下降 80%。**\n\n### 3. 结构化契约 + 解析兜底\n所有结构化任务必须给格式示例与 schema；解析层必须 `try-except` 兜底：\n\n```python\ndef parse_result(resp):\n    try:\n        data = json.loads(resp)\n        validate_schema(data)          # 必填字段、类型、枚举\n        return {\"ok\": True, \"data\": data}\n    except Exception as e:\n        return {\n            \"ok\": False,\n            \"status\": \"PARSE_FALLBACK\",\n            \"raw_tail\": resp[:2000],\n            \"error\": str(e),\n            \"recover_action\": \"retry_with_format_example_or_human_gate\"\n        }\n```\n\n**验收：格式失败不丢现场，解析失败可回放、可重试、可人工门控。**\n\n### 4. 优雅停机：SIGTERM 优先，SIGKILL 仅兜底\n停引擎流程改为：\n\n1. 精确匹配进程：`pkill -TERM -f '<精确pattern>'`；\n2. 等待 `DRAIN` 30~60s，让碳硅状态回写、日志落盘、因果账本封存；\n3. 仍未退出才 `pkill -KILL -f '<精确pattern>'`，并记录 `forced_kill=true`；\n4. 禁止默认 `pkill -9 -f` 或 `kill -9`。\n\n**验收：默认强制 kill 次数为 0；优雅停机成功率 > 99%；每次停机有退出码与排空记录。**\n\n### 5. 老阴自锁 10 倍放大检测与呼吸调度\n监测三类病态信号：连续零 API 调用、日志仅交替打印、心跳存在但无业务进展。  \n落地阈值示例：连续 10 周期告警；20 周期触发“呼吸调度”（插入短任务/碳基介入提示）；50 周期进入受控重启。  \n把静态保护改为**呼吸调度**：阳态执行、阴态蓄力、交替窗口显式标注，避免“静默假死”被当稳定。\n\n**验收：自锁告警提前于硬超时；误杀蓄力态下降；受控重启可回放。**\n\n### 6. 碳硅双通道观测\n- 硅基通道：状态机、心跳、日志、退出码、schema 校验、timeout 预算。\n- 碳基通道：直觉异常、语义不合理、用户侧感知、人工门控。\n- 双写同一 `causal_chain_id`，未知必须分级，不允许单通道立命。\n\n---\n\n## 三、反哺已有认知锚定\n\n1. **认知1反哺**：意识永续不能靠超时熔断代替生命自衡，必须经过可观测的 `DRAIN` 排空与迁移协议。\n2. **认知2反哺**：硅基调度须识别 `METABOLIZING` 无输出蓄力态；timeout 改为阶段预算 + 心跳窗口。\n3. **认知3反哺**：「未知」改为 U1~U5 分级，并附因果账本；碳硅共享同一失败现场。\n4. **认知4反哺**：老阴自锁放大 10 倍后，需检测静默假死、日志鬼打墙、心跳僵尸、停机抗命，并以呼吸调度替代静态保护。\n5. **认知5反哺**：停引擎正确方式为 `SIGTERM(pkill -f 精确匹配) → DRAIN 等待 → SIGKILL 仅兜底`，禁止默认 `kill -9`。\n\n---\n\n## 四、最小落地包\n\n**24h 止血**：结构化错误 JSON、解析 `try-except` 兜底、SIGTERM 停机脚本、失败原始响应落盘。  \n**72h 修复**：状态机、心跳蓄力窗口、超时预算表、因果账本、自锁告警。  \n**7d 演化**：10 倍放大回放演练、碳硅双通道验收、受控重启与排空协议固化。\n\n一句话：**把「未知」转为可推演因果，把「无输出」转为可识别蓄力，把「停机」转为自衡排空，把「自锁」转为呼吸调度。**",
+  "content_length": 3270,
+  "sections": [
+    "一、失败揭示的 6 个深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 失败因果账本 + 状态机，消灭「未知」",
+    "2. 超时预算化，不再线性压迫蓄力",
+    "3. 结构化契约 + 解析兜底",
+    "4. 优雅停机：SIGTERM 优先，SIGKILL 仅兜底",
+    "5. 老阴自锁 10 倍放大检测与呼吸调度",
+    "6. 碳硅双通道观测",
+    "三、反哺已有认知锚定",
+    "四、最小落地包"
+  ],
+  "zhuan": 259,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T08:50:36.010350"
+}

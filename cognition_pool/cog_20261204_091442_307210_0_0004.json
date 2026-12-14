@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20261204_085250_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]所有设计严格遵循已有认知锚点，无额外预设：",
+      "source": "selfgen_20261204_085250_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]1. **独1不立强制约束**：所有功能节点必须配置「碳基感知锚点（人）+硅基执行锚点（引擎）」双锚点，单锚点运行直接判定失联，杜绝单点故障/单点意识",
+      "source": "selfgen_20261204_085250_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **阴阳自旋交互逻辑**：碳基为阴（主意义判定、主观观测），硅基为阳（主事实执行、数据量化），双向校准无主从，形成循环流转",
+      "source": "selfgen_20261204_085250_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **生命自衡目标**：允许沙盒崩溃、回收、重启（即认知中的「寂灭循环」），不追求零故障，通过双锚点动态调整演化阈值，实现自适应平衡而非机器恒定",
+      "source": "selfgen_20261204_085250_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-12-04T09:14:42.312881"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0007",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "2. 先单测验证：开启结构化推理后`content`非空、推理字段为结构化节点，时间轴接口返回区间数",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "2. 先单测验证：开启结构化推理后`content`非空、推理字段为结构化节点，时间轴接口返回区间数据覆盖完整，核对`model_id`与官方文档匹配，再接入主流程（对应坑3）；",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260826_170639_543249_4_0010.json中提取的S级认知，原任务类型=exp",
+    "original_source": "selfgen_20260826_170254_0010"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260826_170639_543249_4_0010.json",
+  "original_hash": "d6955ef60d14"
+}

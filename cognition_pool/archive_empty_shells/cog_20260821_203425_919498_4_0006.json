@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_203254_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于已有认知与历史坑库，给出**可直接用于自查的引擎状态文件一致性审查清单**，逐项核对即可定位矛盾",
+      "source": "selfgen_20260821_203254_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **task_count仅真实任务** | 排除系统自触发、失败重试、自动补偿任务 | 若task_count含bonus或重试次数，则失真 |",
+      "source": "selfgen_20260821_203254_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **bonus_count仅系统自触发** | 用户主动发起的任务不得计入bonus | 若bonus含人工任务，则语义混淆 |",
+      "source": "selfgen_20260821_203254_0006",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T20:34:25.954084"
+}

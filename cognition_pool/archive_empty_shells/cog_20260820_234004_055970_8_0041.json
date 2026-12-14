@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_233828_0041",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于【已有认知锚定】的核心哲学与【坑库预警】的避坑要求，设计如下引擎崩溃自动恢复机制架构方案",
+      "source": "selfgen_20260820_233828_0041",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]本方案不依赖外部守护进程，完全在引擎主进程内部利用多线程/协程与操作系统级文件锁实现状态守护",
+      "source": "selfgen_20260820_233828_0041",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **反者道之动（心跳阈值）**：内置心跳线程，当心跳时间戳停滞超过预设极值阈值（如 `A模型超时(600s) + 安全冗余(60s) = 660s`）时，由内部监控线程判定引擎崩溃，触发软中断与状态重置",
+      "source": "selfgen_20260820_233828_0041",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **弱者道之用（断点续跑）**：恢复时非 `kill -9` 式暴力重启，而是通过原子化读取状态文件，加载上一次持久化的断点，从失败的具体步骤继续执行，保留已有算力成果",
+      "source": "selfgen_20260820_233828_0041",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **万物并作，吾以观复（全量扫描）**：进程重启或恢复时，扫描状态持久化目录下的全量任务状态文件，逐个校验并对齐状态，将未完成任务重新压入队列归位",
+      "source": "selfgen_20260820_233828_0041",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:40:04.092489"
+}

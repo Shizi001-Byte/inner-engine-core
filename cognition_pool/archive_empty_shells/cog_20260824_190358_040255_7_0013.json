@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260824_190257_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]这条「核心资产备份100%合格，重要资产达标率92%，一般资产达标率75%，整体处于健康自衡状态」不能直接采信",
+      "source": "selfgen_20260824_190257_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据",
+      "duplicate_of": "cog_20260824_194452_813124_4_0014.json"
+    },
+    {
+      "text": "它目前是**缺口径、缺阈值、缺动作**的静态快照，属于“认知池只进不出”的变体",
+      "source": "selfgen_20260824_190257_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "备份合格是指“备份任务执行成功”？还是“备份可恢复”？还是“通过完整性校验”？",
+      "source": "selfgen_20260824_190257_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "是按资产数算，还是按备份任务数算？",
+      "source": "selfgen_20260824_190257_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T19:03:58.091829"
+}

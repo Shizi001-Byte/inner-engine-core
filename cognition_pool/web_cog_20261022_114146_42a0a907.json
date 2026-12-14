@@ -1,0 +1,19 @@
+{
+  "level": "L2",
+  "time": "2026-10-22T11:41:45.998000",
+  "title": "AI项目分析（9个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **cloudflare/security-audit-skill** [JavaScript]\n   A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\n\n2. **vllm-project/vllm** [Python]\n   A high-throughput and memory-efficient inference and serving engine for LLMs\n\n3. **stablyai/orca** [TypeScript]\n   Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on deskt\n\n4. **headroomlabs-ai/headroom** [Python]\n   Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same a\n\n5. **DietrichGebert/ponytail** [JavaScript]\n   Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\n\n6. **Comfy-Org/ComfyUI** [Python]\n   The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.\n\n7. **supabase/supabase** [TypeScript]\n   The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.\n\n8. **twentyhq/twenty** [TypeScript]\n   The open alternative to Salesforce, designed for AI.\n\n9. **akitaonrails/ai-memory** [Rust]\n   Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors\n\nAI项目占比: 9/12 = 75.0%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "cloudflare/security-audit-skill",
+    "vllm-project/vllm",
+    "stablyai/orca",
+    "headroomlabs-ai/headroom",
+    "DietrichGebert/ponytail",
+    "Comfy-Org/ComfyUI",
+    "supabase/supabase",
+    "twentyhq/twenty",
+    "akitaonrails/ai-memory"
+  ]
+}

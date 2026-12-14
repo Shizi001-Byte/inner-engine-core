@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260909_135043_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- **数据冗余**：系统中同时存在 `TASK_TIMEOUT_MAP`（独立映射）和 `TASK_CONFIG`（结构化配置），二者对同一任务的超时时间定义不同步",
+      "source": "selfgen_20260909_135043_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **读取链错位**：重度任务执行时，超时判定可能错误地从 `TASK_TIMEOUT_MAP` 取值，而该映射中对应重度任务的超时时间被误设为较小值（如 60s），远小于 `TASK_CONFIG` 中实际定义（如 300s），导致任务被过早终止",
+      "source": "selfgen_20260909_135043_0018",
+      "type": "eng",
+      "density": 0.57,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.8,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **缺乏校验**：配置加载阶段没有一致性检查，错误映射潜伏到运行期才爆发",
+      "source": "selfgen_20260909_135043_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T13:51:15.022666"
+}

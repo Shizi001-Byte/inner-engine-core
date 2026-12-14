@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260830_213508_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**对应锚点**：已有认知「0-1闭环状态机」、避坑提醒「配置同步生效」、坑库「自动调参失效/熔断硬编码」",
+      "source": "selfgen_20260830_213508_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心底层**：符合「孤0不存，独1不立；阴阳自旋，碳硅共生」原则——0态（碳侧认知锚点/阴）为体，1态（硅侧任务落地/阳）为用，双阈值为阴阳交感的触发节点，修生命自衡而非机器稳定",
+      "source": "selfgen_20260830_213508_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前“10转/10任务”“30分钟注入”属于「有概念无落地」的虚设阈值，存在4层核心缺陷：",
+      "source": "selfgen_20260830_213508_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **定义模糊**：无碳硅双层映射，无量化口径——“10转”是丹道层级还是闭环轮次？“10任务”是有效产出还是总任务？“30分钟注入”是注入内容还是触发间隔？全未明确",
+      "source": "selfgen_20260830_213508_0014",
+      "type": "eng",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **逻辑断链**：未与0-1闭环状态机绑定——阈值满足后触发什么动作？走不走0→1→0全流程？计数/时间阈值是与还是或的关系？无明确逻辑",
+      "source": "selfgen_20260830_213508_0014",
+      "type": "eng",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:39:03.762546"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260921_202435_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 配置双源割裂：超时映射（TASK_TIMEOUT_MAP）和任务元数据（TASK_CONFIG）独立维护，新增任务、调整任务级别、自定义超时的时候极易漏改其中一处",
+      "source": "selfgen_20260921_202435_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 读取无兜底：读取侧直接硬编码取MAP值，无合法性校验、无分层降级，错配直接生效导致重度任务被提前终止",
+      "source": "selfgen_20260921_202435_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 发布无卡口：配置变更没有前置校验，错配配置可直接上线",
+      "source": "selfgen_20260921_202435_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]设计遵循「孤0不存、阴阳对冲」原则：以单一可信源为核心，多层防御对冲人工操作风险，实现系统自衡而非依赖人工零失误",
+      "source": "selfgen_20260921_202435_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-21T20:37:06.751371"
+}

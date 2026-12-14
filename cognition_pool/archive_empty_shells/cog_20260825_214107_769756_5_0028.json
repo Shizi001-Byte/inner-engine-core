@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260825_213755_0028",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "事件触发模式的文档藏在企业级IoT技能分类下，个人开发者几乎不会关注；记忆双向同步的权限需要单独申请，大部分人只用记忆技能存用户偏好",
+      "source": "selfgen_20260825_213755_0028",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前豆包连接器的普遍用法是「单向拉取外部数据（如飞书/Notion内容）给AI」，但火山方舟轻量连接器**支持本地部署**（不用走公网代理），且自带**双向长连接通道**：",
+      "source": "selfgen_20260825_213755_0028",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T21:41:07.805732"
+}

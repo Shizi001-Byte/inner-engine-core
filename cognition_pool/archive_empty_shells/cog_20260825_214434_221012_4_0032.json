@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260825_214114_0032",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]所有能力均严格基于给定的「已有认知锚定」推导，无超出边界的假设，且均为当前行业普遍未挖掘的空白点：",
+      "source": "selfgen_20260825_214114_0032",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- **来源依据**：对应已有认知第1条「事件触发模式的文档藏在企业级IoT技能分类下，个人开发者几乎不会关注」",
+      "source": "selfgen_20260825_214114_0032",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "① 非文本物理信号直接触发：支持传感器原始信号（生理、环境、工控等）作为触发源，无需转成自然语言指令，端到端触发延迟<50ms；",
+      "source": "selfgen_20260825_214114_0032",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "② 动态对冲阈值配置：触发条件可配置为**多变量动态偏差阈值**（而非固定阈值），可接入AI自身的运行状态（推理负载、记忆一致性等）作为触发变量，实现双向联动触发；",
+      "source": "selfgen_20260825_214114_0032",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T21:44:34.257736"
+}

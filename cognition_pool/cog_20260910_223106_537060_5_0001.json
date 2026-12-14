@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260910_222635_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次问题清单采用标准化字段输出，单条问题固定字段为：`问题ID|问题分类|问题描述|违反规则来源|校验方法|严重等级`，解析失败时可按换行+分隔符切分，缺项默认标记为「待核验」",
+      "source": "selfgen_20260910_222635_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. 所有校验规则100%来自你提供的【本命锚点】【避坑提醒】【坑库预警】【已有认知锚定】，未引入外部通用规则",
+      "source": "selfgen_20260910_222635_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "2. 因未提供待校验引擎状态文件（state快照、任务流水、认知池流水）的全量明细，清单分为「通用必查矛盾库」（可直接对照状态字段核验）、「已知线索实锤问题」（匹配坑库披露的异常现象即可直接定性）两类",
+      "source": "selfgen_20260910_222635_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. 严重等级定义：P0=核心逻辑失真，立即阻断修复；P1=规则未落地，1个轮次内修复；P2=设计偏离，迭代优化",
+      "source": "selfgen_20260910_222635_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. 九维计数公式：单维度`总count = 真实任务数task_count + 系统自触发bonus数bonus_count`；task_count仅统计碳基/业务发起的真实任务，bonus_count仅统计硅基系统自发动作，禁止口径混同",
+      "source": "selfgen_20260910_222635_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-10T22:31:06.550269"
+}

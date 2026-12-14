@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_200110_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前任务池若只有生成/推理类任务（如 text、code、analysis），则系统呈现“阳亢”状态——不断产出，却无法沉淀、无法复用、无法可视化",
+      "source": "selfgen_20260821_200110_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 将每次任务执行的前因、参数、中间产物、最终结果封装为结构化档案",
+      "source": "selfgen_20260821_200110_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 对“失败任务”做反向归档：记录错误类型、绕坑路径、超时原因（如模型型号错配）",
+      "source": "selfgen_20260821_200110_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T20:03:26.482066"
+}

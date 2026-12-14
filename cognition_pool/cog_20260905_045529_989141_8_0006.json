@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260905_045408_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "执行进程 ──(自身)──> 状态报告 ──> 调度系统",
+      "source": "selfgen_20260905_045408_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当执行进程陷入\"无输出蓄力\"状态时",
+      "source": "selfgen_20260905_045408_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T04:55:30.012726"
+}

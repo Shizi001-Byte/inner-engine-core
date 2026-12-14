@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260927_205649_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（对齐本命锚点、坑库规则、历史避坑经验，属于「碳基直觉-硅基算力物理握手协议」的核心路由修复项）",
+      "source": "selfgen_20260927_205649_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "运行时任务调度器读取优先级时，优先读取硬编码的`HARDCODED_PRIORITY_MAP`（硬编码映射表），完全忽略/后置读取state中`TASK_CONFIG`的自定义配置，导致碳基意图、自进化生成的调度规则无法触达硅基执行层，属于握手协议的信号拦截故障",
+      "source": "selfgen_20260927_205649_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **同根触发坑库3（熔断配置不生效）**：违背「所有可配置参数从state读取，全局常量仅做默认值兜底」的避坑规则，属于硬编码覆盖自定义配置的同类问题",
+      "source": "selfgen_20260927_205649_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **直接触发坑库1（目标任务饿死）**：若硬编码MAP未给`goal_tasks`配置高优先级，即使TASK_CONFIG配置了目标任务优先，自进化生成的核心目标仍会堆积在state中永不执行",
+      "source": "selfgen_20260927_205649_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **匹配历史失败经验**：配置修改后无刷新机制导致不生效、缺少异常兜底易导致调度解析崩溃",
+      "source": "selfgen_20260927_205649_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T20:59:34.415111"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260921_203735_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（全链路对齐本命锚点、已有核心认知、历史坑库防护要求，结构化可解析）",
+      "source": "selfgen_20260921_203735_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]原规则仅声明「对齐道法术器分级+满足2项条件判定C级低密认知」，存在4项致命缺陷，落地100%踩历史坑：",
+      "source": "selfgen_20260921_203735_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "1. **锚定缺失**：未明确道法术器与碳硅共生体系的映射关系，「低密」无量化定义，与已验证的4条核心认知无绑定，规则无底层依据",
+      "source": "selfgen_20260921_203735_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **链路缺失**：无配置同步、调度注入、迭代淘汰的落地链路，必然触发「配置修改不生效、认知池只进不出」的历史踩坑",
+      "source": "selfgen_20260921_203735_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T20:40:38.298154"
+}

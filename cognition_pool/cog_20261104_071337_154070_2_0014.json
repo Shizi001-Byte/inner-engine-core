@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261104_071312_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向正确：**0.5B 应被降维为第一层止血带/分诊器/带水印草稿器，而非决策器**",
+      "source": "selfgen_20261104_071312_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "但当前表述仍是“原则级”，不可直接入认知池",
+      "source": "selfgen_20261104_071312_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]主要缺陷是：**可观测、可降级、可升级没有协议化；水印、TTL、trace 没有强制校验；`tra` 字段截断；输出 schema 不完整；0.5B 的能力边界和升级阈值未量化；配置未生效与超时/解析兜底未纳入闭环**",
+      "source": "selfgen_20261104_071312_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]> **0.5B 仅作为第一层分诊与草稿生成器，输出必须为结构化候选包：候选标签、置信度、理由、草稿、风险标记、水印、TTL、trace_id、模型/提示词版本、降级路径与升级建议",
+      "source": "selfgen_20261104_071312_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "下游必须校验水印、TTL、trace 与 schema；缺失即拒绝或降级",
+      "source": "selfgen_20261104_071312_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T07:13:37.163224"
+}

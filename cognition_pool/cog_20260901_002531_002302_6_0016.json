@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260901_002246_0016",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "【输出格式说明】（对应避坑要求，结构化可解析，异常时触发兜底模块）",
+      "source": "selfgen_20260901_002246_0016",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次输出采用模块化结构，各模块用【模块名称】标识，嵌套层级用“-”“  -”区分，解析层可按模块名直接提取内容；若解析失败，直接读取【七、异常兜底结论】模块",
+      "source": "selfgen_20260901_002246_0016",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 价值密度：无独立核心观点，仅为高阶认知的附属碎片/重复表述/临时备忘",
+      "source": "selfgen_20260901_002246_0016",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 调度参与度：近30天未进入任务调度池，未参与认知蒸馏",
+      "source": "selfgen_20260901_002246_0016",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T00:25:31.027593"
+}

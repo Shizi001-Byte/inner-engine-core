@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261105_033109_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "“坑库发现”字段当前为空，以下按避坑提醒中的两条历史失败作为坑库输入，给出可落地方案：",
+      "source": "selfgen_20261105_033109_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 坑1：API 调用超时，任务未在规定时间内返回",
+      "source": "selfgen_20261105_033109_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 坑2：返回内容格式不符合预期，解析失败",
+      "source": "selfgen_20261105_033109_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "设计原则映射：**调用层与解析层双防线（孤0不存，独1不立）**；**超时预算与格式校验闭环自衡（修生命自衡）**",
+      "source": "selfgen_20261105_033109_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "└─ 统一 LLM 调用封装 llm_call()",
+      "source": "selfgen_20261105_033109_0010",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-05T03:32:10.959912"
+}

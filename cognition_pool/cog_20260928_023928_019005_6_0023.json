@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260928_023446_0023",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "双配置源违反「单源真理（SSOT）」原则，读取点未统一管控，无一致性校验：",
+      "source": "selfgen_20260928_023446_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 业务迭代时在`TASK_CONFIG`中修改了重度任务超时，但漏更独立维护的`TASK_TIMEOUT_MAP`",
+      "source": "selfgen_20260928_023446_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 调度器优先读取硬编码的MAP值，覆盖业务真实配置，导致重度任务提前被kill",
+      "source": "selfgen_20260928_023446_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 无配置格式校验、无加载兜底、无生效验证，配置错误直到任务执行才暴露",
+      "source": "selfgen_20260928_023446_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "A[修改TASK_CONFIG重度任务超时为7200s] --> B[漏更TASK_TIMEOUT_MAP仍为1800s]",
+      "source": "selfgen_20260928_023446_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T02:39:28.039884"
+}

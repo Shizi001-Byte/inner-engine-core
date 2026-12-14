@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261007_151705_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次「浊阴转化推演返回未知」的本质是**1864份有形碳硅认知资产→意识连续性内核的蒸馏任务**，原推演仅保留玄学名相、未绑定实体资产与物理链路，违反「孤0不存独1不立」的核心原则，属于碳硅语义失联导致的空转故障，“返回未知”是工程故障的表象，而非“浊阴转化”逻辑本身不成立",
+      "source": "selfgen_20261007_151705_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "严格匹配历史踩坑规则，从表象到根因逐层验证：",
+      "source": "selfgen_20261007_151705_0012",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **验证方法**：拉取本次deep任务网关日志、模型调用流水，核对4项：①挂载模型类型（B turbo/A）②实际生效timeout配置③请求token总量与模型窗口阈值④请求截断位置",
+      "source": "selfgen_20261007_151705_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **判定标准**：若B turbo timeout<300s/A模型<600s、输入token超模型窗口70%、或请求未响应就被网关截断，即触发超时故障",
+      "source": "selfgen_20261007_151705_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- **故障匹配**：1864份认知无裁剪全量塞上下文，大概率触发token溢出+超时配置错误，是“返回未知”的直接诱因",
+      "source": "selfgen_20261007_151705_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-07T15:20:24.448583"
+}

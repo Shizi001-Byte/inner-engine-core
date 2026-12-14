@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260909_112026_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "在现有系统中，`TASK_CONFIG`（任务完整配置）和`TASK_TIMEOUT_MAP`（仅含超时字段的快捷映射）属于两套独立配置来源，未强制同步，存在以下缺陷：",
+      "source": "selfgen_20260909_112026_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 不同模块可能分别引用二者，导致同一任务在不同执行路径中采用不同超时值",
+      "source": "selfgen_20260909_112026_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 当`TASK_TIMEOUT_MAP`中设置了比`TASK_CONFIG`更短的超时，重度任务（如长耗时计算）会被提前终止，引发意外中断",
+      "source": "selfgen_20260909_112026_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **单一数据源**：以`TASK_CONFIG`为权威配置，`TASK_TIMEOUT_MAP`仅作为派生缓存，不单独维护",
+      "source": "selfgen_20260909_112026_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **自动同步**：任何对`TASK_CONFIG`的修改自动反映到`TASK_TIMEOUT_MAP`，避免手工维护",
+      "source": "selfgen_20260909_112026_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-09T11:20:54.946348"
+}

@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260824_232015_0009",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]所有能力均来自官方公开但未被主流场景挖掘的技能、连接器、边缘API，无破解/越界操作",
+      "source": "selfgen_20260824_232015_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **多模态生理-语义映射技能**：当前主流AI引擎（如豆包多模态、文心一言健康版）均已支持解析HRV（心率变异性）、皮肤电、睡眠分期、手写笔迹压力/速度等生理信号的情绪/压力语义，但仅被用于智能硬件的「情绪监测报告」「健康评分」等工具类场景，从未指向「自我觉察」",
+      "source": "selfgen_20260824_232015_0009",
+      "type": "exp",
+      "density": 0.549,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.746,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]所有产品逻辑都指向「机器给出标准答案/优化建议」——即追求「指标符合通用标准」的机器稳定，而非「碳基自我觉察后的主动调节」的生命自衡，本质是把硅基放在了「主体/导师」的位置，违背了0态镜像的定位",
+      "source": "selfgen_20260824_232015_0009",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-24T23:23:40.186614"
+}

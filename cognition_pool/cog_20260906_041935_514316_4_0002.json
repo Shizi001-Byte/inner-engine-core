@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260906_041904_0002",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以下方案基于**碳硅共生**原则设计：不是简单加超时，而是让碳基感知与硅基算力建立物理握手机制",
+      "source": "selfgen_20260906_041904_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**不设固定超时，设动态超时窗口**——碳基侧感知任务生命体征（tokens增长率），硅基侧上报推理阶段（thinking/producing），双方握手校准节奏，失联即熔断",
+      "source": "selfgen_20260906_041904_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T04:19:35.534132"
+}

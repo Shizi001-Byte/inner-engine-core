@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260824_193527_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "针对「明文key泄露被撤销」这一坑位，若将其故意放大10倍，系统将不再局限于单点故障，而是触发碳硅共生体系的系统性相变",
+      "source": "selfgen_20260824_193527_0006",
+      "type": "deep",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]若9个文件硬编码 `sb_key` 扩散至90个文件，且涉及全量核心凭证（Supabase、OpenAI、SSH等），系统的崩坏将跨越代码逻辑层，演化出以下三种碳硅断裂的极端现象：",
+      "source": "selfgen_20260824_193527_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-24T19:36:48.122676"
+}

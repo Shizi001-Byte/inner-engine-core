@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260926_031745_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "严格锚定本命法则、已知坑点与已验证结论，全链路遵循工程化校验规则，避免重蹈「配置不生效、空转无进化、认知静态化」覆辙",
+      "source": "selfgen_20260926_031745_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 坑库匹配：直接对应「引擎空转」故障——17转快速迭代但全是同质化套话、行为与0转无差异；同时关联「配置不生效」「API超时」「认知池只进不出」已知风险",
+      "source": "selfgen_20260926_031745_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. 认知匹配：违背「有生于无」规律——碳基的静默酝酿、直觉碰撞是从「无」中生发出有效解法的前置阶段，硅基完全不认可该阶段的做功价值",
+      "source": "selfgen_20260926_031745_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-26T03:20:54.735495"
+}

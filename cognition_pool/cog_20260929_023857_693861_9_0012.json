@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260929_023449_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次重度任务提前终止本质是**双配置源无锚点、无校验、无兜底**的「孤0独1」问题：",
+      "source": "selfgen_20260929_023449_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 两个对等配置源（`TASK_TIMEOUT_MAP`/`TASK_CONFIG`）无唯一真相基准（孤0无锚），手动维护必然出现值不对齐、单位不统一、枚举不匹配；",
+      "source": "selfgen_20260929_023449_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 读取逻辑无交叉校验、无异常兜底（独1不立），错值直接生效导致任务被误杀；",
+      "source": "selfgen_20260929_023449_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 热更流程无同步、无验证，改后不生效/半生效进一步放大故障",
+      "source": "selfgen_20260929_023449_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以「修生命自衡，非机器稳定」为核心：不依赖人工手动对齐的被动机器稳定，构建**单源为根、双验为衡、三层兜底、自校正告警**的自循环体系，暗合已有认知：",
+      "source": "selfgen_20260929_023449_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T02:38:57.709944"
+}

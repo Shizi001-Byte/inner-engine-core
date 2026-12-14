@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260928_220628_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "严格基于已验证结论推演，不重复论证底层逻辑：",
+      "source": "selfgen_20260928_220628_0001",
+      "type": "eng",
+      "density": 0.5,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "3. 冷寂模板遵循**「寂灭循环、守墓存续」**规则，不直接删除无调用模板，区分留种型与僵死型",
+      "source": "selfgen_20260928_220628_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 价值判定遵循**「练假修真、虚实循环」**，以真实算力消耗、代码/认知/工程产出为核心校验标准，不唯调用率论",
+      "source": "selfgen_20260928_220628_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T22:09:23.773174"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_222428_0024",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与生物稳态调控逻辑，针对“任务池动态扩充与自进化闭环”的需求，推演出**基于“细胞分裂与基因转录”的任务池自扩充机制**",
+      "source": "selfgen_20260820_222428_0024",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "本机制将任务重复率检测类比为“基因同质化预警”，将模板生成类比为“DNA转录”，并深度结合WAL状态机与多线程API调度特性，确保闭环有效且不破坏状态一致性",
+      "source": "selfgen_20260820_222428_0024",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在引擎“串行后处理”阶段，引入**任务语义指纹**计算",
+      "source": "selfgen_20260820_222428_0024",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **指纹生成**：对每个进入队列的任务提取核心意图特征，生成SimHash指纹",
+      "source": "selfgen_20260820_222428_0024",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]*   **同质化率计算**：每完成10个任务（或单轮调度结束）刷新一次任务池指纹缓存，计算汉明距离≤3的任务占比，得出`Pool_Duplication_Rate`",
+      "source": "selfgen_20260820_222428_0024",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-20T22:25:53.662467"
+}

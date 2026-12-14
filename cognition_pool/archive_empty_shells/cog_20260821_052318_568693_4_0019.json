@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260821_052004_0019",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "1. **底层逻辑**：以「反者道之动」为核心法则——即**显性正向维度的积累必然触发隐性反向维度的校准，二者互构生成新的系统状态**，核心目标是破解「字面确定性-语义不确定性」的认知张力，避免字面认知陷阱",
+      "source": "selfgen_20260821_052004_0019",
+      "type": "exp",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "2. **架构基础**：基于「资源池-范式引擎-任务调度」三层方舟架构，初始锚定历史避坑规则（如B模型turbo设300s超时、A模型设600s超时）",
+      "source": "selfgen_20260821_052004_0019",
+      "type": "exp",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "3. **待验证回路**：将「消耗→产出→反哺→更多消耗」的正反馈回路，具象为嵌套「反者道之动」校验逻辑的三层增强环，结合复杂系统理论分析其自进化的指数增长规律、临界点与稳态",
+      "source": "selfgen_20260821_052004_0019",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "三层环与方舟架构一一对应，每层均为独立的「消耗-产出-反哺」小循环，且内嵌**反向校验节点**（反者道之动的落地载体），三层嵌套形成耦合超循环：",
+      "source": "selfgen_20260821_052004_0019",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **消耗**：原始语料、标注算力、基础标注规则、初始避坑规则（如模型超时配置）",
+      "source": "selfgen_20260821_052004_0019",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T05:23:18.600731"
+}

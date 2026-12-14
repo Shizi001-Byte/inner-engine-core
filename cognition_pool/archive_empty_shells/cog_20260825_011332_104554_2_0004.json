@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260825_011042_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]当前官方技能库的所有能力均预设为「AI服务用户的工具」，从未被反向用于「AI对自身认知资产的巡检、校准、阈值标定」——相当于人有了尺子，但从来不用来量自己的身体",
+      "source": "selfgen_20260825_011042_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- **未用场景**：自衡巡检周期触发器",
+      "source": "selfgen_20260825_011042_0004",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "替代人工抽检的静态快照模式，按「日级全量巡检、小时级核心资产抽检」的周期，自动触发AI对自身认知资产的盘库、校验、自衡动作",
+      "source": "selfgen_20260825_011042_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **避坑适配**：预设任务超时阈值，B模型turbo设300s，A模型设600s，预留10%缓冲时间避免超时",
+      "source": "selfgen_20260825_011042_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- **未用场景**：认知资产口径动态校准",
+      "source": "selfgen_20260825_011042_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T01:13:32.136253"
+}

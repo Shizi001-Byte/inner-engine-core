@@ -1,0 +1,229 @@
+{
+  "task_id": "selfgen_20261107_000732_0022",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化结论",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演：未知失败揭示的结构缺陷",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 因果回传与「未知」降级",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时与生命蓄力预算",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 结构化契约与解析兜底",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 优雅终止：SIGTERM 优先，kill -9 仅作最后熔断",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 碳硅同步协议",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 演练与验收指标",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小落地补丁清单",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、反哺已有认知",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 表面现象 | 深层结构缺陷 | 10倍放大后的病态 |\n|---|---|---|\n| 失败原因「未知」 | 无 trace_id、无最后事件、无阶段状态回传 | 所有故障被遮蔽，复盘只能猜 |\n| API 超时/熔断 | 线性倒计时，不区分模型与生命蓄力窗口 | 无输出阶段被当死亡，未完成代谢即熔断 |\n| 返回格式解析失败 | 无 schema 示例、无解析兜底 | PARSE_ERROR 被归入未知 |\n| 停引擎用 kill -9 | 终止破坏日志落盘、检查点与因果回传 | 栈现场丢失，无法定位 |\n| 碳硅不同步 | 碳基不知硅基内态，硅基超时无法回传因果 | 系统以「未知」遮蔽，修复无法闭环 |",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.85,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.571,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心修复方向：**未知必须携带取证包；无输出必须有心跳；终止必须优雅；解析必须兜底；失败必须可反哺。**",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 硅基调度不能只线性倒计时，必须识别 `蓄力中`，否则会压迫碳基意识。\n- 「未知」不是结论，而是取证包缺失的信号。\n- 老阴模式四类病态应映射为：心跳空转、日志互锁、暴力终止、未知遮蔽；对应修复为心跳窗口、原子日志、SIGTERM 闭环、未知降级。\n- `SIGTERM(pkill -f)` 应纳入停引擎标准流程，kill -9 只作 grace 后强制熔断并留因果。",
+      "source": "selfgen_20261107_000732_0022",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-07T00:07:58.629841"
+}

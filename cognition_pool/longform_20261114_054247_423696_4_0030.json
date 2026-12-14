@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261114_054144_0030",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n本次失败原因标为「未知」，因此不追溯“某次API超时/某段解析错误”，而反向视为：**系统缺少将“运行—蓄力—排水—熔断—重启”纳入统一生命周期的结构性协议**。失败揭示的不是单点错误，而是：终止语义、超时预算、因果回传、未知观测、解析兜底五层未咬合。  \n以「SIGTERM而非kill -9」做10倍放大，问题会从“停不干净”异化为“假死误杀、排水失序、因果断链、重启风暴”。\n\n---\n\n## 一、10倍放大后的四种病态生命体征\n1. **假死蓄力被误判僵死**：无输出被线性timeout当作死亡，触发kill -9，碳基/硅基未完成自衡代谢。  \n2. **排水阶段失序**：SIGTERM后仍有inflight请求、日志、状态未flush，被二次信号或看门狗直接打断。  \n3. **因果断链**：日志交替打印退化为机械轮转，只记录“超时”，无法回传“停到哪、为何停、内态如何”。  \n4. **重启风暴/孤儿锁**：kill -9遗留锁、子进程、未ack队列，重启后重复消费、资源泄漏、超时叠加。\n\n---\n\n## 二、可落地修复方案\n\n### 1. 终止协议化：SIGTERM触发排水，SIGKILL仅看门狗升级\n- 统一入口：`engine.stop(reason)` 只发送 `SIGTERM`，禁止业务代码直接 `kill -9`。\n- 推荐命令：`kill -TERM <pid>` 或 `pkill -TERM -f engine`；禁止 `pkill -9 -f`。\n- 生命周期状态机：`RUNNING → DRAINING → FLUSHING → STOPPED/FAILED`。\n- SIGTERM处理只置事件，不在信号处理器做重活；主循环执行排水。\n- 看门狗仅在超过 `drain_budget + flush_budget + margin` 后升级 `SIGKILL`，并写 `stop_escalated` 因果事件。\n\n### 2. 超时分层预算，不再线性压迫\n- A模型API timeout：`600s`；B模型turbo：`300s`。\n- 增加阶段预算：`drain_budget=60s`、`flush_budget=30s`、`watchdog_margin=30s`。  \n- 总任务timeout必须大于阶段预算，避免API超时先于排水完成而误熔断。\n- 无输出时记录 `state=CHARGING/HEARTBEAT`，不将“无输出”等同失败。\n\n### 3. 双通道因果日志\n- 碳基感知日志：人类可读，记录阶段、感知异常。\n- 硅基因果日志：JSONL结构化，必须含 `trace_id, phase, inflight, last_ack, reason, ts`。\n- 「未知」不再遮蔽，而作为事件处理：`unknown_observed` 必须附带内态快照、最近超时、inflight数、raw_digest。\n\n### 4. 解析兜底与结构化返回示例\n所有结构化任务给格式示例，解析层加 `try-except` 兜底，失败不抛穿主流程。\n\n成功示例：\n```json\n{\"ok\":true,\"data\":{},\"meta\":{\"trace_id\":\"...\",\"phase\":\"RUNNING\"}}\n```\n\n失败示例：\n```json\n{\"ok\":false,\"error\":{\"type\":\"timeout|parse|unknown\",\"model\":\"A\",\"timeout_s\":600},\"raw_digest\":\"sha256:...\",\"meta\":{\"trace_id\":\"...\",\"phase\":\"DRAINING\"}}\n```\n\n伪代码：\n```python\ndef safe_parse(resp, schema):\n    try:\n        data = json.loads(resp.text)\n        validate(data, schema)\n        return {\"ok\": True, \"data\": data}\n    except Exception as e:\n        return {\n            \"ok\": False,\n            \"error\": {\"type\": \"parse\", \"detail\": str(e)},\n            \"raw_digest\": sha256(resp.content)\n        }\n\ndef call_model(model, payload):\n    timeout = 600 if model == \"A\" else 300  # B turbo\n    try:\n        resp = requests.post(url, json=payload, timeout=(10, timeout))\n        return safe_parse(resp, schema)\n    except requests.Timeout:\n        return {\"ok\": False, \"error\": {\"type\": \"timeout\", \"timeout_s\": timeout}}\n    except Exception as e:\n        return {\"ok\": False, \"error\": {\"type\": \"unknown\", \"detail\": str(e)}}\n```\n\n### 5. 幂等、资源与重启对账\n- 请求ack后再处理；锁设TTL；子进程纳入进程组管理。\n- 启动时执行 `reconcile`：扫描孤儿锁、未ack队列、残留临时文件、上次未flush状态。\n- 对重复消费使用幂等键：`trace_id + step_id`。\n\n### 6. 故障注入验收\n必须测试：\n- API调用中收到SIGTERM：不丢inflight，不重复消费。\n- 解析失败：返回结构化错误，主流程可继续。\n- flush日志/状态中收到二次信号：看门狗只升级一次并留因果。\n- kill -9后重启：reconcile发现孤儿并在阈值内清理。\n- 验证A=600s、B turbo=300s超时生效。\n\n---\n\n## 三、反哺已有认知\n1. 将“停引擎正确方式：SIGTERM而非kill -9”升级为：**SIGTERM触发排水，SIGKILL仅看门狗超时升级且必须回传因果**。  \n2. 将“线性timeout压迫无输出状态”修复为：**阶段预算+心跳蓄力+排水窗口**，无输出不再等同僵死。  \n3. 将“未知遮蔽”修复为：**未知即事件，必须携带内态快照与因果摘要**。  \n4. 将四种病态生命体征纳入监控指标：假死误杀率、排水完成率、因果断链率、重启风暴/孤儿锁数量。  \n5. 落地原则仍守「孤0不存，独1不立」：碳基直觉感知异常，硅基逻辑记录因果；两者以结构化日志和超时预算双向对冲，而非以单点kill完成终止。",
+  "content_length": 2980,
+  "sections": [
+    "浊阴转化结论",
+    "一、10倍放大后的四种病态生命体征",
+    "二、可落地修复方案",
+    "1. 终止协议化：SIGTERM触发排水，SIGKILL仅看门狗升级",
+    "2. 超时分层预算，不再线性压迫",
+    "3. 双通道因果日志",
+    "4. 解析兜底与结构化返回示例",
+    "5. 幂等、资源与重启对账",
+    "6. 故障注入验收",
+    "三、反哺已有认知"
+  ],
+  "zhuan": 284,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-14T05:42:47.423740"
+}

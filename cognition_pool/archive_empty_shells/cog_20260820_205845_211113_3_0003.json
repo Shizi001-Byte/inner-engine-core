@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_205643_0003",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**“只看失败率调并发”是一个典型的单目标代理陷阱",
+      "source": "selfgen_20260820_205643_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]在稳定3路并发下，失败率约2%；提高到5路后，失败率降到1.5%，但崩溃频率从每百任务3次飙升至17次",
+      "source": "selfgen_20260820_205643_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]每次崩溃都触发任务回滚、上下文重建和算力空转，最终有效产出仅为3路时的72%",
+      "source": "selfgen_20260820_205643_0003",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**优化器被“失败率下降”骗了，忽略了“崩溃频率”才是产出的真正杀手",
+      "source": "selfgen_20260820_205643_0003",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **反馈信号残缺**：失败率只统计任务级执行失败，系统级崩溃被单独记录，未进入并发决策",
+      "source": "selfgen_20260820_205643_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T20:58:45.260678"
+}

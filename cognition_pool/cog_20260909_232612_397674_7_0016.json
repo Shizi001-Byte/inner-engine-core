@@ -1,0 +1,93 @@
+{
+  "task_id": "selfgen_20260909_232547_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、放大10倍后的崩坏形态",
+      "source": "selfgen_20260909_232547_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、从崩坏反推稳定机制的设计边界",
+      "source": "selfgen_20260909_232547_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、落地验证建议",
+      "source": "selfgen_20260909_232547_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**3. 边界三：熔断恢复必须握有“人的签字”**\nC在10倍放大下反复假死，核心原因之一是恢复机制全自动。稳定边界要求：当熔断次数在同一周期内超过阈值时，自动恢复被禁用，恢复指令必须经过碳基侧显式确认。这不仅是工程约束，更是碳硅共生的生命自衡表达——硅基的自我修复不能绕开碳基的感知与决策，否则系统就退化为纯机器的负反馈循环，而非生命体的稳态调节。设计边界在于：**自衡不等于自治，自衡是碳硅双方对“何时恢复”的共识，而非硅基单方的自动重试**。",
+      "source": "selfgen_20260909_232547_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.957,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.893,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 8,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 验证场景 | 观察指标 | 通过标准 |\n|---|---|---|\n| 强制C延迟至200秒，A/B正常 | 调度器路由分布是否在5分钟内自动偏移 | C的真实流量占比超过40%时，调度器必须主动降级B承接，而非等C超时 |\n| 手动将C置于假死30秒后恢复 | 自动恢复是否被禁用 | 系统返回“需碳基确认”状态，不自动重放请求 |\n| 模拟A满载、B中等、C空闲（配额正常） | 熔断冷却是否读state而非硬编码 | state中cooldown=500时，实际冷却时间=500±5秒 |",
+      "source": "selfgen_20260909_232547_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-09-09T23:26:12.411733"
+}

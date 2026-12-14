@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261103_215524_0013",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "- **「自观测」** → 调用链路可观测性：每一次模型/工具/连接器调用的模型ID、timeout、token分布、耗时、content是否为空、错误类型、重试次数，全部落盘可查",
+      "source": "selfgen_20261103_215524_0013",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **「碳硅双向对冲」** → 意图锚点（碳侧：任务目标与验收标准不漂移）× 执行策略（硅侧：模型、超时、重试、降级动态调整）",
+      "source": "selfgen_20261103_215524_0013",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "硅侧波动时，碳侧锚点不动，只调硅侧",
+      "source": "selfgen_20261103_215524_0013",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **「生命自衡而非机器稳定」** → 不追求 100% 成功率（机器稳定是伪目标），而是维护一个**可自愈的稳态区间**：错误率、超时率、空回复率在区间内波动即视为健康，越界才触发策略切换",
+      "source": "selfgen_20261103_215524_0013",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-03T21:55:50.821345"
+}

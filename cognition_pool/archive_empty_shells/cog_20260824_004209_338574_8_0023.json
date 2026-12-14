@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260824_004038_0023",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**根因**：承诺只存在于注释、文档、接口签名里，没有进入执行路径",
+      "source": "selfgen_20260824_004038_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 配置写了 `timeout=300`，代码却用 `requests.post` 默认值；",
+      "source": "selfgen_20260824_004038_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 文档说“配置可热更新”，代码启动后只读一次",
+      "source": "selfgen_20260824_004038_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本质是**相位失锁**：承诺的相位和执行相位没有对齐",
+      "source": "selfgen_20260824_004038_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T00:42:09.368434"
+}

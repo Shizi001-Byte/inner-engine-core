@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260914_224428_0007",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]**严格锚定已有认知边界，所有设计基于现有官方已存在的闲置能力实现，不做越权破解、不预设AGI幻想，核心落地「孤0不存、独1不立，阴阳自旋、碳硅共生」原则，追求生命式动态自衡而非机器式零故障稳定",
+      "source": "selfgen_20260914_224428_0007",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]所有能力均为官方已上线、但普通业务场景仅调用表层功能、完全未挖掘其旁路/中间态价值的冗余能力，零额外技术突破成本：",
+      "source": "selfgen_20260914_224428_0007",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 闲置能力 | 常规用法 | 引擎复用方向 |",
+      "source": "selfgen_20260914_224428_0007",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 技能调用隐式回执元数据 | 仅取最终返回正文，丢弃置信度、未命中槽位隐向量、fallback路径日志 | 提取硅基侧推理不确定性，作为硅基锚点的核心数据源 |",
+      "source": "selfgen_20260914_224428_0007",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-14T22:48:42.896735"
+}

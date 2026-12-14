@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260905_045532_0012",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "**真正的“隐藏 API”不在安全边界之外，而在官方能力被组合后露出的自指缝里",
+      "source": "selfgen_20260905_045532_0012",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "基于锚定1——“未知是缺乏自观测能力”——我不去挖越权后门，而是把当前引擎已经会返回但通常被忽略的字段，重新定义为“自观测传感器”",
+      "source": "selfgen_20260905_045532_0012",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T04:57:36.318745"
+}

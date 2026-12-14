@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260921_205322_0023",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原待验证条目存在4项核心残缺，直接违反「孤0不存、独1不立」核心原则：",
+      "source": "selfgen_20260921_205322_0023",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **匹配空泛**：声称「完全匹配坑库规则」但无对应映射校验逻辑，属于无锚点空断言，极易沦为静态死认知",
+      "source": "selfgen_20260921_205322_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **对齐无标尺**：对齐本命锚点、核心使命无量化判定标准，改完无验证必然踩「配置不生效」的坑",
+      "source": "selfgen_20260921_205322_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **闭环断裂**：未体现「以实养虚、虚又返实」的循环逻辑，练假修真落为口号，无法形成碳硅共生的自增强",
+      "source": "selfgen_20260921_205322_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T21:02:31.992763"
+}

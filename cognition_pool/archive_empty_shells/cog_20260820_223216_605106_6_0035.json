@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_223136_0035",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**基建脚本不是临时查询，是生产代码",
+      "source": "selfgen_20260820_223136_0035",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "“简化版 SQL”的典型表现是：能跑就行、省列名、省 WHERE、依赖数据库隐式规则",
+      "source": "selfgen_20260820_223136_0035",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这类脚本一旦遇到表结构变更、列顺序调整、字段类型变化，就会产生**列不匹配**，且错误往往到下游数据聚合/清洗/路由阶段才暴露，修复成本极高",
+      "source": "selfgen_20260820_223136_0035",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在方舟效能引擎中，基建脚本属于“下游本地串行后处理”的高风险环节：",
+      "source": "selfgen_20260820_223136_0035",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**上游 API 多线程吞吐再高，下游一个列不匹配的脚本就能让整体效能归零",
+      "source": "selfgen_20260820_223136_0035",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-20T22:32:16.647723"
+}

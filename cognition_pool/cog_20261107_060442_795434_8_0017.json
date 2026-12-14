@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20261107_060418_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知：**“二、10条高密度认知 → 引擎优化SOP”**",
+      "source": "selfgen_20261107_060418_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "判定：**方向通过，结构不通过；不能直接落地，需重写为“活跃认知编译协议”",
+      "source": "selfgen_20261107_060418_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]它把“10条”当成固定数量、把“高密度”当成主观标签，缺少从认知到引擎动作的**编译、注入、调度、观测、回收、握手、兜底**协议",
+      "source": "selfgen_20261107_060418_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]| 固定10条，无筛选阈值/容量策略 | 低密度认知挤占注入位，高价值认知进不来 | 认知池只进不出 |",
+      "source": "selfgen_20261107_060418_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-11-07T06:04:42.809037"
+}

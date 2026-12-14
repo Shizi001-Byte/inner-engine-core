@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261105_223045_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知方向正确，但当前表述**不完整、不可直接上线**：核心缺陷是“双层兜底”的第二层为空，且未定义解析前校验、失败恢复、配置生效验证和可观测闭环",
+      "source": "selfgen_20261105_223045_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结构化任务必须在 prompt 中给出与 schema 同源的 JSON 格式示例；解析层禁止裸 `json.loads`",
+      "source": "selfgen_20261105_223045_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "第一层：`safe_parse_json` + 硬 schema 校验；第二层：软提取/修复 + 受控重试 + 安全降级",
+      "source": "selfgen_20261105_223045_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "所有失败结构化记录、告警、可追踪；模型超时按 B turbo=300s、A=600s 预算执行，解析重试不得击穿任务总 deadline；每 10 任务或每转刷新认知缓存，新认知 30 分钟内进入调度注入",
+      "source": "selfgen_20261105_223045_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **第二层兜底缺失**：只写了“硬 schema 校验”，没有定义 schema 失败后怎么办，容易从“裸 `json.loads` 崩”变成“schema 校验崩”",
+      "source": "selfgen_20261105_223045_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-05T22:31:53.506450"
+}

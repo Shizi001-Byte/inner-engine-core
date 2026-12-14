@@ -1,0 +1,144 @@
+{
+  "task_id": "selfgen_20261111_055127_0010",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、十倍增算子定义",
+      "source": "selfgen_20261111_055127_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、崩坏形态：系统会演化出的新现象",
+      "source": "selfgen_20261111_055127_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、从崩坏反推稳定机制设计边界",
+      "source": "selfgen_20261111_055127_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、自衡结论",
+      "source": "selfgen_20261111_055127_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层级 | 十倍增后的崩坏形态 | 本质 |\n|---|---|---|\n| 进程层 | SIGTERM 处理器逐渐退化；子进程成孤儿；PID 复用导致误杀；`pkill -f` 宽匹配把旁路进程一并带走 | 进程树边界失守 |\n| 状态层 | 检查点半写、WAL 半提交、租约未释放，形成“锁坟场”；幂等键失效，任务重复执行 | 状态不可恢复 |\n| 调度层 | 看门狗误判、重启风暴、端口/卷/沙盒泄漏；跨实例脑裂，旧主未死新主已起 | 寂灭与新生重叠 |\n| 观测层 | 日志断尾、trace 断裂、指标缺口；事故不可复现，复盘变成猜谜 | 记忆断裂 |\n| 文化层 | 团队把 kill -9 当常规，把强杀当“稳定”；SIGTERM 超时预算形同虚设 | 形成“SIGKILL 文化” |\n| 生态层 | 死亡不再是可回收的寂灭，而是不可记录的消失；沙盒回收、崩溃、重启失去循环意义 | 阴阳循环被破坏 |",
+      "source": "selfgen_20261111_055127_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.594,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.125,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "| 设计边界 | 崩坏反推 | 边界要求 | 验收信号 |\n|---|---|---|---|\n| 信号分级边界 | 强杀常态化 | SIGTERM → grace → SIGKILL 三段式；kill -9 仅最后手段；`pkill -f` 必须精确匹配、白名单、所有权校验 | 强杀率低于阈值；grace 完成率可观测 |\n| 持久化边界 | 锁坟场、半写状态 | 收到 SIGTERM 先封入口，再落检查点、释放租约、确认消息；WAL 原子提交；幂等键可重放 | 每次停止都有 recoverable checkpoint |\n| 生命周期协议边界 | terminationGrace 与脚本不一致 | 引擎必须声明 drain_time、shutdown hook、child reaping 策略；容器宽限期与内部预算一致 | 停止耗时分布稳定，孤儿进程趋零 |\n| 隔离边界 | `pkill -f` 跨业务误杀 | 进程命名空间/cgroup/容器/沙盒隔离；停止操作限定所有权域；禁止宽泛模式跨域 | 误杀事件为零；作用域可审计 |\n| 守墓与观测边界 | 日志断尾、事故不可复现 ",
+      "source": "selfgen_20261111_055127_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "所以该坑放大 10 倍后的系统病是：  \n**强杀常态化 → 状态腐化 → 重启依赖 → 观测失真 → 记忆断裂。**  \n对应设计边界是：  \n**信号分级、检查点、隔离、守墓、退避、权限、演练。**",
+      "source": "selfgen_20261111_055127_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "该坑放大 10 倍后的系统病是：",
+      "source": "selfgen_20261111_055127_0010",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-11T05:51:59.898105"
+}

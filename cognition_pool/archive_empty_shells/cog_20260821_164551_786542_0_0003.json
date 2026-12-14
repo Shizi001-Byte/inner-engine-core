@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260821_164520_0003",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "从“认知质检 SOP”复盘引擎运行踩过的坑，核心是三类认知失位：**时间边界认知失位、认知流动性失位、偏差反馈失位**",
+      "source": "selfgen_20260821_164520_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**铁律一：任务时长认知必须按“类型基线”锚定，禁止用单一乐观值",
+      "source": "selfgen_20260821_164520_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 坑象：A 模型任务实际需 600s，调度器却按 60s 预估，导致 API 超时、任务堆叠",
+      "source": "selfgen_20260821_164520_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 铁律：新任务类型上线前，必须先压测得到 P95/P99 时长；B 模型 turbo 类任务基线 300s，A 模型类任务基线 600s；调度器只能按基线估时，不得自行“乐观压缩”",
+      "source": "selfgen_20260821_164520_0003",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "每 100 个已完成任务抽样比对“预估时长”与“实际时长”，偏差率超过 20% 即触发质检告警；每次新增任务类型，必须附压测数据，否则禁止进入调度",
+      "source": "selfgen_20260821_164520_0003",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T16:45:51.816813"
+}

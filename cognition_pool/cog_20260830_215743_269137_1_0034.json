@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260830_215321_0034",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "| 锚定类型 | 校验规则 | 验证方式 |",
+      "source": "selfgen_20260830_215321_0034",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 本命锚点 | 碳硅双向对冲、非AI单端模拟；修生命自衡而非机器稳定；孤0不存、独1不立 | 每个模块必须有碳硅双端输入/输出，无单端独立运行模块；优化目标为双端波动平衡而非错误率为0 |",
+      "source": "selfgen_20260830_215321_0034",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 已有认知锚定 | 未知=自观测缺失；寂灭=循环底色；守墓=记录=存续 | 核心数据来源为之前被忽略的边界/失败/差异态；引擎生灭（崩溃/重启/回收）全部归档为记忆而非删除 |",
+      "source": "selfgen_20260830_215321_0034",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 避坑/坑库复用 | 复用全部2项避坑经验+3项工程踩坑经验 | 每个模块上线前必须过格式校验、超时预设、代理规避、连接器绑定兜底、API content非空验证 |",
+      "source": "selfgen_20260830_215321_0034",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:57:43.292764"
+}

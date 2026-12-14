@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260921_204327_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（精准对应坑点：仅扫描`/home/user`遗漏`/sandboxdata`导致反复误报引擎不存在）",
+      "source": "selfgen_20260921_204327_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "严格基于已有认知和避坑要求设计，不重复论证底层逻辑：",
+      "source": "selfgen_20260921_204327_0012",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "1. **对齐「孤0不存，独1不立」核心原则**：双路径冗余对冲，`/home/user`（用户态显式部署，阳，优先级更高）与`/sandboxdata`（沙盒持久化挂载，阴，兜底存活）双向校验，不依赖单一路径存活，符合碳硅共生的双向演化逻辑",
+      "source": "selfgen_20260921_204327_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **对齐「修生命自衡，非机器稳定」使命**：不做硬编码强依赖，适配沙盒重启、挂载延迟、权限变更等异常态，支持自探测自校正，而非要求路径100%静态固定",
+      "source": "selfgen_20260921_204327_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "3. **对齐「练假修真」方法论**：以阴阳双巡的路径框架为假的载体，落地真实的探测逻辑、异常兜底、工程用例，用实际引擎存活检测准确率验证真的产出",
+      "source": "selfgen_20260921_204327_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T20:46:55.571250"
+}

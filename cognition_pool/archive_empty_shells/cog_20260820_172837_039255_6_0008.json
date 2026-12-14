@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260820_172656_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对多线程API调用与串行后处理结合时引发的状态一致性（竞态条件）问题，直接将其映射为**“高熵信息流对基因片段的覆写突变”**",
+      "source": "selfgen_20260820_172656_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "以下为完整锁机制方案及落地到基建脚本SQL的检查清单",
+      "source": "selfgen_20260820_172656_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **现象**：多线程并发API调用返回后，在串行后处理阶段（如写入同一任务池模板、更新状态），由于缺乏隔离，后写入的“高熵信息流”（尤其是超时或降级返回的残缺数据）覆写了先写入的正确数据，导致“基因片段”（模板）发生不可逆突变",
+      "source": "selfgen_20260820_172656_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **维度定标**：在VSCM（向量状态契约）中，以 `时间戳(最新)` + `模型代数(代际优先)` + `显式契约度(完整度)` 为基准",
+      "source": "selfgen_20260820_172656_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T17:28:37.074841"
+}

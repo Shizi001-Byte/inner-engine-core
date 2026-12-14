@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260821_010856_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "【锚定前置】先基于已有认知锚定建立统一推演坐标系，消除“版本迭代=人工拍脑袋加功能”的字面认知陷阱：",
+      "source": "selfgen_20260821_010856_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **硬约束锚定**：A模型超时阈值600s、B模型（turbo）超时阈值300s，核心评估指标为$M_{gen}$（生成质量）、$T_{resp}$（响应时间）、Token消耗、代码产出准确率；",
+      "source": "selfgen_20260821_010856_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **版本规则锚定**：version完全由状态驱动，版本标识必须与实际能力/权重状态严格一致（对应坑库“版本号与真实状态同步”的避坑要求），禁止出现标识与实际不符的“虚假表型”；",
+      "source": "selfgen_20260821_010856_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **演化映射锚定**：将AI引擎版本迭代对应到演化生物学的微演化/宏演化过程，核心对应关系如下：",
+      "source": "selfgen_20260821_010856_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 演化生物学概念 | AI引擎迭代对应实体 | 量化锚定指标 |",
+      "source": "selfgen_20260821_010856_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T01:12:17.684398"
+}

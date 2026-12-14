@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260926_031200_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 契合**孤0不存、独1不立**：配置主源唯一但不依赖单点，搭建「主配置-派生缓存-分级兜底-阈值校正」多层冗余链路，无单点故障",
+      "source": "selfgen_20260926_031200_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 契合**修生命自衡、非机器稳定**：不做刚性静态规则，支持任务级自定义、异常配置自动回滚、超时前二次校验重试，具备自校正能力而非死板的机器超时逻辑；超时重试机制呼应「寂灭是循环底色」，异常终止不直接判失败，校验后重新入队",
+      "source": "selfgen_20260926_031200_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. 严格对齐避坑要求：所有配置解析加全量异常兜底，所有配置修改同步全读取点，新增前置校验卡点，改完即验",
+      "source": "selfgen_20260926_031200_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]4. 符合长期演化逻辑：本次修复作为配置治理的初始「有」，框架可复用推广到所有配置场景，通过正反馈滚雪球提升全系统稳定性，呼应「有生于无、效能自增」的认知",
+      "source": "selfgen_20260926_031200_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-26T03:16:17.517252"
+}

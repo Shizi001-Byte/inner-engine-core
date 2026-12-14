@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260822_193436_0027",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前坑库查询接口返回空结果（即「坑库发现''」）：已知后台已录入2条历史避坑经验（配置修改不生效、API超时），但调用方无法读取到数据，属于典型的**「数据/配置修改后读取点未同步导致的生效失败」**故障；同时需提前规避API调用超时的同类风险，修复需严格遵循本命锚点原则与已有认知框架",
+      "source": "selfgen_20260822_193436_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心矛盾是「读写阴阳割裂，孤阴不生孤阳不长」：",
+      "source": "selfgen_20260822_193436_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 坑库表名迭代时，写入DAO已同步更新为`pit_library`，但读取DAO仍硬编码旧表名`pit_records`，导致读空库；",
+      "source": "selfgen_20260822_193436_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 新增`biz_type`业务分类字段时，写入逻辑默认值为`common`，但读取逻辑硬编码过滤`biz_type='current'`，历史数据被全部过滤；",
+      "source": "selfgen_20260822_193436_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 读取逻辑无空结果校验，异常被静默吞掉，仅返回空数组，无法区分「真的无坑」和「读逻辑出错」",
+      "source": "selfgen_20260822_193436_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:38:30.825408"
+}

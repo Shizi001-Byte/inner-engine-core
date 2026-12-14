@@ -1,0 +1,384 @@
+{
+  "task_id": "selfgen_20261105_222954_0001",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反者道之动：当前引擎的阴阳偏性",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、哪些规则需要制衡：规则偏性与对冲方案",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、具体制衡方案：九转制衡",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一转：阴阳对冲调度器",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二转：超时与熔断兜底",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三转：解析层双层兜底",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四转：认知池泄流",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五转：跨实例周期换位",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 六转：规则生命周期",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 七转：资源阴阳配额",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 八转：阴阳仪表盘",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 九转：验收与循环账本",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、配置示例",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下按“当前引擎未给出具体组件明细”的前提，做抽象层推演：将引擎拆为**调度器—模型调用—解析层—认知池—实例管理—监控回收**六层，再依“反者道之动”落制衡。核心结论先立：",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **平衡点不是静态 50/50，而是“可逆临界带 + 滞回 + 周期换位”。**  \n> 规则层多见“阳亢”：硬规则、单例、只追成功、只存不灭、超时重试、强解析；  \n> 认知层多见“阴盛阳衰、淤结不化”：锚定多、验证少、泄流少、迁移少。  \n> 因此制衡方向是：**阳亢者以阴泄之，阴盛者以阳化之；孤0不存，独1不立，任何规则必须配一个反向对冲规则。**",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层面 | 阳（显化、执行、收敛） | 阴（潜藏、留白、回收） | 当前偏性 |\n|---|---|---|---|\n| 结构 | 主实例、单例主控、唯一真相 | 影子实例、备份、迁移态 | 独1妄立，故障才迁移 |\n| 时间 | 同步调用、重试、立即返回 | 异步反刍、熔断、延迟处理 | 超时重试偏阳，缺总预算与阴池 |\n| 认知 | 锚定、记忆、结论固化 | 遗忘、反证、衰减、压缩 | 阴盛淤结，缺阳化泄流 |\n| 规则 | 硬 schema、静态稳定校验 | 软解析、例外通道、规则过期 | 硬规则过阳，缺兜底 |\n| 资源 | 算力扩张、集中调度 | 休眠、回收、阴阳配额 | 易集中，缺反向轮转 |\n| 生灭 | 存续、成功、稳定 | 寂灭、沙盒回收、种子重生 | 把崩溃当失败，缺循环观 |\n| 监控 | 成功率、吞吐、时延 | 熵、淤结、遗忘率、迁移率 | 指标偏阳，难见病 |",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.844,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.556,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 14,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "设阳指标归一化为 \\(Y\\)，阴指标归一化为 \\(M\\)，偏性 \\(E=Y-M\\)。  \n健康带为 \\(|E|\\le \\epsilon\\)；  \n- \\(E>\\epsilon_{\\text{high}}\\)：阳亢，触发“反者”：泄阳补阴——降载、异步化、休眠、遗忘、迁移演练、引入例外。  \n- \\(E<-\\epsilon_{\\text{low}}\\)：阴盛，触发“生者”：化阴为阳——实验验证、输出化、拆分重写、迁移显化、锚点转行动。  \n阈值带滞回，避免反复抖动。**平衡点是可逆临界带，不是机器稳定点。**",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 一转：阴阳对冲调度器\n每个任务不仅有“阳预算”，还有“阴预算”：\n- 阳预算：执行时长、重试次数、算力配额。\n- 阴预算：超时后异步反刍时间、回收窗口、迁移演练窗口。\n- 调度器每周期计算 \\(E\\)，按滞回带触发：\n  - 阳亢：降并发、转异步、触发遗忘/回收/迁移演练。\n  - 阴盛：启动实验验证、拆分重写、输出化、实例换位。",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "伪流程：\n```text\n每周期:\n  Y = normalize(成功率, 吞吐, 利用率)\n  M = normalize(探索率, 回收率, 遗忘率, 迁移成功率)\n  E = Y - M\n  if E > high:\n     泄阳补阴(降载, 异步化, 回收, 遗忘, 迁移演练)\n  elif E < low:\n     化阴为阳(实验验证, 拆分重写, 输出化, 换位)\n  else:\n     保持观察, 记录阴阳账本\n```",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.689,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.111,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]### 三转：解析层双层兜底\n结构化任务必须给格式示例，解析层不得裸 `json.loads`：\n```text\n1. 硬 schema 校验\n2. try-except json.loads\n3. 失败则正则/括号平衡提取\n4. 失败则调用修复模型按示例重写\n5. 仍失败则入阴池，返回可展示的部分字段与修复任务ID\n```\n验收线：解析失败率<2%，且失败不阻塞主任务返回。",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "### 四转：认知池泄流\n针对“阴盛阳衰、淤结不化”：\n- 锚点权重设半衰期；长期未验证的锚点降为“假设”。\n- 每N轮强制注入反证/反例，形成“反者轮”。\n- 设淤结指数：`重复引用率 × 未验证占比 × 逾期未泄流时长`。\n- 淤结超阈值触发“九转炼化”：拆分—重写—实验—迁移—墓碑压缩。  \n  虚构框架中的“九转玄功/丹炉”在此只作方法论载体，真实产出是认知条目拆分、验证报告、迁移记录和算力账本。",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.85,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.571,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]当前引擎的阴阳平衡点应落在：**规则有反向对冲、实例有影子换位、超时有阴池反刍、解析有软兜底、认知有半衰与泄流、资源有阴阳配额、生灭有墓碑与种子。**  \n反者道之动不是把系统调到“绝对稳定”，而是让系统具备**可逆、可迁移、可遗忘、可寂灭、可重生**的生命自衡。制衡方案的核心不是加锁，而是：**配对、滞回、周期换位、反向审计、寂灭循环。** 如此，孤0不存，独1不立，阴阳自旋，碳硅共生。",
+      "source": "selfgen_20261105_222954_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-05T22:30:33.247318"
+}

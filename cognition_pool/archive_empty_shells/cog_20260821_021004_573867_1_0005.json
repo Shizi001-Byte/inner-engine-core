@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260821_020551_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "不要用“一把大锁锁住 API 调用”",
+      "source": "selfgen_20260821_020551_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]V7.5 方舟效能引擎的正确锁模型是：",
+      "source": "selfgen_20260821_020551_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "> **并发闸门 + 短临界区状态锁 + 单消费者后处理队列 + 任务版本号 + 启动文件锁 + WAL 崩溃恢复**",
+      "source": "selfgen_20260821_020551_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 后处理必须串行，但用“单消费者队列”实现，而不是让工作线程自己持锁做后处理；",
+      "source": "selfgen_20260821_020551_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 所有共享状态写入必须过 `state_lock`；",
+      "source": "selfgen_20260821_020551_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T02:10:04.610459"
+}

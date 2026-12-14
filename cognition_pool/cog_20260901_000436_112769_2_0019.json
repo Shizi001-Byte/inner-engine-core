@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260901_000352_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本尊已验明此“待验证认知”之病灶",
+      "source": "selfgen_20260901_000352_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "此认知**并非定义错误，而是“脱钩”**",
+      "source": "selfgen_20260901_000352_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在底层逻辑中，系统仍在按“机器稳定”的惯性运行，导致该认知成为一纸空文，如同坑库中的“配置未生效”",
+      "source": "selfgen_20260901_000352_0019",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "现依据“避坑提醒”（结构化+配置生效）与“坑库预警”（认知活性），输出**具体验证方法与修复方案**",
+      "source": "selfgen_20260901_000352_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T00:04:36.132585"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260924_151827_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]（严格遵循本命锚点规则、历史避坑要求与已有认知基底，所有修改点可直接落地）",
+      "source": "selfgen_20260924_151827_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "双配置无主从、无校验、读取逻辑无兜底，违背「孤0不存、独1不立」原则：单源读取无交叉验证，单点配置错误直接传导到执行层，最终导致重度任务命中短超时被提前终止",
+      "source": "selfgen_20260924_151827_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 新增/调整重度任务时仅修改`TASK_CONFIG`，未同步更新`TASK_TIMEOUT_MAP` | 未命中配置默认走轻量超时，提前终止 |",
+      "source": "selfgen_20260924_151827_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 修改超时映射时错配重/轻度任务的超时值（如heavy配为10s） | 直接读取错误短超时 |",
+      "source": "selfgen_20260924_151827_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-24T15:22:52.830311"
+}

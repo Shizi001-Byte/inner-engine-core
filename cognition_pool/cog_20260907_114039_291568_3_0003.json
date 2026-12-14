@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260907_113603_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以「舍形存神」为核心：锚定「任务超时语义准确、重度任务不被误杀」的本源，不纠结双配置的存储形式；",
+      "source": "selfgen_20260907_113603_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以「阴阳共生」为结构：`TASK_CONFIG`为**阴·本源可信源**（全量任务元数据，语义锚点），`TASK_TIMEOUT_MAP`为**阳·派生缓存层**（高频查询用，自动生成），阳生于阴、阴阳互校——既无「无超时配置」的孤0漏洞，也无「单源裸奔/双写失锚」的独1风险；",
+      "source": "selfgen_20260907_113603_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以「练假修真」为路径：派生缓存是「假」的性能优化载体，任务稳定运行、调度效率无损耗是「真」的收益，虚（缓存）实（本源）形成自增强循环；",
+      "source": "selfgen_20260907_113603_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以「生命自衡」为目标：不追求机器式刚性零错误，而是实现「加载自动对齐、运行时降级自愈、异常全量记录」的类生命免疫机制，超时（寂灭）作为任务循环的兜底机制正常生效，不误伤正常任务",
+      "source": "selfgen_20260907_113603_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "\"heavy_train\": {\"timeout\": 7200, \"task_level\": 3, \"desc\": \"重度大模型训练\"}, # 正确超时2h",
+      "source": "selfgen_20260907_113603_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T11:40:39.306083"
+}

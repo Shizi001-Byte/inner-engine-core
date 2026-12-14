@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261028_042501_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "说明：你给到的“坑库发现''”字段为空，我先按【避坑提醒】中的两条高频坑处理：**API 超时**与**结构化返回格式异常**",
+      "source": "selfgen_20261028_042501_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "同时补一个空值采集校验，避免“坑库发现”继续写入空串",
+      "source": "selfgen_20261028_042501_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 坑位 | 根因 | 修改点 | 验收标准 |",
+      "source": "selfgen_20261028_042501_0017",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| API 调用超时 | 未按模型设置 timeout，重试无总预算 | 配置化 `MODEL_TIMEOUTS`：A=600s，B_turbo=300s；统一调用入口；总 deadline 控制 | 超时任务在预算内返回明确错误，不无限挂起 |",
+      "source": "selfgen_20261028_042501_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T04:25:26.342130"
+}

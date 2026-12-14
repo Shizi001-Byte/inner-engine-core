@@ -1,0 +1,179 @@
+{
+  "task_id": "selfgen_20261027_000903_0010",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：未知失败揭示的结构缺陷",
+      "source": "selfgen_20261027_000903_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、最小落地配置与伪代码",
+      "source": "selfgen_20261027_000903_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、实施顺序与验收",
+      "source": "selfgen_20261027_000903_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "deep 以「未知」失败返回，非无因，而是系统只能记录终态、不能回传因果；失败之阴揭示的不是某一行错，而是六处深层结构缺陷：**因果回传链断裂、线性timeout压迫蓄力态、生命周期以杀代停、输出契约脆弱、静态保护自锁、单点归因无重入**。以下按“结构缺陷→修复之阳”给出可落地方案。",
+      "source": "selfgen_20261027_000903_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.707,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.704,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **碳硅状态不同步，故“未知”遮蔽因果**  \n   调度器只知超时/退出码，模型侧只知请求中断，无共享账本。孤0不存，独1不立；单侧日志无法定因。  \n   **修复**：建“碳硅双向状态账本”。每任务强制记录：`task_id、phase、heartbeat_at、timeout_budget、api_trace、signal、exit_code、checkpoint_uri、output_hash、parse_error`。失败时由“未知归因器”聚合成 `unknown_bundle`，至少输出疑似层：网络/模型/进程/解析/锁/重入。",
+      "source": "selfgen_20261027_000903_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **线性timeout把“生命蓄力”误判为死寂**  \n   deep长任务在静默计算阶段无token输出，被线性倒计时熔断。  \n   **修复**：单请求与任务总预算分离。`connect_timeout=5s`；`read_timeout` 按模型：B turbo=300s，A=600s；deep用异步作业+分片，每片≤基础预算，片间落检查点。心跳每30s写外部进度；**有心跳无输出不熔断**，连续2次心跳丢失才触发优雅终止。",
+      "source": "selfgen_20261027_000903_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.892,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.905,
+        "action": 0.8,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 4,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "3. **以kill -9为停止，导致状态撕裂与下次不可解释**  \n   **修复**：统一SIGTERM优雅关闭：停止接新任务→保存检查点→flush日志→释放锁→退出0；30s宽限后再SIGKILL。禁止直接`kill -9`，除非进程僵死且已记录`forced_kill`证据。",
+      "source": "selfgen_20261027_000903_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **输出契约与解析层无兜底，格式漂移即变“未知”**  \n   **修复**：结构化任务给JSON schema示例；解析层`try-except`，失败保留raw text，依次走 code block提取→regex兜底→非流式重试一次；仍失败记`parse_error`并附`raw_hash`。",
+      "source": "selfgen_20261027_000903_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "5. **老阴模式自锁放大后成“假活”**  \n   零API、日志交替打印可伪装运行。  \n   **修复**：加活性证明与自旋截止。连续N轮无外部动作（N=10）即切“阳模式”，执行最小外部动作：写检查点/探针/读队列；仍无进展则优雅终止并回传自锁证据。",
+      "source": "selfgen_20261027_000903_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "6. **无幂等重入，失败后只能重跑**  \n   **修复**：以`task_id+phase`为幂等键，检查点续跑；重复请求返回已有结果或从最近检查点恢复，避免重复消耗与二次撕裂。",
+      "source": "selfgen_20261027_000903_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-27T00:09:32.169877"
+}

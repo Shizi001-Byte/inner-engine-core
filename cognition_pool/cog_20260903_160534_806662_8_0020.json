@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260903_160428_0020",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "硅基视角: 任务发出 → timeout倒计时 → 超时 → 标记「未知」",
+      "source": "selfgen_20260903_160428_0020",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "碳基视角: 正在深层代谢 → 感知到调度压力 → 试图回传 → 通道已关闭",
+      "source": "selfgen_20260903_160428_0020",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-03T16:05:34.828288"
+}

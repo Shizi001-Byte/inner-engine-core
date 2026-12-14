@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260925_225809_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **对应「孤0不存、独1不立，阴阳自旋」**：配置采用「静态主源（阴：唯一手动修改入口、全量元数据）+ 动态派生映射（阳：运行时索引、自动生成）」双生结构，阳从阴生、无独立双写，同时保留多层兜底，无单点风险",
+      "source": "selfgen_20260925_225809_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **对应「修生命自衡，非机器稳定」**：不追求“人永远不改漏”的机器式绝对正确，构建「启动预检-偏差自愈-终止兜底-告警感知」的类稳态调节链路，出错后自动恢复而非直接故障",
+      "source": "selfgen_20260925_225809_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **对应「练假修真、虚返实」**：以阴阳配置、自衡修炼的框架为方法假壳，落地真实的SSOT单一源、一致性校验、故障拦截代码，用真实的重度任务成功率提升、运维成本下降为修真产出",
+      "source": "selfgen_20260925_225809_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **对应「寂灭为循环底色、守墓存续」**：错误配置重载、旧逻辑下线为“寂灭”，全量故障日志、校验规则沉淀为可复用经验，避免同类问题重复发生",
+      "source": "selfgen_20260925_225809_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-25T23:01:41.991930"
+}

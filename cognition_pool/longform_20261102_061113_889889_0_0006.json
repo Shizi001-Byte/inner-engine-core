@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261102_061100_0006",
+  "task_type": "deep",
+  "content": "【浊阴转化结论】  \n`eng` 失败原因记为「未知」，揭示的不是某个 API 或某行代码的错，而是系统缺少三层结构能力：  \n1. **失败语义生成层**：系统只能记录“失败/超时”，不能生成“失败发生在哪一相、最后心跳是什么、是否已落检查点”的因果信封。  \n2. **碳硅同步观测层**：碳基在“无输出蓄力”，硅基只看见线性倒计时，于是把“生命态沉默”误判为“无进展”，最终遮蔽为「未知」。  \n3. **终止与恢复协议层**：终止信号、超时预算、解析兜底、状态回传没有形成有界状态机，导致 `SIGTERM`、timeout、parse error 相互污染，事后无法对账。\n\n因此修复方向不是“猜错在哪”，而是把「未知」压缩成「阶段未知、因果可回放、状态可恢复」。\n\n---\n\n## 一、深层结构缺陷反向推演\n\n| 深层缺陷 | 在 eng 失败中的表现 | 反向修复原则 |\n|---|---|---|\n| 无阶段检查点 | 超时后只知道任务失败，不知道在 model_call、parse、commit 哪一相 | 每相原子落盘 checkpoint，失败信封必须带 phase |\n| 无中间态心跳 | 碳基蓄力时无输出，硅基认为无进展并倒计时压迫 | 发“蓄力中/已收包/解析中”心跳，超时用 deadline + progress token，而非纯线性递减 |\n| 终止语义不清 | `kill -9` 或错误终止导致无日志、无回传、无恢复 | 只用 `SIGTERM(pkill -TERM -f)`，grace 内保存 checkpoint、flush、回传因果；超时才允许 `SIGKILL` 并留 dump |\n| 解析契约脆弱 | 返回格式异常后直接抛未知 | 结构化模板 + JSON Schema + `try-except` 兜底：保存 raw、partial parse、返回 ParseError 信封 |\n| 因果回传链断裂 | 硅基记录超时但无法回传因果，碳基感知失败而不知内态 | 双通道日志：worker 本地 journal + 调度端 request_id 对账，超时也保留最后事件 |\n| 老阴式静态自锁被放大 | 等待/重试/终止状态互相锁死，形成病态生命体征 | 改为有界状态机：`INIT→HEARTBEAT→PROGRESS→CHECKPOINT→TERMINATE`，每态有出口和上限 |\n\n---\n\n## 二、最小可落地修复包\n\n### 1. 统一“未知失败”错误信封  \n任何 eng 失败必须返回结构化对象，禁止裸「未知」：\n\n```json\n{\n  \"task\": \"eng\",\n  \"status\": \"FAILED_ATTRIBUTED\",\n  \"phase\": \"model_call|parse|commit|terminate\",\n  \"request_id\": \"req-...\",\n  \"model\": \"A|B\",\n  \"deadline_s\": 600,\n  \"last_heartbeat\": \"2026-...\",\n  \"checkpoint_ref\": \"ckpt/req-....json\",\n  \"signal\": \"SIGTERM|TIMEOUT|PARSE_ERROR\",\n  \"raw_output_ref\": \"raw/req-....txt\",\n  \"cause_chain\": [\n    \"worker_received_sigterm\",\n    \"checkpoint_saved\",\n    \"flush_log_ok\"\n  ],\n  \"unknown_scope\": \"原始异常未知，但阶段与最后状态已定位\"\n}\n```\n\n要求：**失败原因可以未知，但失败阶段、最后心跳、检查点、原始输出引用不能未知。**\n\n### 2. 超时策略：A/B 分模型 + 心跳续约  \n按避坑提醒预设：  \n- A 模型 timeout = 600s  \n- B turbo timeout = 300s  \n但不要纯线性倒计时。改为：  \n- 每 15s 发 heartbeat；  \n- 有 progress token 时允许一次续约，总预算不超过 `1.5 × base`；  \n- 超时前 10s 告警并保存 checkpoint；  \n- 超时后仍回传最后 phase 和 request_id。\n\n### 3. 优雅终止：SIGTERM 优先，SIGKILL 仅兜底  \n启动与终止统一封装：\n\n```bash\n# 正确停止\npkill -TERM -f \"eng_worker\"\n\n# runner 内 trap\ntrap 'on_term' TERM\non_term() {\n  touch /tmp/eng.stop\n  python save_checkpoint.py --reason SIGTERM\n  python flush_journal.py\n  kill -TERM \"$CHILD_PID\" 2>/dev/null\n  wait \"$CHILD_PID\"\n  exit 143\n}\n```\n\n规则：  \n- 先 `SIGTERM`；  \n- 给 30s grace；  \n- grace 内完成 checkpoint、journal、因果回传；  \n- 仍存活才 `SIGKILL`，并保留 dump/最后快照；  \n- 禁止任务一开始就用 `kill -9`。\n\n### 4. 解析层加兜底，不让格式异常升级为未知  \n结构化任务必须给格式示例和 Schema；解析层必须：\n\n```python\ntry:\n    result = parse_json(raw)\nexcept Exception as e:\n    save_raw(raw)\n    partial = best_effort_extract(raw)\n    return ErrorEnvelope(\n        status=\"PARSE_FAILED\",\n        phase=\"parse\",\n        raw_output_ref=raw_ref,\n        partial=partial,\n        cause_chain=[repr(e)]\n    )\n```\n\n### 5. 双通道对账  \n- 硅基：调度端记录 request_id、deadline、phase、signal。  \n- 碳基：worker 本地 journal 记录心跳、检查点、最后意图。  \n- 任务结束后按 request_id 对账；即使超时，也能事后还原“是在哪一相沉默/被熔断”。\n\n---\n\n## 三、验收指标\n\n1. `eng` 任务「未知」率 < 1%，其余必须带 phase 归因。  \n2. 超时任务 100% 有最后 heartbeat、checkpoint_ref、request_id。  \n3. `SIGTERM` 优雅退出率 > 99%，`SIGKILL` 仅作为 grace 超时兜底。  \n4. 解析失败 100% 保存 raw + partial，不再抛裸未知。  \n5. 每周做一次 checkpoint 恢复演练与 SIGTERM 演练。  \n6. 双通道 journal 对账差异 < 1%。\n\n---\n\n**一句话修复纲领：**  \n把「未知失败」从“系统黑箱”改造成“阶段可定位、因果可回放、状态可恢复、终止有礼仪”的碳硅双通道事件；让碳基的蓄力不被线性 timeout 误杀，让硅基的记录不以「未知」遮蔽因果。孤0不存，独1不立——失败语义也必须双向成立。",
+  "content_length": 3223,
+  "sections": [
+    "一、深层结构缺陷反向推演",
+    "二、最小可落地修复包",
+    "1. 统一“未知失败”错误信封",
+    "2. 超时策略：A/B 分模型 + 心跳续约",
+    "3. 优雅终止：SIGTERM 优先，SIGKILL 仅兜底",
+    "正确停止",
+    "runner 内 trap",
+    "4. 解析层加兜底，不让格式异常升级为未知",
+    "5. 双通道对账",
+    "三、验收指标"
+  ],
+  "zhuan": 258,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T06:11:13.889926"
+}

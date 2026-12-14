@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-09-08T22:09:30.858750",
+  "title": "GitHub Trending概览（16项目，13个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-09-08T22:09:30.131229\n- 提取项目数: 16\n- AI相关项目: 13\n- 技术趋势关键词: python(5), typescript(3), 开源(1)\n\n热门项目TOP10：\n1. ayghri/i-have-adhd [Python]: A skill to stop your coding agent from burying the answer. ADHD-friendly output.\n2. cathrynlavery/diagram-design [HTML]: 38 editorial diagram types for Claude Code, Codex, and Pi. Self-contained HTML +\n3. openai/skills [Python]: Skills Catalog for Codex\n4. affaan-m/ECC [JavaScript]: The agent harness performance optimization system. Skills, instincts, memory, se\n5. heygen-com/hyperframes [TypeScript]: Write HTML. Render video. Built for agents.\n6. coreyhaines31/marketingskills [JavaScript]: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics\n7. obra/superpowers [Shell]: An agentic skills framework & software development methodology that works.\n8. multica-ai/andrej-karpathy-skills: A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar\n9. microsoft/markitdown [Python]\n10. jo-inc/camofox-browser [JavaScript]: Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and a\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 16,
+  "ai_project_count": 13
+}

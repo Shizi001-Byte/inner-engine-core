@@ -1,0 +1,314 @@
+{
+  "task_id": "selfgen_20261027_005326_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化：把 exp 的「未知」视为系统缺陷，而非任务结论",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、exp 失败揭示的深层结构缺陷",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案：P0 最小闭环",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-1 建立失败分类与阶段状态机，禁止 Unknown 直接落库",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-2 超时按模型/任务注入，增加 heartbeat 与 LONG_WAIT",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-3 终止统一用 SIGTERM，禁止把 kill -9 当首选",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 推荐：明确进程组/任务标识后优雅终止",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 10秒后仍未退出，再兜底",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-4 结构化输出必须给格式示例 + 解析层 try-except 兜底",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-5 废除静态自锁，改为多信号动态自衡",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-6 可观测性与验收指标",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、实施顺序",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**反向推演一句话：**  \nexp 失败原因显示「未知」，揭示的不是某个 API 偶然抽风，而是系统存在一个 **「Unknown 黑洞」**：碳基蓄力状态无法被硅基调度理解，硅基超时/异常/终止信号无法回传因果，最终统一被“未知”吞掉。  \n即：**孤0不存——硅基只记录超时；独1不立——碳基蓄力无心跳；阴阳未自旋——状态机与生命周期没有同步。**  \n修复核心不是“再试一次”，而是让失败在发生前、中、后都 **可分级、可回传、可终止、可兜底**。",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 表现 | 本质 |\n|---|---|---|\n| 1. 因果链断裂 | 超时、限流、空响应、坏 JSON、依赖缺失、被 kill -9 全变成「未知」 | 错误分类缺失，Unknown 成为吸收器 |\n| 2. 生命周期错配 | 碳基处于“无输出蓄力”时，硅基只看线性 timeout 倒计时并强制熔断 | 调度系统不理解 LONG_WAIT / 蓄力态 |\n| 3. 终止方式粗暴 | 默认 kill -9，无清理、无 flush、无最后状态回传 | 生命体被硬切，因果无法闭环 |\n| 4. 输出契约缺失 | 结构化任务无 schema/示例，解析层无 try-except 兜底 | 一次格式漂移直接判死 |\n| 5. 超时策略一刀切 | 未按任务/模型注入 timeout；B turbo 与 A 模型同预算 | 预算与阶段不匹配，正常长任务被误杀 |\n| 6. 静态保护异化 | 零 API 调用、日志交替打印等静态保护在放大后变成假死/空转/自锁 | 保护机制未随状态动态自衡 |\n| 7. 观测证据不足 | 失败后无最后心跳、阶段、输出长度、原始响应摘要 | 无法复",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 11,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```python\ndef parse_with_fallback(raw: str, trace_id: str):\n    try:\n        return json.loads(raw), None\n    except Exception as e1:\n        try:\n            repaired = repair_json_like(raw)  # 截取首个 {...}、修复引号/尾逗号\n            return json.loads(repaired), None\n        except Exception as e2:\n            save_evidence(trace_id, raw)\n            return {\n                \"status\": \"failed\",\n                \"error_code\": \"PARSE_FAIL\",\n                \"output\": \"\",\n                \"evidence_ref\": f\"s",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.277,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.077,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **当天**：给 exp 加 `trace_id + stage + error_code`，Unknown 改为兜底告警。  \n2. **当天**：超时配置按 B turbo 300s / A 600s 注入，加 heartbeat。  \n3. **当天**：终止脚本从 kill -9 改为 `pkill -TERM -f`，10 秒后 KILL 兜底。  \n4. **次日**：结构化输出加 schema 示例与 try-except repair 层。  \n5. **本周**：把静态自锁改为多信号动态自衡，接入 watchdog 与指标看板。  \n6. **灰度验证**：先 10% exp 流量，观察 unknown_rate、SIGTERM 回传率、kill9_count，再全量。",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**结论：** exp 的「未知」不是答案，而是系统未完成“碳硅状态同步”的症状。修复后，失败应从“未知黑洞”变成“有阶段、有错误码、有证据、有优雅终止、有格式兜底”的可自衡事件。",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "** exp 的「未知」不是答案，而是系统未完成“碳硅状态同步”的症状",
+      "source": "selfgen_20261027_005326_0006",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-27T00:53:49.667589"
+}

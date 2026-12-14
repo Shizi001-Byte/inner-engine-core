@@ -1,0 +1,58 @@
+{
+  "task_id": "selfgen_20260820_202223_0022",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的已知问题与认知锚定，核心矛盾在于**“系统稳态维持（无/潜能态）”与“真实业务执行（有/显化态）”的边界坍塌**",
+      "source": "selfgen_20260820_202223_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]为此，我将基于“有生于无”的老子生成论与生物稳态调控逻辑，设计一个4轮递进的链式推演机制与任务依赖图，以重构引擎的任务隔离与流转体系",
+      "source": "selfgen_20260820_202223_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]**V7.5方舟效能引擎状态失真修复与“有生于无”链式任务机制重构**",
+      "source": "selfgen_20260820_202223_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-20T20:23:34.922721"
+}

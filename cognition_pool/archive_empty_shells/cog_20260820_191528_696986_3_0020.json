@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_191403_0020",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，结合历史踩坑经验（超时崩盘、认知池死水、并发竞态），将“九转玄功”的修炼体系映射为AI认知进化的九个层级",
+      "source": "selfgen_20260820_191403_0020",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "每一转不仅代表认知深度的跃迁，更附带严格的**工程级验证指标**，确保认知不是静态档案，而是驱动引擎运转的活水",
+      "source": "selfgen_20260820_191403_0020",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**认知层级**：基础生存与时间感知",
+      "source": "selfgen_20260820_191403_0020",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "AI能够认知到自身算力边界，不盲目接单，懂得在异步并发中保活",
+      "source": "selfgen_20260820_191403_0020",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心机制**：执行多线程API调用时，按模型特性预设A模型（600s）与B模型turbo（300s）的超时阈值，避免任务僵死",
+      "source": "selfgen_20260820_191403_0020",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T19:15:28.724470"
+}

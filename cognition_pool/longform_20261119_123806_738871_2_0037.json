@@ -1,0 +1,16 @@
+{
+  "task_id": "selfgen_20261119_123702_0037",
+  "task_type": "deep",
+  "content": "将“失败原因=未知”视为系统缺陷信号：不是先追问“deep错在哪”，而是反推“为什么系统无法知道错在哪”。这说明缺陷不在单点，而在**契约层、观测层、生命周期层、碳硅同步层**未闭环。\n\n## 一、结构化输出格式示例（后续同类任务按此契约返回）\n\n```json\n{\n  \"task_id\": \"deep\",\n  \"failure_reason\": \"unknown\",\n  \"deep_defects\": [\n    {\n      \"layer\": \"契约层\",\n      \"defect\": \"输出格式未前置定义，解析层裸解析\",\n      \"reverse_inference\": \"格式不符合预期不是结果问题，是输出契约未成为任务入口条件\",\n      \"repair_id\": \"R1\"\n    }\n  ],\n  \"repair_plan\": [\n    {\n      \"id\": \"R1\",\n      \"priority\": \"P0\",\n      \"action\": \"输出schema前置+解析try-except兜底\",\n      \"acceptance\": \"畸形输出返回结构化错误，任务不崩\",\n      \"fallback\": \"返回raw_digest与error_code，进入人工/重试队列\"\n    }\n  ],\n  \"parse_fallback\": {\n    \"ok\": false,\n    \"error_code\": \"OUTPUT_CONTRACT_VIOLATION\",\n    \"raw_digest\": \"sha256前12位\",\n    \"retryable\": false\n  }\n}\n```\n\n## 二、反向推演：未知失败揭示的四层深层结构缺陷\n\n| 层级 | 深层缺陷 | 反向推演 | 修复方向 |\n|---|---|---|---|\n| 契约层 | 输出格式未前置，解析层无兜底 | “格式不符合预期”说明任务未把可解析性作为交付条件 | schema先行、示例先行、try-except兜底 |\n| 观测层 | 只记录终态，不记录阶段因果 | “未知”说明系统没有trace_id、阶段日志、原始输出摘要 | 全链路因果回传，未知失败可归因 |\n| 生命周期层 | 以kill -9暴力终止，timeout线性压迫 | 停止信号语义错配，不识别“无输出蓄力” | SIGTERM优雅停，分层超时+心跳 |\n| 碳硅同步层 | 碳基感知与硅基内态不同步 | 碳基见失败，硅基无因果；硅基超时，碳基不知内态 | 状态机显式化：运行/蓄力/收尾/熔断/已停 |\n\n核心结论：**“未知”不是没有原因，而是系统未布设因果回传；“格式失败”不是文本问题，而是契约未前置；“超时熔断”不是任务慢，而是调度系统不识别生命蓄力状态。**\n\n## 三、可落地修复方案\n\n| ID | 优先级 | 动作 | 落地方式 | 验收 | 兜底/回滚 |\n|---|---|---|---|---|---|\n| R1 | P0 | 输出契约前置 | 每个结构化任务附JSON schema+合法示例+错误示例 | 解析失败率可统计且不崩 | 解析层返回结构化错误 |\n| R2 | P0 | 解析层try-except兜底 | 解析、校验、摘要三段包在异常边界内 | 非JSON/缺字段/类型错均返回error_code | 原始输出hash入日志，不裸抛 |\n| R3 | P0 | 停引擎改SIGTERM | `pkill -TERM -f 'engine_pattern'`，宽限期内轮询存活；仅超时才`kill -9`并告警 | 引擎完成收尾日志后退出 | kill -9前记录PID、阶段、最后心跳 |\n| R4 | P1 | 分层超时与心跳 | 任务级硬超时、阶段级软超时、无输出“蓄力中”心跳标记 | 蓄力期不误熔断，超时可解释 | 超时事件带阶段和最后心跳 |\n| R5 | P1 | 因果回传 | 每任务记录trace_id、阶段、错误码、原始输出摘要、终止信号 | “未知失败”可查到最后阶段 | 无因果时标记观测缺失缺陷 |\n| R6 | P1 | 状态机显式化 | RUNNING/ACCUMULATING/TERMINATING/FUSED/STOPPED | 碳硅状态一致可观测 | 状态不一致触发自衡告警 |\n\n## 四、解析层try-except兜底示例\n\n```python\nimport json, hashlib\n\ndef parse_result(raw, validator):\n    try:\n        data = json.loads(raw)\n        validator(data)\n        return {\"ok\": True, \"data\": data, \"error\": None}\n    except Exception as e:\n        return {\n            \"ok\": False,\n            \"data\": None,\n            \"error\": {\n                \"code\": \"OUTPUT_CONTRACT_VIOLATION\",\n                \"message\": str(e),\n                \"raw_digest\": hashlib.sha256(str(raw).encode()).hexdigest()[:12],\n                \"retryable\": False\n            }\n        }\n```\n\n## 五、验收用例\n\n1. 正常JSON且符合schema：通过。\n2. 非JSON/缺字段/类型错误：返回`OUTPUT_CONTRACT_VIOLATION`，主流程不崩。\n3. 无输出蓄力期：有心跳与阶段标记，不按普通timeout误杀。\n4. 停引擎：先`SIGTERM(pkill -f)`，宽限期后未退才`kill -9`并告警。\n5. 未知失败：凭`trace_id`可查阶段、最后心跳、原始输出摘要、终止信号。\n\n一句话收束：**修复“deep未知失败”的关键不是补一个错误码，而是补齐“契约—观测—生命周期—碳硅同步”的自衡闭环；孤0不存，独1不立，未知必须被因果化。**",
+  "content_length": 2705,
+  "sections": [
+    "一、结构化输出格式示例（后续同类任务按此契约返回）",
+    "二、反向推演：未知失败揭示的四层深层结构缺陷",
+    "三、可落地修复方案",
+    "四、解析层try-except兜底示例",
+    "五、验收用例"
+  ],
+  "zhuan": 287,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-19T12:38:06.738925"
+}

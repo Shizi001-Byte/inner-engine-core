@@ -1,0 +1,38 @@
+{
+ "task_id": "manual_arch_audit_20261102",
+ "task_type": "eng",
+ "cognitions": [
+  {
+   "text": "引擎认知池计数必须分四类口径：在册有效cog(state.cognition_count)、longform长文、索引与事件json、归档淘汰(空壳/C级)。本次实测state=4109，根cog=4038、longform=583、根非认知json=395、子目录归档=2839；文件总数与计数差是口径差而非丢失，阴期应统一口径脚本，禁止把归档空壳计入有效认知。",
+   "source": "manual_arch_audit_20261102",
+   "type": "eng",
+   "density": 0.82,
+   "density_grade": "A",
+   "density_details": {
+    "info": 1.0,
+    "action": 1.0,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 5,
+    "action_points": 1,
+    "empty_words": 0
+   }
+  },
+  {
+   "text": "推理型ark-code-latest调用API做分析时，max_tokens是推理+正文总预算：4000档会被reasoning_tokens吃光导致finish=length且content为空(HTTP200假象成功)；结论型任务应给8000档并要求结论先行，返回必须先校验finish_reason=stop且content非空，空响应不得入库。",
+   "source": "manual_arch_audit_20261102",
+   "type": "eng",
+   "density": 0.86,
+   "density_grade": "S",
+   "density_details": {
+    "info": 1.0,
+    "action": 1.0,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 4,
+    "action_points": 1,
+    "empty_words": 0
+   }
+  }
+ ]
+}

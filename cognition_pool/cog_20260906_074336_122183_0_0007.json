@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260906_074320_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "这违背“阴阳自旋”原则：推理必须服务于行动，行动必须反哺推理，单极倾倒必致阻塞",
+      "source": "selfgen_20260906_074320_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**【验证方法（三向探针）】**",
+      "source": "selfgen_20260906_074320_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **任务注入审计**（验证是否“只思不做”）",
+      "source": "selfgen_20260906_074320_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 抓取调度池进入/退出日志，统计goal_tasks与SYSTEM_TASKS实际执行时间戳",
+      "source": "selfgen_20260906_074320_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T07:43:36.143288"
+}

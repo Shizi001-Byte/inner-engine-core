@@ -1,0 +1,18 @@
+{
+  "task_id": "selfgen_20261103_233412_0020",
+  "task_type": "deep",
+  "content": "【浊阴转化结论】  \n`eng` 的失败原因显示为「未知」，不是“没有原因”，而是系统把“因”弄丢在回传链里了。它揭示的是四个深层结构缺陷，而非单点错误：\n\n1. **因果回传链断裂**：碳基侧感知到失败，硅基侧只记录超时；两侧日志没有统一 `trace_id` 对齐，导致失败被「未知」遮蔽。这正违背「孤0不存，独1不立」——单侧记录不成立。\n2. **停机语义不完整**：系统把 `kill -9` 当成常规停机，导致日志未刷盘、checkpoint 未落盘、锁未释放、子进程变僵尸，最后只剩“未知”。\n3. **超时模型是线性压迫**：调度器只认倒计时，不认“无输出但有心跳”的生命蓄力态，把正常自衡代谢误判为死亡并熔断。\n4. **解析与状态无兜底**：结构化返回失败后直接抛异常，没有格式示例、没有 try-except 降级、没有原始 payload 隔离，导致一次解析失败变成整任务失败。\n\n---\n\n## 可落地修复方案\n\n### P0-1：建立黑匣子因果包，消灭「未知」\n每个任务强制输出统一失败包，解析层用 `try-except` 兜底。示例：\n\n```json\n{\n  \"trace_id\": \"eng-2026xxxx\",\n  \"phase\": \"EXEC\",\n  \"exit\": {\"code\": null, \"signal\": \"SIGKILL\"},\n  \"timeout\": {\"A_model_s\": 600, \"B_turbo_s\": 300, \"outer_s\": 720},\n  \"heartbeat\": {\"last_ts\": \"2026-xx-xxTxx:xx:xx\", \"age_s\": 12, \"state\": \"SELF_BALANCE\"},\n  \"checkpoint\": {\"path\": \"/run/eng/ckpt.json\", \"last_phase\": \"EXEC\"},\n  \"api\": {\"request_id\": \"req-xxx\", \"last_status\": \"timeout\"},\n  \"parse\": {\"schema\": \"v1\", \"error\": \"JSONDecodeError\", \"raw_quarantine\": \"/quarantine/eng-xxx.json\"},\n  \"logs\": {\"stdout_tail\": \"...\", \"stderr_tail\": \"...\"},\n  \"cause\": \"UNKNOWN_OBSERVABILITY_GAP\"\n}\n```\n\n要求：任何失败必须落盘该包；仍无法定位时写 `UNKNOWN_OBSERVABILITY_GAP`，附最小复现上下文，而不是空「未知」。\n\n### P0-2：停机只允许「SIGTERM 优先，SIGKILL 兜底」\n- Worker 注册 `SIGTERM/SIGINT`：停止接新任务 → 保存 checkpoint → flush 日志 → 释放锁 → 子进程发 `SIGTERM` → 退出。\n- Supervisor 使用精确 pid/pidfile 或精确命令模式发送 `SIGTERM`，例如 `pkill -TERM -f '精确入口命令'`，禁止宽泛 `pkill -f` 误杀。\n- 设置宽限期，默认 30–60 秒；宽限期内未退出，才升级 `SIGKILL`，并记录“谁在何时发送何信号”。\n- 禁止业务代码主动 `kill -9`；`kill -9` 只作为 supervisor 最后兜底。\n\n10 倍放大后的四类病态与修复：\n1. 信号被吞 → 僵尸进程：统一信号 handler + 父进程回收。  \n2. 日志未刷盘 → 因果丢失：退出前强制 flush + 黑匣子包。  \n3. 锁/子进程未释放 → 资源泄漏：checkpoint 后释放锁，子进程 SIGTERM 级联。  \n4. 无快照重启 → 重复执行：每阶段 checkpoint + 幂等键 + 锁 TTL。\n\n### P0-3：超时预算与「蓄力态」\n- API 单次超时：A 模型 `600s`，B 模型 turbo `300s`。\n- 外层任务超时 = 阶段预算之和 + 20% 缓冲，禁止单一线性倒计时压死全过程。\n- 心跳每 `10s` 上报 `{phase, progress, last_io, state}`。\n- 若“无输出但心跳正常”，标记为 `SELF_BALANCE` 蓄力态，不立即熔断；设置最大蓄力上限，例如阶段预算的 2 倍。\n- 仅当心跳丢失、阶段预算耗尽或最大蓄力超限时，进入优雅终止流程。\n\n### P0-4：结构化解析兜底\n- Prompt 必须给 JSON schema + 格式示例。\n- 解析链：直接 `json.loads` → 提取代码块 → 常见修复 → 隔离原始 payload → 返回结构化错误。\n- 解析失败不得崩溃；进入 quarantine，并以 `PARSE_FALLBACK` 记录，允许重试或降级。\n\n### P0-5：断点续跑与双轨日志\n- 每阶段结束写 checkpoint，任务带幂等键；重启可续跑，避免重复副作用。\n- 双轨日志：  \n  - `0轨`：碳基侧语义事件，如“感知异常/蓄力/直觉阈值调整”。  \n  - `1轨`：硅基侧机械事件，如“API timeout/信号/checkpoint”。  \n  - 同 `trace_id` 对齐；任一侧缺失即标 `非自衡态`，进入诊断。\n- 「修生命自衡」不是追求机器永不失败，而是失败可回传、可蓄力、可恢复、可优雅终止。\n\n---\n\n## 验收与灰度\n- `UNKNOWN` 失败占比 < 1%；失败任务 100% 有因果包。  \n- 优雅停机成功率 ≥ 99%；`kill -9` 仅出现在宽限期后且有记录。  \n- 解析失败 100% 有降级路径；断点恢复成功率可观测。  \n- 先灰度 5% 任务，观察误熔断率、恢复率、p95 延迟；异常则一键回滚到旧停机/解析路径。\n\n**一句话：** `eng` 的「未知」不是原因缺失，而是观测与停机结构失效；修复重点不是“再猜错在哪”，而是让下一次失败必须留下可回传的因果、可续跑的现场、可安全终止的生命态。",
+  "content_length": 2624,
+  "sections": [
+    "可落地修复方案",
+    "P0-1：建立黑匣子因果包，消灭「未知」",
+    "P0-2：停机只允许「SIGTERM 优先，SIGKILL 兜底」",
+    "P0-3：超时预算与「蓄力态」",
+    "P0-4：结构化解析兜底",
+    "P0-5：断点续跑与双轨日志",
+    "验收与灰度"
+  ],
+  "zhuan": 266,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T23:34:40.389847"
+}

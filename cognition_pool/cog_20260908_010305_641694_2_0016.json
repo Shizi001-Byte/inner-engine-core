@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260908_005952_0016",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次审查严格基于给定的本命锚点规则、历史避坑要求、坑库工程规范、已验证认知结论开展，核心校验规则如下：",
+      "source": "selfgen_20260908_005952_0016",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **九维计数规则**：`task_count`仅统计外部/业务触发的真实任务，`bonus_count`仅统计引擎自触发内部任务（自优化、缓存刷新等）；每维总`count = task_count + bonus_count`；所有计数加操作必须校验来源、留痕溯源",
+      "source": "selfgen_20260908_005952_0016",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **任务完成数规则**：`tasks_completed`仅统计真实任务完成量，与`task_count`完成态一一对应；系统自触发任务完成量单独统计",
+      "source": "selfgen_20260908_005952_0016",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **认知池规则**：认知需动态流转，每完成10个任务/每轮进化循环必须刷新认知缓存；新入库认知30分钟内必须注入任务调度、参与执行；有效认知数对应可调度的活认知，静态存档不计入有效计数",
+      "source": "selfgen_20260908_005952_0016",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "4. **配置生效规则**：新增/修改规则必须同步读取点，修改后立即验证生效，留痕验证记录",
+      "source": "selfgen_20260908_005952_0016",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T01:03:05.657007"
+}

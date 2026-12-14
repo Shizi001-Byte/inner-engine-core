@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260915_233008_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "完全对齐本命锚点规则、历史避坑要求与已有认知结论，所有修改点可直接落地，验证步骤可逐行执行",
+      "source": "selfgen_20260915_233008_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "所有修复逻辑严格遵循给定约束，不做无依据设计：",
+      "source": "selfgen_20260915_233008_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 遵守「孤0不存，独1不立」：默认双搜索域冗余，无单点硬编码，支持无限扩展路径",
+      "source": "selfgen_20260915_233008_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 遵守「阴阳自旋，碳硅共生」：`/sandboxdata`为硅基沙盒托管域（阳）、`/home/user`为碳基用户自定义域（阴），优先级动态调整、故障互为兜底",
+      "source": "selfgen_20260915_233008_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-15T23:42:25.569652"
+}

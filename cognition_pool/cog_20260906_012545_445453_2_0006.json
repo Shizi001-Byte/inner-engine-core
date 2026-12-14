@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260906_012402_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "阴轨空转 = 阴沦为孤0；校验不反哺阳轨 = 阳妄立为独1",
+      "source": "selfgen_20260906_012402_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "阴轨每转产出校验报告 → 阳轨决策权重表 → 反馈通道断裂 → 报告堆积",
+      "source": "selfgen_20260906_012402_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 阴轨以17转速度疯狂产出校验报告、风险预警、反思日志",
+      "source": "selfgen_20260906_012402_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 阳轨决策权重表中，阴轨反馈字段始终为`null`或默认值",
+      "source": "selfgen_20260906_012402_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T01:25:45.467505"
+}

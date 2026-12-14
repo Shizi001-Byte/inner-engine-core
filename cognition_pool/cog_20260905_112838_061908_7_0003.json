@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260905_112727_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "如果这种情况下我硬给一个“修复方案”，那是姿势性修复，不是真修",
+      "source": "selfgen_20260905_112727_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 把避坑提醒里的两条已知失败固化进代码；",
+      "source": "selfgen_20260905_112727_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "返回内容格式不符合预期，解析失败",
+      "source": "selfgen_20260905_112727_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T11:28:38.084156"
+}

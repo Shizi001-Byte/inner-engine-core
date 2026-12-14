@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261114_054145_0031",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**数据边界声明**：当前未随附最近10转原始执行日志与state快照，本报告不虚构具体条数；以“已有认知锚定+坑库预警+避坑提醒”为证据基础，形成可证伪的质检口径",
+      "source": "selfgen_20261114_054145_0031",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "下一轮须接入`state/goal_tasks`、任务执行日志、认知注入记录后填充实证明细",
+      "source": "selfgen_20261114_054145_0031",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**质检结论**：三条铁律可沉淀复用；两个假设待验证；最大风险仍是“认知池只进不出”",
+      "source": "selfgen_20261114_054145_0031",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-14T05:42:09.542993"
+}

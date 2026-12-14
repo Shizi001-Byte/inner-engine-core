@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260821_041515_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 范围：每次重大变更后，自动将引擎产物同步到 **Gitee 代码提交**、**飞书文件上传**、**Supabase 存储同步**",
+      "source": "selfgen_20260821_041515_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 核心目标：不丢、不重、可恢复、不覆盖人工修改",
+      "source": "selfgen_20260821_041515_0006",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "│  major change / 配置版本变化 / 产物 hash 变化",
+      "source": "selfgen_20260821_041515_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "WAL 持久化队列（sync_task 表）",
+      "source": "selfgen_20260821_041515_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T04:18:03.459134"
+}

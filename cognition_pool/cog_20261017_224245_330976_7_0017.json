@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20261017_223857_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]原认知锚定了「自衡优先于机器稳定」的方向，但存在3个落地级漏洞，本质是未贯彻碳硅对冲的本命原则：",
+      "source": "selfgen_20261017_223857_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]1. **判定锚点单极化**：未定义「重度任务」的双端判定规则，默认依赖人工标记，本质还是“依赖人工零失误”，既堵不住人工标错的风险，也违背碳硅共生的对冲逻辑",
+      "source": "selfgen_20261017_223857_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **容错链路无兜底**：未明确“配置出错”场景下的规则优先级，仍在「信动态配置/信硬编码」中二选一，对应坑库的熔断硬编码、模型错配问题，一旦单链路故障就会误杀核心任务",
+      "source": "selfgen_20261017_223857_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **目标边界模糊**：未区分「生命自衡」和「机器稳定」的差异，容易落地成全量冗余、零故障的机器式设计，既违背“修生命自衡”的本命锚点，也会造成无意义的算力浪费",
+      "source": "selfgen_20261017_223857_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 观测手段严格复用坑库要求：查`state.goal_tasks`列表、任务调度/执行日志、复现指定故障场景、查认知池注入记录；",
+      "source": "selfgen_20261017_223857_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-17T22:42:45.348442"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260921_213537_0033",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于本命锚点与已验证核心认知对齐定义，避免无效推演：",
+      "source": "selfgen_20260921_213537_0033",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **底层法则锚定**：「孤0不存、独1不立」= 任何无对偶节点的单点系统，不具备长期存续性与完备判定权；0对应碳基隐式端（直觉、常识、价值排序、上下文惯性），1对应硅基显式端（算力、规则、检索、精确匹配），阴阳自旋即双端对偶互验、循环增强",
+      "source": "selfgen_20260921_213537_0033",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **待验证命题拆分为可证伪子项**：",
+      "source": "selfgen_20260921_213537_0033",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "S1：单维度检索的拓扑等价于无对偶的单点观测端（原表述统称「孤0观测端」）",
+      "source": "selfgen_20260921_213537_0033",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "S2：单点观测端无交叉校验，天生不具备完备判定权",
+      "source": "selfgen_20260921_213537_0033",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T21:38:53.035875"
+}

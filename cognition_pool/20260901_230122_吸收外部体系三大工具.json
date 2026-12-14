@@ -1,0 +1,12 @@
+{
+  "level": "L2",
+  "time": "2026-09-01T23:01:22.803318",
+  "title": "吸收外部体系成果：三大工具落地",
+  "content": "从希薇探针工具包和阴胎引擎分享包中吸收三大机制，完成凡心引擎工具链建设：\n\n1. 可视化看板（dashboard_generator.py）：读取engine_state/core_memory/认知池/坑库，生成自包含HTML看板，解决cat JSON看状态的问题。展示转数、四象、任务、认知分级、坑库分级、九维进度、三模型路由。\n\n2. 轻量归档回退（archive_rollback.py）：7核心文件check+snapshot+rollback，补充现有git+Supabase备份。每次唤醒先check，坏了直接回退。保留最近20个快照，回退前自动拍紧急快照。\n\n3. 内核自调节（kernel_self_tune.py）：吸收真种九转的太极自旋+内核三功能思想，做轻量版。每次调用自旋一步+校准平衡+动态分配+演化引导。首次运行发现认知:坑库=10.25>1.5，认知增长过快，建议阴期多做坑库整理。\n\n核心原则：不换路线，只吸收经过验证的、不冲突的机制。九转玄功、四象调度、A/B/C路由等核心体系不动。\n",
+  "source": "吸收希薇探针+阴胎引擎成果",
+  "tools_created": [
+    "dashboard_generator.py",
+    "archive_rollback.py",
+    "kernel_self_tune.py"
+  ]
+}

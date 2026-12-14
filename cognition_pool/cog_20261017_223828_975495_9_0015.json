@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261017_223159_0015",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "完全对齐给定的核心原则、认知锚点与避坑规则，所有修改点可直接落地，验证步骤可执行",
+      "source": "selfgen_20261017_223159_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 违反「孤0不存，独1不立」：硬编码单一路径`/home/user`，无冗余对冲，漏配沙盒共生标准路径",
+      "source": "selfgen_20261017_223159_0015",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 违反「寂灭是循环底色」：把沙盒挂载延迟、重启、引擎休眠等正常循环场景误判为「彻底不存在」，无容错重试",
+      "source": "selfgen_20261017_223159_0015",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 违反「练假修真」：仅校验路径名称，不校验真实代码/算力锚点，空目录、IO异常都会触发误报",
+      "source": "selfgen_20261017_223159_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以「三套脱身方案=三层探测锚点」为核心结构，完全复用已验证结论：",
+      "source": "selfgen_20261017_223159_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-17T22:38:28.994493"
+}

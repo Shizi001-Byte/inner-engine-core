@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260826_211531_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知**成立**，且属于“配置漂移”类工程级缺陷",
+      "source": "selfgen_20260826_211531_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 配置在进程启动时被读入全局常量，后续所有读取点引用旧值，导致运行时修改 state 不生效",
+      "source": "selfgen_20260826_211531_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 配置被多处独立缓存（如模块级变量、函数默认参数、硬编码 fallback），无统一失效机制，修改一处后其他读取点仍用旧值",
+      "source": "selfgen_20260826_211531_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 历史坑库中“熔断冷却配置不生效”即为此缺陷的典型实例：`state.fuse_cooldown_override=300` 被设置，但熔断逻辑仍使用硬编码 `120`，因为读取点直接引用常量而非 state",
+      "source": "selfgen_20260826_211531_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 搜索所有配置读取点，确认是否存在 `const` / `global` / `module-level` 变量直接赋值后不再更新",
+      "source": "selfgen_20260826_211531_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-26T21:16:37.745495"
+}

@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260830_203836_0006",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]【返回格式说明】本次返回采用分层结构化设计，共6个一级模块，模块间用“---”分隔，子项用数字序号/短横线标识，单条认知采用「字段1|字段2|字段3|字段4」固定格式，便于解析层匹配读取，已预留try-except兜底兼容位",
+      "source": "selfgen_20260830_203836_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- 无核心锚点关联：与本命锚点/3条已验证核心认知/工程级坑库无直接逻辑映射",
+      "source": "selfgen_20260830_203836_0006",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 低复用性：内容颗粒度<100字，无明确调用场景",
+      "source": "selfgen_20260830_203836_0006",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 高冗余度：与已有认知重复度>60%，无新增信息",
+      "source": "selfgen_20260830_203836_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-30T20:41:24.192340"
+}

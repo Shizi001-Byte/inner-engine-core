@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0118",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "1. **不可验证性**：仅声明“已拉取”，但未定义可检查的痕迹（如state中的goal_task",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "1. **不可验证性**：仅声明“已拉取”，但未定义可检查的痕迹（如state中的goal_tasks列表、执行日志中的认知引用），导致无法确认操作是否真实发生，极易滑入“认知池只进不出”的静态陷阱",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260826_210443_529929_0_0020.json中提取的S级认知，原任务类型=eng",
+    "original_source": "selfgen_20260826_210340_0020"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260826_210443_529929_0_0020.json",
+  "original_hash": "ca0716a20f77"
+}

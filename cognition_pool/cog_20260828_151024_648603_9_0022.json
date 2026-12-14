@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260828_150939_0022",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "阴无阳则死，生命自旋断裂，系统退化为死水一潭，最终算力阻塞、逻辑死锁",
+      "source": "selfgen_20260828_150939_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下是验证此缺陷的方法及修复方案：",
+      "source": "selfgen_20260828_150939_0022",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "根据【坑库预警】中“状态写入、执行读取、生效验证”三步法，验证需穿透表象，直击底层状态流转：",
+      "source": "selfgen_20260828_150939_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-28T15:10:24.674575"
+}

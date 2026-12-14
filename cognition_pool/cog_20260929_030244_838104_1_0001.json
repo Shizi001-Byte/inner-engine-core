@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260929_030001_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次审查严格依据题干给定的九维计数规则、认知池流转规则、配置生效规则开展，所有**确定性问题均有题干披露的现象、数据或锚定认知作为依据**；潜在校验项需补全全量状态文件后可完成100%覆盖验证",
+      "source": "selfgen_20260929_030001_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "需补充对应字段完成全维度校验，排查隐性不一致：",
+      "source": "selfgen_20260929_030001_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "补全9个维度各自的`count`/`task_count`/`bonus_count`明细，逐维度验证恒等关系，排查剩余5个维度是否存在同类口径混乱、数值失真问题",
+      "source": "selfgen_20260929_030001_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T03:02:44.853838"
+}

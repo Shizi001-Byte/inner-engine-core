@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261102_193834_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**Owner 分识权威 + AssetHub 注册/授权/租约 + 事件增量同步 + 本地缓存 + 审计回滚**",
+      "source": "selfgen_20261102_193834_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "允许最终一致，不做跨分识强事务，避免“独1不立”",
+      "source": "selfgen_20261102_193834_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- `COGNITION`：认知/记忆摘要，跨分识只读广播",
+      "source": "selfgen_20261102_193834_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T19:39:01.986137"
+}

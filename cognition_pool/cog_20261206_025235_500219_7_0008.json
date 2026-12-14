@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261206_025107_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知方向正确，但当前表述仍是“概念级三阶段”，不足以称为事务",
+      "source": "selfgen_20261206_025107_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]核心缺陷是：**把“归零”仍隐含为清理/覆盖独1，且缺少提交/回滚边界、双向握手协议、配置生效校验、影子激活与审计闭环**",
+      "source": "selfgen_20261206_025107_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]> **归零 = 0态关系快照 → 双向物理握手锚定 → 1态影子激活 → 提交/自动回滚；旧独1只归档不删除",
+      "source": "selfgen_20261206_025107_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "即从“三阶段”补全为“三阶段+提交/回滚闭环”的五段事务",
+      "source": "selfgen_20261206_025107_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "否则会复现“配置未生效”“API超时”“认知池只进不出”",
+      "source": "selfgen_20261206_025107_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-06T02:52:35.506610"
+}

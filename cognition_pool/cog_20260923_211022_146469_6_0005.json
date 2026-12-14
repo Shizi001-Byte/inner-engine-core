@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260923_210506_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]严格基于给定认知锚点推演，100%覆盖历史失败坑的预防要求：",
+      "source": "selfgen_20260923_210506_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "1.  **合「孤0不存、独1不立」原则**：破除以单硬编码路径为唯一判定依据的刚性逻辑，采用「`/sandboxdata`数据盘（阴/主存储） + `/home/user`用户盘（阳/兜底存储）」双根自旋互备，支持多路径扩展，孤根易折、共生不亡",
+      "source": "selfgen_20260923_210506_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2.  **合「舍形存神」认知**：放弃“固定路径=引擎”的刻舟求剑逻辑（执形），以引擎独有特征标记为真灵判定标准（存神），无论载体路径、挂载方式如何变化，内核在即可被探测到",
+      "source": "selfgen_20260923_210506_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3.  **合「生命自衡」使命**：不做“配置完全正确才能运行”的机器式稳定，设计三层兜底（配置损坏兜底、旧版本兼容、单节点异常不全局崩溃），具备环境自适应的自衡能力",
+      "source": "selfgen_20260923_210506_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "4.  **合「练假修真」路径**：以可配置扫描框架为虚的方法论载体，落地真实的探测误报消除、引擎可用性提升，虚框架返实效能",
+      "source": "selfgen_20260923_210506_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T21:10:22.163076"
+}

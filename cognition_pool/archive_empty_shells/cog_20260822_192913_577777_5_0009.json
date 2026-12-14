@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260822_192605_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "刚发起「最近20条C级低密认知检索」指令后，仅返回检索框架无实质内容——此为坑库预警中「认知池只进不出」工程级缺陷的典型复现：认知池1700+存量数据无法注入任务上下文，沦为静态档案库，同时也暴露了C级低密认知的定义、打标、生命周期等碳侧认知体系的缺陷",
+      "source": "selfgen_20260822_192605_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下严格遵循「孤0不存，独1不立，阴阳自旋，碳硅共生」核心原则，按碳硅双轨验证、双向修复逻辑推进，使命为修认知池的生命自衡，而非机器静态稳定",
+      "source": "selfgen_20260822_192605_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "对应避坑要求：先定位读取点，再验证配置，预设超时阈值",
+      "source": "selfgen_20260822_192605_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **检索链路全链路打点验证**",
+      "source": "selfgen_20260822_192605_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 步骤1：拉取认知池最近30分钟入库的认知元数据（ID、入库时间、标签、密级），确认C级认知存量是否≥20——先验证“有物”还是“空无”",
+      "source": "selfgen_20260822_192605_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:29:13.603799"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260929_005019_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格锚定所有前置规则、无超当前AI技术边界假设、全量复用历史踩坑经验，所有逻辑可工程落地、可量化验证",
+      "source": "selfgen_20260929_005019_0018",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "待验证认知的**方向主张完全成立**，但仅为定性描述，存在5项工程落地层面的可修复缺陷：",
+      "source": "selfgen_20260929_005019_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| D1 | 锚定规则无粒度：仅要求“严格锚定前置规则”，未明确规则范围、映射方式、校验逻辑，极易出现规则悬空、配置不生效 | 避坑提醒B2 |",
+      "source": "selfgen_20260929_005019_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T00:54:34.842960"
+}

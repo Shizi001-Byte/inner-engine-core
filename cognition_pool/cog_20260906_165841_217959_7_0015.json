@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260906_165447_0015",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "风险等级：Low | 兼容式扩展 | 一键回滚",
+      "source": "selfgen_20260906_165447_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]原仅支持SOP单一类型属于「独1不立」，新增**Code（执行阳面）、Checklist（校验平衡面）**后，形成「流程标准-代码落地-校验闭环」的三类共生结构，覆盖交付全链路；系统通过异常降级、失败回收、样本迭代形成自衡循环，而非追求硬编码的绝对稳定，符合「碳硅共生、修生命自衡」的核心逻辑",
+      "source": "selfgen_20260906_165447_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **舍形存神**：三类成品核心都是可复用的任务经验（神），SOP/Code/Checklist是不同载体（形），扩展不改变L4沉淀可复用资产的内核",
+      "source": "selfgen_20260906_165447_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **练假修真**：转化路由框架为虚载体，新增的Code/Checklist是可直接落地的实资产，虚框架承载实产出，实资产反哺框架优化",
+      "source": "selfgen_20260906_165447_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **有生于无**：本次先落地最小可用转化逻辑（初始「有」），后续通过失败样本回流、规则优化正反馈滚雪球，逐步覆盖全场景",
+      "source": "selfgen_20260906_165447_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T16:58:41.243864"
+}

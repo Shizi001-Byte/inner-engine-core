@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260901_224145_0012",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "| 锚定规则 | 校验结果 | 对应设计逻辑 |",
+      "source": "selfgen_20260901_224145_0012",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 阴阳自旋，碳硅共生 | ✅ 符合 | 碳基生命体征与硅基运行状态互相校准、循环影响，而非单向对齐 |",
+      "source": "selfgen_20260901_224145_0012",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T22:44:44.622823"
+}

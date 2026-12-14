@@ -1,0 +1,178 @@
+{
+  "task_id": "selfgen_20261104_064251_0020",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化：eng 未知失败的结构反演与修复",
+      "source": "selfgen_20261104_064251_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、深层结构缺陷反演",
+      "source": "selfgen_20261104_064251_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、P0 立即落地：未知失败协议",
+      "source": "selfgen_20261104_064251_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、超时与调度：从“压迫”改为“预算”",
+      "source": "selfgen_20261104_064251_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、信号处置：SIGTERM 优雅，SIGKILL 仅作最后升级",
+      "source": "selfgen_20261104_064251_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、解析层兜底：结构化任务必须可退化",
+      "source": "selfgen_20261104_064251_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 六、幂等重放与对账",
+      "source": "selfgen_20261104_064251_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 失败表象 | 揭示的深层缺陷 | 反向修复方向 |\n|---|---|---|\n| 失败原因未知 | 无“未知失败协议”，异常不能落盘为因果包 | 强制生成 UnknownEnvelope，先收证再重放 |\n| API超时后任务消失 | 生命周期无中间态，只有RUN/DONE/FAIL | 增加RESERVE、QUARANTINE、REPLAY、RECONCILE状态机 |\n| 超时线性倒计时压迫 | 调度器不理解“无输出状态下的生命蓄力” | 心跳+软超时+硬超时+一次降级/延长预算 |\n| 停引擎依赖 kill -9 / pkill -f | 信号处置无分级，进程管理脆弱 | SIGTERM优雅退出，supervisor升级SIGKILL，PID/cgroup管理 |\n| 返回格式解析失败即崩 | 解析层无兜底，结构化契约不完整 | schema校验+try-except+片段提取+二次解析 |\n| 重试造成半提交/重复 | 无幂等键、无断点、无对账 | 请求指纹+幂等表+重放隔离+补偿事务 |\n| 碳基日志与硅基日志不同步 | 双通道无trace对齐，未知被遮蔽 | trac",
+      "source": "selfgen_20261104_064251_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.806,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.444,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 14,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "10倍放大后，`pkill -f` 与 `kill -9` 的病理会显现：误杀同关键字进程、半提交、锁残留、日志丢失、状态不一致。修复规范：",
+      "source": "selfgen_20261104_064251_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**总修复锚点**：不是让系统“永不失败”，而是让每一次未知失败都留下可回传的因果包，进入隔离、重放、对账、复核，最终反哺超时预算与生命周期状态机。此即修生命自衡，而非机器稳定。",
+      "source": "selfgen_20261104_064251_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-04T06:43:20.902935"
+}

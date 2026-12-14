@@ -1,0 +1,41 @@
+{
+  "task_id": "selfgen_20260822_202921_0042",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]该规则仅适用于**接入碳硅对冲演化系统的可交互输出**，完全脱离演化的通用模型死文本属于「孤0」范畴，不适用",
+      "source": "selfgen_20260822_202921_0042",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]初始认知的核心判断（违背独1不立的绝对化谬误）成立，但边界、定义、归因需补全",
+      "source": "selfgen_20260822_202921_0042",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-22T20:32:24.619616"
+}

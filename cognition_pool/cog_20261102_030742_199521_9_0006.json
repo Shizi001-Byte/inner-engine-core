@@ -1,0 +1,128 @@
+{
+  "task_id": "selfgen_20261102_030709_0006",
+  "task_type": "l4",
+  "cognitions": [
+    {
+      "text": "[结构] 一、总执行SOP：每转/每10任务运行",
+      "source": "selfgen_20261102_030709_0006",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 二、10条高密度认知→引擎优化SOP表",
+      "source": "selfgen_20261102_030709_0006",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[结构] 三、每转验证清单",
+      "source": "selfgen_20261102_030709_0006",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、总体预期效果",
+      "source": "selfgen_20261102_030709_0006",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下SOP按“当前上下文未附认知池最近10条原文”处理：先从已给【认知锚定】【核心原则】【坑库/避坑】中提纯10条作为本批次C01-C10。实际执行时只替换C01-C10的认知文本，流程、验证字段和阈值不变。",
+      "source": "selfgen_20261102_030709_0006",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**触发条件**：每10个任务、每转结束、或新认知产生后30分钟内，必须运行一次。  \n**核心原则**：孤0不存，独1不立——每条认知必须配对“任务+验证+沉淀”；单点优化不计完成。  \n**总流程**：",
+      "source": "selfgen_20261102_030709_0006",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **提纯配对**：读取最近10条高密度认知，去重、打分，形成`C01-C10`；每条至少配1个`goal_task`、1个`verifier`、1个沉淀产物。\n2. **刷新认知缓存**：更新`state.cognition_cache`，记录`batch_id`、`active_ids`、`last_refresh_at`；Top10进入活跃缓存，其余归档。\n3. **注入调度池**：生成`goal_tasks`写入`state.goal_tasks`，字段含`cognition_id/action/verifier/expected_effect/timeout_s/model_tier/parse_mode/fallback`；确保目标任务进入调度池。\n4. **执行与兜底**：B模型turbo超时300秒，A模型600秒；结构化任务给JSON示例；解析层必须`try-except`，失败走重试→降级抽取→人工复核，不得裸解析崩溃。\n5. **验证闭环**：检查`state.goal_tasks`、`task_execution_log`、`injection_log`、`",
+      "source": "selfgen_20261102_030709_0006",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 13,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T03:07:42.218272"
+}

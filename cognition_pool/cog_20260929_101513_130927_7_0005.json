@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260929_101107_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原待验证认知的缺陷不在方向，而在**不可执行、不可验证、不可闭环**：",
+      "source": "selfgen_20260929_101107_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]“完全基于”“全程对齐”“无重复论证”缺少状态字段、读取点、任务注入、握手确认和超时兜底，容易再次落入“配置改了但不生效”“认知池只进不出”“阴期绝对自治形成孤0”的旧坑",
+      "source": "selfgen_20260929_101107_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "> **碳基发念必须生成硅基任务，硅基结果必须返回碳基确认；单边状态不得存活，无日志、无任务、无校验的认知不得进入调度",
+      "source": "selfgen_20260929_101107_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 缺陷点 | 具体表现 | 违反锚点/坑点 |",
+      "source": "selfgen_20260929_101107_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T10:15:13.146110"
+}

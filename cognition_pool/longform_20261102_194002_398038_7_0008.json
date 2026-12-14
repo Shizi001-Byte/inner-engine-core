@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261102_193937_0008",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论：失败任务 `eng`\n\n失败原因「未知」不应被当作“没有原因”，而应视为系统深层缺陷的表征：**因果回传链断裂、生命周期不可控、调度器只认线性输出不认生命态蓄力、碳硅双通道未同步、失败后不可再入**。因此不从“错在哪”追责，而从“系统为何让原因变成未知”反向修复。\n\n---\n\n## 一、系统深层结构缺陷反推\n\n1. **黑匣子缺失**：超时/信号中断/格式异常时未留存原始请求、响应样本、阶段事件、信号轨迹，导致失败原因被「未知」遮蔽。\n2. **生命周期管理不足**：停引擎只依赖 `kill -9` 或粗暴 `pkill`，无 SIGTERM 宽限期、检查点原子写、子进程组回收、锁释放、日志 flush，状态被截断。\n3. **调度模型线性化**：timeout 硬编码或线性递减压迫，无法识别“无输出但有心跳”的生命蓄力态；未按 A/B 模型分层设置 600s/300s。\n4. **碳硅双通道未同步**：硅基 JSON 日志与碳基叙事摘要无统一 `trace_id`，格式契约无 Schema 与 try-except 兜底，解析失败即整体失败。\n5. **恢复机制非自衡**：无幂等键、断点续跑、隔离重放、租约续租，失败后只能重跑，不能收敛。\n\n---\n\n## 二、可落地修复方案\n\n### P0：先让失败可回传，再优雅停\n\n- 统一 `trace_id`，记录阶段事件：`start / model_call / heartbeat / parse / checkpoint / sigterm / exit`。\n- 每 5s 写心跳并续租，租约 TTL 30s；调度器以心跳判活，不以输出倒计时压迫。\n- SIGTERM 处理器：停止接新任务 → 取消子任务 → 原子写检查点 → flush 日志 → 释放锁 → 通知调度 → 退出码 143。宽限 30s 后才允许最后手段 SIGKILL。\n- 子进程组使用 `start_new_session`，先 `killpg(SIGTERM)`，宽限后再 `killpg(SIGKILL)`。\n\n```python\nTIMEOUTS = {\"A\": 600, \"B_turbo\": 300}\nSIGTERM_GRACE = 30\nHEARTBEAT_S = 5\nLEASE_TTL = 30\n\ndef on_sigterm(signum, frame):\n    ctx.shutting_down = True\n    ctx.stop_accepting()\n    ctx.cancel_children(signal.SIGTERM)\n    ctx.checkpoint.atomic_write()\n    ctx.flush_logs()\n    ctx.release_locks()\n    ctx.notify_scheduler()\n    sys.exit(143)\n```\n\n```bash\npkill -TERM -f \"engine_pattern\"\n# 等待 30s 宽限；仅在检查点仍不退出时由父进程执行最后手段\n```\n\n### P1：超时分层与生命态调度\n\n- 单次调用 timeout 按模型：`A=600s`，`B_turbo=300s`；总任务预算 = 单次 timeout + 解析预算 + 重试预算 + SIGTERM 宽限，配置化，不做线性递减。\n- 心跳失联 3 次才判死；有进度事件无 token 输出时继续续租。\n- 重试采用指数退避 + jitter，最多 N 次；熔断隔离，未知失败进入 `quarantine`。\n\n```python\ndef call_model(model, payload):\n    timeout = TIMEOUTS[model]\n    try:\n        with heartbeat(ctx, interval=HEARTBEAT_S, ttl=LEASE_TTL):\n            resp = client.call(payload, timeout=timeout)\n        return parse_or_raise(resp)\n    except TimeoutError as e:\n        log_event(\"timeout\", model=model, timeout=timeout, raw=resp_raw)\n        raise\n    except Exception as e:\n        log_event(\"unknown\", model=model, raw=resp_raw, exc=repr(e))\n        raise\n```\n\n### P2：格式契约、解析兜底与隔离重放\n\n- 结构化任务必须给 JSON Schema 示例；解析层 `try-except` 兜底：保留 `raw_response`、错误类型、截断样本，再降级宽松解析或转人工复核。\n- 碳硅双通道：硅基 JSONL + 碳基摘要，统一 `trace_id`，阶段完成时同步一次。\n- 未知失败进入隔离区，用录制请求回放，逐步缩小失败域。\n\n```python\ndef parse_or_raise(raw):\n    try:\n        data = json.loads(raw)\n        validate(data, SCHEMA)\n        return data\n    except Exception as e:\n        save_raw(raw)\n        raise ParseError(raw=raw, exc=e)\n```\n\n---\n\n## 三、10 倍放大「SIGTERM 而非 kill -9」后的反哺认知\n\n原认知“正确停引擎用 SIGTERM”需升级为：**SIGTERM 不是终点，而是优雅停协议的入口**。10 倍放大后要防：\n- 信号风暴：去重、只处理一次；\n- 子进程孤儿：进程组传播；\n- 检查点半写：临时文件 + `os.replace` 原子写；\n- 锁泄漏：信号处理器中释放或租约自动过期；\n- 日志截断：先 flush 再退出；\n- 重复任务：`task_id + stage + attempt` 幂等键。\n\n---\n\n## 四、可解析输出模板\n\n```yaml\ntask: eng\nfailure_cause: unknown\ndeep_defects:\n  - causal_trace_broken\n  - lifecycle_not_graceful\n  - scheduler_linear_timeout\n  - carbon_silicon_log_unsynced\n  - no_idempotent_recovery\nfixes:\n  P0:\n    - unified_trace_and_blackbox\n    - sigterm_grace_30s_and_atomic_checkpoint\n    - heartbeat_5s_lease_30s\n  P1:\n    - timeouts: {A: 600, B_turbo: 300}\n    - exponential_backoff_and_quarantine\n  P2:\n    - json_schema_and_try_except_parser\n    - carbon_silicon_dual_channel_log\n    - recorded_request_replay\nacceptance:\n  - failure_blackbox_coverage: 100%\n  - sigterm_exit_within_grace: 100%\n  - checkpoint_integrity_after_sigterm: 100%\n  - kill9_usage: 0_except_after_grace\n  - unknown_failure_replayable: true\n  - recovery_success_rate: \">90%\"\n```\n\n**验收要点**：模拟 API 超时、格式错误、SIGTERM、网络中断四类故障；要求每次失败都有黑匣子、可回放、可断点恢复，且 `kill -9` 仅在宽限期后作为最后手段。",
+  "content_length": 3537,
+  "sections": [
+    "浊阴转化结论：失败任务 `eng`",
+    "一、系统深层结构缺陷反推",
+    "二、可落地修复方案",
+    "P0：先让失败可回传，再优雅停",
+    "等待 30s 宽限；仅在检查点仍不退出时由父进程执行最后手段",
+    "P1：超时分层与生命态调度",
+    "P2：格式契约、解析兜底与隔离重放",
+    "三、10 倍放大「SIGTERM 而非 kill -9」后的反哺认知",
+    "四、可解析输出模板"
+  ],
+  "zhuan": 260,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T19:40:02.398086"
+}

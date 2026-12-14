@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261119_115657_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知可以保留为“双轨校准”的雏形，但不能按原文直接落地",
+      "source": "selfgen_20261119_115657_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原文缺陷是把校准简化成“按转数读摘要/签名”，缺少**触发判据、握手回执、缓存刷新、注入验证、超时断点、配置生效校验、回滚与格式兜底**，容易退化为“静态对表”和“认知池只进不出”",
+      "source": "selfgen_20261119_115657_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复方向：将“每3转轻校准 / 每9转深校准”升级为**阴轻阳深、事件叠加、只读握手、事务修复**的工程协议",
+      "source": "selfgen_20261119_115657_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "轻校准（阴）只读但必须产出可判定回执；深校准（阳）可写但必须有快照、幂等、断点续跑和注入验证",
+      "source": "selfgen_20261119_115657_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-19T11:57:30.634243"
+}

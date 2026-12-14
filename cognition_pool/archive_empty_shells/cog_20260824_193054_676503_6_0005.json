@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260824_193006_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原因是：**它只给了三个百分比和一个整体结论，却没有给出判定契约、样本基数、时间边界、验证方式和反向证伪依据",
+      "source": "selfgen_20260824_193006_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **“合格”无契约锚点**",
+      "source": "selfgen_20260824_193006_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]“核心/重要/一般”如何定义？“合格”标准是什么？备份存在算合格，还是必须恢复演练成功才算合格？没有 `contracts.py` 作为唯一事实源，这个数字就是悬浮的",
+      "source": "selfgen_20260824_193006_0005",
+      "type": "eng",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言"
+    }
+  ],
+  "extracted_at": "2026-08-24T19:30:54.713243"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261015_194951_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "首先对齐本命锚点与已有认知（**散灵=阴/内域隐式载体、留种=阳/显式持久化载体，孤阳不立、孤阴不生**），将截断的待验证认知补全为可证伪命题：",
+      "source": "selfgen_20261015_194951_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "验证全程遵循「先证伪、后采信」原则，所有结构化输出带格式示例、全接口预设超时、异常兜底，同步验证认知池链路（规避「认知只进不出」的工程坑）",
+      "source": "selfgen_20261015_194951_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 全局扫描业务代码（排除系统自带路径配置），检索4类核心持久化模块（认知池、任务调度、真灵配置、丹核引擎）的根路径配置，统计`/home/user`硬编码次数",
+      "source": "selfgen_20261015_194951_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 检索是否存在`/sandboxdata`路径适配、载体态判断、分支路由逻辑",
+      "source": "selfgen_20261015_194951_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 若用大模型做全量代码扫描：B类Turbo执行任务设300s超时，A类全链路审计设600s超时",
+      "source": "selfgen_20261015_194951_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-15T19:54:13.761376"
+}

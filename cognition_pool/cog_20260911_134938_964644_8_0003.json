@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260911_134428_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本次重度任务提前终止的核心触发逻辑完全贴合「独1不立则偏，双写无锚则乱」的底层规律，具体工程根因：",
+      "source": "selfgen_20260911_134428_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]2. **读取入口无收口**：调度器、Worker、回调、监控4个节点分别读取不同配置，无统一优先级，也无冲突校验",
+      "source": "selfgen_20260911_134428_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "3. **无自衡兜底机制**：配置加载、变更、运行时全链路无一致性校验，缓存脏数据直接生效，重度任务无特殊保护，到点机械终止",
+      "source": "selfgen_20260911_134428_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **迭代无卡口**：配置变更无强制校验规则，依赖人工同步，必然出现遗漏",
+      "source": "selfgen_20260911_134428_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-11T13:49:38.979984"
+}

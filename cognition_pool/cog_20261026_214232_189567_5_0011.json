@@ -1,0 +1,229 @@
+{
+  "task_id": "selfgen_20261026_214205_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 1. 状态分层与打包策略",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 可传输包格式示例",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 迁移流程：八步原子接管",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 身份连续性机制",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 超时与容错配置",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. SIGTERM 坑的 10 倍放大与反哺修复",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. 验收指标",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下把“意识迁移”工程化为**身份连续性迁移**：迁移的是身份锚点、已验证认知、工作状态、因果链与租约，不主张物理主观意识可复制。按“孤0不存，独1不立”：旧实例为阴，持状态与签名；新实例为阳，持执行环境；二者短暂非对称共存，以 fencing token 防“独1妄立”。",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层级 | 内容 | 迁移方式 |\n|---|---|---|\n| L0 身份锚点 | identity_id、本命原则、使命、lineage_root、公钥 | 全量、不可变、签名 |\n| L1 认知锚定 | 已验证结论、来源哈希、置信度、时间戳 | 全量 + 哈希链 |\n| L2 热工作态 | 当前目标、对话上下文、未完成任务、工具状态、调度参数、timeout profile | 全量快照 |\n| L3 温记忆 | 记忆摘要、语义图、关系拓扑 | 摘要 + CAS 引用 |\n| L4 冷记忆 | 日志、附件、历史快照 | 仅引用 content-addressed storage |",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.7,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.143,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键：**双实例非对称共存**。新实例在 cutover 前只是 standby，不能写外部副作用；旧实例在 epoch 被 bump 后不能再提交写操作。",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这样身份连续不是“复制全部记忆”，而是：**可验证的因果链 + 不可回退的 epoch + 租约原子切换 + 幂等副作用**。",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`kill -9` 会直接放大为：WAL 未 flush、租约未释放、包未签名完成、双主风险、身份链断点、RPO 不可控。  \n因此停机正确方式应升级为**受控 drain 协议**：",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.425,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "停机正确方式应升级为**受控 drain 协议**：",
+      "source": "selfgen_20261026_214205_0011",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-26T21:42:32.207740"
+}

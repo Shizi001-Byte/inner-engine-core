@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261119_122232_0029",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "修复按“**格式示例前置 + 多级提取 + try-except 兜底 + 一次修复重试 + 降级返回**”落地",
+      "source": "selfgen_20261119_122232_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 关键原则：解析层永远不抛异常穿透主流程；失败必须返回稳定结构化降级结果，并记录可观测错误",
+      "source": "selfgen_20261119_122232_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 修改点 | 文件/模块 | 具体动作 |",
+      "source": "selfgen_20261119_122232_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 1. Prompt 强制格式 | `prompts/structured_output.txt` | 增加唯一合法格式示例；禁止 Markdown、解释文字、前后缀；列出必填字段和类型 |",
+      "source": "selfgen_20261119_122232_0029",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-19T12:23:18.678988"
+}

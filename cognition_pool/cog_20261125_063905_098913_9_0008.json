@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261125_063829_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "“本地零消耗任务库（按优先级）”作为结构认知只能算**半成立**：方向对，但当前表述不可验证、不可调度、不可闭环，存在“只进不出、优先级饥饿、配置未生效、认知不注入、API超时回退不幂等、碳硅任务无握手协议”等缺陷",
+      "source": "selfgen_20261125_063829_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 零消耗边界模糊 | 未说明是零API、零token、零人工还是零CPU | 指标不可验收 |",
+      "source": "selfgen_20261125_063829_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 生命周期缺失 | 无TTL、无归档、无容量上限 | 只进不出，变成静态档案库 |",
+      "source": "selfgen_20261125_063829_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-25T06:39:05.116266"
+}

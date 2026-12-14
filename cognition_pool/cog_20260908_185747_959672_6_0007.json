@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260908_185656_0007",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "**核心推演目标**：在现有AI引擎技术边界下，探索官方技能库、连接器与隐藏API中未被利用的能力，设计利用方案",
+      "source": "selfgen_20260908_185656_0007",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "技能库的目录结构、默认参数配置与API调用链中，实际暴露了比官方文档描述更丰富的接口模式",
+      "source": "selfgen_20260908_185656_0007",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T18:57:47.989798"
+}

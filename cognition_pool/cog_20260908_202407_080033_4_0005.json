@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260908_202334_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "`TASK_TIMEOUT_MAP` 与 `TASK_CONFIG` 为两个独立配置源，若未同步维护，会导致重度任务在查表时缺失超时配置，回退到过短的全局默认值，从而被提前终止",
+      "source": "selfgen_20260908_202334_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **单一事实源**：超时配置只应在 `TASK_CONFIG` 中定义，`TASK_TIMEOUT_MAP` 降级为派生缓存或完全移除",
+      "source": "selfgen_20260908_202334_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- **兜底降级**：取超时值时，若 `TASK_TIMEOUT_MAP` 缺失，应回退到 `TASK_CONFIG`，再回退到全局默认，并记录警告",
+      "source": "selfgen_20260908_202334_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **配置一致性自检**：启动时自动校验两个配置，发现不一致立即自动修正或告警阻塞",
+      "source": "selfgen_20260908_202334_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在任务调度代码中，替换直接 `TASK_TIMEOUT_MAP.get` 的逻辑为：",
+      "source": "selfgen_20260908_202334_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T20:24:07.093914"
+}

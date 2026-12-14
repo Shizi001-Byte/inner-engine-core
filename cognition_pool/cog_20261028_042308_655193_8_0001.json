@@ -1,0 +1,231 @@
+{
+  "task_id": "selfgen_20261028_042238_0001",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、阴阳平衡点推演：从“静态稳定”转向“有界涌现”",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、需制衡的规则清单",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、具体制衡方案：阴阳双枢·四器制衡",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 规则阴阳台账与上线门禁",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 双阈滞回器",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 影子回切器",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 破淤反刍器",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 双仪表仲裁器",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、落地顺序与验收",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 规则类型 | 当前偏性 | 失衡后果 | 必须配置的对偶规则 |\n|---|---|---|---|\n| 实例回收/沙盒回收 | 偏阴 | 快收杀灭演化 | 双水位滞回 + 种子快照 + 复活通道 |\n| 超时/重试 | 偏阴 | 长任务被截断 | 分段心跳续租 + 异步移交 + 自适应超时 |\n| 格式解析/校验 | 偏阴 | 强校验导致解析失败 | Schema强校验 + 宽松提取 + try-except修复重放 |\n| 跨实例迁移 | 偏阳 | 独1妄立、一致性崩 | 影子双写 + 事件溯源 + 可回切开关 |\n| 认知池沉淀 | 偏阴 | 阴盛阳衰、淤结不化 | TTL衰减 + 破淤反刍 + 反例注入 |\n| 权限/审批 | 偏阴 | 僵化、错失演化窗口 | 风险分级 + 可逆自治 + 事后审计 |\n| 稳定KPI/评估 | 偏阴 | 稳定压倒生命 | 双仪表 + 探索预算 + 失败预算 |\n| 规则新增 | 偏阳 | 规则膨胀、认知熵增 | 规则预算 + 反例证伪 + 日落条款 |\n| 模型路由 | 偏阳 | 过载、超时 | 负载/质量/信用三因子 + 熔断半开 |",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.714,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.182,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 13,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 1. 规则阴阳台账与上线门禁\n每条规则必须登记：规则ID、意图、偏性、**对偶规则**、阈值、反例监控、回滚动作、Owner、TTL。  \n**门禁铁律：无对偶规则不得上线；无回滚动作不得触碰关键路径；无TTL不得长期驻留。**  \n新增规则须替换/合并一条旧规则，或以反例证伪旧规则，否则规则预算熔断。",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **沙盒回收**：低水位30%保留，高水位80%回收；中间观察。回收前生成72h种子快照，支持复活。\n- **超时**：B模型turbo基础300秒，A模型600秒；自适应 `timeout=clamp(P95×1.5, base, 2×base)`；每30秒心跳续租，最多2次；超时任务转异步队列并保留上下文快照，不直接杀灭。\n- **重试**：指数退避+抖动，最多3次；失败率超阈值进入熔断半开探测。\n- **解析**：结构化任务必须给格式示例；强Schema校验为阴，宽松提取器为阳；解析层统一 `try-except` 兜底，失败样例入修复队列，不裸抛中断。",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]先影子，再5%流量，再全量。验收看六项：超时率、解析失败率、迁移一致率、认知池淤结率、规则反例率、平均回滚时长。  \n核心不是造一个更硬的机器稳定，而是让引擎在“将反未反”处自衡：**阳动有阴制，阴静有阳生；规则不独1，回收有复活，迁移有回切，沉淀有破淤。**",
+      "source": "selfgen_20261028_042238_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-28T04:23:08.668075"
+}

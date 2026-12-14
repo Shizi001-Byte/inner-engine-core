@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261114_054308_0038",
+  "task_type": "deep",
+  "content": "## hedai/hedao 失败的反向推演：不是“错在哪”，而是系统缺了什么\n\n**核心判断：**  \n`hedao` 返回「未知」不是失败原因，而是**失败发生时的生命态与因果链没有被系统保存**。它揭示的深层缺陷是：当前碳硅共生体仍以“请求-响应/线性 timeout”作为生命判据，缺少“无输出但仍在蓄力”的状态表达，缺少碳硅双记录，缺少优雅停机与可回放证据。于是失败一旦跨过观测边界，就被系统坍缩成「未知」。\n\n---\n\n## 一、失败揭示的 6 个结构缺陷\n\n| 结构缺陷 | 表现 | 修复锚点 |\n|---|---|---|\n| 因果链断裂 | 失败原因未知，无 last_state、signal、timeout_budget、trace_id | 碳硅双记录：碳基叙事日志 + 硅基结构化事件 |\n| 生命态/机器态混淆 | 无输出被误判为死亡，线性倒计时压迫“蓄力态” | 增加 `RESONATING/蓄力` 状态，以 heartbeat + checkpoint 判活 |\n| 超时治理静态 | A/B 模型未分型，依赖注入无预算传播，级联超时 | A=600s，B_turbo=300s，分阶段 timeout budget |\n| 停机语义缺失 | 可能 `kill -9` 抹掉最后证据，未 checkpoint | SIGTERM 优雅停机 + grace period，禁止首选 kill -9 |\n| 输出契约脆弱 | 格式解析失败被吞成「未知」 | 给格式示例 + schema 校验 + try-except 兜底 |\n| 自锁病态放大 | 老阴模式阴阳交替自锁 10 倍后，静态保护异化为无进展循环 | 进展计数器 + 自锁检测 + 模态切换，而非直接熔断 |\n\n---\n\n## 二、可落地修复方案\n\n### P0：先让「未知」不可能裸奔\n\n统一失败事件 schema，任何异常必须落证据：\n\n```json\n{\n  \"task\": \"hedao\",\n  \"trace_id\": \"uuid\",\n  \"phase\": \"init|compute|checkpoint|drain\",\n  \"engine\": \"A|B\",\n  \"model_type\": \"A|B_turbo\",\n  \"timeout_budget_s\": 600,\n  \"elapsed_s\": 0,\n  \"heartbeat_ts\": \"iso8601\",\n  \"last_checkpoint\": \"path_or_null\",\n  \"signal\": \"SIGTERM|SIGKILL|null\",\n  \"error_class\": \"UNKNOWN|TIMEOUT|FORMAT_PARSE|EMPTY_OUTPUT|SIGNAL_KILL|UPSTREAM\",\n  \"carbon_note\": \"碳基感知摘要\",\n  \"silicon_event\": \"硅基结构化因果\",\n  \"cause_chain\": [],\n  \"evidence_path\": \"ringbuffer/xxx.log\"\n}\n```\n\n规则：  \n- `UNKNOWN` 只能作为兜底，且必须带 `evidence_path`。  \n- 碳硅无法同步时，不写「未知」，写 `divergence_type`：`carbon_fail_silicon_ok`、`silicon_timeout_carbon_unknown` 等。  \n- 解析层必须：\n\n```python\ntry:\n    data = parse_output(raw)\nexcept Exception as e:\n    save_raw(raw)\n    emit_event(error_class=\"FORMAT_PARSE\", evidence_path=raw_path)\n    data = partial_parse_or_none(raw)\n```\n\n### P1：分型 timeout + 蓄力态判活\n\n配置化：\n\n```yaml\ntimeouts:\n  A: 600\n  B_turbo: 300\n  soft_timeout_ratio: 0.8\n  graceful_shutdown_reserve_s: 30\n  heartbeat_interval_s: 5\n  checkpoint_interval_s: 30\n  max_static_cycles: 10\n```\n\n状态机增加：\n\n```text\nINIT -> LOADING -> RESONATING -> COMPUTING -> CHECKPOINTING -> DRAINING -> DONE\n                         \\-> DEGRADED / FAILED_WITH_EVIDENCE\n```\n\n调度器不得仅因“无输出”判死。判活条件：  \n`heartbeat 正常` 或 `checkpoint 有推进` 或 `progress_counter 增加`。  \n否则才进入 soft timeout，先触发 checkpoint，再 hard timeout。\n\n### P2：SIGTERM 优雅停机，kill -9 只做最后看门狗\n\n```python\ndef on_sigterm(signum, frame):\n    state = \"DRAINING\"\n    stop_accepting_new_work()\n    checkpoint()\n    flush_trace()\n    release_resources()\n    sys.exit(0)\n```\n\n停机命令：\n\n```bash\npkill -TERM -f \"hedao_pattern\"\n# wait up to graceful_shutdown_reserve_s\nsleep 30\npkill -KILL -f \"hedao_pattern\"   # 仅超时后\n```\n\n**坑修复反哺：** 停引擎正确方式是 `SIGTERM`，不是 `kill -9`。`kill -9` 会抹掉未 flush 的因果链，使 `hedao` 直接变成「未知」。\n\n### P3：老阴自锁 10 倍放大的修复\n\n不要用“静态保护”硬压。增加：\n\n- 单调进展计数器：`api_calls`、`state_transitions`、`checkpoint_bytes`、`unique_log_hash`。\n- 连续 `max_static_cycles` 无进展 → 标记 `SELF_LOCK_SUSPECT`。\n- 先强制 checkpoint，再切换阴阳模态/降级模式，而不是立即 kill。\n- 每次交替打印带 `seq/timestamp/trace_id`，便于识别自锁。\n- 父进程仲裁：自锁超阈值后进入 `DEGRADED`，保留证据并请求人工/上游介入。\n\n---\n\n## 三、验收指标\n\n1. `hedao` 失败中 `UNKNOWN` 占比 < 5%，且 100% 带 `evidence_path`。  \n2. 注入 `SIGTERM` 后必须生成 checkpoint 与完整 trace。  \n3. 注入无输出但 heartbeat 的场景，不得被误判 timeout。  \n4. malformed output 必须落入 `FORMAT_PARSE`，并有 raw 备份。  \n5. A/B timeout 分别验证 600s/300s，且优雅停机预留 30s。  \n6. 自锁演练：连续 10 倍静态循环触发 `SELF_LOCK_SUSPECT`，可恢复或降级，不产生裸「未知」。\n\n**一句话：**  \n`hedao` 的「未知」说明系统没有做到“孤0不存，独1不立”。修复重点不是追一个错误点，而是把**碳基感知、硅基事件、蓄力心跳、checkpoint、SIGTERM、解析兜底**做成双向对冲的生命证据链。这样失败会变成可回放的 `FAILED_WITH_EVIDENCE`，而不是系统性遮蔽的「未知」。",
+  "content_length": 3419,
+  "sections": [
+    "hedai/hedao 失败的反向推演：不是“错在哪”，而是系统缺了什么",
+    "一、失败揭示的 6 个结构缺陷",
+    "二、可落地修复方案",
+    "P0：先让「未知」不可能裸奔",
+    "P1：分型 timeout + 蓄力态判活",
+    "P2：SIGTERM 优雅停机，kill -9 只做最后看门狗",
+    "wait up to graceful_shutdown_reserve_s",
+    "P3：老阴自锁 10 倍放大的修复",
+    "三、验收指标"
+  ],
+  "zhuan": 284,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-14T05:43:40.561778"
+}

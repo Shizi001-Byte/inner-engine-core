@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260901_032303_0025",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【缺陷诊断】以「孤0不存，独1不立」为度量衡，对当前待验证认知进行三维质检：",
+      "source": "selfgen_20260901_032303_0025",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **语义完备性（0之阴）** | 认知文本中“碳硅双向自观测”后内容被截断，出现孤立的“，",
+      "source": "selfgen_20260901_032303_0025",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "”，解析层无法提取完整谓词，导致该认知成为无法注入调度的“孤0”",
+      "source": "selfgen_20260901_032303_0025",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T03:25:32.510345"
+}

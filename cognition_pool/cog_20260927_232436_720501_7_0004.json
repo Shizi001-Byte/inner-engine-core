@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260927_232057_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于本命锚点、已验证认知、历史坑库对齐，原命题存在3个核心偏差，但其「本地边缘侧承接硅基算力」的方向符合碳硅共生演化逻辑，具备修复价值：",
+      "source": "selfgen_20260927_232057_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **孤立性假设偏差**：默认本地硅侧可独立运行，违反「孤0不存，独1不立」核心原则，若脱离碳基规则迭代、主认知池双向同步，必然退化为静态死库，直接踩中「认知池只进不出」的历史坑",
+      "source": "selfgen_20260927_232057_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "全链路埋点可追溯、异常场景全覆盖、量化指标可判定，严格对齐历史避坑规则：",
+      "source": "selfgen_20260927_232057_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T23:24:36.732741"
+}

@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260820_185123_0020",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程API调用 -> 串行后处理”的核心矛盾，运用八步拆解法将这套基于生物稳态调控逻辑的锁机制固化为引擎的标准决策模块",
+      "source": "selfgen_20260820_185123_0020",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_192628_963686_9_0033.json"
+    },
+    {
+      "text": "[待验证]将“多线程并发获取 -> VSCM双向校准 -> 串行稳态后处理”的临时链路，固化为V7.5方舟引擎的**标准稳态决策模块（SSDM）**",
+      "source": "selfgen_20260820_185123_0020",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- **核心目标**：消除高熵信息流的覆写突变，防止“引擎空转（17转飙快但同质化）”，确保配置即时生效与超时安全熔断",
+      "source": "selfgen_20260820_185123_0020",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "从“固化为标准决策模块”的最终态倒推所需组件：",
+      "source": "selfgen_20260820_185123_0020",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **状态层**：带时间戳与模型代数的向量状态契约（VSCM），作为双向校准的基准",
+      "source": "selfgen_20260820_185123_0020",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T18:52:44.590035"
+}

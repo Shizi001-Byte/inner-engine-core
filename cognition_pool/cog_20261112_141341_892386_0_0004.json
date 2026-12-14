@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261112_141230_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "下面按“坑库发现字段为 `''`（空字符串）”来定位问题，给出可落地的代码修复点、兜底策略和验证步骤",
+      "source": "selfgen_20261112_141230_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心思路：**空值不入正式坑库、解析失败不炸任务、超时按模型预设、结构化输出有 schema、异常可观测可回滚**",
+      "source": "selfgen_20261112_141230_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-12T14:13:41.917861"
+}

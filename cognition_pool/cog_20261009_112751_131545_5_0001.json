@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261009_112515_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 校验基准严格对标本命锚点、避坑规则、坑库红线、已验证认知，未引入外部规则",
+      "source": "selfgen_20261009_112515_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 因未提供当前引擎state字段快照，清单分为**已披露显性矛盾（材料可直接溯源，未修复即命中）**和**规则校验类矛盾（对照state即可判定）**两类",
+      "source": "selfgen_20261009_112515_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 全量结构化输出+附标准解析模板，规避格式解析失败风险",
+      "source": "selfgen_20261009_112515_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-09T11:27:51.146934"
+}

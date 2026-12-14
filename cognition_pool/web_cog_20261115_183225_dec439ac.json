@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-11-15T18:32:25.281706",
+  "title": "AI项目分析（12个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **backnotprop/plannotator** [TypeScript]\n   The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents \n\n2. **GoogleChrome/modern-web-guidance-src** [TypeScript]\n   Keep your coding agent up to date with the latest web best practices\n\n3. **ChromeDevTools/chrome-devtools-mcp** [TypeScript]\n   Chrome DevTools for coding agents\n\n4. **alibaba/open-code-review** [Go]\n   Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-lev\n\n5. **QwenLM/qwen-code** [TypeScript]\n   An open-source AI coding agent that lives in your terminal.\n\n6. **dream-num/univer** [TypeScript]\n   Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI ag\n\n7. **ag-ui-protocol/ag-ui** [TypeScript]\n   AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.\n\n8. **ashhart/TensorFold** [Zig]\n   LLM Inference Engine for Metal, CUDA and Vulkan.\n\n9. **JuliusBrussee/caveman** [Go]\n   🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.\n\n10. **Tencent/LoopForge** [Go]\n   Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local wo\n\nAI项目占比: 12/15 = 80.0%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "backnotprop/plannotator",
+    "GoogleChrome/modern-web-guidance-src",
+    "ChromeDevTools/chrome-devtools-mcp",
+    "alibaba/open-code-review",
+    "QwenLM/qwen-code",
+    "dream-num/univer",
+    "ag-ui-protocol/ag-ui",
+    "ashhart/TensorFold",
+    "JuliusBrussee/caveman",
+    "Tencent/LoopForge"
+  ]
+}

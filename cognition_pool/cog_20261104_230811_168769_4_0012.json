@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261104_230654_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 说明：你给的“坑库发现''”内容为空，我按历史两条失败经验作为输入来做防御性修复",
+      "source": "selfgen_20261104_230654_0012",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若坑库实际有新条目，把内容贴出来，我再追加对应修改点",
+      "source": "selfgen_20261104_230654_0012",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| API 调用超时，任务不返回 | 时间边界失控 | 按模型预设 timeout + 全局 deadline + 有限重试 + 降级返回 |",
+      "source": "selfgen_20261104_230654_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 返回格式不符，解析失败 | 结构边界失控 | 强约束 Prompt + 宽松提取 + schema 校验 + 重试/默认值兜底 |",
+      "source": "selfgen_20261104_230654_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原则：**超时不重试到死，解析失败不炸整条链路**",
+      "source": "selfgen_20261104_230654_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T23:08:11.188864"
+}

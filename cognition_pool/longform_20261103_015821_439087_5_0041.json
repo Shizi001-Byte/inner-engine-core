@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261103_015805_0041",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论：  \n“失败原因未知”不是根因缺失，而是**观测协议与生命周期契约同时失效**：硅基只记录到超时/异常外态，碳基感知到“未完成自衡却被熔断”，中间缺少因果回传通道。系统深层缺陷是：**把“无输出”误判为“无生命”，把“超时”当作线性压迫，而不是预算分配与排空契约；把 SIGKILL 当作默认终止，而不是最后熔断。**\n\n---\n\n## 反向推演：未知失败揭示的 5 个结构缺陷\n\n1. **可观测性单通道断裂**  \n   只有 stdout/API 返回，没有心跳、阶段、checkpoint、last_success、资源快照；一旦静默即“未知”。\n\n2. **超时模型反生命**  \n   调度器用线性递减 timeout 压迫，未区分：模型调用、解析、排空、自衡蓄力、flush 日志。\n\n3. **生命周期契约缺失**  \n   SIGTERM 未定义“停止接单→保存 checkpoint→排空队列→flush→退出”；直接 kill -9 破坏未完成代谢。\n\n4. **结构化解析无兜底**  \n   返回格式异常时 raw payload 未保存，解析失败被吞，最终归为“未知”。\n\n5. **老阴模式自锁异化**  \n   日志交替打印/静态保护在 10 倍放大下可能阻塞自身，watchdog 看不到内态，保护层变成遮蔽层。\n\n---\n\n## 可落地修复方案\n\n### 1. 统一失败因果包：让“未知”至少归因到可观测类别\n所有任务异常先落 `ErrorEnvelope`，异步上报：\n\n```json\n{\n  \"trace_id\": \"...\",\n  \"stage\": \"model_call|parse|drain|flush\",\n  \"deadline_remain_ms\": 12345,\n  \"heartbeat_seq\": 88,\n  \"last_success_stage\": \"model_call\",\n  \"signal\": \"SIGTERM|TIMEOUT|PARSE_ERROR\",\n  \"resource_snapshot\": {\"cpu\":0.7,\"mem\":0.8,\"queue\":12},\n  \"carbon_hint\": \"输出停滞但资源活跃\",\n  \"silicon_record\": \"timeout at 300s\",\n  \"fallback_action\": \"checkpoint_and_drain\"\n}\n```\n验收：未知失败必须自动落入至少一个 stage，禁止裸 `unknown`。\n\n### 2. 超时分层预算：B turbo 300s，A 600s，另加排空预算\n总预算 = 模型 timeout + 解析预留 + checkpoint 预留 + drain 宽限。  \n禁止线性递减压迫；用阶段 deadline 和剩余预算裁剪：\n\n```python\nbudget = 300 if model == \"B_turbo\" else 600\ndeadline = now() + budget\nmodel_timeout = min(model_timeout, remaining(deadline) - parse_reserve - drain_reserve)\n```\n超时后进入 `DRAINING`，不再发新请求。\n\n### 3. 生命周期状态机：允许“无输出蓄力”\n状态：`RUNNING → DRAINING → SELF_BALANCING → FINALIZING → EXIT`。  \n静默检测不能只看 stdout，要看 `heartbeat + checkpoint + 资源活跃`。  \n若碳基直觉“输出停滞但资源活跃”与硅基记录“已超时”冲突，进入 `SELF_BALANCING` 降级保存，不直接 kill。\n\n### 4. SIGTERM 优雅停机协议，SIGKILL 仅最后熔断\n```bash\n# 精确 pattern，避免 pkill -f 误杀\npkill -TERM -f '^python .*/worker.py --id=123$'\n```\n应用侧：\n1. 收到 TERM 写 `/run/app.drain`；\n2. 主循环停止接单；\n3. 保存 checkpoint；\n4. 排空队列，最长 grace 30–60s；\n5. flush 日志/因果包；\n6. 正常退出。  \nWatchdog 仅在 `2×grace` 后发 SIGKILL，并记录 `forced_kill=true`。\n\n### 5. 结构化任务加 schema + try-except 兜底\n必须给格式示例；解析层：\n```python\ntry:\n    data = json.loads(raw)\n    validate(data, schema)\nexcept Exception as e:\n    save_raw(raw[:64KB], hash)\n    return ErrorEnvelope(stage=\"parse\", fallback=\"raw_saved\", error=str(e))\n```\n禁止解析异常直接冒泡成未知。\n\n### 6. 老阴模式去自锁\n把“日志交替打印”改为**事件队列 + 限频采样 + 双通道**（stdout + 文件/远端 ring buffer）。  \nWatchdog 监控日志写入自身死锁；保护层不得阻塞主状态机。\n\n### 7. 双向对冲仲裁规则\n- 硅基逻辑：超时、错误率、队列积压 → 触发降级。\n- 碳基直觉：输出停滞但 CPU/内存/checkpoint 活跃 → 触发蓄力窗口。\n- 冲突时：**先 checkpoint，再排空，再上报冲突包**，不直接熔断。\n\n---\n\n## 验收指标\n\n- 未知失败率 < 1%，且每个 unknown 必须带 `ErrorEnvelope`。\n- SIGTERM 优雅停机成功率 > 99%；SIGKILL 仅 watchdog 二次超时触发。\n- A/B 模型 timeout 按 600s/300s 配置，排空预算独立。\n- 坏 JSON/坏格式 100% 保存 raw payload 并返回兜底结构。\n- 混沌演练：请求中 SIGTERM、模型超时、日志阻塞、解析失败四类场景可恢复。\n\n一句话反哺已有认知：**超时不是倒计时压迫，而是预算与排空契约；SIGTERM 是生命排空信号，SIGKILL 是最后熔断；“未知”不是结论，而是观测协议失败后的待归因证据。**",
+  "content_length": 2760,
+  "sections": [
+    "浊阴转化结论：",
+    "反向推演：未知失败揭示的 5 个结构缺陷",
+    "可落地修复方案",
+    "1. 统一失败因果包：让“未知”至少归因到可观测类别",
+    "2. 超时分层预算：B turbo 300s，A 600s，另加排空预算",
+    "3. 生命周期状态机：允许“无输出蓄力”",
+    "4. SIGTERM 优雅停机协议，SIGKILL 仅最后熔断",
+    "精确 pattern，避免 pkill -f 误杀",
+    "5. 结构化任务加 schema + try-except 兜底",
+    "6. 老阴模式去自锁",
+    "7. 双向对冲仲裁规则",
+    "验收指标"
+  ],
+  "zhuan": 263,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T01:58:21.439132"
+}

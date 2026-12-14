@@ -1,0 +1,263 @@
+{
+  "task_id": "selfgen_20261026_215640_0032",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：deep 失败揭示的深层结构缺陷",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 统一失败信封：让「未知」必须携带现场",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 状态机 + 心跳：把“无输出蓄力”变成可观测状态",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 分层超时与软硬中断",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 正确停机：SIGTERM 优先，禁止默认 kill -9",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 结构化输出 + 解析兜底",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 防老阴自锁：给保护机制加心跳、TTL、半开恢复",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. deep 任务专项配置",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 8. 验收指标与故障注入",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、一句话修复原则",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【结论】  \ndeep 任务失败原因标为「未知」，不是“没有原因”，而是系统缺少把“无输出蓄力、超时压迫、优雅退场、因果回传、格式契约”表达出来的结构。修复重点不是猜错点，而是把「未知」降维成「可观测的未知、可恢复的中断、可验收的退场」。",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "6. **碳硅双向仲裁缺失**  \n   碳基感知到异常模式，硅基只记录 timeout；两边不一致时系统以「未知」遮蔽。  \n   → 缺陷是**没有交叉验证与仲裁点**。",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.367,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 给格式示例与 JSON Schema。  \n- 解析层 `try-except`，失败时保留 `raw_response`，并归类为 `FORMAT_ERROR`，不是 `UNKNOWN`。  \n- 允许一次“仅格式修复”重试：抽取 JSON、补全括号、二次模型修复，但不得改写事实。",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 零调用保护：加入周期心跳与探索探针，避免假死。  \n- 日志交替：改为结构化事件，避免噪声掩盖真实状态。  \n- 静态保护：加 TTL 和定期自检，避免永不进化。  \n- 熔断：改半开恢复，小流量探针验证后再全量。  \n- 超时熔断：改分级降级，先 partial、再 checkpoint、再取消。",
+      "source": "selfgen_20261026_215640_0032",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-26T21:57:07.127830"
+}

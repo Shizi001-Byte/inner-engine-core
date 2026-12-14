@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260820_191708_0027",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]（锚定前置核心矛盾：**多线程并发API调用（A模型600s长周期/B模型300s短周期）的返回时间无序性 → 串行后处理的状态有序收敛要求**，所有推演均围绕该矛盾的演化展开，避免重复论证）",
+      "source": "selfgen_20260820_191708_0027",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "复杂系统的自进化正反馈（消耗→产出→反哺→更多消耗）在方舟引擎链路中，本质是**通过持续缓解「时间无序vs状态收敛」的核心矛盾，不断释放并发潜力，最终实现吞吐的指数级提升**",
+      "source": "selfgen_20260820_191708_0027",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 正反馈环节 | 方舟引擎场景下的具体定义 |",
+      "source": "selfgen_20260820_191708_0027",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T19:20:29.684705"
+}

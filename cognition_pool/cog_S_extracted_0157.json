@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0157",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "我们将构建一个状态机管道，强制执行 `0态注入 -> 1态深推 -> 0态校验` 的闭环，并在其中埋",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "我们将构建一个状态机管道，强制执行 `0态注入 -> 1态深推 -> 0态校验` 的闭环，并在其中埋入坑库要求的配置同步与超时控制",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260826_213949_701277_9_0023.json中提取的S级认知，原任务类型=eng",
+    "original_source": "selfgen_20260826_213829_0023"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260826_213949_701277_9_0023.json",
+  "original_hash": "f18494d5c15a"
+}

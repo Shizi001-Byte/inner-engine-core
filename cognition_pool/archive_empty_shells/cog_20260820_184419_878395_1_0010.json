@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260820_184231_0010",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "在已有认知锚定上继续推演，不重复论证",
+      "source": "selfgen_20260820_184231_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "直接给出可落地的“生物稳态锁 + 多目标并发控制 + 认知代谢”机制",
+      "source": "selfgen_20260820_184231_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "熵闸门：高熵候选进 quarantine，不直接写状态",
+      "source": "selfgen_20260820_184231_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "稳态锁：MVCC 版本提交，禁止最后写入者覆写",
+      "source": "selfgen_20260820_184231_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T18:44:19.906457"
+}

@@ -1,0 +1,144 @@
+{
+  "task_id": "selfgen_20261106_235428_0015",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10倍放大后的崩坏形态与新现象",
+      "source": "selfgen_20261106_235428_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、稳定机制的设计边界公式",
+      "source": "selfgen_20261106_235428_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 放大后的崩坏形态 | 演化出的新现象 | 本质 |\n|---|---|---|\n| 任务入口即要求选模型、设timeout、填API key、改JSON | **启动即流失**：用户未进入任务先被配置劝退 | 认知负荷前置 |\n| 超时/解析失败时直接输出堆栈、原始日志、state路径 | **错误提示即攻击面**：用户复制危险命令、误删状态、误杀进程 | 解释责任转嫁 |\n| 要求用户手动`pkill -f`、`kill -9`、刷新认知池、注入认知 | **用户成为故障注入器**：越修越坏，认知池污染，调度异常 | 把内部恢复动作外化 |\n| 所有异常都提示“请检查配置/权限/网络/日志” | **专家权限幻觉**：系统以为用户能诊断，用户只能猜测 | 可观测性错位 |\n| 关键路径依赖用户理解术语：SIGTERM、timeout、JSON schema、goal_tasks | **认知负荷雪崩**：长尾用户蒸发，系统退化为专家孤岛 | 复杂度未封装 |\n| 用户失败后只能提供模糊反馈，系统继续按错误反馈演化 | **自愈回路断裂**：反馈噪声进入认知池，只进不出恶化 | 反",
+      "source": "selfgen_20261106_235428_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心新现象可命名为：**专家权限幻觉 → 错误提示攻击面 → 用户故障注入 → 认知负荷雪崩 → 信任熵增 → 专家孤岛化**。这不是单点故障，而是共生体从“双向对冲”退化为“纯碳单极承担硅基因果”。",
+      "source": "selfgen_20261106_235428_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **认知分层边界**  \n   默认路径必须“零技术可完成”；专家模式显式开启、隔离展示。任何关键任务不得依赖用户理解模型参数、进程信号、原始state。  \n   → 反制：启动即流失、专家权限幻觉。",
+      "source": "selfgen_20261106_235428_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **复杂度封装边界**  \n   超时、解析失败、调度异常、认知注入由硅基自动诊断与修复；对用户只暴露“现象—影响—是否安全—下一步一键操作”。  \n   → 反制：错误提示即攻击面、用户故障注入。",
+      "source": "selfgen_20261106_235428_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "7. **认知负荷阈值边界**  \n   单屏决策项≤3，关键步骤≤3步，术语密度设阈值；超限则拆解、代理或隐藏到专家层。  \n   → 反制：解释层通胀、启动即流失。",
+      "source": "selfgen_20261106_235428_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "验证指标建议：零技术用户关键任务完成率、误操作率、危险命令触发数、专家介入率、回滚成功率、错误提示可执行率、认知自动注入率、任务中止率。特别要求：危险命令触发数应为0；认知注入自动率应为100%；专家介入率连续升高必须触发设计回退。",
+      "source": "selfgen_20261106_235428_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-06T23:54:50.976802"
+}

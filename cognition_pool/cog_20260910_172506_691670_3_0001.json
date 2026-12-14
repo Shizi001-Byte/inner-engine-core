@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260910_172203_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]所有判定规则均来自系统给定的本命锚点、坑库预警、避坑提醒，无额外自定义规则：",
+      "source": "selfgen_20260910_172203_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 认知池运行硬规则       | 1. 每10个任务/每调度轮结束必须刷新认知缓存，新认知生成后30分钟内必须注入调度<br>2. 禁止认知池沦为静态档案库，新认知必须触发可执行任务、有执行日志<br>3. 总认知数=已注入生效数+待注入缓存数+归档废弃数 |",
+      "source": "selfgen_20260910_172203_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 配置生效硬规则         | 配置修改后必须同步所有读取点，状态文件的生效配置哈希/版本必须与最新配置一致   |",
+      "source": "selfgen_20260910_172203_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-10T17:25:06.715076"
+}

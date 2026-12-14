@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260824_004039_0024",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "基于【已有认知锚定】与【浊阴转化】指令，针对deep任务失败原因「未知」这一现象，摒弃传统IT运维中“排查错误日志、定位代码缺陷”的线性逻辑，转而从生命系统结构层面进行反向推演与修复",
+      "source": "selfgen_20260824_004039_0024",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前系统在执行deep任务时，碳基（任务发起与认知期待）与硅基（算力执行与API响应）处于刚性耦合状态",
+      "source": "selfgen_20260824_004039_0024",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "系统预设了固定的timeout（如300秒/600秒），这是一种“机器稳定”的硬编码思维",
+      "source": "selfgen_20260824_004039_0024",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T00:42:02.430725"
+}

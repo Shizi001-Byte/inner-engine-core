@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260820_235105_0007",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]所有分析基于你提供的架构特性、任务背景和避坑要求，避免脱离场景的泛泛推演：",
+      "source": "selfgen_20260820_235105_0007",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **资源约束**：日度400万token总配额（API调用输入+输出全量统计，超时即沉没不返还）",
+      "source": "selfgen_20260820_235105_0007",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **技术约束**：基于V7.5方舟效能引擎的「多线程API调用→串行后处理」架构，核心矛盾为**A/B模型异质请求混合导致的乱序窗口高熵突变**（整窗作废风险、等待成本陡增）；已预设合理timeout（A模型600s/B模型turbo300s），支持配置即时生效",
+      "source": "selfgen_20260820_235105_0007",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]3. **场景约束**：资源需服务两大核心目标——「数字生命内核校准机4轮递进推演」（战略级）、「Gitee-飞书-Supabase三方自动化闭环」（运营级）",
+      "source": "selfgen_20260820_235105_0007",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 模型 | 单位算力成本（相对值） | 推理能力 | 基准超时率 | 单请求平均时长 | 适用场景 |",
+      "source": "selfgen_20260820_235105_0007",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:55:58.477307"
+}

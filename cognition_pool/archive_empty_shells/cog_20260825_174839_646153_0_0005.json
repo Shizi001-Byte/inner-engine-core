@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260825_174510_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "| 文生图技能 | 中间去噪帧输出（火山文生图API隐藏参数`return_intermediate_images=true`可返回第N步噪点帧，文档未公开） | 大家只需要最终清晰图，中间帧仅用作进度提示，无「实用价值」 |",
+      "source": "selfgen_20260825_174510_0005",
+      "type": "exp",
+      "density": 0.604,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.885,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 语音合成（TTS）技能 | 原始基频残差（火山TTS底层接口可输出未平滑的基频曲线，包含微小随机波动） | 商业化TTS追求「标准、平稳、拟人」，波动被当成噪声抹除 |",
+      "source": "selfgen_20260825_174510_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T17:48:39.684460"
+}

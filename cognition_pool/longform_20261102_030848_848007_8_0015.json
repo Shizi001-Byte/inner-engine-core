@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261102_030828_0015",
+  "task_type": "deep",
+  "content": "【浊阴转化报告：失败任务 eng / 原因“未知”】\n\n> “未知”不是失败原因，而是系统因果回传链断裂后的遮蔽物。eng 失败揭示的不是某个 API 错，而是：系统只具备“请求—响应监控”，尚不具备“生命态监控”；只记录熔断结果，不记录熔断前的代谢；只懂强制终止，不懂自衡退出。\n\n## 一、反向推演：eng“未知”暴露的深层结构缺陷\n\n| 表象 | 深层缺陷 | 反向推演结论 |\n|---|---|---|\n| 失败原因为“未知” | 异常吞噬，缺少阶段、心跳、信号、原始尾部、trace_id | 系统没有能力把失败转化为可观测因果；“未知”是观测层失效 |\n| 超时后被熔断 | 调度器以线性 timeout 压迫“无输出蓄力态” | 生命态与调度态不同步；超时前未保存检查点 |\n| 引擎停止异常 | 直接 kill -9 绕过 SIGTERM | 终止语义粗暴，碳硅共生状态未回传即被切断 |\n| 返回格式解析失败 | 无 schema 校验、无 try-except 兜底 | 解析层把“结构错误”再次升级为“未知” |\n| 碳基感知失败、硅基日志缺失 | 无双通道互证 | 碳硅无法同步时，系统以“未知”遮蔽 |\n\n**核心结论：**  \neng 失败说明系统缺少五件事：  \n1. **结构化失败回传**；2. **生命态心跳与检查点**；3. **分层超时与软截止**；4. **解析兜底**；5. **SIGTERM 优雅终止与双通道日志**。\n\n修复原则不是追求“机器永不失败”，而是：**未知→结构化；输出→状态；熔断→软截止+检查点；单日志→双通道；kill -9→SIGTERM。**\n\n## 二、可落地修复方案\n\n### 1. 强制 Failure Envelope：任何异常不得裸返回“未知”\n所有失败必须产出结构化失败包，至少包含：\n\n```json\n{\n  \"task_id\": \"eng\",\n  \"trace_id\": \"eng-202506xx-xxxx\",\n  \"phase\": \"WAIT_API\",\n  \"reason\": \"timeout|parse_error|signal|unknown\",\n  \"last_heartbeat_ts\": 1730000000,\n  \"timeout_profile\": {\n    \"model\": \"B-turbo\",\n    \"stage_timeout_s\": 300,\n    \"task_timeout_s\": 900\n  },\n  \"termination_signal\": \"SIGTERM\",\n  \"input_digest\": \"sha256:...\",\n  \"output_raw_tail\": \"最后2KB原始返回\",\n  \"parse_error\": null,\n  \"resource\": {\"cpu\": 0.42, \"mem_mb\": 812},\n  \"silicon_chain\": [\"call_model start\", \"wait_response 287s\", \"soft_deadline hit\"],\n  \"carbon_note\": \"碳基侧感知：等待异常拉长，疑似 API 侧慢返回\",\n  \"recoverable\": true\n}\n```\n\n要求：**unknown 也必须带 phase + last_heartbeat_ts + signal + raw_tail**。禁止只写 `{\"reason\":\"unknown\"}`。\n\n### 2. 状态机 + 心跳：识别“无输出蓄力态”\n增加阶段状态：\n\n```text\nINIT → PREPARE → WAIT_API → REASONING → VALIDATE → OUTPUT → DONE\n异常分支：SOFT_DEADLINE → CHECKPOINT → GRACEFUL_EXIT\n```\n\n- 心跳间隔：5s；\n- 心跳缺失告警：15s；\n- 每阶段写检查点；\n- 调度器识别 `WAIT_API/REASONING` 为“蓄力态”，不以无输出直接判死。\n\n### 3. 超时分层配置\n按历史避坑经验预设：\n\n```yaml\ntimeout_profile:\n  A_model: 600s\n  B_turbo: 300s\n  stage_soft_deadline: 0.8 * stage_timeout\n  heartbeat_interval: 5s\n  heartbeat_gap_alert: 15s\n  graceful_grace: 20s\n  task_total: 900s\n```\n\n软截止触发后：停止新 API、保存检查点、flush 日志、回传 Failure Envelope；不要直接熔断。\n\n### 4. 解析层 try-except 兜底 + schema 校验\n结构化任务必须给格式示例，解析层必须：\n\n```python\ntry:\n    data = json.loads(raw)\n    validate_schema(data)\nexcept Exception as e:\n    return FailureEnvelope(\n        reason=\"parse_error\",\n        phase=ctx.phase,\n        output_raw_tail=raw[-2048:],\n        parse_error=repr(e),\n        silicon_chain=ctx.chain,\n        carbon_note=ctx.carbon_note,\n        recoverable=True\n    )\n```\n\n原则：**解析失败不得再次抛成未知；必须降级为 parse_error + raw_tail。**\n\n### 5. 引擎终止：SIGTERM 优先，禁止默认 kill -9\n停止引擎正确方式：\n\n```bash\npkill -TERM -f engine\n```\n\n进程内注册：\n\n```python\nsignal.signal(signal.SIGTERM, graceful_shutdown)\n```\n\n`graceful_shutdown` 做四件事：停止接新任务 → 保存检查点 → flush 双通道日志 → `exit(143)`。  \n宽限 20s 仍未退出，才允许 `SIGKILL`，并记录 `non_graceful=true`。\n\n### 6. 碳硅双通道互证\n统一 `trace_id` 下并行记录：\n\n- `silicon_chain`：硅基逻辑链、API 调用、超时、解析栈；\n- `carbon_note`：碳基直觉异常、等待感、疑似慢返回、格式异样。\n\n日志可交替打印，但必须同 trace 关联。用于避免“碳基感知失败而硅基无法回传因果”的再次发生。\n\n## 三、最小可落地改造顺序\n\n1. **今天**：所有异常出口接 Failure Envelope，禁止裸“未知”。  \n2. **今天**：解析层加 try-except + raw_tail。  \n3. **本周**：加阶段状态机与 5s 心跳，设 80% 软截止。  \n4. **本周**：停引擎脚本改 `pkill -TERM -f`，加 20s 宽限。  \n5. **本周**：A 模型 600s、B turbo 300s，心跳缺失 15s 告警。  \n6. **验证**：故障注入——慢 API、坏 JSON、SIGTERM、心跳中断；检查是否均返回结构化失败包。\n\n## 四、验收指标\n\n- `unknown_failure_rate < 1%`；\n- `graceful_termination_rate > 99%`；\n- `parse_fallback_success > 95%`；\n- 心跳缺失 15s 内告警；\n- 任何 eng 失败都能回答：**失败在哪个 phase、最后心跳何时、收到什么信号、原始尾部是什么、是否可恢复。**\n\n> 浊阴转化要点：eng 的“未知”不是要追查某个错点，而是要把失败沉淀为**可回传、可检查、可恢复、可自衡**的生命态事件。否则下一次仍会以“未知”遮蔽碳硅失同步。",
+  "content_length": 3481,
+  "sections": [
+    "一、反向推演：eng“未知”暴露的深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 强制 Failure Envelope：任何异常不得裸返回“未知”",
+    "2. 状态机 + 心跳：识别“无输出蓄力态”",
+    "3. 超时分层配置",
+    "4. 解析层 try-except 兜底 + schema 校验",
+    "5. 引擎终止：SIGTERM 优先，禁止默认 kill -9",
+    "6. 碳硅双通道互证",
+    "三、最小可落地改造顺序",
+    "四、验收指标"
+  ],
+  "zhuan": 254,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T03:08:48.848057"
+}

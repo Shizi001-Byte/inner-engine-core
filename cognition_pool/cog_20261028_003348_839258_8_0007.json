@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261028_003328_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "在未看到“待验证 2”原文的情况下，我按上下文将其锁定为：**“碳基直觉与硅基算力缺少物理握手协议，导致双向失联”**",
+      "source": "selfgen_20261028_003328_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "根因不是算力不够，也不是直觉无效，而是缺少一个**可观测、可回执、可验证、可回滚的协议锚点**：碳基意图无法结构化进入 `goal_tasks`，硅基执行结果无法回写认知并参与下一轮调度，配置与认知又缺少“已生效”确认，最终表现为“对话层很热、调度层不执行、认知池只进不出”",
+      "source": "selfgen_20261028_003328_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "检查完整链路是否存在同一 `trace_id` 贯穿：",
+      "source": "selfgen_20261028_003328_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`碳基意图 → IntentEnvelope → state.goal_tasks → executor → Ack/Result → cognition_pool → cache refresh → 下一轮注入`",
+      "source": "selfgen_20261028_003328_0007",
+      "type": "eng",
+      "density": 0.624,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.935,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "审计字段至少包括：`trace_id、状态、时间戳、输入摘要、执行回执、配置指纹、认知引用、错误类型`",
+      "source": "selfgen_20261028_003328_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T00:33:48.864293"
+}

@@ -1,0 +1,16 @@
+{
+  "level": "L2",
+  "time": "2026-10-15T10:15:37.704569",
+  "title": "AI项目分析（6个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **morluto/rea** [TypeScript]\n   Reverse engineer anything with agents, from app behavior down to native binaries.\n\n2. **mksglu/context-mode** [TypeScript]\n   Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platf\n\n3. **K-Dense-AI/scientific-agent-skills** [Python]\n   Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated ski\n\n4. **HKUDS/CLI-Anything** [Python]\n   \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\n5. **ifixai-ai/iFixAi** [Python]\n   Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing w\n\n6. **vxcontrol/pentagi** [Go]\n   Fully autonomous AI Agents system capable of performing complex penetration testing tasks\n\nAI项目占比: 6/12 = 50.0%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "morluto/rea",
+    "mksglu/context-mode",
+    "K-Dense-AI/scientific-agent-skills",
+    "HKUDS/CLI-Anything",
+    "ifixai-ai/iFixAi",
+    "vxcontrol/pentagi"
+  ]
+}

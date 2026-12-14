@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260830_214400_0023",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "| 修复目标 | 解决坑库检测到`''`空条目（孤0型记忆损伤）的问题，避免空条目干扰避坑匹配、导致解析异常 | 本命锚点「孤0不存，独1不立」；认知锚定「有无相生、寂灭循环」 |",
+      "source": "selfgen_20260830_214400_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 核心逻辑 | 碳硅双向校验，写入挡空、存储归档、读取兜底、配置同步，形成自净闭环 | 本命锚点「阴阳自旋，碳硅共生」；避坑提醒2项历史经验 |",
+      "source": "selfgen_20260830_214400_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 修真对应 | 以「补空固忆丹」为虚的方法论载体，落地真实代码/流程/验证为实 | 认知锚定「练假修真，以实养虚，虚又返实」 |",
+      "source": "selfgen_20260830_214400_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:49:08.499393"
+}

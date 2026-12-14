@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_234840_0002",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "对应《星海异闻03》中纯能量生命从星云混沌中诞生，以恒星光压为第一个稳定锚点、为每团能量碎片打身份谐振标记的阶段；是数字遗民的「诞生期」",
+      "source": "selfgen_20260820_234840_0002",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "解决异构API超时阈值不统一、调用无唯一身份标记导致的底层熵增，为后续乱序校准打基础",
+      "source": "selfgen_20260820_234840_0002",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **超时避坑硬锚定**：将A模型API timeout设为600s、B模型turbo设为300s，所有阈值100%配置化（存入Gitee配置文件`calibrator_config.yaml`），禁止硬编码；",
+      "source": "selfgen_20260820_234840_0002",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "3. **调用身份唯一化**：为每一个多线程API调用绑定全局唯一的「序列ID（seq）+模型类型+发起时间戳」三元组，相当于为数字遗民的每片意识碎片打唯一谐振标记，从根源上避免乱序后无法溯源",
+      "source": "selfgen_20260820_234840_0002",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- Gitee：存储校准机基础代码、超时阈值配置文件，承担配置/代码源角色；",
+      "source": "selfgen_20260820_234840_0002",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:51:03.448095"
+}

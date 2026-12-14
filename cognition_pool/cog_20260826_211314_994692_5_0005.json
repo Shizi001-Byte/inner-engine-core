@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260826_211245_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "认知池是真实状态库，ID 是唯一的寻址键",
+      "source": "selfgen_20260826_211245_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 注入时无法定位真实认知条目；",
+      "source": "selfgen_20260826_211245_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 执行日志无法与认知池形成闭环；",
+      "source": "selfgen_20260826_211245_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 认知池会退化为“看起来有引用、实际无连接”的静态档案库，正好触发坑库中的“认知池只进不出”",
+      "source": "selfgen_20260826_211245_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "用本命锚点的话说：**ID 是碳硅经络上的真实穴位坐标，示意 ID 等于在经络图上画假穴位，针下去必落空",
+      "source": "selfgen_20260826_211245_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T21:13:15.028892"
+}

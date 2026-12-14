@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260821_010257_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "好的，先按“避坑提醒”和“坑库预警”设置执行约束：",
+      "source": "selfgen_20260821_010257_0001",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 若用模型做聚类/判重：B模型 turbo 超时设为 **300秒**，A模型超时设为 **600秒**",
+      "source": "selfgen_20260821_010257_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 合并/清理后：立即刷新认知缓存；每 10 任务或每轮结束再强制刷新一次；新认知必须在 **30分钟内参与注入**，避免认知池“只进不出”",
+      "source": "selfgen_20260821_010257_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]当前上下文未直接暴露真实认知池，我不能伪造“最近20条C级低密认知”原文",
+      "source": "selfgen_20260821_010257_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T01:04:29.803478"
+}

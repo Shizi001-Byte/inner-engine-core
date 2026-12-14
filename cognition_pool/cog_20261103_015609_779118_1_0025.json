@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261103_015541_0025",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "不能直接把它当结论，只能当**审计规则**：先绑定 P，再判定 P 属于目标契约层还是工程断言层，最后降级修复并接入调度",
+      "source": "selfgen_20261103_015541_0025",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T01:56:09.799688"
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261102_054128_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "下面给一套可直接落地的检查口径与优化方案；你把导出数据按字段给我，我可以进一步产出具体模板清单和合并映射表",
+      "source": "selfgen_20261102_054128_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 创建时间 / 最近使用时间 | 判断冷热 |",
+      "source": "selfgen_20261102_054128_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T05:41:40.578757"
+}

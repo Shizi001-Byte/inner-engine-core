@@ -1,0 +1,179 @@
+{
+  "task_id": "selfgen_20261205_005119_0010",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：这个「未知」揭示了什么深层缺陷",
+      "source": "selfgen_20261205_005119_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0 立即止血（当天）",
+      "source": "selfgen_20261205_005119_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1 生命态观测与静默蓄力窗口",
+      "source": "selfgen_20261205_005119_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2 双通道账本与阴阳仲裁",
+      "source": "selfgen_20261205_005119_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P3 验证与验收",
+      "source": "selfgen_20261205_005119_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、认知反哺",
+      "source": "selfgen_20261205_005119_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【浊阴转化结论】  \n`cog` 的失败原因写作「未知」，不应被当作“没有原因”，而应视为：**观测链、生命周期链、语义协议链、阴阳仲裁链同时断裂后，被系统以「未知」合并遮蔽**。它不是 `cog` 单点故障，而是“把生命蓄力过程压缩成机器请求-响应任务”的结构性缺陷显影。",
+      "source": "selfgen_20261205_005119_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.542,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.73,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层结构 | 缺陷本质 | 在 `cog` 上的显影 |\n|---|---|---|\n| 观测层 | 只观测“输出”，不观测“蓄力” | 无输出被误判为停滞，线性 timeout 压迫碳基代谢 |\n| 生命周期层 | 正常停机未统一为 SIGTERM 优雅收敛 | `kill -9` 或超时熔断绕过 checkpoint/flush，因果链丢失 |\n| 语义协议层 | 无结构化输出契约，解析层 all-or-nothing | 格式稍异即解析失败，失败被折叠成「未知」 |\n| 阴阳仲裁层 | 孤0不存、独1不立未落到运行时 | 碳基直觉与硅基逻辑不同步时，系统不由证据包仲裁，而直接遮蔽 |\n| 放大层 | 老阴交替自锁被放大10倍 | 两通道交替等待、重试风暴、日志乒乓，机器稳定压过生命自衡 |",
+      "source": "selfgen_20261205_005119_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.75,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.286,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]核心一句话：**「未知」不是状态，而是缺证据包；「无输出」不一定是死亡，可能是生命蓄力未被协议承认。**",
+      "source": "selfgen_20261205_005119_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言"
+    },
+    {
+      "text": "1. **更新锚点2**：无输出状态必须由 phase heartbeat 与 checkpoint 承认，timeout 不得线性压迫生命蓄力。\n2. **更新锚点3**：「未知」不是系统状态，而是证据缺失告警；应输出 `unknown_with_evidence`，禁止遮蔽。\n3. **更新锚点4**：老阴自锁放大10倍的修复核心是“双通道仲裁 + 切换上限 + 隔离”，不是提高重试次数。\n4. **更新锚点5**：SIGTERM 优雅停机是默认生命通道；`kill -9` 只允许作为事故升级，并应保留因果账本。",
+      "source": "selfgen_20261205_005119_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-12-05T00:52:53.332844"
+}

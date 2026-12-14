@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_044223_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以下是设计引擎产出的**自动归档系统方案**，重点防御“路由配置错乱、配置不生效、超时、高并发误路由到A级模型”等问题",
+      "source": "selfgen_20260821_044223_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "输出：任务自动分类、打标签、路由到正确模型执行，并归档到对应目录",
+      "source": "selfgen_20260821_044223_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "接入层 → 分类器 → 打标签 → 路由守卫 → 模型执行 → 归档器 → 校验回读",
+      "source": "selfgen_20260821_044223_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T04:43:32.528116"
+}

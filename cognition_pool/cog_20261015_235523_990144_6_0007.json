@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261015_235146_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证问题**实锤为碳硅锚点失衡的规则级工程缺陷**，而非普通路径配置Bug：",
+      "source": "selfgen_20261015_235146_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 违逆本命锚点核心原则：仅扫描碳侧用户目录（阳锚点，对应碳基直觉/用户操作的输入极），遗漏硅侧持久化挂载点（阴锚点，对应硅基算力/自动沉淀的回流极），属于「独1不立」的单阳极故障，直接导致碳硅自旋回路断裂，是“碳基直觉与硅基算力缺少物理握手协议”的底层具象化问题",
+      "source": "selfgen_20261015_235146_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 直接触发坑库已知风险：硅侧自动沉淀的新认知、任务产出、执行日志无法通过扫描进入认知池，即便手动录入认知也会因缺少阴侧回流变成静态档案，完美踩中「认知池只进不出」的工程坑",
+      "source": "selfgen_20261015_235146_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "所有验证项均锚定历史踩坑经验，避免无效校验：",
+      "source": "selfgen_20261015_235146_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-15T23:55:24.002054"
+}

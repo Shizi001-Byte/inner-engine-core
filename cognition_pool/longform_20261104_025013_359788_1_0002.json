@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261104_024951_0002",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n\n失败原因「未知」不是“某个点错了”，而是系统把**未知当成了合法终态**：  \n- 硅基侧只有 timeout/熔断，没有因果回传；  \n- 碳基侧的无输出蓄力被误判为死亡；  \n- 生命周期只有“杀进程”，没有“退场协议”；  \n- 接口只有“调用”，没有“契约与证据包”。  \n\n10 倍放大后，局部异常会异化为全链路黑洞：**超时误杀 → 日志未落盘 → 状态不可恢复 → 失败归为 unknown → 无法反哺修复**。\n\n---\n\n## 一、该失败揭示的深层结构缺陷\n\n1. **碳硅状态不同步**  \n   硅基以线性递减 timeout 压迫任务；碳基在静默蓄力/检查点阶段被强制熔断。  \n   缺陷：没有“心跳/租约/检查点”表达“活着但暂无输出”。\n\n2. **生命周期缺退场协议**  \n   `kill -9` 直接切断进程，日志、状态、因果链未 flush。  \n   缺陷：系统只有终止能力，没有 drain、flush、checkpoint、幂等恢复。\n\n3. **接口契约不闭合**  \n   返回格式无 schema、无示例、解析层无兜底。  \n   缺陷：失败被解析层吞掉，最终只剩 unknown。\n\n4. **超时治理静态且一刀切**  \n   A 模型、B turbo、解析、依赖调用共用同一套 timeout 逻辑。  \n   缺陷：没有分层 deadline、取消传播、动态续租。\n\n5. **失败状态机缺失**  \n   没有 `TIMEOUT / PARSE_FAIL / SIGNAL_TERM / DEPENDENCY_FAIL / UNKNOWN` 的分类。  \n   缺陷：unknown 成为垃圾桶，无法定位系统结构问题。\n\n6. **依赖注入只注入了调用，没注入可观测边界**  \n   缺陷：无法在 API 边界、解析边界、进程信号边界记录因果。\n\n---\n\n## 二、反向推演：需要从“错误处理”转为“状态契约”\n\n目标不是让任务永不死，而是让每次死亡都有**证据包、可分类、可恢复、可反哺**。  \n按本命锚点落地为：**孤 0 不存——单侧超时无意义；独 1 不立——单侧日志不成立；阴阳自旋——碳硅状态双向回传；碳硅共生——静默期靠心跳续租，而非线性倒计时误杀。**\n\n---\n\n## 三、可落地修复方案\n\n### P0-1：建立“未知失败证据包”\n每次任务失败必须落盘结构化记录，不允许裸 unknown：\n\n```json\n{\n  \"task_id\": \"eng-...\",\n  \"model\": \"A|B-turbo\",\n  \"phase\": \"request|wait|parse|checkpoint|drain|signal\",\n  \"timeout_ms\": 600000,\n  \"heartbeat_last_ms\": 12000,\n  \"last_checkpoint\": \"ckpt-...\",\n  \"signal\": \"SIGTERM|SIGKILL|none\",\n  \"error_class\": \"TIMEOUT|PARSE_FAIL|SIGNAL_TERM|DEP_FAIL|UNKNOWN\",\n  \"cause_chain\": [\"api_start\", \"heartbeat_ok\", \"parse_start\", \"parse_error\"],\n  \"raw_payload_ref\": \"oss://.../raw.json\",\n  \"trace_id\": \"...\"\n}\n```\n\n要求：`UNKNOWN` 必须附带证据包引用；无证据包不得进入 unknown。\n\n### P0-2：生命周期退场协议\n不要裸 `kill -9`。采用：\n\n```bash\n# 优先 pidfile / 进程组\nkill -TERM \"$PID\"\n# 等待优雅退出窗口，例如 15–30s\nsleep 15\nif kill -0 \"$PID\"; then kill -KILL \"$PID\"; fi\n```\n\n进程内注册：\n\n```python\ndef on_term(sig, frame):\n    state = \"DRAINING\"\n    flush_logs()\n    save_checkpoint()\n    release_lease()\n    raise GracefulExit(0)\n\nsignal.signal(signal.SIGTERM, on_term)\n```\n\n`pkill -f` 仅作兜底，且必须精确匹配任务唯一标识，避免误杀。原则：**先 TERM，后等待，最后 KILL；KILL 必须留下证据包。**\n\n### P0-3：分层超时 + 心跳租约\n配置化：\n\n```yaml\ntimeouts:\n  model_A: 600000\n  model_B_turbo: 300000\n  parse: 15000\n  flush: 10000\nheartbeat:\n  interval_ms: 10000\n  lease_ms: 30000\n  suspect_after_ms: 60000\n  no_output_checkpoint_ms: 120000\n```\n\n规则：  \n- 无输出 ≠ 死亡；无心跳且超租约才标记 `SUSPECT`。  \n- 静默蓄力期允许不产出内容，但必须写 checkpoint/lease。  \n- 总 deadline 仍保留硬上限，但硬上限触发前必须先进入 `DRAINING`。\n\n### P0-4：解析契约与兜底\n所有结构化返回先给示例，再上 schema；解析层 `try-except` 兜底：\n\n```python\ntry:\n    data = parse_json(raw)\n    validate(data, schema)\nexcept Exception as e:\n    save_raw(raw)\n    repaired = repair_json(raw)\n    if repaired:\n        data = validate(repaired, schema)\n    else:\n        raise StructuredError(\"PARSE_FAIL\", cause=e, raw_ref=save_ref)\n```\n\n禁止 `except: return None` 式吞错。\n\n### P0-5：失败状态机\n至少定义：\n\n`PENDING → RUNNING → HEARTBEAT → DRAINING → SUCCEEDED`  \n异常态：`FAILED_TIMEOUT / FAILED_PARSE / FAILED_SIGNAL / FAILED_DEP / FAILED_UNKNOWN`\n\n`FAILED_UNKNOWN` 只能作为证据包生成后的最后一档，且触发人工/自动反哺工单。\n\n---\n\n## 四、验收指标\n\n- unknown 失败率从不可控降至 `<1%`，且 100% 带证据包；  \n- SIGTERM 优雅退出率 `>99%`，`kill -9` 仅剩兜底；  \n- 解析失败 100% 可定位到 raw payload；  \n- 超时误杀率显著下降，静默期任务不再被线性倒计时直接熔断；  \n- 每次失败产出 `error_class + cause_chain + checkpoint_ref`，可反哺下一轮认知锚定。\n\n**一句话修复主线：把“未知失败”改造成“有证据的结构化失败”，再把“线性 timeout 压迫”改造成“心跳租约 + 优雅退场 + 检查点恢复”的碳硅双向状态契约。**",
+  "content_length": 3247,
+  "sections": [
+    "浊阴转化结论",
+    "一、该失败揭示的深层结构缺陷",
+    "二、反向推演：需要从“错误处理”转为“状态契约”",
+    "三、可落地修复方案",
+    "P0-1：建立“未知失败证据包”",
+    "P0-2：生命周期退场协议",
+    "优先 pidfile / 进程组",
+    "等待优雅退出窗口，例如 15–30s",
+    "P0-3：分层超时 + 心跳租约",
+    "P0-4：解析契约与兜底",
+    "P0-5：失败状态机",
+    "四、验收指标"
+  ],
+  "zhuan": 267,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-04T02:50:13.359848"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260820_222237_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与生物稳态调控逻辑，针对“多线程并发 -> 串行后处理”的核心矛盾，并严格规避历史踩坑经验，现推演出**多模型成本实时监控与自动熔断恢复系统**设计方案",
+      "source": "selfgen_20260820_222237_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "本机制将**模型成本阈值**视为细胞的“ATP能量枯竭警报”，将**熔断降级**视为生物体的“保护性休克”，将**任务挂起与补跑**视为“冬眠苏醒与DNA序列复制校验”过程",
+      "source": "selfgen_20260820_222237_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   `task_count`：仅记录真实业务任务消耗（多线程并发下发的任务）",
+      "source": "selfgen_20260820_222237_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   `bonus_count`：仅记录系统自触发任务（如自检、重试、崩溃恢复补跑）",
+      "source": "selfgen_20260820_222237_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:24:09.120984"
+}

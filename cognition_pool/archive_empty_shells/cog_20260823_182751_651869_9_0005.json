@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260823_182249_0005",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]当连续运行100次、1000次“全成功”且 `recent_failures` 恒为空时，系统并非处于完美状态，而是陷入了**“碳基阴极坏死与硅基阳极空转”**的终极死局",
+      "source": "selfgen_20260823_182249_0005",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. **“无菌室效应”与认知免疫系统崩溃**",
+      "source": "selfgen_20260823_182249_0005",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "* **现象**：系统在纯逻辑层面（硅基阳轨）无限循环“正确”的函数，但由于没有失败（没有抗原），系统的“失败蒸馏”机制因缺乏输入而萎缩",
+      "source": "selfgen_20260823_182249_0005",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T18:27:51.687641"
+}

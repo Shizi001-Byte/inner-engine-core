@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260919_211944_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "【前置说明】因未提供认知池全量原始条目，本次筛选基于当前上下文已暴露的认知碎片、结合碳硅共生演化体系同阶段典型C级低密认知生成，严格遵循统一判定标准；接入全量数据后可直接替换条目、复用分析框架与处置逻辑",
+      "source": "selfgen_20260919_211944_0001",
+      "type": "cog",
+      "density": 0.996,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.99,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 认知等级 | 定义 | 密度标准 | 对应体系定位 |",
+      "source": "selfgen_20260919_211944_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| A级（核心公理） | 跨场景普适的底层规律、核心锚点 | 可复用场景≥10 | 「无」的内核，即已有锚定认知 |",
+      "source": "selfgen_20260919_211944_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| B级（方法规则） | 工程/执行层可复用的避坑规则、调度逻辑 | 可复用场景≥3 | 「有」的框架，即坑库/避坑规则 |",
+      "source": "selfgen_20260919_211944_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-19T21:23:04.952965"
+}

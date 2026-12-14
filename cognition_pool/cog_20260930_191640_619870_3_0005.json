@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260930_191313_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]「风险等级：low」，全增量兼容改造，默认行为与改造前完全一致，秒级可回滚",
+      "source": "selfgen_20260930_191313_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]基于现有SOP转化链路做**无侵入策略扩展**，补全code/checklist两类成品的转化能力，符合开闭原则；通过开关灰度、异常兜底、启动校验实现低风险交付，完全覆盖历史避坑要求",
+      "source": "selfgen_20260930_191313_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. 契合「孤0不存，独1不立，阴阳自旋」：SOP（流程阴）、Code（执行阳）、Checklist（校验冲和）形成三角自衡闭环，流程指导执行、执行沉淀校验、校验反哺流程，打破单类型孤悬状态",
+      "source": "selfgen_20260930_191313_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 契合「练假修真」：策略框架、Schema是假的方法论载体，真实产出的可运行代码、可落地核查清单、减少的人工成本是真，算力消耗落地为实际工程效能",
+      "source": "selfgen_20260930_191313_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T19:16:40.666210"
+}

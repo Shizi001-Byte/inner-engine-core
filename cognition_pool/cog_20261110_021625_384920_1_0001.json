@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261110_021551_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前对话上下文中没有挂载“引擎状态文件”实体或其数值字段，因此我不能声称已完成真实数值审查；但基于你给出的历史坑库与已暴露数据，已可判定存在以下一致性问题清单",
+      "source": "selfgen_20261110_021551_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-10T02:16:25.407225"
+}

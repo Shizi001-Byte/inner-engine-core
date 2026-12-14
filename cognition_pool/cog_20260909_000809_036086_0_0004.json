@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260909_000740_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "`TASK_TIMEOUT_MAP`（任务动态超时表）与`TASK_CONFIG`（任务静态配置表）在运行期间出现不一致，导致系统对“重度任务”（高算力/长耗任务）的剩余时间估算错误，**提前终止**了本应正常执行的任务",
+      "source": "selfgen_20260909_000740_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "具体表现：任务实际执行不超过20分钟，却被以“TIME_EXCEEDED”强制结束，而配置表中明确允许该任务运行40分钟",
+      "source": "selfgen_20260909_000740_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **配置加载时序**：`TASK_CONFIG`在系统初始化时一次性全量加载，而`TASK_TIMEOUT_MAP`可能在运行时动态更新（如根据任务历史性能调整）",
+      "source": "selfgen_20260909_000740_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **读写路径分裂**：部分模块读取`TASK_TIMEOUT_MAP`（如调度器），部分模块直接读取`TASK_CONFIG`（如执行器），导致同一任务在调度端和执行端获得的超时上限不同",
+      "source": "selfgen_20260909_000740_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T00:08:09.044874"
+}

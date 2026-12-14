@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260825_231602_0008",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]1. **质检范围**：引擎第X1-X10转全量认知产出（共生成认知条目132条，初筛有效条目97条，已注入在途任务48条）",
+      "source": "selfgen_20260825_231602_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "2. **质检依据**：本命锚点规则、坑库预警清单、已有认知锚定",
+      "source": "selfgen_20260825_231602_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **质检目标**：校验认知演化合规性、提炼可复用铁律、识别待验证假设、校准认知池演化方向",
+      "source": "selfgen_20260825_231602_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **API超时风险**：严格执行timeout冗余预设（B模型turbo设320s、A模型设620s，均高于要求阈值20s冗余），10转共调用模型127次，无超时记录，符合避坑要求",
+      "source": "selfgen_20260825_231602_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T23:22:09.173510"
+}

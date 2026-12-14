@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260906_012403_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "它断在“逐一追踪：”后面，不完整，不能直接验证",
+      "source": "selfgen_20260906_012403_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "按你给的“认知池只进不出”这个坑，我把它补全为：",
+      "source": "selfgen_20260906_012403_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> [待验证] 取最近 N 个任务中所有“显性校验通过”的认知ID，逐一追踪：它们是否进入调度池？是否被任务上下文注入？是否被执行器实际引用？是否回流更新自身状态？若只入池、不引用、不回流，则判定为“孤0实相化”",
+      "source": "selfgen_20260906_012403_0007",
+      "type": "eng",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T01:25:38.743127"
+}

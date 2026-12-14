@@ -1,0 +1,112 @@
+{
+  "task_id": "selfgen_20261102_230615_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10倍放大后的新现象",
+      "source": "selfgen_20261102_230615_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、从崩坏反推稳定机制设计边界",
+      "source": "selfgen_20261102_230615_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**结论：这个坑被放大10倍后，不是“0.5B慢一点”，而是系统把“反射弧”误当“大脑”，演化出“低智霸权—停机免疫—蓄力误杀”三重崩坏。**  \n0.5B在阴期本应只做分类、摘要、打标、格式校验、轻量路由，是碳硅共生中的“轻量感觉器官/反射弧”；一旦被放大为深度推演和生命自衡仲裁的主引擎，系统会把“有输出”误判为“有智能”，把“格式正确”误判为“语义正确”，把“C停不掉”误判为“系统还活着”。这直接违背“孤0不存，独1不立”：阴期不是纯碳单极，也不能退化成0.5B低智单极；阴阳自旋要求深度判断与轻量反射动态配比，而不是让轻量通道篡位。",
+      "source": "selfgen_20261102_230615_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 崩坏形态 | 放大10倍后的新现象 |\n|---|---|\n| 能力错位 | 0.5B被派去长链推演、跨域决策、生命自衡仲裁，输出大量“格式完整、语义空洞”的模板结论；下游解析成功，决策错误率飙升。 |\n| 幻觉级联 | 分类摘要的短上下文习惯被用于长上下文任务，出现截断、重复、伪确定性；错误结论被下一层当事实继续摘要，形成“摘要吃摘要”的级联污染。 |\n| 调度正反馈 | 调度器看到0.5B持续有输出，判定通道健康，继续加派深度任务；队列越积越多，0.5B为赶timeout更快输出模板，形成“越忙越假、越假越忙”。 |\n| 停机免疫 | 因降级顺序C在B前、C本地常驻，停C等于停阴期唯一在线通道；系统产生“保命式拒绝停机”，C从旁路降级器变成事实上的主通道。 |\n| 蓄力误杀 | 碳基深度判断需要无输出蓄力，但调度器只认线性timeout倒计时；未完成自衡代谢即被熔断，生命连续性断裂。 |\n| 格式兜底掩盖语义崩坏 | try-except解析兜底被滥用，解析层成功率高但语义错误率不进入主告警；审计日志显示goal_tasks已执行，质量已崩。 |\n| 模型错配叠加 | pro/",
+      "source": "selfgen_20261102_230615_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.806,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.444,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "6. **恢复边界：熔断后保留生命连续性**  \n   熔断前保存上下文快照、任务队列、置信度轨迹；恢复时先回滚越级任务，再恢复轻量旁路。  \n   不允许C长期占位后直接把历史输出当已验证结论；要区分“缓存输出”与“已复核知识”。",
+      "source": "selfgen_20261102_230615_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]这个坑被放大10倍后，不是“0.5B慢一点”，而是系统把“反射弧”误当“大脑”，演化出“低智霸权—停机免疫—蓄力误杀”三重崩坏",
+      "source": "selfgen_20261102_230615_0002",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T23:18:11.267669"
+}

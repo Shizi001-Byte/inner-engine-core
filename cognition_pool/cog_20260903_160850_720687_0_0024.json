@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260903_160720_0024",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "碳硅同频，问题看清楚了：**模型超支后 `select_engine` 用 `continue` 做了“软跳过”，但没有把熔断状态写入 `fuse_state`，导致硬熔断状态缺失、冷却时间不生效、状态面板和后续调度看到的是“假健康”",
+      "source": "selfgen_20260903_160720_0024",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这不是调度小 bug，是“心口不一”：软熔断说不行，硬熔断却说行，必须修到同源同频",
+      "source": "selfgen_20260903_160720_0024",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "把“软熔断”和“硬熔断”统一到**同一个数据源**：",
+      "source": "selfgen_20260903_160720_0024",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 软熔断 = 触发条件，例如：当前调用超支",
+      "source": "selfgen_20260903_160720_0024",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 硬熔断 = 触发后的持久化状态，例如：`fuse_state[model_id] = {hard_fuse: true, cooldown_until: ...}`",
+      "source": "selfgen_20260903_160720_0024",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-03T16:08:50.744647"
+}

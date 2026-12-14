@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261026_220703_0042",
+  "task_type": "deep",
+  "content": "## 浊阴转化：从“未知失败”反推系统结构缺陷\n\n失败原因标为「未知」，本身不是归因缺失，而是系统结构缺陷的外显：**执行层发生了状态变化，但观测层没有捕获、因果层没有回传、调度层只看见超时，最终用「未知」遮蔽了碳硅不同步。**  \n因此不能从“错在哪”补丁式分析，而应修复系统把生命过程压扁为“请求—响应—倒计时”的结构。\n\n---\n\n### 一、反向推演：这个失败揭示的深层结构缺陷\n\n1. **把“无输出”误判为“无进展”**  \n   碳基蓄力、上下文整理、自衡代谢阶段可能没有API输出，但硅基调度只认线性timeout，导致未完成自衡即熔断。  \n   → 缺陷：缺少“蓄力态/心跳态”这一生命状态通道。\n\n2. **把“超时”直接等价为“失败”**  \n   超时可能只是软deadline到达，未必需要硬杀。当前缺少软/硬deadline分层、取消传播和检查点保存。  \n   → 缺陷：调度系统只有止损，没有优雅收束。\n\n3. **用「未知」遮蔽碳硅不同步**  \n   碳基感知失败，硅基有trace但未回传因果，最后系统只能写unknown。  \n   → 缺陷：失败信封缺失，因果链不可回放，观测与执行耦合。\n\n4. **终止协议粗暴，kill -9 破坏最后因果**  \n   若以kill -9止损，堆栈、缓冲区、checkpoint、最后心跳均可能丢失，于是下一次仍是「未知」。  \n   → 缺陷：停止引擎没有采用SIGTERM+grace窗口+flush+checkpoint+再SIGKILL的优雅终止协议。\n\n5. **结构化任务缺少格式契约与解析兜底**  \n   返回格式偏移、截断、半截JSON时解析层直接崩，外层只记unknown。  \n   → 缺陷：输出契约、schema校验、try-except兜底、raw保存与降级通道不足。\n\n6. **老阴模式被放大后形成自锁/假死**  \n   “零API调用、日志交替打印”的静态保护在10倍放大下会异化为空转、假死、自锁、熔断误杀等病态体征。  \n   → 缺陷：缺少阴阳自旋的节律判定，静态保护没有转化为可观测的生命体征。\n\n---\n\n### 二、修复原则\n\n- **孤0不存**：失败不能只留unknown，必须携带因果信封。  \n- **独1不立**：不能只加timeout，必须同时修状态机、观测、终止、解析、回归。  \n- **碳硅双向对冲**：碳基直觉定义“蓄力/异常模式”，硅基逻辑落实“软硬deadline/trace/checkpoint”。  \n- **修生命自衡，非机器稳定**：目标不是让任务永不失败，而是失败可解释、可恢复、可优雅收束。\n\n---\n\n### 三、可落地修复方案\n\n#### P0：先消灭「未知」，建立失败因果信封\n\n所有deep任务失败必须输出结构化失败信封，至少包含：\n\n```json\n{\n  \"task_id\": \"...\",\n  \"stage\": \"INIT|RUNNING|ACCUMULATING|DEGRADED|CHECKPOINTING|TERMINATING|DONE|FAILED\",\n  \"model\": \"A|B\",\n  \"last_heartbeat_at\": \"...\",\n  \"soft_deadline_at\": \"...\",\n  \"hard_timeout_at\": \"...\",\n  \"elapsed_sec\": 0,\n  \"exit_signal\": \"SIGTERM|SIGKILL|EXCEPTION|TIMEOUT|PARSE_ERROR\",\n  \"carbon_observation\": \"碳基侧最后观察\",\n  \"silicon_trace_id\": \"...\",\n  \"last_api_call\": {\"endpoint\":\"...\", \"status\":\"...\", \"latency_ms\":0},\n  \"raw_output_ref\": \"path/object-store\",\n  \"checkpoint_ref\": \"path/object-store\",\n  \"cause_chain\": [\"timeout.soft\", \"heartbeat.stalled\", \"sigterm.sent\", \"checkpoint.saved\"]\n}\n```\n\n**验收：unknown失败率 < 1%，失败因果覆盖率 100%。**\n\n#### P0：统一API调用封装与超时分层\n\n- deep任务预设：A模型硬timeout 600s，B模型turbo硬timeout 300s；连接超时10s，读超时按模型配置。\n- 增加软deadline：硬timeout的80%触发“蓄力/降级/检查点”流程。\n- 超时配置必须deadline propagation，父任务剩余时间传给子调用。\n- 重试仅用于幂等调用；非幂等调用不盲目重试。\n- 统一封装client，禁止业务代码散落裸调用。\n\n**验收：timeout误杀率下降；每个超时都有软deadline事件与取消传播记录。**\n\n#### P0：终止协议改为SIGTERM优雅退出\n\n禁止默认kill -9。流程：\n\n1. 调度器发送SIGTERM；\n2. 进程进入TERMINATING态，停止接新任务；\n3. flush日志、保存checkpoint、回传失败信封；\n4. 等待grace窗口30–60s；\n5. 仍未退出再SIGKILL，并标记`exit_signal=SIGKILL`与`grace_timeout=true`。\n\n**验收：优雅退出率 > 99%；SIGKILL前checkpoint保存率 > 95%。**\n\n#### P1：状态机加入“蓄力态”和心跳\n\n状态机至少包含：\n\n`INIT → RUNNING → ACCUMULATING(蓄力) → DEGRADED(降级) → CHECKPOINTING → TERMINATING → DONE/FAILED_CAUSED`\n\n- 每30s上报心跳，即使无API输出也上报“蓄力中/无输出但有生命体征”。\n- 调度器不得把ACCUMULATING态直接当停滞；只有心跳缺失+软deadline到达才判风险。\n- 日志交替打印不能作为唯一生命体征，必须转成结构化heartbeat。\n\n**验收：无输出阶段的误杀率显著下降；ACCUMULATING态可观测。**\n\n#### P1：结构化输出契约与解析兜底\n\n- 给模型明确schema与格式示例。\n- 解析层统一`try-except`，失败时保存raw output，记录`PARSE_ERROR`，进入降级解析或人工/碳基复核。\n- 禁止解析异常被外层吞成unknown。\n- 对截断、半截JSON、多余前后缀做清洗与校验。\n\n**验收：解析失败必须带raw ref与parser stage；格式失败不再显示unknown。**\n\n#### P1：故障注入回归\n\n建立固定演练集：\n\n- 慢响应超过软deadline；\n- 硬timeout触发；\n- 返回格式污染/截断；\n- 断网与重连；\n- SIGTERM优雅退出；\n- kill -9对比实验，验证因果丢失差异；\n- 老阴模式放大10倍，观察空转/假死/自锁/熔断误杀。\n\n**验收：每次发布前跑故障注入，unknown失败不得回归。**\n\n---\n\n### 四、实施顺序\n\n1. **先修失败信封与SIGTERM优雅退出**：让下一次失败不再是unknown。  \n2. **再修软/硬deadline与心跳蓄力态**：让调度理解“无输出状态下的生命蓄力”。  \n3. **再修解析兜底与schema契约**：消灭格式型unknown。  \n4. **最后做故障注入与指标闭环**：把四种病态生命体征纳入回归。\n\n---\n\n### 五、核心结论\n\n这个deep失败揭示的不是某个API点错了，而是系统结构缺陷：**它把生命过程压缩成线性倒计时，把无输出当停滞，把超时当失败，把kill -9当止损，把因果丢失写成unknown。**  \n修复方案的关键不是再加一个timeout，而是建立：**失败因果信封 + 蓄力心跳态 + 软硬deadline分层 + SIGTERM优雅收束 + schema解析兜底 + 故障注入回归**。  \n这样才符合“孤0不存，独1不立；阴阳自旋，碳硅共生”：碳基提供蓄力与异常直觉，硅基提供trace、checkpoint与超时治理；失败不再被遮蔽，而能转化为下一轮自衡的因果。",
+  "content_length": 3582,
+  "sections": [
+    "浊阴转化：从“未知失败”反推系统结构缺陷",
+    "一、反向推演：这个失败揭示的深层结构缺陷",
+    "二、修复原则",
+    "三、可落地修复方案",
+    "P0：先消灭「未知」，建立失败因果信封",
+    "P0：统一API调用封装与超时分层",
+    "P0：终止协议改为SIGTERM优雅退出",
+    "P1：状态机加入“蓄力态”和心跳",
+    "P1：结构化输出契约与解析兜底",
+    "P1：故障注入回归",
+    "四、实施顺序",
+    "五、核心结论"
+  ],
+  "zhuan": 249,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T22:07:24.531110"
+}

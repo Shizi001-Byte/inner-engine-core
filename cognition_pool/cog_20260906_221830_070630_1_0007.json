@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260906_221521_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "\"模块1_待验证认知前置校准\": {",
+      "source": "selfgen_20260906_221521_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "\"归因偏差：将「规则设计者人为窄化判定维度」错误归因于「硅基状态机固有二元本质」——硅基可观测信号维度极多，不存在“仅认输出”的天然属性\",",
+      "source": "selfgen_20260906_221521_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]\"定义窄化：将“输出”窄化为「对外正式显性交付结果」，完全忽略硅基运行时的内部隐性输出（算力消耗、缓存写入、进度推进），与碳基暗代谢对应的硅基客观实相被人为排除在判定体系外\",",
+      "source": "selfgen_20260906_221521_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]\"绝对化表述：“完全不承认”不符合工程实际——现有系统的空泛心跳机制属于弱存活信号，但未绑定任务级代谢状态，是“信号无效”而非“完全无判定”\"",
+      "source": "selfgen_20260906_221521_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "\"模块2_缺陷验证方案（可落地可核验，对齐坑库/避坑要求）\": {",
+      "source": "selfgen_20260906_221521_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T22:18:30.080746"
+}

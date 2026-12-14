@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260928_203712_0018",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "本方案严格对齐本命锚点、已有认知结论与历史踩坑规则，结构化输出可直接解析，工程落地预设超时与异常兜底",
+      "source": "selfgen_20260928_203712_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "认知密度按「复用率+信息增量+闭环价值」打分（满分100），分级规则：",
+      "source": "selfgen_20260928_203712_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- A级：核心公理/锚点（≥90分，全场景复用）",
+      "source": "selfgen_20260928_203712_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- C级低密：满足任意2项即判定，<30分：①单场景单次触发、无跨任务复用性；②无归因/解法/新增有效信息；③仅为临时状态/现象记录；④不关联核心目标闭环",
+      "source": "selfgen_20260928_203712_0018",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T20:39:49.225742"
+}

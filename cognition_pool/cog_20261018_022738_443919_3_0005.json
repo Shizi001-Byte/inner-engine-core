@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261018_022313_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "2. **实现独立转换器**：分别新增 Code、Checklist 的成品转换逻辑，不复用 SOP 的硬编码分支",
+      "source": "selfgen_20261018_022313_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **注册到转化工厂**：由工厂根据 `type` 分发，未支持类型显式报错，不能静默回退成 SOP",
+      "source": "selfgen_20261018_022313_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **补齐接口、存储、导出链路**：API Schema、数据库类型约束、Markdown/ZIP 导出均支持新类型",
+      "source": "selfgen_20261018_022313_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "5. **增加验证与回归测试**：覆盖 SOP 回归、code/checklist 正常路径和异常输入",
+      "source": "selfgen_20261018_022313_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-18T02:27:38.457114"
+}

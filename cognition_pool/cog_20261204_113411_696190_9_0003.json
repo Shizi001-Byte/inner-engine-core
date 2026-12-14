@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261204_113309_0003",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "> 锚定声明：本方案严格基于已有认知锚定推演——「未知=缺乏自观测能力」「独1不立的工程级违反即失联」「寂灭是循环的底色」",
+      "source": "selfgen_20261204_113309_0003",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**引擎配置统一采用 JSON，解析层必须 try-except 兜底并返回 fallback 结构，禁止裸 `json.loads` 直接进主流程",
+      "source": "selfgen_20261204_113309_0003",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-04T11:34:11.705295"
+}

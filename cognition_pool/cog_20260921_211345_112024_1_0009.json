@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260921_211031_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（结构化输出，可直接解析；全方案对齐核心锚点、避坑规则、已有认知）",
+      "source": "selfgen_20260921_211031_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 修生命自衡：通过异常自容错、配置自校验、结果自聚合实现柔性鲁棒性，而非硬编码单路径的机器式刚性稳定",
+      "source": "selfgen_20260921_211031_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 全链路固定结构化返回格式，搜索/解析双层加`try-except`兜底，从根源避免解析失败",
+      "source": "selfgen_20260921_211031_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. 配置统一收口读取，新增路径同步所有读取点，修改后立即校验生效状态",
+      "source": "selfgen_20260921_211031_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-21T21:13:45.129160"
+}

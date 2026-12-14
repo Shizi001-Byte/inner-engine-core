@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260909_132806_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对坑库条目 `[L1] 重度任务长输出存而不入导致系统性数据丢失`，我们需定位根因，给出代码级修复方案与验证流程，确保长输出可靠持久化，杜绝静默丢失",
+      "source": "selfgen_20260909_132806_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **存储字段长度不足**：数据库列（如 VARCHAR/TEXT）有长度上限，长输出被数据库截断或直接拒绝，而应用层未捕获异常，导致“写入成功”但实际未提交完整数据",
+      "source": "selfgen_20260909_132806_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **序列化/解析失败**：非结构化输出在解析为JSON等格式时超时或出错，但异常被吞掉，未触发回滚或重试",
+      "source": "selfgen_20260909_132806_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **高并发/频繁写**：写入操作竞争或事务隔离失效，导致部分数据尚未提交即被事务回滚，或异步任务丢失",
+      "source": "selfgen_20260909_132806_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T13:28:35.595977"
+}

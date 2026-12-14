@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-11-18T22:00:21.830918",
+  "title": "AI项目分析（10个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **HKUDS/CLI-Anything** [Python]\n   \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\n2. **mvanhorn/last30days-skill** [Python]\n   AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n\n3. **NVIDIA/SkillEvaluator** [Python]\n   Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generatio\n\n4. **google-research/paper-orchestra** [Python]\n   PaperOrchestra is a multi-agent framework for automated AI research paper writing.\n\n5. **google-labs-code/stitch-skills** [TypeScript]\n   A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with codin\n\n6. **appwrite/appwrite** [TypeScript]\n   The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more\n\n7. **openvinotoolkit/openvino** [C]\n   OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\n\n8. **obra/superpowers** [Shell]\n   An agentic skills framework & software development methodology that works.\n\n9. **affaan-m/ECC** [JavaScript]\n   The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod\n\n10. **n8n-io/n8n** [TypeScript]\n   Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.\n\nAI项目占比: 10/20 = 50.0%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "HKUDS/CLI-Anything",
+    "mvanhorn/last30days-skill",
+    "NVIDIA/SkillEvaluator",
+    "google-research/paper-orchestra",
+    "google-labs-code/stitch-skills",
+    "appwrite/appwrite",
+    "openvinotoolkit/openvino",
+    "obra/superpowers",
+    "affaan-m/ECC",
+    "n8n-io/n8n"
+  ]
+}

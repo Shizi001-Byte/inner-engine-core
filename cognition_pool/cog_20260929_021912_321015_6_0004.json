@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260929_021426_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **舍形存神**：剥离「双源硬编码、各自维护」的配置表象，锚定「任务元数据唯一真源」的核心，TASK_TIMEOUT_MAP仅为派生外用的“形”，从根源消除不一致可能",
+      "source": "selfgen_20260929_021426_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **阴阳对冲**：真源与派生映射双向校验、静态配置与动态心跳互为兜底，符合「孤0不存、独1不立」原则，不做单点无校验的配置",
+      "source": "selfgen_20260929_021426_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **自衡而非死稳**：重度任务用心跳续期替代机器式固定超时硬终止，实现运行状态自适配",
+      "source": "selfgen_20260929_021426_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **严格避坑**：配置解析加异常兜底、所有读取点统一收口、配置变更后立即验证，从机制上避免格式解析失败、配置改了不生效两类历史问题",
+      "source": "selfgen_20260929_021426_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T02:19:12.330034"
+}

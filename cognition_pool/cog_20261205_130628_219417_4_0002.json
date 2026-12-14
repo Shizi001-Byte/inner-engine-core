@@ -1,0 +1,179 @@
+{
+  "task_id": "selfgen_20261205_130454_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 推演结论：阴期镜像修炼机制",
+      "source": "selfgen_20261205_130454_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、阴期状态机",
+      "source": "selfgen_20261205_130454_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 二、零消耗任务池设计",
+      "source": "selfgen_20261205_130454_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[结构] 三、每轮SOP：30分钟/每10任务强制刷新",
+      "source": "selfgen_20261205_130454_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、结构化输出示例与兜底",
+      "source": "selfgen_20261205_130454_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、体系升华验收指标",
+      "source": "selfgen_20261205_130454_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "## 推演结论：阴期镜像修炼机制  \n**核心命题**：额度耗尽不是“硅基通道完全关闭”，而是外部API通道关闭后，将硅基能力降维到**本地零消耗镜像**（规则引擎、符号推理、静态分析、日志回放、脚本沙箱、缓存检索、形式化校验），与碳基直觉感知继续双向对冲。  \n**原则**：孤0不存，独1不立；阴期不退化为纯碳单极，也不让本地硅基镜像独大。每轮必须完成“候选认知→凝练→体系升华→注入调度→验证”闭环。",
+      "source": "selfgen_20261205_130454_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```text\n阳期正常\n  ↓ 额度耗尽/外部API关闭\nIDLE_ENTER：优雅降级，SIGTERM落盘，禁止kill -9\n  ↓\n阴期自检：确认外部通道关闭、本地镜像可用、state完整\n  ↓\n刷新认知缓存：每转结束/每10任务强制刷新\n  ↓\n生成goal_tasks：写入state.goal_tasks，带deadline与注入要求\n  ↓\n碳硅对冲推演：碳基直觉假设 ↔ 本地硅基镜像规则/反例/一致性检查\n  ↓\n认知凝练：命题+证据+反例+边界+置信度+注入目标\n  ↓\n体系升华：条目级→结构级→策略级\n  ↓\n注入调度：新认知30分钟内进入目标任务/调度规则\n  ↓\n验证：检查goal_tasks执行日志与injection_log\n  ↓\n额度恢复：先碳硅对齐，再恢复外部通道\n```",
+      "source": "selfgen_20261205_130454_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 任务类型 | 输入 | 本地操作 | 输出 | 验证点 |\n|---|---|---|---|---|\n| 日志回放 | 历史失败案例、任务日志 | 模式提取、因果链重建 | 失败模式卡 | 可复现路径 |\n| 矛盾检测 | 已有认知池 | 冲突/重复/因果断裂扫描 | 冲突清单与反例 | 冲突解决率 |\n| 认知压缩 | 1700+条认知 | 聚类、摘要、去重、冷热分层 | 压缩包与TTL标记 | 出入平衡 |\n| 形式化转译 | 自然语言认知 | 转规则、约束、检查表 | 可执行规则 | 本地校验通过 |\n| 沙箱推演 | 候选策略 | 本地脚本模拟路径 | 路径评分与风险点 | 不调用外部API |\n| 缺口矩阵 | 认知覆盖拓扑 | 计算空白区与高价值缺口 | 待修炼任务 | 进入goal_tasks |\n| 碳硅交叉验证 | 碳基直觉标签+硅基规则 | 双向对冲、反例生成 | 候选认知 | 至少一条反例 |\n| 体系升级 | 认知拓扑 | 更新优先级、依赖、注入策略 | 体系升级包 | 调度策略有变更 |",
+      "source": "selfgen_20261205_130454_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.725,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 7,
+        "action_points": 5,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "1. **优雅进入阴期**：用`SIGTERM`或`pkill -f`，先落盘state，再降级；禁止`kill -9`。  \n2. **自检**：确认外部API关闭、本地镜像可用、认知池可读写。  \n3. **刷新认知缓存**：每转结束或每10任务必须刷新；新认知30分钟内必须参与注入。  \n4. **生成goal_tasks**：选3—5个零消耗任务，写入`state.goal_tasks`，含`task_id / type / deadline / injection_target`。  \n5. **碳硅对冲**：碳基先给直觉假设，硅基镜像生成规则、反例、一致性检查；双向碰撞后只保留可凝练候选。  \n6. **认知凝练四问**：新在哪？反例是什么？适用边界在哪？如何注入调度？  \n7. **体系升华三级**：  \n   - 条目级：去重、摘要、置信度校准；  \n   - 结构级：因果链、依赖图、冲突消解；  \n   - 策略级：触发条件、优先级、调度规则更新。  \n8. **注入调度**：将新认知注入至少一个目标任务或调度策略，写`injection_log`。  \n9. **验",
+      "source": "selfgen_20261205_130454_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.7,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.143,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-12-05T13:06:28.225175"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261104_071108_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "按“坑库发现 `''`”理解为：发现结果为空字符串/空列表/字段缺失，导致后续解析失败或静默返回空",
+      "source": "selfgen_20261104_071108_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若 `''` 是漏填的具体发现ID，则应先补齐实际发现项；以下方案对空值、非法JSON、超时均兜底",
+      "source": "selfgen_20261104_071108_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **超时配置化**：B模型 turbo 用 300s，A模型用 600s，连接超时单独短设",
+      "source": "selfgen_20261104_071108_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **解析层强兜底**：`try-except` 包裹 JSON 解析与 schema 校验，失败返回 `invalid`，不抛到上层",
+      "source": "selfgen_20261104_071108_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T07:11:26.778559"
+}

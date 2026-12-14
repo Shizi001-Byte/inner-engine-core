@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20261107_060348_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原待验证认知应判定为“不可直接采信，需工程级降维修复”",
+      "source": "selfgen_20261107_060348_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]** 将“新认知30分钟注入率100%”改为“30分钟三态收敛率100% + 关键非豁免注入率≥99.9% + 硬阻塞/补偿/豁免全审计”",
+      "source": "selfgen_20261107_060348_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-07T06:04:15.097679"
+}

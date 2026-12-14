@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260907_020819_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "完全对齐本命锚点、已有认知与避坑规则，所有设计基于已验证结论推演，无重复论证",
+      "source": "selfgen_20260907_020819_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **持久化时机后置**：等全量输出生成完成才一次性写入，进程崩溃/沙盒回收/OOM时内存中全量数据直接丢失，根本没走到存储逻辑",
+      "source": "selfgen_20260907_020819_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **单批次写入过载**：长输出单批可达几十MB，触发数据库事务回滚、文件写入超时、缓冲区溢出，写失败后无重试无拆分，整批丢弃",
+      "source": "selfgen_20260907_020819_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T02:14:25.744035"
+}

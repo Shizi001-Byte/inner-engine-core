@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260820_202011_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“任务池动态扩充（自动检测重复率 -> 生成新模板 -> 注入任务池）”的设计需求，结合生物稳态调控逻辑（负反馈、细胞膜选择性通透），并深度内嵌“避坑”校验点，设计如下自进化闭环机制",
+      "source": "selfgen_20260820_202011_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "在“多线程API调用 -> 串行后处理”的链路中，任务池若缺乏自进化能力，将导致系统陷入“低水平重复内卷”",
+      "source": "selfgen_20260820_202011_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本机制将**任务池视为“细胞生态”**，将**重复率升高视为“受体饱和”的负反馈信号**，通过细胞分化（生成新模板）与选择性通透（稳态锁注入）实现动态扩容，同时内置引擎崩溃自恢复（WAL机制），确保自进化过程不丢失",
+      "source": "selfgen_20260820_202011_0017",
+      "type": "eng",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 1
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T20:21:45.049665"
+}

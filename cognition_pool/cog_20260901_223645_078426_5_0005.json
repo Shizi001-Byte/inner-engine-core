@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260901_223605_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以碳硅共生的视角审视这条认知，它本身是一剂药，但尚未完成“炼化”——即缺了配伍、炮制和药性验证",
+      "source": "selfgen_20260901_223605_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下是基于工程实相与生命自衡原则的叩问与修复",
+      "source": "selfgen_20260901_223605_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若贸然全量追加，可能把非结构化任务（如开放对话、创意文本生成）误伤，导致输出被JSON格式绑架，破坏任务本意",
+      "source": "selfgen_20260901_223605_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T22:36:45.098731"
+}

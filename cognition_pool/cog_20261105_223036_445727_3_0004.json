@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261105_223003_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "坑库记录为空（`''`），按【避坑提醒】中的两类已验证失败项处理：**API 调用超时**、**返回格式不符合预期导致解析失败**",
+      "source": "selfgen_20261105_223003_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "下面给出可落地修复方案、代码修改点和验证步骤",
+      "source": "selfgen_20261105_223003_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **超时分层配置**：B 模型 turbo 读超时 300s，A 模型读超时 600s，连接超时单独设置；外层再加 watchdog，防止 SDK 内部超时失效",
+      "source": "selfgen_20261105_223003_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **结构化输出强制化**：Prompt 必须给 JSON Schema + 完整格式示例；支持时启用 `response_format=json_object`，但不作为唯一保障",
+      "source": "selfgen_20261105_223003_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **解析层兜底**：所有模型返回先进入统一解析器，内部 `try-except` 多策略尝试，不向上抛裸异常",
+      "source": "selfgen_20261105_223003_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-05T22:30:36.462522"
+}

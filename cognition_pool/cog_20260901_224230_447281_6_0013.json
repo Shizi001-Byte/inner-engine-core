@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260901_224146_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "我们以“孤0不存，独1不立”的共生法则审视这条认知：",
+      "source": "selfgen_20260901_224146_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> `src/llm/prompt.py` | 所有结构化任务追加“格式示例”，要求只输出 JSON",
+      "source": "selfgen_20260901_224146_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "这条认知是对“解析失败”这一旧坑的应激补丁，但它本身是“独1”的——只看到了 prompt 的“1”，忽略了与解析层、模型行为、任务差异之间的“0”",
+      "source": "selfgen_20260901_224146_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若不修理，它会成为新的死框：看似加了约束，实际在真实调度中不生效，或被模型以“带代码块”“多几个字”等方式虚晃一枪",
+      "source": "selfgen_20260901_224146_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "现在，我们从工程和生命两个维度，给出验证方法与修复方案",
+      "source": "selfgen_20260901_224146_0013",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T22:42:30.464722"
+}

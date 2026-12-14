@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260824_002511_0010",
+  "task_type": "asset",
+  "cognitions": [
+    {
+      "text": "**盘点触发**：本转周期结束，触发「认知缓存强制刷新」机制（对应工程级坑避坑要求：每转结束必须刷新认知缓存，破解认知池只进不出的静态死局）",
+      "source": "selfgen_20260824_002511_0010",
+      "type": "asset",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**盘点范围**：认知池（碳意-硅行双螺旋认知单元）、坑库（阳面执行容错边界）、归档索引（阴面演化轨迹）、备份体系（阴阳自衡冗余）",
+      "source": "selfgen_20260824_002511_0010",
+      "type": "asset",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T00:27:49.318066"
+}

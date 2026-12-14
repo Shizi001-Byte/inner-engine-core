@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260923_003104_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **对齐核心原则**：废弃单路径依赖，落地「阳：/sandboxdata持久化沙箱层 + 阴：/home/user用户操作层」双锚点对冲检索，符合「孤0不存、独1不立、阴阳自旋」，任意路径命中即判定引擎存活，无单点失效风险",
+      "source": "selfgen_20260923_003104_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 舍形存神：不硬绑定固定路径形态，支持软链穿透、嵌套检索，只认引擎核心标记（真灵）不认路径形式",
+      "source": "selfgen_20260923_003104_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 寂灭循环：临时挂载失败、沙箱回收不做永久死亡判定，加重试、短周期负缓存，引擎恢复后自动识别，故障是循环底色而非终结",
+      "source": "selfgen_20260923_003104_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 练假修真：检索框架为虚（假），最终保障引擎真实运行、算力产出为实（真）",
+      "source": "selfgen_20260923_003104_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T00:34:38.996303"
+}

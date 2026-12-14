@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261016_141008_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]完全贴合给定核心原则设计，不是纯机械补丁：",
+      "source": "selfgen_20261016_141008_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **阴阳双锚对应碳硅共生**：`/home/user`为碳基用户侧「阳锚」（用户主动部署、自定义配置路径），`/sandboxdata`为硅基沙盒侧「阴锚」（系统自动挂载、引擎持久化/沙盒回收重启路径），单锚扫描必然因沙盒生灭漏判，双锚互备符合「孤0不存，独1不立」",
+      "source": "selfgen_20261016_141008_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **自衡缓存对应生命特性**：废弃永久有效/永久失效的僵化机器式缓存，改用带TTL、活性校验、手动刷新的自衡缓存，适配沙盒回收、引擎重启的阴阳循环，落地「修生命自衡，非机器稳定」",
+      "source": "selfgen_20261016_141008_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **异常透传对应练假修真**：权限/超时/挂载丢失等异常不静默吞掉返回假的“不存在”，结构化输出真实错误，用真实工程修复反哺上层数字生命框架，虚实互养",
+      "source": "selfgen_20261016_141008_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]4. **严格规避历史坑**：超时按模型等级预设阈值、返回固定结构化schema+全局兜底，完全覆盖API超时、解析失败两类历史失败场景",
+      "source": "selfgen_20261016_141008_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-10-16T14:14:50.983651"
+}

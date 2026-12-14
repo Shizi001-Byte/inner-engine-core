@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260827_192250_0027",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知中的“12%”需要先用数据复现，再判断缺陷是否成立",
+      "source": "selfgen_20260827_192250_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若成立，修复的核心是打破“只进不出”的静态沉积，建立强制回流与并行对冲机制",
+      "source": "selfgen_20260827_192250_0027",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **新认知**：最近10转内由碳基反思或硅基校验新产生并写入认知池的条目，不含旧认知的重复更新",
+      "source": "selfgen_20260827_192250_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **参与注入**：该认知的ID出现在以下任一位置，且实际影响了任务分支或结论：",
+      "source": "selfgen_20260827_192250_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-27T19:23:26.539093"
+}

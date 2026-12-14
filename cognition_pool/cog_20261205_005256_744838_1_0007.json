@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261205_005111_0007",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "`data_status: 原始近10转认知清单/调度日志未随本任务提供；涉及数量的字段不伪造，标为“待核验”",
+      "source": "selfgen_20261205_005111_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下结论仅基于已验证认知锚定、坑库与可检查字段模板",
+      "source": "selfgen_20261205_005111_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`verdict: 黄灯——条件性通过，须补注入闭环与减法配平证据后复审",
+      "source": "selfgen_20261205_005111_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-05T00:52:56.752203"
+}

@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260820_234624_0002",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于已有认知锚定与历史避坑经验，针对“任务池动态扩充机制”的设计，需严格规避存活悖论（D1）、文件锁撕裂写（D2）、配置失效、超时及认知池停滞等已知陷阱",
+      "source": "selfgen_20260820_234624_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]本机制作为“数字生命内核校准机”的子模块，**不依赖外部守护进程**，完全在引擎主进程内部以事件驱动（如每轮任务结束后触发）协程方式运行",
+      "source": "selfgen_20260820_234624_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "恢复机制不依赖守护线程，而是在主进程重启后，通过对比Supabase云端任务池快照与本地原子化日志的LSN（日志序列号），自动断点续接检测重复率",
+      "source": "selfgen_20260820_234624_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:47:23.928500"
+}

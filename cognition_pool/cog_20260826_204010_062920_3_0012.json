@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260826_203803_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**真**：静态等待确实是硅基死锁的一种表现——当认知池没有读取、没有引用、没有参与调度时，系统陷入“等待认知产生任务，任务又等待认知”的循环等待，本质是死锁而非“自我裂变”",
+      "source": "selfgen_20260826_203803_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "认知池在“写入端不拒空、读取端不滤空、存量不清洗”时，**不是先堆积后自复制，而是堆积本身就是自复制的温床**——空认知被反复写入、被空读取、被空引用，产生大量“看似增长实则无活性”的副本，这是**死锁后的虚假繁荣**，不是生命演化",
+      "source": "selfgen_20260826_203803_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**更严重的缺陷**：该认知只描述了故障表象，没有给出“生与死循环”的修复方向",
+      "source": "selfgen_20260826_203803_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T20:40:10.097401"
+}

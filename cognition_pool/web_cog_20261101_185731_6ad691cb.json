@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-01T18:57:31.944620",
+  "title": "GitHub Trending概览（17项目，10个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-01T18:57:30.256586\n- 提取项目数: 17\n- AI相关项目: 10\n- 技术趋势关键词: typescript(5), python(5), rust(2), 开源(1)\n\n热门项目TOP10：\n1. thedotmack/claude-mem [TypeScript]: Persistent Context Across Sessions for Every Agent – Captures everything your ag\n2. lightpanda-io/browser [Zig]: Lightpanda: the headless browser designed for AI and automation\n3. shiyu-coder/Kronos [Python]: Kronos: A Foundation Model for the Language of Financial Markets\n4. pingdotgg/t3code [TypeScript]\n5. milind-soni/OpenMausBot [TypeScript]: Open-source Grok Bot alternative with a virtual machine that bots can use\n6. public-apis/public-apis [Python]: A collective list of free APIs\n7. cjpais/Handy [Rust]: A free, open source, and extensible speech-to-text application that works comple\n8. Donchitos/Claude-Code-Game-Studios [Shell]: Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills,\n9. kornia/kornia [Python]: 🐍 Geometric Computer Vision Library for Spatial AI\n10. beenuar/AiSOC [Python]: Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 17,
+  "ai_project_count": 10
+}

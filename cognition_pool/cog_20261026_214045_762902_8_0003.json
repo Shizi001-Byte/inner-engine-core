@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261026_214018_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "下面按“坑库发现为空串 `''`”作为触发点处理：**空发现不能视为无坑，必须走空态兜底，否则超时与格式失败会继续复发**",
+      "source": "selfgen_20261026_214018_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "方案同时覆盖历史两条坑：API 超时、返回格式不符",
+      "source": "selfgen_20261026_214018_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 修改点 | 文件/模块 | 具体修改 |",
+      "source": "selfgen_20261026_214018_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 1. 坑库空态兜底 | `pit_repo.py` | `load_pits()` 返回空或非法时，注入默认坑库并告警，不允许空坑继续 |",
+      "source": "selfgen_20261026_214018_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 2. 超时预算控制 | `llm_client.py` | A 模型 600s，B turbo 300s；同时增加总任务 deadline，重试不能超过总预算 |",
+      "source": "selfgen_20261026_214018_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T21:40:45.781407"
+}

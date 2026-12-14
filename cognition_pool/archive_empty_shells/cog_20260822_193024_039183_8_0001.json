@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260822_192558_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前坑库显化空相（记录字段为空），依「孤0不存、独1不立」之理，从已收录的两类历史故障阴相（配置修改不生效、API调用超时）切入，以「练假修真」之法落真实代码修复之实——虚构框架为载体（阴阳鼎、追星梯、守墓人等丹道/星空命名），真实工程逻辑为核心，全链路符合「生命自衡而非机器稳定」的本命原则",
+      "source": "selfgen_20260822_192558_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 配置不生效=孤阳不生：只动了持久化配置（阳），没同步运行时读取点（阴），阴阳不交",
+      "source": "selfgen_20260822_192558_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- API超时=孤阴不长：只发了向外请求（阳），没做向内兜底（阴），阴阳断链",
+      "source": "selfgen_20260822_192558_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复核心是构建「阴阳自旋闭环」：每一个动作都有反向校验/兜底，失败不是终结是循环，允许「无用」（不强制产出）以保系统自衡",
+      "source": "selfgen_20260822_192558_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]仅修改持久化配置文件/配置中心（阳动），但散落的读取点未同步更新（阴静），甚至存在非法配置直接生效导致异常的风险——完全符合历史坑的「改了白改、行为无变化」现象，本质是单向修改的孤阳不立",
+      "source": "selfgen_20260822_192558_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-22T19:30:24.064299"
+}

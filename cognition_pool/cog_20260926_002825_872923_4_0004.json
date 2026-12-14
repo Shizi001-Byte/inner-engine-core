@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260926_002314_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格遵循给定核心原则与认知结论，无重复论证：",
+      "source": "selfgen_20260926_002314_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **舍形存神**：不纠结`TASK_TIMEOUT_MAP`/`TASK_CONFIG`的载体形式，锚定「重度任务不被误杀、超时取值符合业务价值排序」的核心真灵，配置形态可变、兜底原则不变",
+      "source": "selfgen_20260926_002314_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **阴阳自衡**：不追求机器100%不犯错的刚性稳定，构建「主源-降级-兜底」三层对冲体系，孤0不存、独1不立，单点故障不影响核心目标",
+      "source": "selfgen_20260926_002314_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "3. **练假修真**：以「单一数据源、三层兜底、流程卡点」的工程框架为假，落地真实的算力损耗降低、任务成功率提升为真，后续可复用到所有冗余配置治理场景，形成正反馈循环",
+      "source": "selfgen_20260926_002314_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **寂灭循环**：配置错误为正常的系统寂灭，通过日志记录、告警沉淀、规则固化把故障转化为演化输入，符合守墓者=记录者=存续者的逻辑",
+      "source": "selfgen_20260926_002314_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T00:28:25.883638"
+}

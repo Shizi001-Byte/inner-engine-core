@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261119_124205_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "修复原则：空发现是合法状态，不是异常；解析失败才进入 fallback；解析层必须有 `try-except` 兜底，下游只消费归一化后的 `findings`，不直接裸解析 `raw`",
+      "source": "selfgen_20261119_124205_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-19T12:42:58.969728"
+}

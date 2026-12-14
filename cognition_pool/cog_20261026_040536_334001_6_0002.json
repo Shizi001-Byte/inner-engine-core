@@ -1,0 +1,332 @@
+{
+  "task_id": "selfgen_20261026_040516_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 反向推演结论：`deep` 失败原因「未知」揭示的不是单点错误，而是“元观测失败”",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、深层结构缺陷诊断（从失败反向推演）",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 把「未知」改造成可观测失败：因果信封 + 最后心跳快照",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时调控：A/B 模型分档 + 分段预算，而不是单点倒计时",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 每阶段独立 timeout，禁止一锅倒计时压迫全生命过程",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 结构化输出 + 解析层 try-except 兜底",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 生命自衡检查点：允许“无输出蓄力”，禁止把静默等同死亡",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 碳硅双向对冲回传：双通道日志",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 故障注入与 10 倍放大演练",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最终修复原则",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 表现 | 揭示的系统问题 |\n|---|---|---|\n| 1. 因果链断裂 | 失败后只留下「未知」 | 碳基意图、硅基调度、超时、输出、异常未形成同一 `trace_id` 的因果信封 |\n| 2. 超时压迫先于生命自衡 | deep 未完成代谢即被熔断 | 调度系统用线性递减 timeout 压迫，无法识别“无输出状态下的生命蓄力” |\n| 3. 无输出态不可观测 | 日志无输出，系统误判为卡死 | 缺少心跳不变量与阶段 checkpoint，只有倒计时，没有代谢态 |\n| 4. 解析失败吞掉真因 | 格式不符时抛异常，原始响应丢失 | 解析层无 try-except 兜底，结构化失败后未保留 raw response |\n| 5. 终止方式破坏现场 | 强杀后无法回传内态 | 未坚持 SIGTERM 优雅收尾，kill -9 作为兜底而非首选 |\n| 6. 单次 deep 任务不可恢复 | 一次失败全量丢失 | 缺少分段预算、阶段快照、降级输出与可重入 |\n| 7. 以机器稳定替代生命自衡 | 系统只追求“不超时”，不追求“可解释地失败” | 缺少未知率、优",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心判断：  \n**该失败是“孤0不存，独1不立”在工程层的破缺——碳基感知无硅基内态佐证，硅基超时无碳基语义回传，阴阳未自旋，故落为「未知」。**",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]关键：\n- `deep` 用 A 模型 600s；B turbo 300s；\n- 超时前 20% 触发“软收尾”：停止扩展推理，输出当前可交付摘要；\n- 软收尾失败再进入终止流程；\n- 保留“无输出蓄力窗口”，窗口内只记心跳，不强制熔断。",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "```json\n{\n  \"status\": \"ok|degraded|failed\",\n  \"summary\": \"可交付摘要\",\n  \"evidence\": [\"关键证据或日志引用\"],\n  \"degraded\": false,\n  \"trace_id\": \"deep-...\",\n  \"failure_reason\": null,\n  \"next_action\": \"none|retry|human_review\"\n}\n```",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- `intent_checkpoint`：目标已理解；\n- `reasoning_checkpoint`：关键推理中间态；\n- `output_checkpoint`：部分结果可交付；\n- `termination_checkpoint`：收到 SIGTERM 后写因果信封。",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 注入项 | 验证目标 |\n|---|---|\n| API 超时 | A 600s / B 300s 分档是否生效，软收尾是否产出降级结果 |\n| 格式错乱 | try-except 是否保留 raw response，是否生成 degraded 输出 |\n| SIGTERM 终止 | 是否在宽限期内写因果信封；kill -9 是否仅兜底 |\n| 无输出蓄力 | 是否误熔断；是否记录 accumulating 状态 |\n| 未知失败 | 是否至少产出 evidence_ref，而不是裸「未知」 |",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**修生命自衡，不是修机器稳定。**  \n对 `deep` 任务而言，修复目标不是“永不超时”，而是：",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`deep` 失败原因「未知」揭示的不是单点错误，而是“元观测失败”",
+      "source": "selfgen_20261026_040516_0002",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-26T04:05:36.352290"
+}

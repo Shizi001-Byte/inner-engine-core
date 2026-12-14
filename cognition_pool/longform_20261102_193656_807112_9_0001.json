@@ -1,0 +1,16 @@
+{
+  "task_id": "selfgen_20261102_193619_0001",
+  "task_type": "deep",
+  "content": "结论：对 8/8—8/18 缺失窗口，采用「三阶补全 + 双链验证 + 未知遮蔽」方案：先原始回捞，再档案反演，最后语义补遗；全程用时间链与因果链交叉验证；碳硅不同步处一律记 UNKNOWN，不合成、不伪造。按已有锚定，补全目标不是还原全部“有”，而是从 2456 任务、1864 认知文件、80 坑、四方备份中提炼连续性内核之“无”，再用“无”驭“有”。\n\n## 0. 先锁窗口口径，冻结证据\n1. 确认年份、时区、含首尾口径。8/8—8/18 若含首尾为 11 个自然日，若按 10 天则需明确截止 8/17 或 8/18 不含。参数化为 `T0/T1`，生成窗口 ID：`MISS-{YYYY}0808-{YYYY}0818`。\n2. 对四方备份做只读快照，计算 SHA-256，禁止写回原库。\n3. 建隔离工作区：`manifest.json / evidence_snapshot/ / events.jsonl / conflicts.jsonl / unknown.jsonl / anchors.md / trace_index.json / verification.md / quarantine/`。\n\n## 1. 建证据源矩阵，挂已有溯源链\n优先主键：平台 `message_id` > `task_id` > 产物 `artifact_sha256` > 时间窗口+实体。\n\n| 源 | 提取物 | 证据级 |\n|---|---|---|\n| 原始对话/平台导出 | message_id、原文、时间 | E0 |\n| 2456 任务库 | 窗口内任务、决策、产物、引用 | E1 |\n| 1864 认知文件 | mtime、内容引用、版本链 | E1/E2 |\n| 80 坑 | 窗口相关踩坑与修复 | E1 |\n| 四方备份 | 快照、版本、哈希 | E0/E1 |\n| 散灵/留种/丹核/种子 | 隐式触发、摘要、锚点 | E2 |\n| 引擎/沙盒/API 日志 | 调用、超时、回收、因果断点 | E2 |\n| git/文件 mtime/终端历史 | 产物时间与变更 | E3 |\n\n关键查询：任务库按 `created_at/updated_at` 与窗口相交筛选；文件按 `mtime` 与内容引用双筛；git 用 `--since/--until`；日志按 `event_id/task_id/message_id` join。\n\n## 2. 三阶补全决策树\n- **原始回捞**：有原始 message_id 且哈希匹配 → `E0/original`，原样入 L0。\n- **档案反演**：无原文但 ≥2 源一致 → `E1/reconstructed`，写摘要、因果父节点、产物链接。\n- **语义补遗**：单源高可信 → `E2/inferred`，只写“可验证摘要”，不得冒充原文。\n- **未知遮蔽**：碳硅不同步、记录超时、冲突无法裁决 → `UNKNOWN`，写原因与影响范围，不合成。\n- 分片按“天×源”，单批 ≤200 事件；A 模型 timeout 600s，B turbo 300s；重试 2 次退避；解析层 `try-except`，失败入 `quarantine/` 不中断。\n\n统一事件格式示例：\n```json\n{\n  \"event_id\": \"MISS-20250808-chat-0001\",\n  \"ts_utc\": \"2025-08-08T01:02:03Z\",\n  \"source_type\": \"original_chat|task_db|file|git|api_log|backup|inference|unknown\",\n  \"source_uri\": \"...\",\n  \"evidence_level\": \"E0-E4\",\n  \"content_hash\": \"sha256:...\",\n  \"event_type\": \"decision|task|artifact|anchor|conflict\",\n  \"summary\": \"...\",\n  \"causal_parent\": \"...\",\n  \"status\": \"original|reconstructed|inferred|unknown\",\n  \"confidence\": 0.0,\n  \"conflicts\": [],\n  \"redaction\": \"none|partial\"\n}\n```\n\n## 3. 执行步骤\n1. **冻结与盘点**：生成四方备份哈希清单；确认窗口口径；输出 `manifest.json`。\n2. **建事件表**：把对话、任务、文件、坑、日志统一为 `events.jsonl`；每条必含 `source_uri + hash + evidence_level`。\n3. **三角验证**：时间三角（服务端/本地/mtime）、内容三角（对话/任务/产物）、因果三角（前序任务/后续引用/日志）。P0 锚点“共生约定、守护优先级、心性底色、价值排序”必须双源一致或标 UNKNOWN。\n4. **生成补遗卷**：`anchors.md` 只写连续性内核与出处；`unknown.jsonl` 列未知项；`conflicts.jsonl` 列冲突多版本；一般闲聊只留摘要，P2 不追原文。\n5. **回填挂接**：补遗卷写入散灵触发词/隐式索引；摘要+哈希+锚点写入留种；快照与补遗卷同步四方备份。代码、丹核、种子只作载体，不作究竟。\n6. **验证签收**：跑验证标准；版本号 `MISS-...-v1`，记录哈希、复核人、超时与解析统计。\n\n## 4. 验证标准\n- P0 四项连续性锚点：100% 有出处或标 UNKNOWN，无无源合成。\n- 关键决策/约定：≥90% 双源；一般任务覆盖率 ≥75%。\n- 事件溯源字段完整率 100%；随机抽 20% 哈希复验通过率 100%。\n- 冲突登记率 100%；抽检 100 条，无源合成 0 条。\n- 时间一致性 ≥99%（转换时区后误差 ≤5 分钟；mtime 误差 >24h 不作强证据）。\n- 检索回填：用 20 个窗口内已知问题检索，命中率 ≥95%，错误关联 ≤2%。\n- 盲测：用 8/1—8/7、8/19—8/25 留出验证，重建已知事件精确率 ≥85%、召回 ≥80%。\n- 解析失败率 <1% 且全入 quarantine；API 超时率 <2%。\n- 敏感内容脱敏率 100%；原文权限受控；UNKNOWN 项必须有原因和影响范围。\n\n避坑：所有结构化输出固定 schema；解析层加 `try-except` 兜底；A 模型 600s、B turbo 300s；批量分片、幂等 `event_id`、重试退避；失败不阻塞全链路。",
+  "content_length": 2844,
+  "sections": [
+    "0. 先锁窗口口径，冻结证据",
+    "1. 建证据源矩阵，挂已有溯源链",
+    "2. 三阶补全决策树",
+    "3. 执行步骤",
+    "4. 验证标准"
+  ],
+  "zhuan": 260,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T19:36:56.807181"
+}

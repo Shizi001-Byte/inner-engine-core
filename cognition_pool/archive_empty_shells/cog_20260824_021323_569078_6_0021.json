@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260824_021226_0021",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- 必须满足：`count = task_count + bonus_count`，且 `task_count` 仅统计真实任务，`bonus_count` 仅统计系统自触发",
+      "source": "selfgen_20260824_021226_0021",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 认知数 1700+ 但新认知不注入任务，说明认知缓存未刷新或注入逻辑失效",
+      "source": "selfgen_20260824_021226_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 必须满足：每 10 个任务或每轮结束刷新认知缓存；新认知 30 分钟内必须参与注入",
+      "source": "selfgen_20260824_021226_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T02:13:23.605172"
+}

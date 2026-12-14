@@ -1,0 +1,195 @@
+{
+  "task_id": "selfgen_20261026_215822_0038",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 结论：失败原因「未知」不是根因缺失，而是系统缺少“静默内态”的因果回传",
+      "source": "selfgen_20261026_215822_0038",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 落地方案：P0 先止血，P1 补自衡，P2 做演练",
+      "source": "selfgen_20261026_215822_0038",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-1 未知事件化：未知必须携带上下文",
+      "source": "selfgen_20261026_215822_0038",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-2 优雅终止：禁止默认 kill -9",
+      "source": "selfgen_20261026_215822_0038",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-3 双向心跳：允许静默，但不允许不可观测",
+      "source": "selfgen_20261026_215822_0038",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1-1 分层动态超时",
+      "source": "selfgen_20261026_215822_0038",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1-2 状态机与因果链",
+      "source": "selfgen_20261026_215822_0038",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2 故障注入演练",
+      "source": "selfgen_20261026_215822_0038",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 最终修复原则",
+      "source": "selfgen_20261026_215822_0038",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 现象 | 揭示的结构缺陷 | 可落地修复 |\n|---|---|---|\n| 失败原因未知 | 无最后已知状态 | 黑匣子环形缓冲，超时/异常时落盘快照 |\n| 无输出被熔断 | 未建模静默蓄力 | 双向心跳：允许无输出，但要求内态摘要 |\n| 线性 timeout 压迫 | 超时策略单极 | 按任务类型分层 timeout，动态 P95/P99 预算 |\n| 强杀后无因果 | 终止策略粗暴 | `SIGTERM` 优先，宽限后 `SIGKILL`，进程组隔离 |\n| 解析失败变未知 | 格式契约缺失 | 给 JSON 格式示例，解析层 `try-except` 兜底 |\n| 碳硅不同步 | 无因果回传 | `trace_id/span_id` 全链路结构化日志 |",
+      "source": "selfgen_20261026_215822_0038",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.781,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.375,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "失败原因「未知」不是根因缺失，而是系统缺少“静默内态”的因果回传",
+      "source": "selfgen_20261026_215822_0038",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-26T21:58:52.138814"
+}

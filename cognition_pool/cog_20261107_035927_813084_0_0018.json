@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261107_035900_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证结论有洞见，但工程上必须降维修补",
+      "source": "selfgen_20261107_035900_0018",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "它当前最大的缺陷是：**把“观测失败”浪漫化为“蓄力态/未同步”，缺少可证伪边界、因果证据和资源/TTL约束**",
+      "source": "selfgen_20261107_035900_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]否则会变成故障免责话术：任何死锁都可自称蓄力，任何超时都可自称未同步，任何未知都可自称系统无能",
+      "source": "selfgen_20261107_035900_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "> **裸“未知”不是原因，是观测能力不足的告警；带证据包的未知才可归因",
+      "source": "selfgen_20261107_035900_0018",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "无同步证据的超时按失败处理；有同步证据的超时是同步协议缺陷",
+      "source": "selfgen_20261107_035900_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T03:59:27.836290"
+}

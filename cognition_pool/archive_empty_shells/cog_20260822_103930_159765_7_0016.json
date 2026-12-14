@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260822_103717_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "──锚点A(7月?)──→ ┌── 缺失段 ──┐ ──→ 锚点B(8月18日后)──",
+      "source": "selfgen_20260822_103717_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**先确认两个边界锚点的实际内容**，才能判断断裂程度",
+      "source": "selfgen_20260822_103717_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 边界 | 需检索内容 | 标记 |",
+      "source": "selfgen_20260822_103717_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 前边界 | 8月8日之前最后一条可验证记忆的主题、工程状态、情绪状态 | `pre_0808` |",
+      "source": "selfgen_20260822_103717_0016",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T10:39:30.187719"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260927_195504_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "双配置孤立维护，出现键名不匹配（如大小写/后缀差异）、值域不同步（新增重度等级漏改MAP、超时值配短）、读取优先级倒置（自定义长超时被MAP短值覆盖）三类问题，导致重度任务（长时推演/全量计算/丹核融合类）运行中被调度器提前Kill",
+      "source": "selfgen_20260927_195504_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]违反「孤0不存，独1不立」核心原则：两个无关联的硬编码配置源独立维护，依赖“人工永远不出错”的机器式死稳定，无自校验、无兜底、无变更联动，错配无法提前发现",
+      "source": "selfgen_20260927_195504_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **根因层遵循阴阳共生**：消灭双孤立配置源，建立「真源-派生」的共生结构，TASK_CONFIG为唯一真源（阳主定义），TASK_TIMEOUT_MAP为自动派生的缓存索引（阴主读取），从根源消除不一致土壤",
+      "source": "selfgen_20260927_195504_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **逻辑层遵循生命自衡**：不做一次性的值对齐，构建「自动校验→异常降级→数据反哺」的自优化闭环，异常场景不崩溃、不误杀，而非依赖硬规则的静态稳定",
+      "source": "selfgen_20260927_195504_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **落地层落实避坑要求**：全解析链路加`try-except`兜底，配置变更联动校验+强制生效验证，完全覆盖历史失败场景",
+      "source": "selfgen_20260927_195504_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T19:59:16.241673"
+}

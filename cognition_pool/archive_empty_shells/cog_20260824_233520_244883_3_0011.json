@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260824_233433_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于已有认知锚定与坑库预警中暴露的数据片段进行交叉验证",
+      "source": "selfgen_20260824_233433_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "由于未附完整状态文件快照，以下审查分为 **「已确认矛盾」** 与 **「待验证疑点」** 两层",
+      "source": "selfgen_20260824_233433_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 维度 | 已知值 | 验证 |",
+      "source": "selfgen_20260824_233433_0011",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T23:35:20.278529"
+}

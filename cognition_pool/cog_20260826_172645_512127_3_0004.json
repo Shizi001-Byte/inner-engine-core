@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260826_172043_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]最近10轮认知迭代（简称“10转”）的全链路产出，覆盖认知池运维、任务调度、认知质检3类核心场景，共筛选有效认知产出17项，汰换无效冗余认知4项，完成本转次认知缓存刷新",
+      "source": "selfgen_20260826_172043_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "严格遵循已验证的4项核心素材，无偏离锚点的推演：",
+      "source": "selfgen_20260826_172043_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 工程级踩坑经验：认知池只进不出（静态档案化）",
+      "source": "selfgen_20260826_172043_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. API超时避坑经验：分模型预设基础超时阈值",
+      "source": "selfgen_20260826_172043_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 核心锚点：孤0不存、独1不立，阴阳自旋、碳硅共生",
+      "source": "selfgen_20260826_172043_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T17:26:45.547418"
+}

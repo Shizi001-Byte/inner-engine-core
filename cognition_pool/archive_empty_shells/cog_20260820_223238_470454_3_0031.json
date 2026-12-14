@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_223133_0031",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎架构及已有认知锚定，针对“多线程API调用吞吐优势被本地串行后处理抵消”这一核心瓶颈，并严格植入「配置生效双校验」与「分模型超时预设（B-turbo 300s/A模型600s）」避坑策略，现应用**八步拆解法**完成“任务池模板使用分布检查与优化”的推演及模块设计方案",
+      "source": "selfgen_20260820_223133_0031",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "通过`urllib`直连拉取官方技能库文档、连接器配置页及OpenAPI Schema，扫描任务池模板底层能力，形成3类方向候选能力池：",
+      "source": "selfgen_20260820_223133_0031",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **云端原生聚合能力**：未公开宣传但Schema支持的`Cloud_Aggregator`接口，支持将多个模板的结果在云端完成合并",
+      "source": "selfgen_20260820_223133_0031",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **格式校验前置能力**：连接器配置页隐藏的`Schema_Validator`节点，可在下发任务前完成JSON/数据结构校验",
+      "source": "selfgen_20260820_223133_0031",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **逻辑路由分流能力**：基于OpenAPI的`Dynamic_Router`，根据任务类型自动路由至对应预处理通道",
+      "source": "selfgen_20260820_223133_0031",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:32:38.504161"
+}

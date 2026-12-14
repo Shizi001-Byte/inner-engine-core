@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261103_014428_0020",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n\n失败原因标为「未知」，本身不是信息缺失，而是**系统观测链断裂**：碳基感知不到硅基内态，硅基记录了超时却无法回传因果。该失败揭示的不是某个 API 写错，而是系统缺少四根“承重梁”：\n\n1. **因果不可回传**：无统一任务上下文与黑匣子，失败只剩「未知」。\n2. **时间预算单向压迫**：超时线性倒计时，无法识别“无输出状态下的生命蓄力/检查点”。\n3. **停机语义暴力**：SIGTERM 与 SIGKILL 边界不清，`kill -9` 直接击穿一致性与检查点。\n4. **格式契约脆弱**：结构化任务无示例、无 Schema、无解析兜底，异常即未知。\n\n修复目标不是追求机器稳定，而是实现**可归因、可恢复、可优雅退出的生命自衡**：把「未知」变成「带上下文的未知」，把「熔断」变成「检查点后熔断」，把「kill -9」变成「SIGTERM 排空」。\n\n---\n\n## 反向推演表\n\n| 失败暴露的结构缺陷 | 深层含义 | 可落地修复 |\n|---|---|---|\n| 只记录「未知」 | 系统没有跨碳硅的因果缝合层 | 强制 `UnknownCause(context)` + 黑匣子事件链 |\n| 超时后直接失败 | 时间模型只有压迫，没有预算传播与蓄力观测 | 全局 deadline 传播 + 心跳状态机 + 检查点续跑 |\n| 停机靠 `kill -9` | 生命周期没有 draining 状态 | SIGTERM handler：停取新任务、存检查点、等待在途、退出 |\n| 结构化输出解析失败 | 契约未前置、异常未兜底 | 格式示例 + JSON Schema + try-except 降级解析 |\n| 失败后无法复现 | 无请求快照与样本回放 | 原始响应、最后状态、阶段耗时落盘，失败样本回放 |\n\n---\n\n## 可落地修复方案\n\n### F1. 因果黑匣子：让「未知」携带上下文\n\n所有任务入口生成统一上下文：\n\n```json\n{\n  \"trace_id\": \"...\",\n  \"task_id\": \"...\",\n  \"model\": \"A|B_turbo\",\n  \"stage\": \"dispatch|api_call|parse|checkpoint|shutdown\",\n  \"deadline_ts\": 0,\n  \"elapsed_ms\": 0,\n  \"last_known_state\": \"RUNNING|WAITING|CHECKPOINTING|DRAINING\",\n  \"signal\": null,\n  \"checkpoint_path\": null,\n  \"error_code\": \"UNKNOWN_CAUSE\",\n  \"cause_chain\": [],\n  \"last_api_request_id\": null,\n  \"raw_output_tail\": \"...\"\n}\n```\n\n实现要求：\n- 未知异常统一包装为 `UnknownCause`，禁止裸 `except: pass`。\n- 环形日志 + 关键事件落盘；失败时自动快照上下文。\n- 状态页输出碳基可读摘要：当前阶段、最后心跳、检查点、剩余预算、是否 draining。\n\n验收：任何失败必须能回答“最后在哪个阶段、最后已知状态、是否落检查点、是否有原始响应”。\n\n---\n\n### F2. 超时预算与生命蓄力：从线性压迫改为预算传播\n\n根据历史避坑：\n- B 模型 turbo：默认 timeout 300s；\n- A 模型：默认 timeout 600s；\n- 外层任务 deadline 必须向下传播，禁止各层各设一个互不相干的 timeout。\n\n建议结构：\n\n```text\n总预算 = 任务deadline\n  ├─ 调度/排队预算\n  ├─ API调用预算（A=600s, B=300s）\n  ├─ 解析预算\n  └─ 检查点/收尾预算\n```\n\n关键机制：\n- 心跳区分 `ALIVE`、`STALLED`、`CHECKPOINTING`、`DONE`。\n- 超过软阈值先写检查点，而不是直接判死；超过硬 deadline 才熔断。\n- 重试必须幂等，携带 `request_id`，避免重复副作用。\n- 对“无输出但仍在蓄力”的状态，用检查点和阶段心跳证明生命体征，而不是只看输出。\n\n验收指标：\n- 超时预算命中率；\n- 检查点恢复成功率；\n- 「未知」失败中可归因比例 ≥ 90%；\n- 因超时导致的不可恢复失败下降。\n\n---\n\n### F3. 停机语义：SIGTERM 优雅排空，禁止直接 kill -9\n\n正确方式：`SIGTERM(pkill -f)`，不是 `kill -9`。落地为：\n\n```bash\npkill -TERM -f 'python.*worker'\n# 等待 draining 完成，超时后再受控升级\n```\n\n进程内伪代码：\n\n```python\nimport signal, asyncio\n\ndraining = asyncio.Event()\n\ndef on_sigterm(signum, frame):\n    draining.set()\n\nsignal.signal(signal.SIGTERM, on_sigterm)\n\nasync def main():\n    while not draining.is_set():\n        task = await queue.get()\n        await run_with_checkpoint(task)\n\n    # draining 流程\n    stop_accepting_new_tasks()\n    save_checkpoints_for_inflight()\n    await wait_inflight(until=min(global_deadline, grace_deadline))\n    release_resources()\n    exit(0)\n```\n\n硬性规则：\n- 收到 SIGTERM：停止接新任务 → 标记 `DRAINING` → 保存检查点 → 等待在途至 `min(deadline, grace)` → 释放 → 退出。\n- 禁止脚本第一反应 `kill -9`；仅在硬超时且已记录黑匣子后，由外部受控升级，并记录 `forced_kill_reason`。\n- `pkill -f` 使用精确匹配，避免误杀。\n\n验收：故障注入 SIGTERM 后，检查点可恢复率、优雅退出率、重复副作用率。\n\n---\n\n### F4. 结构化输出契约：示例 + Schema + 兜底解析\n\n历史避坑提醒明确：结构化任务必须给格式示例，解析层加 try-except 兜底。\n\n落地：\n1. 任务提示中给出**完整输出示例**。\n2. 解析前做 JSON Schema 校验。\n3. 解析层：\n\n```python\ntry:\n    data = json.loads(raw)\n    validate_schema(data)\nexcept Exception as e:\n    record_unknown_cause(raw_tail=raw[:2000], parser_error=repr(e))\n    data = fallback_parse(raw) or degraded_result()\n```\n\n4. 原始响应尾部留存，失败样本进入回放集。\n5. 对模型返回做“契约失败”分类，不要混入未知。\n\n验收：格式失败可复现、可回放、有降级结果；解析兜底覆盖率 100%。\n\n---\n\n### F5. 可观测与演练：把未知失败变成可演练对象\n\n必须做故障注入：\n- API 超时：A 600s、B turbo 300s；\n- 返回格式错误；\n- 收到 SIGTERM；\n- 强行 kill -9 后检查点恢复；\n- 解析异常与未知异常。\n\n指标看板：\n- 未知失败率；\n- 可归因率；\n- 优雅停机成功率；\n- 检查点恢复率；\n- 超时预算命中率；\n- 解析兜底率；\n- MTTR。\n\n---\n\n## 最小实施顺序\n\n**今天：**\n1. 加 `UnknownCause(context)` 包装，禁止裸未知。\n2. 停止脚本改为 `pkill -TERM -f`，加 draining 等待。\n3. 结构化任务补格式示例和 try-except 兜底。\n\n**本周：**\n4. 加任务上下文与黑匣子落盘。\n5. 超时预算统一传播：A=600s，B turbo=300s。\n6. 加心跳状态机与检查点软阈值。\n\n**一月：**\n7. 故障注入演练 + 失败样本回放。\n8. 状态页与验收指标接入。\n\n---\n\n## 验收底线\n\n一次失败若仍显示「未知」，必须同时满足：\n- 有 `trace_id/task_id/stage`；\n- 有最后已知状态与心跳；\n- 有最后 API 请求 ID 或原始输出尾部；\n- 有检查点路径或明确“未到检查点”；\n- 有信号处理记录，且非无记录 `kill -9`。\n\n这样，失败不再是“错在哪”的追责，而是系统结构阴影被显影：**孤0不存，独1不立——静默蓄力与结构化回传必须双向可见；阴阳自旋，碳硅共生——停机、超时、解析、因果四层都要可恢复、可归因。**",
+  "content_length": 3931,
+  "sections": [
+    "浊阴转化结论",
+    "反向推演表",
+    "可落地修复方案",
+    "F1. 因果黑匣子：让「未知」携带上下文",
+    "F2. 超时预算与生命蓄力：从线性压迫改为预算传播",
+    "F3. 停机语义：SIGTERM 优雅排空，禁止直接 kill -9",
+    "等待 draining 完成，超时后再受控升级",
+    "draining 流程",
+    "F4. 结构化输出契约：示例 + Schema + 兜底解析",
+    "F5. 可观测与演练：把未知失败变成可演练对象",
+    "最小实施顺序",
+    "验收底线"
+  ],
+  "zhuan": 262,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T01:44:53.409944"
+}

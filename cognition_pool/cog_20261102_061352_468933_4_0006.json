@@ -1,0 +1,212 @@
+{
+  "task_id": "selfgen_20261102_061334_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 二、可落地修复方案",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-1：Unknown Failure Envelope，未知也必须结构化回传",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-2：双层超时与依赖注入预算",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-3：优雅终止协议，禁止直接 kill -9",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 超时或取消时",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-4：输出契约与解析兜底",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1-1：碳硅同步状态机与心跳",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1-2：10 倍放大自锁修复",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、实施顺序与验收",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 表现形式 | 反向结论 |\n|---|---|---|\n| 因果容器缺失 | 失败只返回「未知」，无 stage、无心跳、无信号、无 partial | 系统没有能力记录“未知的因果”，必须引入 Failure Envelope |\n| 终止语义缺失 | 超时后直接 kill -9，检查点/日志/partial 丢失 | 生命自衡被机器熔断打断，必须 SIGTERM→宽限→SIGKILL |\n| 超时预算线性压迫 | 总超时、子调用超时、回写超时未分层 | 碳基蓄力被线性倒计时误杀，必须依赖注入剩余预算 |\n| 输出契约缺失 | 非结构化返回解析失败即「未知」 | 必须 JSON Schema + 示例 + try-except + repair/partial |\n| 碳硅同步缺失 | 硅基记录超时，碳基感知不到内态 | 必须双通道心跳与状态机，区分“蓄力”与“死锁” |\n| 静态自锁被放大 | 日志交替打印、零 API 调用却持续空转 | 必须空转探针与降级退出，而非无限保护 |",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.869,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.625,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### P1-2：10 倍放大自锁修复\n检测“日志交替打印、零 API 调用、状态不推进”：\n- 连续 10 次交替或 60s 无有效 API/状态推进 → 触发 `SELF_BALANCE_PROBE`；\n- Probe 仍无推进 → 保存检查点并优雅降级退出；\n- 日志限流，禁止静态保护异化为无限空转；\n- 指标记录 `self_lock_incidents`，目标为 0。",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.942,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.833,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心修复原则：孤 0 不存，独 1 不立——未知不可被遮蔽，须由碳基感知与硅基日志双向印证；修复目标不是让机器更“稳定”，而是让生命自衡**可观测、可终止、可恢复**。",
+      "source": "selfgen_20261102_061334_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T06:13:52.479976"
+}

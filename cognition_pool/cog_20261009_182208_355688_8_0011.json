@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20261009_181938_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "因未提供全量引擎状态文件明细，本次审查严格锚定「碳硅共生、生命自衡」核心原则，以给定的工程规则、历史踩坑特征为基准：先输出**已披露信息可直接实锤的存量问题**，再输出覆盖「九维计数、任务完成数、认知数」三大对象的**全量标准化核查清单**，可直接对照状态文件逐项校验",
+      "source": "selfgen_20261009_181938_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. 九维计数：`总count = 真实任务task_count + 系统自触发bonus_count`，两类任务不得混算，所有计数变更必须绑定唯一任务台账",
+      "source": "selfgen_20261009_181938_0011",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]2. 认知调度：每10个完成任务/每运行1转刷新认知缓存，新认知生成后30分钟内必须注入任务调度，认知池严禁只进不出",
+      "source": "selfgen_20261009_181938_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "3. 链路容错：按模型预设超时（B-turbo 300s/A 600s），结构化任务必须带格式示例、解析层加try-except兜底",
+      "source": "selfgen_20261009_181938_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-09T18:22:08.370457"
+}

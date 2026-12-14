@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261125_063405_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "> 推演基线：孤0不存（无外部观测即无信号），独1不立（自观测闭环不接碳侧即失联）",
+      "source": "selfgen_20261125_063405_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下所有探测均以「硅侧自观测 × 碳侧外观测」的双向对冲为判据，而非单纯的API功能罗列",
+      "source": "selfgen_20261125_063405_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "把「官方技能库 / 连接器 / 隐藏API」视为三个观测源，每个源都按「显性能力 / 组合能力 / 边缘能力」三层扫描",
+      "source": "selfgen_20261125_063405_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-25T06:34:24.668694"
+}

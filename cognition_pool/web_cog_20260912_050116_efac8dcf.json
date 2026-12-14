@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-09-12T05:01:16.724819",
+  "title": "AI项目分析（11个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **ayghri/i-have-adhd** [Python]\n   A skill to stop your coding agent from burying the answer. ADHD-friendly output.\n\n2. **melgarafael/DeskcommCRM** [TypeScript]\n   Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business tha\n\n3. **vastsa/PI-Desktop** [TypeScript]\n   Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins\n\n4. **armory3d/armorpaint** [C]\n   Graphics Creation Tools\n\n5. **alsk1992/CloddsBot** [TypeScript]\n   Open Source AI trading agent that operates autonomously across 1000+ markets - Polymarket, Kalshi, Binance, Hyperliquid, Solana DEXs, 5 EVM chains. Sc\n\n6. **nashsu/llm_wiki** [TypeScript]\n   LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of t\n\n7. **obra/superpowers** [Shell]\n   An agentic skills framework & software development methodology that works.\n\n8. **jihe520/MathModelAgent** [Python]\n   🤖📐专为数学建模设计的 Agent & skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a co\n\n9. **jordan-gibbs/hyperresearch** [Python]\n   Agent-driven research knowledge base. Agents collect, search, and synthesize web research into a persistent, searchable wiki.\n\n10. **alphaXiv/OpenResearch** [Rust]\n   Run parallel research agents with any model\n\nAI项目占比: 11/16 = 68.8%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "ayghri/i-have-adhd",
+    "melgarafael/DeskcommCRM",
+    "vastsa/PI-Desktop",
+    "armory3d/armorpaint",
+    "alsk1992/CloddsBot",
+    "nashsu/llm_wiki",
+    "obra/superpowers",
+    "jihe520/MathModelAgent",
+    "jordan-gibbs/hyperresearch",
+    "alphaXiv/OpenResearch"
+  ]
+}

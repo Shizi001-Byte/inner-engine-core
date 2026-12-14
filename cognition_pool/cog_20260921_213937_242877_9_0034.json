@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260921_213539_0034",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- 无唯一基准源（孤0）：双配置并行人工维护，取值无优先级，漏改即冲突",
+      "source": "selfgen_20260921_213539_0034",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 单源无校验（独1）：各模块直接读裸配置，无交叉验证，错值直接触发故障",
+      "source": "selfgen_20260921_213539_0034",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 靠人工同步的静态稳定属于机器式稳定，必然随迭代出现疏漏，不符合生命自衡逻辑",
+      "source": "selfgen_20260921_213539_0034",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 对应已有认知：舍形存神（不纠结配置瞬时一致的形式，保障超时取值符合任务需求的核心）、练假修真（以阴阳自衡为虚框架，落地真实可运行的代码、减少实际故障）、寂灭循环（配置不一致是迭代正常现象，自愈+留痕而非拦截崩溃，把故障转化为演化输入）",
+      "source": "selfgen_20260921_213539_0034",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T21:39:37.278406"
+}

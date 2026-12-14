@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261103_003922_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证结论的缺陷是：它把“0.5B慢一点”当主因",
+      "source": "selfgen_20261103_003922_0019",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "真正要验证的是——把反射弧权重/调用量/并发/故障率放大10倍后，是否触发**控制权错位（低智霸权）+停机信号失守（停机免疫）+长任务租约缺失（蓄力误杀）**的相变",
+      "source": "selfgen_20261103_003922_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若10倍后三项指标任一越阈且修复后回落，则结论成立；否则只能降级为局部性能退化，不能上升为“三重崩坏”",
+      "source": "selfgen_20261103_003922_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T00:39:57.493669"
+}

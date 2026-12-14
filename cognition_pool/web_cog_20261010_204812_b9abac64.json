@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-10-10T20:48:12.296314",
+  "title": "GitHub Trending概览（13项目，9个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-10-10T20:48:11.307088\n- 提取项目数: 13\n- AI相关项目: 9\n- 技术趋势关键词: python(4), typescript(2), rust(1), go(1)\n\n热门项目TOP10：\n1. morluto/rea [TypeScript]: Reverse engineer anything with agents, from app behavior down to native binaries\n2. boykopovar/AnyPS5 [C]: Tool for automatic PS5 executables porting to Linux and Windows\n3. storytold/artcraft [Rust]: ArtCraft is an intentional crafting engine for artists, designers, and filmmaker\n4. cathrynlavery/diagram-design [HTML]: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, \n5. mksglu/context-mode [TypeScript]: Context window optimization for AI coding agents. Sandboxes tool output (98% red\n6. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n7. flutter/flutter [Dart]: Flutter makes it easy and fast to build beautiful apps for mobile and beyond\n8. tensorflow/tensorflow [C]: An Open Source Machine Learning Framework for Everyone\n9. hugohe3/ppt-master [Python]: AI turns documents or topics into real, native PowerPoint decks—with native shap\n10. pytorch/pytorch [Python]: Tensors and Dynamic neural networks in Python with strong GPU acceleration\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 13,
+  "ai_project_count": 9
+}

@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-10-09T01:32:29.957156",
+  "title": "GitHub Trending概览（9项目，4个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-10-09T01:32:29.077041\n- 提取项目数: 9\n- AI相关项目: 4\n- 技术趋势关键词: typescript(2), python(1), rust(1)\n\n热门项目TOP10：\n1. boykopovar/AnyPS5 [C]: Tool for automatic PS5 executables porting to Linux and Windows\n2. cathrynlavery/diagram-design [HTML]: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, \n3. morluto/rea [TypeScript]: Reverse engineer anything with agents, from app behavior down to native binaries\n4. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n5. thedotmack/claude-mem [TypeScript]: Persistent Context Across Sessions for Every Agent – Captures everything your ag\n6. EpicGames/raddebugger [C]: A native, user-mode, multi-process, graphical debugger.\n7. anthropics/knowledge-work-plugins [Python]: Open source repository of plugins primarily intended for knowledge workers to us\n8. storytold/artcraft [Rust]: ArtCraft is an intentional crafting engine for artists, designers, and filmmaker\n9. liquidslr/system-design-notes: Notes of the book System Desgin Interview - An Insider's Guide\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 9,
+  "ai_project_count": 4
+}

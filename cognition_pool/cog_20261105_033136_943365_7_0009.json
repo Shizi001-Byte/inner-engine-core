@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261105_033107_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知 **“B：0.5B 小模型输出不稳定——是模型能力边界 + 采样/提示/约束不足 + 长字段任务不匹配导致”** 方向成立，但当前表述过粗，存在 **归因不可证伪、缺少基线对照、未区分失败模式、未纳入配置未生效/超时/解析层问题、未形成路由闭环** 等缺陷",
+      "source": "selfgen_20261105_033107_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> **0.5B 在短结构化、字段少、输出短、低温+Schema+示例约束下可稳定可用；在长字段、多约束、开放推理、长上下文任务中不稳定，主因是任务-模型不匹配与约束不足，采样随机性可部分收敛；模型能力边界应作为路由约束，而不是靠提示词硬修",
+      "source": "selfgen_20261105_033107_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 缺陷 | 表现 | 工程后果 | 修复方向 |",
+      "source": "selfgen_20261105_033107_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 归因过宽 | 把能力边界、采样、提示、长字段混成一个结论 | 无法判断该改模型、改参数还是改任务 | 拆成可观测失败模式：格式漂移、字段缺失、重复、截断、幻觉、超时、解析失败 |",
+      "source": "selfgen_20261105_033107_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-05T03:31:36.956700"
+}

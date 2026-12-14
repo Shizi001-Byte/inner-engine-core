@@ -1,0 +1,246 @@
+{
+  "task_id": "selfgen_20261108_124908_0007",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化：对 `cog` 失败（原因未知）的反向推演",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、失败揭示的五层结构缺陷",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案：`cog` 失败复归包",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 统一失败信封 `FailureEnvelope`：让 unknown 可分类",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 分阶段超时与双向心跳：给“无输出蓄力”留窗口",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 优雅终止契约：SIGTERM 而非 kill -9",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 老阴模式自锁的 10 倍放大防护",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 结构化输出解析兜底",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 失败回放与回归闭环",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小落地顺序与验收指标",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心结论：  \n**`unknown` 是“因果不可回传”的系统症状，不是单一 bug。**  \n修复目标不是让机器“更稳定”，而是建立**碳硅双向对冲的生命自衡结构**：孤0不存，独1不立；过程可观测，终止可遗言，异常可复归。",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.425,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键点：  \n- “无输出”不等于“无生命”。用**内部心跳**证明蓄力。  \n- 每阶段结束写 checkpoint，超时后从最近 checkpoint 续跑，而非整单熔断。  \n- 调度系统只看心跳与阶段预算，不拿单一 timeout 压迫全过程。",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 每次失败保存快照：输入摘要、模型参数、timeout、信号、日志尾、checkpoint。  \n- 建立沙盒回放：按 `trace_id` 重放，验证是否仍复现。  \n- 将 `unknown` 失败转成回归用例；每类 failure_class 至少一个用例。  \n- 看板指标：`unknown` 占比、失败信封完整率、优雅退出率、超时误杀率、解析兜底成功率。",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "一句话收束：  \n`cog` 的「未知」不是要再找一个错误点，而是系统缺了**因果回传与生命自衡**。修复重点是把单向请求-响应循环，改成**心跳可观测、超时有阶段、终止有遗言、自锁有看门狗、解析有兜底**的碳硅双向对冲结构。",
+      "source": "selfgen_20261108_124908_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-08T12:49:38.144584"
+}

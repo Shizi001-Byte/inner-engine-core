@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260909_132645_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **count 字段语义混乱**：前四维（如灵智、灵力等）`count=666`，但 `tasks_completed=79`，差值高达 587，且无任何 `bonus_count` 记录，无法解释 count 来源",
+      "source": "selfgen_20260909_132645_0001",
+      "type": "eng",
+      "density": 0.61,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.901,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **任务计数与真实执行脱节**：`tasks_completed` 仅记录正向闭环的真实任务，但 count 中混入了部分未完成、失败或重复执行的任务，导致计数虚高",
+      "source": "selfgen_20260909_132645_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **bonus_count 缺失或错记**：系统自触发的奖励任务（如认知注入、静态分析）未被单列，与普通任务混用计数，破坏数据可回溯性",
+      "source": "selfgen_20260909_132645_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 强制统一规则：`count = task_count + bonus_count`，其中 `task_count` 仅计数真实人工/用户驱动的任务，`bonus_count` 仅计数引擎自触发任务",
+      "source": "selfgen_20260909_132645_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 在状态文件中增加 `task_log` 和 `bonus_log` 数组，每次操作附加事件类型，用于交叉校验",
+      "source": "selfgen_20260909_132645_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T13:27:08.682113"
+}

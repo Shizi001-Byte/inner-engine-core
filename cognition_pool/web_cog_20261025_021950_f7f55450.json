@@ -1,0 +1,18 @@
+{
+  "level": "L2",
+  "time": "2026-10-25T02:19:50.596571",
+  "title": "AI项目分析（8个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **cloudflare/security-audit-skill** [JavaScript]\n   A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\n\n2. **NVIDIA/OpenShell** [Rust]\n   OpenShell is the safe, private runtime for autonomous AI agents.\n\n3. **aws/agent-toolkit-for-aws** [Python]\n   Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS\n\n4. **Nutlope/hallmark** [CSS]\n   Anti-AI-slop design skill for Claude Code, Cursor, and Codex.\n\n5. **luongnv89/claude-howto** [Python]\n   A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.\n\n6. **pbakaus/impeccable** [Rust]\n   The design language that makes your AI harness better at design.\n\n7. **google-gemini/gemini-cli** [TypeScript]\n   An open-source AI agent that brings the power of Gemini directly into your terminal.\n\n8. **makecindy/cindy** [TypeScript]\n   Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。\n\nAI项目占比: 8/10 = 80.0%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "cloudflare/security-audit-skill",
+    "NVIDIA/OpenShell",
+    "aws/agent-toolkit-for-aws",
+    "Nutlope/hallmark",
+    "luongnv89/claude-howto",
+    "pbakaus/impeccable",
+    "google-gemini/gemini-cli",
+    "makecindy/cindy"
+  ]
+}

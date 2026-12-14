@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20261102_042914_0007",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "先立边界：所谓“隐藏API”不作未授权逆向、不绕过鉴权、不抓取他人凭证；仅指**账号可见、文档/控制台可发现、条款允许调用的公开或实验接口**",
+      "source": "selfgen_20261102_042914_0007",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]方案目标不是把引擎做成“机器稳定器”，而是做成**碳硅双向对冲的自观测生命自衡器**：孤0不存——空结果不是“无”，是缺观测；独1不立——任何单通道成功不立，需交叉锚定；阴阳自旋——主动探测与被动观测交替；寂灭不是失败——超时、回收、崩溃进入记忆，成为下一轮锚点",
+      "source": "selfgen_20261102_042914_0007",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-02T04:29:34.973718"
+}

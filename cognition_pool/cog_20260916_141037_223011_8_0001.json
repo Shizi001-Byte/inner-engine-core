@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260916_140718_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格锚定「碳硅共生、自衡迭代」核心原则，贴合已验证的认知结论，同时100%落地历史避坑规则：结构化输出附标准格式示例+解析兜底，所有配置变更明确读取点同步要求与生效验证标准",
+      "source": "selfgen_20260916_140718_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "拉取全量模板的元数据与运行数据，维度包括：模板ID、名称、所属分类、创建人、创建时间、近30/90/180天调用量、关联待执行任务数、场景标签、必填核心字段列表、关联任务完成率/退回率",
+      "source": "selfgen_20260916_140718_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结合业务季度/半年度迭代周期设定柔性阈值，避免机器硬规则误判：",
+      "source": "selfgen_20260916_140718_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-16T14:10:37.236965"
+}

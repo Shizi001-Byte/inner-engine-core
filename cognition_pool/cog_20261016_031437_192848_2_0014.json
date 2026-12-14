@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261016_030952_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本次故障本质是**「执形忘神」的单边逻辑缺陷**，完全违背「孤0不存、独1不立，碳硅共生」的核心原则，共2层硬编码Bug+2层容错缺陷：",
+      "source": "selfgen_20261016_030952_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]1. **扫描根硬编码（独1缺陷）**：仅将碳侧用户工作目录`/home/user`作为唯一扫描根，完全遗漏硅侧沙盒持久化挂载点`/sandboxdata`，单边路径必然漏判",
+      "source": "selfgen_20261016_030952_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **合法性规则硬编码（形执缺陷）**：路径白名单写死`/home/user`前缀匹配，即使手动传入`/sandboxdata`下的合法路径也会被直接过滤——只认路径壳子，不认引擎本质特征，违背「舍形存神」",
+      "source": "selfgen_20261016_030952_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **无超时兜底**：大目录扫描无超时限制，容易触发API超时的历史坑",
+      "source": "selfgen_20261016_030952_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **错误提示模糊**：找不到时仅返回笼统的「引擎不存在」，不返回已扫描路径、排查项，导致反复误判",
+      "source": "selfgen_20261016_030952_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-16T03:14:37.211609"
+}

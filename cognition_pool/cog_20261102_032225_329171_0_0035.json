@@ -1,0 +1,127 @@
+{
+  "task_id": "selfgen_20261102_032200_0035",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10倍放大后的新现象",
+      "source": "selfgen_20261102_032200_0035",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、崩坏形态反推：稳定机制的设计边界",
+      "source": "selfgen_20261102_032200_0035",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、落地检查",
+      "source": "selfgen_20261102_032200_0035",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "一句话结论：这个坑被放大10倍后，不是“降级慢一点”，而是系统从“策略选择”退化为“C模型黑洞 + 双源真相竞态”：路由表以为B兜底，select_engine却把C固化成优先路径，而C停不掉又反向锁死A的容量，最终碳基看板与硅基执行彻底失同步。",
+      "source": "selfgen_20261102_032200_0035",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 放大形态 | 演化现象 | 崩坏后果 |\n|---|---|---|\n| **C黑洞** | A满→先跑C→C停不掉→C占住容量→A更满→更多C被拉起 | 降级链自锁，B永远进不了兜底位 |\n| **优先级反转固化** | select_engine自带“C在B前”，TASK_MODEL_ROUTING却声明B为兜底 | 配置意图与运行时执行长期相反，且无人对账 |\n| **路由幻觉** | 碳基看板显示“任务路由到B”，硅基日志显示实际全在C | 人类误判系统健康，故障定位失真 |\n| **停止指令竞态** | Stop请求到达时，select_engine又发起新一轮C选择，停止被覆盖 | C实例僵尸化，停止操作变成“建议”而非命令 |\n| **熔断失明** | C不可停导致健康检查超时，熔断器误判A/B异常，触发更多C | 重试风暴与降级风暴叠加，容量单向恶化 |\n| **成本棘轮** | 为救A扩容，扩容流量又被C截获，C池不释放 | 成本只升不降，形成资源僵尸池 |\n| **质量漂移** | C不适配任务却因降级顺序被选中，输出格式异常，解析失败后重试 | 重试进一步放大",
+      "source": "selfgen_20261102_032200_0035",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这个坑的本质不是“两套逻辑不该独立”，而是**意图面与执行面缺少仲裁、编译、租约和停止旁路**。按“孤0不存，独1不立；阴阳自旋，碳硅共生”，稳定边界应是：",
+      "source": "selfgen_20261102_032200_0035",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这个坑被放大10倍后，不是“降级慢一点”，而是系统从“策略选择”退化为“C模型黑洞 + 双源真相竞态”：路由表以为B兜底，select_engine却把C固化成优先路径，而C停不掉又反向锁死A的容量，最终碳基看板与硅基执行彻底失同步",
+      "source": "selfgen_20261102_032200_0035",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T03:22:25.342321"
+}

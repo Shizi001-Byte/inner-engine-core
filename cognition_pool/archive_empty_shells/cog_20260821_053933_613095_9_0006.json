@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260821_053719_0006",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]最近20条C级低密认知经语义聚类后，**存在5组重复模式、2条孤立认知**",
+      "source": "selfgen_20260821_053719_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "重复根源是：同一工程经验被多个任务反复记录、同一机制被不同表述重复沉淀",
+      "source": "selfgen_20260821_053719_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]按“一簇一认知”原则合并后，**20条 → 7条，压缩率65%**，可显著降低调度注入负担",
+      "source": "selfgen_20260821_053719_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T05:39:33.645054"
+}

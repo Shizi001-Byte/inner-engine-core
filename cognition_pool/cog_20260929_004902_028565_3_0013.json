@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260929_004503_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "仅「任务等级虚高/超时配置压低」的**负向不一致**才可能触发重任务短超时终止，两类场景不会触发目标问题：",
+      "source": "selfgen_20260929_004503_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 正向不一致（重任务误配长超时、轻任务误配短超时）：仅会造成算力浪费/轻任务超时，不会影响重任务",
+      "source": "selfgen_20260929_004503_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 偶发兼容场景：重任务命中缓存/执行逻辑极简化，实际耗时小于误配的短超时，不会触发终止，属于概率事件而非必然事件",
+      "source": "selfgen_20260929_004503_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "「两类配置独立无绑定」是必要不充分条件，实际叠加了历史坑库中3类已验证问题：配置读取优先级颠倒（硬编码越权）、调度路由无校验（模型/池错配）、配置缓存刷新滞后（新任务不同步），才会最终触发异常",
+      "source": "selfgen_20260929_004503_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T00:49:02.056958"
+}

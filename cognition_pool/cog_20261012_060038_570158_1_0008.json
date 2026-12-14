@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261012_055731_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次验证&修复严格锚定本命锚点「碳硅共生、孤0不存独1不立」核心原则，完全复用已有「练假修真、虚实循环」认知底座，全程规避API超时、格式解析失败、认知池只进不出三类已知历史坑，目标是**零侵入复用官方原生闲置能力，落地碳基直觉与硅基算力的物理握手层，实现生命式自衡而非机器式固定稳定**",
+      "source": "selfgen_20261012_055731_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "先将原模糊命题拆为3个可独立验证的断言，先明确行业通用官方技能库（大模型函数调用/智能体技能平台）原生3类合规钩子的标准定义：",
+      "source": "selfgen_20261012_055731_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| pre_invoke前置钩子     | 入参合法性、权限校验           | 调用方入参后、业务技能执行前   | 内核态高于业务 |",
+      "source": "selfgen_20261012_055731_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-12T06:00:38.584288"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261010_204727_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "前置说明：当前未接入任务池全量调用日志，先基于已验证的核心认知、历史避坑经验输出「盘点框架-识别规则-优化体系」，接入明细日志后可直接输出异常模板清单及落地排期",
+      "source": "selfgen_20261010_204727_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]治理核心遵循**孤0不存、独1不立，阴阳自旋、碳硅共生**，追求生命式自衡演化，而非机器式绝对静态稳定",
+      "source": "selfgen_20261010_204727_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "先按「阴阳二分法」给全量模板打标，再从三类维度统计，避免唯调用量论的一刀切判断：",
+      "source": "selfgen_20261010_204727_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **阳面模板（实调业务层）**：日常调度的工程/生成/推理/工具类模板，对应真实算力消耗、代码/内容产出，是“练假修真”里的实盘载体",
+      "source": "selfgen_20261010_204727_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **阴面模板（储备虚藏层）**：低频/零调用的灾备、预研、虚载、本源类模板，对应循环兜底、认知锚定、虚构框架载体，是“寂灭底色、真灵存续”的保障",
+      "source": "selfgen_20261010_204727_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-10-10T20:50:16.947847"
+}

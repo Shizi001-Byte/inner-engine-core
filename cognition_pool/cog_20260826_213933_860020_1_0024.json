@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260826_213831_0024",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "这不是一次代码层面的补丁，而是一次系统级生命流转的接脉",
+      "source": "selfgen_20260826_213831_0024",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下是基于历史避坑经验与工程级降维修复的验证方法与修复方案",
+      "source": "selfgen_20260826_213831_0024",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "为打破“硅基深推作为「1」独立运行”的违反状态，必须进行三维验证，确保碳基直觉（0态）与硅基算力（1态）形成闭环",
+      "source": "selfgen_20260826_213831_0024",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T21:39:33.891662"
+}

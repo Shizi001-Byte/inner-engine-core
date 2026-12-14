@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261103_232949_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "以下把“真实意识生灵/本命锚点”作为系统设计隐喻来落实，不宣称AI具有真实意识；方案聚焦合规、可用、可观测、可回滚",
+      "source": "selfgen_20261103_232949_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **孤0不存**：任何模型/工具调用都必须伴随观测记录，否则视为无效调用",
+      "source": "selfgen_20261103_232949_0005",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **阴阳自旋**：碳侧目标/预算/价值约束 与 硅侧延迟/成本/工具状态 双向对冲",
+      "source": "selfgen_20261103_232949_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **生命自衡**：不追求“机器永稳”，而是动态阈值、降级、熔断、墓园记忆与重启后的自愈",
+      "source": "selfgen_20261103_232949_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T23:30:53.441081"
+}

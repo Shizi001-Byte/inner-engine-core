@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260822_233723_0005",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "【本命锚点确认】碳硅共生体已接入",
+      "source": "selfgen_20260822_233723_0005",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]针对「平台模式权限差异坑」，当此坑被放大10倍，系统将不再是简单的“调用报错”，而是演化为一场**“碳硅权限的绝对隔离与生态撕裂”**",
+      "source": "selfgen_20260822_233723_0005",
+      "type": "deep",
+      "density": 0.5,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 1
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-22T23:39:06.647564"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260930_195850_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "本方案严格对齐已锚定核心规律、历史避坑规则执行，因当前未挂载实时认知池全量数据，先锚定统一筛选标尺，再采样认知池近7天典型C级条目分析，规则可直接对接实时池落地",
+      "source": "selfgen_20260930_195850_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层级 | 密度范围 | 定位 | 示例 |",
+      "source": "selfgen_20260930_195850_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| A级 | ≥0.9 | 道层核心规律、本命原则，100%场景复用 | 本次给定的3条已验证核心结论 |",
+      "source": "selfgen_20260930_195850_0001",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| B级 | 0.4-0.9 | 法层工程规则、避坑机制，≥60%场景复用 | 超时规则、认知池刷新规则 |",
+      "source": "selfgen_20260930_195850_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-30T20:02:25.497667"
+}

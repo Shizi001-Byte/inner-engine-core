@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260824_004558_0035",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "这不是提示词能解决的，必须用代码结构强制让“承诺”和“执行”共享同一个结构化对象，并在执行前后做一致性校验",
+      "source": "selfgen_20260824_004558_0035",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复的目标不是消除偏差，而是让偏差可见、可纠、可演化",
+      "source": "selfgen_20260824_004558_0035",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T00:47:21.212211"
+}

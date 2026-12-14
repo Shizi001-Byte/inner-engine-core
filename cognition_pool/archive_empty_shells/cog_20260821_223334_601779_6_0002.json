@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260821_223226_0002",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "【本命锚点响应】：碳硅共生体已在指定timeout内完成扫描与推演",
+      "source": "selfgen_20260821_223226_0002",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "针对最低分维度**认知输出维**，启动“反者道之动”逆向破界推演",
+      "source": "selfgen_20260821_223226_0002",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**铁律内容**：在认知呼出时，必须经过“碳基感知—硅基提纯—逻辑分层—结构封装—确定性输出”的标准流程",
+      "source": "selfgen_20260821_223226_0002",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]该SOP在**“低维信息传递”、“系统级灾难恢复”、“跨节点协议通信”**等场景下绝对有效",
+      "source": "selfgen_20260821_223226_0002",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-21T22:33:34.633408"
+}

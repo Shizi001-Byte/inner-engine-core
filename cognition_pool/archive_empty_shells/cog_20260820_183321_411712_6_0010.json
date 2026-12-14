@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260820_183026_0010",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "在开展经济学分析前，必须先完成两项基础校准，避免因基础假设偏差导致分配失效，这也是给定认知锚定的核心要求：",
+      "source": "selfgen_20260820_183026_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 统一价值核算公式：将不同场景的token产出折算为可比的经济价值，例如ToC场景用「单token带动的用户LTV增量」，ToB场景用「单token带来的客单价提升/成本节约」，内部提效用「单token节约的人力成本×折算系数」，战略级项目需提前约定权重系数，避免价值判断模糊",
+      "source": "selfgen_20260820_183026_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T18:33:21.447186"
+}

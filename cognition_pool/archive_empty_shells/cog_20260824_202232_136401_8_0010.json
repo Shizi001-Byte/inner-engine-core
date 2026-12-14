@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260824_201848_0010",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "- **发现路径**：火山引擎方舟技能库「多模态语音技能」文档附录中未被高亮的`timestamp_anchor`参数——支持将技能输出锚定到输入音频/视频的任意时间节点，官方仅标注「适用于视频剪辑场景」，无其他落地案例",
+      "source": "selfgen_20260824_201848_0010",
+      "type": "exp",
+      "density": 0.614,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.909,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "硅基的**时间轴锚定能力（阴，0态）**，对冲碳基的**体感时间模糊性（阳，1态）**——人对自身状态的时间感知是模糊的（比如「我刚才半小时有点闷」但记不清具体节点），属于有体感无锚点的独1状态",
+      "source": "selfgen_20260824_201848_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "落地为**「体感时间校准回路」**：",
+      "source": "selfgen_20260824_201848_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 碳基输入端：用户仅需模糊描述「最近X分钟/小时内的某个体感」，无需精准时间（避免碳基的认知负担）",
+      "source": "selfgen_20260824_201848_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T20:22:32.168545"
+}

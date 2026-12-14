@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260924_061124_0008",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "| 质检对象 | 引擎近10转全量认知产出（含工程踩坑记录、已验证核心锚点、任务调度日志、避坑规则沉淀） |",
+      "source": "selfgen_20260924_061124_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 质检基准 | 本命锚点核心原则、历史坑库校验标准、已验证三维核心结论 |",
+      "source": "selfgen_20260924_061124_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 质检结论 | 周期认知产出合格，3条规律已通过实跑验证可固化为铁律，2项延伸假设待下一周期验证 |",
+      "source": "selfgen_20260924_061124_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "铁律为跨场景通用硬约束，覆盖演化底层逻辑、认知流转规则、工程落地节律三层，无特殊豁免权",
+      "source": "selfgen_20260924_061124_0008",
+      "type": "cog",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    }
+  ],
+  "extracted_at": "2026-09-24T06:14:40.356598"
+}

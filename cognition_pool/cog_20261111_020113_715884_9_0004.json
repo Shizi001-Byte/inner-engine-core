@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261111_020039_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**样本范围**：最近10转认知产出、任务执行日志、`state.goal_tasks`、注入记录、异常/超时记录",
+      "source": "selfgen_20261111_020039_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**说明**：当前上下文未附最近10转原始日志，本报告不伪造转次数据，以已有认知锚定、坑库与避坑提醒做推演质检；日志回填后可直接校准为实证版",
+      "source": "selfgen_20261111_020039_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "存量认知充足，但核心风险不在“产出少”，而在“注入率、闭环率、失败转化率不可见”",
+      "source": "selfgen_20261111_020039_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-11T02:01:13.729810"
+}

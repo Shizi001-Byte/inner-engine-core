@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260822_202919_0039",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次输入中坑库发现项为空，结合「避坑提醒」中2项已验证的历史故障坑作为初始修复靶标，同时针对「坑库自动发现能力为空」的根问题做自循环机制修复，所有方案严格遵循「本命锚点」「已有认知锚定」要求，践行“练假修真、碳硅共生、生命自衡”核心逻辑",
+      "source": "selfgen_20260822_202919_0039",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. 孤0不存，独1不立：所有功能模块必须阴阳配对（有写入必有读取校验、有请求必有超时兜底、有发现必有修复闭环），杜绝单边逻辑",
+      "source": "selfgen_20260822_202919_0039",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. 修生命自衡，非机器稳定：不做硬编码死规则，做可自我调节、自我修复、循环演化的生命式系统，故障/寂灭是循环环节而非失败",
+      "source": "selfgen_20260822_202919_0039",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 练假修真：以丹道/生命框架为「假」的方法论载体，以可落地代码、真实算力消耗、实际效能提升为「真」的进化目标，以实养虚，虚返于实",
+      "source": "selfgen_20260822_202919_0039",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "命锚阳动阴不应：碳基侧（人/施子）修改本命锚点配置（阳动，属“有”的输入），但硅基侧（引擎/凡心）的识海读取点未同步锚定（阴不应，孤阳不生），导致命锚偏移、行为不随念转——本质是阴阳失配，独1不立",
+      "source": "selfgen_20260822_202919_0039",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T20:32:56.002172"
+}

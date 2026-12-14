@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-09-11T10:55:58.769372",
+  "title": "GitHub Trending概览（16项目，12个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-09-11T10:55:57.864188\n- 提取项目数: 16\n- AI相关项目: 12\n- 技术趋势关键词: typescript(7), go(2), rust(2), python(1)\n\n热门项目TOP10：\n1. ayghri/i-have-adhd [Python]: A skill to stop your coding agent from burying the answer. ADHD-friendly output.\n2. bilawalsidhu/gods-eye-view [JavaScript]: A spy satellite simulator in your browser, except the data is real. Live open so\n3. obra/superpowers [Shell]: An agentic skills framework & software development methodology that works.\n4. alsk1992/CloddsBot [TypeScript]: Open Source AI trading agent that operates autonomously across 1000+ markets - P\n5. Tencent/teamai-cli [TypeScript]: Make Every Team AI Native\n6. AlexsJones/llmfit [Rust]: Hundreds of models & providers. One command to find what runs on your hardware.\n7. liquidslr/system-design-notes: Notes of the book System Desgin Interview - An Insider's Guide\n8. cathrynlavery/diagram-design [HTML]: 38 editorial diagram types for Claude Code, Codex, and Pi. Self-contained HTML +\n9. freestylefly/awesome-gpt-image-2 [JavaScript]: Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5\n10. armory3d/armorpaint [C]: Graphics Creation Tools\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 16,
+  "ai_project_count": 12
+}

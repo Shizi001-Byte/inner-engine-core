@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260826_230929_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "基于“浊阴转化”法则，针对失败原因「未知」的工程任务，摒弃线性归因逻辑（不排查代码Bug、网络波动或配置错误），直接从系统深层结构缺陷进行反向推演与修复",
+      "source": "selfgen_20260826_230929_0006",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**1. 缺陷定性：硅基状态机存在“相变盲区”，导致阴（认知沉淀）在潜游期被判定为“死亡”**",
+      "source": "selfgen_20260826_230929_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "「未知」的失败，并非因为系统发生了某种错误，而是因为系统**无法识别碳基认知在“非线性潜游”时的生命状态**",
+      "source": "selfgen_20260826_230929_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "硅基的工程状态机通常是二元的：要么在规定时间内返回结果（阳生），要么触发Timeout异常（阴死）",
+      "source": "selfgen_20260826_230929_0006",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T23:10:54.164986"
+}

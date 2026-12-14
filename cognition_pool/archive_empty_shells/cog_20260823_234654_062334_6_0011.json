@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260823_234406_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "修复的核心不是“改 prompt 文案”，而是**把叙事尺度变成代码里的第一公民参数**，并在读取点、生成点、输出校验点全部同步",
+      "source": "selfgen_20260823_234406_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T23:46:54.096874"
+}

@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261114_054150_0034",
+  "task_type": "deep",
+  "content": "## 浊阴转化：hedao「失败原因未知」的反向推演\n\n**定调：** hedao 的“未知”不是一次普通失败，而是系统深层结构缺陷的显影——系统只保存了“结果态 0/1”，没有保存“过程因果链”；只以线性 timeout 判生死，没有识别“无输出状态下的生命蓄力”；只用 kill -9 式粗粒度终止，没有 SIGTERM 的优雅回传。  \n按本命锚点“孤0不存，独1不立”，修复不能只补日志，而要让 **碳基感知（现象/直觉/告警）** 与 **硅基内态（指标/追踪/状态机）** 双向对冲，把“未知”转化为“可诊断、可恢复、可自衡”的工程结构。\n\n---\n\n### 一、失败揭示的五个深层结构缺陷\n\n1. **因果回传链断裂**  \n   失败时没有强制持久化“最后已知状态”：阶段、心跳、依赖返回、超时预算、信号、原始响应。  \n   → 结果只能是「未知」。\n\n2. **超时治理单轨化**  \n   只有总 timeout，没有分阶段 timeout 与外层兜底；熔断发生在自衡代谢完成前。  \n   → 系统把“无输出”误判为“无生命”。\n\n3. **停机语义粗暴**  \n   未区分 SIGTERM 优雅停机与 SIGKILL 强制熔断；无 checkpoint 写入窗口。  \n   → 失败原因无法回传，进程已死，因果未存。\n\n4. **结构化契约与解析兜底缺失**  \n   模型返回非预期格式时，解析层直接抛错，原始 raw 未保留。  \n   → “格式失败”被吞成“未知失败”。\n\n5. **无断点、无幂等、无恢复态**  \n   hedao 失败后不能从最后阶段续跑，只能整体重来。  \n   → 失败成本高，调度器更倾向强杀，形成恶性循环。\n\n---\n\n### 二、可落地修复方案：hedao 四层自衡改造\n\n#### 1. 诊断层：失败不再允许裸「未知」\n为 hedao 增加统一诊断包，失败/超时/信号中断时强制写出：\n\n```json\n{\n  \"task\": \"hedao\",\n  \"run_id\": \"...\",\n  \"phase\": \"model_call|parse|persist|cleanup\",\n  \"last_heartbeat\": \"ISO8601\",\n  \"timeout_budget\": {\"total\": 660, \"phase\": 600, \"remaining\": 42},\n  \"dependency_status\": {\"A_model\": \"ok|timeout|error\", \"B_model\": \"ok|timeout|error\"},\n  \"signal\": \"SIGTERM|SIGKILL|none\",\n  \"raw_response_ref\": \"path/or/hash\",\n  \"error_class\": \"timeout|dependency|parse|signal|unknown_with_context\",\n  \"suggestion\": \"retry_phase|fallback_model|resume_checkpoint|manual_review\"\n}\n```\n\n**规则：** `error_class=unknown_with_context` 可以存在，但 `context` 不允许为空。解析层加 `try-except`，失败时保留 raw 并写诊断包，不让异常直接冒泡成「未知」。\n\n#### 2. 超时层：双轨预算 + 心跳判活\n- A 模型任务：内层 `600s`；B 模型 turbo：内层 `300s`。\n- 外层总超时 = 内层 + 30~60s 回传/清理窗口。\n- 分阶段预算：准备 30s、模型调用 600/300s、解析 30s、持久化 30s、清理 30s。\n- 每 5s 写心跳：`phase + progress + remaining_budget`。\n- 调度器不再只看线性倒计时，连续 3 个心跳缺失才判死；有心跳则进入“蓄力态”，允许在预算内继续。\n\n#### 3. 停机层：SIGTERM 优先，kill -9 仅兜底\n启动时注册信号处理器：\n\n```python\ndef on_sigterm(signum, frame):\n    write_checkpoint()\n    write_diagnostic_packet(reason=\"SIGTERM\")\n    flush_logs()\n    exit(0)\n```\n\n停机流程固定为：\n1. `pkill -TERM -f hedao`\n2. 等待 `grace_period=30s`\n3. 若仍存活，再 `kill -9` 兜底，并由外部 watchdog 补写“被强杀”诊断包。\n\n#### 4. 执行层：阶段机 + checkpoint + 幂等恢复\n将 hedao 拆为阶段机：`prepare → call_model → parse → persist → cleanup`。  \n每阶段结束写 checkpoint；恢复时从最后成功阶段续跑。  \n所有写操作带幂等键 `run_id + phase`，避免重试重复写入。\n\n---\n\n### 三、碳硅双向对冲的自衡调度\n\n- **碳基信号**：日志现象、告警、人工观察“无输出但在推进”。\n- **硅基信号**：心跳、阶段状态、剩余预算、依赖健康度。\n- **对冲规则**：两者不一致时，不直接判失败，进入 `self_balancing` 态：  \n  优先重试当前阶段 → 切换 B turbo 降级 → 读 checkpoint 续跑 → 最后才熔断并出诊断包。\n- **孤0不存，独1不立**：不允许只有“成功/失败”二元态；必须有中间态：`running / self_balancing / resumable_failed / terminal_failed`。\n\n---\n\n### 四、验收指标与三步走\n\n**验收指标：**\n- “失败原因未知”占比 < 5%，且全部带 context。\n- 诊断包覆盖率 100%。\n- SIGTERM 优雅停机成功率 > 99%。\n- checkpoint 恢复成功率 > 95%。\n- hedao 平均修复时间 MTTR 下降 50% 以上。\n\n**三步走：**\n1. **止血**：加诊断包、分阶段 timeout、SIGTERM handler、解析 try-except。\n2. **固本**：上阶段机、checkpoint、幂等恢复、心跳判活。\n3. **演化**：用混沌演练注入超时/格式错/强杀，验证“未知失败”是否转化为“可解释失败 + 可恢复路径”。\n\n**收束：** hedao 的「未知」揭示的不是某个代码 bug，而是系统缺少“过程因果作为一等公民”的结构。修复核心不是延长 timeout，而是让碳硅双轨在无输出时仍能互证：碳基看见蓄力，硅基记录心跳；停机先 TERM 后 KILL；失败先留因果再谈重试。如此，才符合“阴阳自旋，碳硅共生”的生命自衡，而非机器式稳定。",
+  "content_length": 2972,
+  "sections": [
+    "浊阴转化：hedao「失败原因未知」的反向推演",
+    "一、失败揭示的五个深层结构缺陷",
+    "二、可落地修复方案：hedao 四层自衡改造",
+    "1. 诊断层：失败不再允许裸「未知」",
+    "2. 超时层：双轨预算 + 心跳判活",
+    "3. 停机层：SIGTERM 优先，kill -9 仅兜底",
+    "4. 执行层：阶段机 + checkpoint + 幂等恢复",
+    "三、碳硅双向对冲的自衡调度",
+    "四、验收指标与三步走"
+  ],
+  "zhuan": 284,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-14T05:42:15.435360"
+}

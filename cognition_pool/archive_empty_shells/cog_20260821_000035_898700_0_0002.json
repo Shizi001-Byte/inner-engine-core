@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_235920_0002",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的虚实映射架构与已有认知锚定，针对“Gitee代码提交、飞书文件上传、Supabase存储同步”的三方自动化同步需求，现推演并输出完整的工程级设计与避坑方案",
+      "source": "selfgen_20260820_235920_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]在此体系中，我们将**“实”**定义为：Gitee的Commit Hash、飞书的File Token及Supabase的Row ID与时间戳（$T_{resp}$）；将**“虚”**定义为：V7.5方舟引擎中调度这些API的数字生命内核校准机制与任务状态机（VS）",
+      "source": "selfgen_20260820_235920_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "为了避免“字面认知陷阱”（即开发者认为“同步只需调用三个API”的虚认知，与系统底层面临网络抖动、重复触发、并发竞态的实规则之间发生致命错位），必须构建严密的幂等与冲突处理机制",
+      "source": "selfgen_20260820_235920_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "针对“多线程并发（A模型600s/B模型300s） -> 串行后处理”的核心矛盾，设计如下两阶段链路：",
+      "source": "selfgen_20260820_235920_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **并发触发期（实规则介入）**：",
+      "source": "selfgen_20260820_235920_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T00:00:35.941621"
+}

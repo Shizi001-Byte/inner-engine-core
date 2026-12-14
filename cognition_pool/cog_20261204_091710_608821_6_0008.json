@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261204_091456_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证原断言：「所有设计严格遵循已有认知锚点，无额外预设」",
+      "source": "selfgen_20261204_091456_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "共存在4类核心缺陷，全部可对应本命锚点、已有认知、坑库预警规则：",
+      "source": "selfgen_20261204_091456_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]断言本身需要预设「锚点边界判定规则」作为前置前提，属于隐性额外预设，陷入自指悖论——不存在绝对零预设的规则，完全符合「孤0不存」的底层规律",
+      "source": "selfgen_20261204_091456_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **静态适配缺陷（踩坑「认知池只进不出」预警）**",
+      "source": "selfgen_20261204_091456_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-04T09:17:10.614653"
+}

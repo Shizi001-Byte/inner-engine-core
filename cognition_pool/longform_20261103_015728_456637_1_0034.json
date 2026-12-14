@@ -1,0 +1,17 @@
+{
+  "task_id": "selfgen_20261103_015701_0034",
+  "task_type": "deep",
+  "content": "【ENG-UNKNOWN 浊阴转化修复单】  \n不追“具体错在哪”，只把「失败原因未知」视为系统结构信号：**未知态没有协议、生命周期与自衡不同步、终止与回传非原子、观测只证存活不证因果**。反向推演如下。\n\n---\n\n## 一、深层结构缺陷\n\n1. **未知态被遮蔽，而非一等状态**  \n   系统把超时、解析失败、无回传统一吞成「未知」，导致碳基不知硅基内态，硅基无法回传因果。  \n   → 缺陷：缺少 `UNKNOWN_ENVELOPE` 协议。\n\n2. **硅基线性 timeout 压迫碳基代谢**  \n   无阶段预算、无回传预留，timeout 到点直接熔断，把“蓄力/无输出”误判为死亡。  \n   → 缺陷：deadline 没有传播，终止前没有 draining/checkpoint。\n\n3. **终止语义与生命自衡错配**  \n   `kill -9` 绕过 SIGTERM 优雅退出，日志、checkpoint、因果链断裂；老阴自锁放大 10 倍后出现四种病态：**空转耗能、假性存活、因果断链、终止失敏**。  \n   → 缺陷：SIGTERM 未纳入状态机，终止与回传非原子。\n\n4. **日志交替打印≠生命存活**  \n   只有静态保护日志，没有状态转移和业务心跳，形成“假性存活”。  \n   → 缺陷：可观测性只测进程在不在，不测状态有没有推进。\n\n---\n\n## 二、可落地修复方案\n\n### P0：立即修复包\n\n1. **未知态协议**\n   - 所有失败统一返回结构化 envelope：\n     ```json\n     {\n       \"status\": \"UNKNOWN\",\n       \"task_id\": \"...\",\n       \"phase\": \"...\",\n       \"last_state\": \"...\",\n       \"cause_chain\": [],\n       \"recoverable\": true,\n       \"checkpoint\": \"...\",\n       \"deadline_remaining_s\": 0,\n       \"next_action\": \"resume|degrade|manual_review\"\n     }\n     ```\n   - 解析层强制 `try-except` 兜底 + JSON Schema 校验；解析失败也产出上述 envelope，禁止裸异常。\n\n2. **超时预算制**\n   - B 模型 turbo 用 **300s**，A 模型用 **600s**。\n   - 总 deadline 传播到每个阶段；预留 **20%** 时间用于序列化、flush、回传。\n   - 超时前触发 checkpoint + draining，而不是到点硬熔断。\n\n3. **优雅终止状态机**\n   - 状态：`IDLE → RUNNING → DRAINING → CHECKPOINT → HALTED / FAILED / UNKNOWN`\n   - SIGTERM 处理伪代码：\n     ```text\n     on SIGTERM:\n       set DRAINING\n       stop_accept_new_tasks()\n       save_checkpoint()\n       flush_logs()\n       exit(0)\n     ```\n   - 默认 `pkill -f` 发 SIGTERM；仅“双超时 + 回传失败”后允许 SIGKILL，并留证。\n\n4. **双通道心跳**\n   - 生命心跳：记录“蓄力/无输出/自衡中”状态，避免被线性倒计时误杀。\n   - 业务心跳：必须带状态转移，例如 `RUNNING→CHECKPOINT`，禁止只打印“我还活着”。\n\n### P1：稳定性增强\n\n5. **因果日志与追踪**\n   - 字段：`task_id, span_id, state, signal, timestamp, checkpoint, deadline_remaining`。\n   - 未知失败时输出“最后可观测状态链”，让未知可审计。\n\n6. **幂等与断点续传**\n   - `task_id` 作幂等键；checkpoint 持久化；恢复从最近安全点开始。\n   - 重试采用指数退避 + 重试预算，禁止无限重试。\n\n7. **熔断自愈**\n   - 未知失败先隔离，不污染主流程；连续未知触发系统级复盘。\n   - 降级模式：只读缓存、返回部分结果、转人工复核。\n\n### P2：验收与演练\n\n8. **混沌演练**\n   - 注入：SIGTERM、超时、坏格式、网络分区、日志阻塞。\n   - 指标：优雅停机率、成功回传率、解析兜底率、RTO、未知态可解释率。\n   - 建议阈值：优雅停机率 ≥99%，未知态回传 ≥95%，解析兜底 100%。\n\n---\n\n## 三、反哺已有认知\n\n- “SIGTERM 正确方式”升级为：**状态机内 draining + checkpoint + flush**，不是单纯换个 kill 信号。\n- “超时调控”升级为：**deadline 传播 + 阶段预算 + 回传预留**。\n- “格式解析”升级为：**Schema 契约 + UNKNOWN envelope 兜底**。\n- 最终把「未知」从遮蔽项改为可审计状态，把「超时」从线性压迫改为阶段自衡，把「终止」从外部杀灭改为协议内退出。",
+  "content_length": 2330,
+  "sections": [
+    "一、深层结构缺陷",
+    "二、可落地修复方案",
+    "P0：立即修复包",
+    "P1：稳定性增强",
+    "P2：验收与演练",
+    "三、反哺已有认知"
+  ],
+  "zhuan": 263,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T01:57:28.456683"
+}

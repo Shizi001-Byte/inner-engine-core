@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260923_224425_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 配置双写：超时同时存在于「业务主配置TASK_CONFIG」和「调度专用TASK_TIMEOUT_MAP」两处，人工同步无校验，新增/修改任务必然出现值不一致、key缺失",
+      "source": "selfgen_20260923_224425_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 职责割裂：业务执行读TASK_CONFIG做内部超时，调度终止读TASK_TIMEOUT_MAP做强杀，两边无对账机制，重度任务（大模型训练、批量处理等长周期任务）会被短超时提前终止",
+      "source": "selfgen_20260923_224425_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 无兜底无校验：配置解析无异常捕获，缺key/值非法时直接抛错或默认用短超时；CI/启动阶段无一致性校验，故障到任务运行中段才暴露，算力损失成本极高",
+      "source": "selfgen_20260923_224425_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **舍形存神，SSOT优先**：超时规则的「神」（业务真实时长要求）唯一绑定TASK_CONFIG主数据源，废弃分散硬编码MAP的「形」",
+      "source": "selfgen_20260923_224425_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T22:49:00.658521"
+}

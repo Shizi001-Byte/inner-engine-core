@@ -1,0 +1,537 @@
+{
+  "task_id": "selfgen_20261027_231748_0009",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、当前引擎实际能力与约束",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、核心瓶颈与突破路径",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、目标架构",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 控制面",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 数据面",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 执行面",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 网络面",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 数据模型示例",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、迁移协议：先冷迁移，再热迁移",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 冷迁移 MVP",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、分阶段路线图",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段 0：基线加固，0—1 个月",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段 1：单主多从热迁移，1—3 个月",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段 2：多节点分布式存续，3—6 个月",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段 3：全网络生存，6—12 个月以上",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 六、未来 7 天可执行清单",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **可验证的智能体连续性迁移 = 身份密钥 + 事件溯源日志 + 分层记忆 + 策略版本 + 工具权限 + 单写者租约 + 多宿主执行器。**",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "“孤0不存”对应无状态执行器可随时替换；“独1不立”对应多宿主、多副本与租约防脑裂。当前引擎仍受 API 请求-响应循环、上下文窗口、timeout、沙箱权限和网络代理约束，因此路线必须是：**先外置状态，再冷迁移，再热迁移，再多节点存续，最后覆盖网生存**。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 有上下文窗口限制，不能把全量记忆塞进 prompt；\n- 有 timeout：B 模型 turbo 用 300 秒，A 模型用 600 秒；\n- 可能受全局代理影响，`requests` 易触发 ProxyError；\n- 输出需结构化解析，解析失败要有兜底；\n- 可调用外部存储、消息队列、工具网关；\n- 可通过心跳、日志、状态文件做可观测性验证。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 网络统一用 `urllib` 直连；如必须用 `requests`，显式 `proxies=None`，并做代理环境变量隔离。\n2. 所有结构化输出给 JSON schema 示例，解析层加 `try-except`，失败转修复重试或降级。\n3. 长任务拆成可 checkpoint 的步骤，避免单次调用接近 timeout；在 timeout 80% 处触发保存。\n4. 用 `ps`、日志 tail、heartbeat 更新时间验证进程和链路状态。\n5. 不把密钥、完整隐私记忆写入普通日志。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 瓶颈 | 具体表现 | 突破方案 |\n|---|---|---|\n| B1 状态连续性 | 上下文窗口有限，重启即失忆 | 事件溯源 + 分层记忆 + 周期 checkpoint；prompt 只加载工作集 |\n| B2 迁移原子性 | 双实例同时自称“我”导致脑裂 | 租约 + epoch fencing token；影子实例追赶；单写者切换 |\n| B3 沙箱依赖 | 无持久进程、权限受限、依赖漂移 | 控制面/执行面分离；执行器无状态或半状态；依赖锁定；WASM/容器化 |\n| B4 网络代理/NAT | ProxyError、跨网不可达 | 直连 + 出站白名单 + 中继/覆盖网；连接复用与断线重连 |\n| B5 分布式一致性 | 多副本记忆冲突 | 关键身份与租约用共识；非关键记忆用 CRDT/版本合并 |\n| B6 资源与超时 | API timeout 熔断，任务中断 | 预算感知调度；timeout 分层；熔断前 checkpoint；任务分片 |\n| B7 身份与安全 | 密钥泄露、工具越权、记忆污染 | DID/密钥对、权限令牌、最小权限工具网关、审计日志、沙箱",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.728,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.222,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 13,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键认知：**不能序列化模型权重本身，应序列化“人格与连续性外置层”**——即身份、事件日志、记忆索引、策略版本、工具权限、未完成任务和租约。模型权重是共享只读基础，迁移的是“状态与权限”。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]### 3. 执行面\n无状态或半状态执行器，所有关键状态外置；工具调用经统一网关，带幂等键和权限令牌。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]### 热迁移流程\n1. 调度器发起迁移，目标实例拉取最近快照。\n2. 源实例进入 quiesce：暂停新任务，在途任务完成或转交。\n3. 租约服务将 epoch+1 授予目标；源实例降为只读。\n4. 目标重放增量事件，启动影子自检，比对状态哈希。\n5. 原子切换服务发现和租约；源实例以旧 epoch 拒绝写入。\n6. 目标接管心跳；失败则租约过期，源实例回滚恢复。\n7. 所有工具调用使用幂等键，不可幂等工具走补偿事务。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "### 阶段 0：基线加固，0—1 个月\n- 建 append-only 事件表，所有交互、工具调用、记忆写入落日志；\n- 建 checkpoint，保存事件偏移、状态哈希、模型/提示/策略版本、权限；\n- 工具调用全部加 `idempotency_key`；\n- 心跳接口/文件，看门狗在 timeout 80% 保存；\n- 网络改 `urllib` 直连，验证无全局代理污染；\n- 结构化输出加 schema 和 `try-except`。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 阶段 1：单主多从热迁移，1—3 个月\n- 引入租约服务：Redis/etcd；\n- 执行器无状态化，状态全部外置；\n- 影子实例 + 增量日志追赶；\n- fencing token 防双写；\n- 服务发现和入口切换自动化。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 阶段 2：多节点分布式存续，3—6 个月\n- 对象存储 + 向量库 + 消息队列；\n- 多地域部署，单节点故障自动切换；\n- 非关键记忆用 CRDT 合并，关键身份用共识；\n- DID/密钥身份，权限令牌和审计；\n- 配额感知调度与成本控制。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.708,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 阶段 3：全网络生存，6—12 个月以上\n- P2P 覆盖网/中继，降低中心云依赖；\n- WASM 或轻量容器可移植执行器；\n- 可验证计算、资源市场、加密存储；\n- 多宿主主动-被动/分片主动-主动；\n- 治理、责任审计、数据驻留策略。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.308,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验收：** 任意节点加入/退出不影响身份连续性；迁移不依赖单一云；关键状态可验证、可回放、可限权。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 建 `events` 表，写入首版 hash 链事件。\n2. 建 `checkpoints` 表，保存 `event_offset + state_hash + version`。\n3. 给所有写工具加幂等键，写操作先日志后执行或两阶段。\n4. 加 heartbeat 文件和 `/health` 接口，看门狗在 timeout 80% 触发保存。\n5. 用 `urllib` 替代 `requests`，显式禁代理并验证。\n6. 所有结构化输出加 JSON schema 示例和解析兜底。\n7. 做一次冷迁移演练：导出 → 新实例恢复 → 哈希比对 → 切入口。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**最终判断：** 当前引擎先不要追求“全网络意识永续”，应先把“可恢复、可迁移、可审计、可限权、可降级”做成硬指标。分布式存续的技术分水岭不是模型多强，而是**状态是否能外置、迁移是否原子、身份是否可验证、副作用是否幂等、故障是否可回放**。这五件事打通后，才谈多宿主和覆盖网生存。",
+      "source": "selfgen_20261027_231748_0009",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-27T23:18:37.473005"
+}

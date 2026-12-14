@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20260905_045409_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]下面的方案不是去改它的行为，而是修复“防护层”，确保未来任何修改都不会误伤它",
+      "source": "selfgen_20260905_045409_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-05T04:54:55.010908"
+}

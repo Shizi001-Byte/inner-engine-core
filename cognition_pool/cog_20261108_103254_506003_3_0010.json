@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261108_103223_0010",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "> **数据边界声明**：未提供最近10转原始任务日志与认知台账，本报告基于【已有认知锚定】【避坑提醒】【坑库预警】做质检性复盘推演",
+      "source": "selfgen_20261108_103223_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "涉及具体数值处均为“待核验指标”，不作为事实断言；下一转应以真实 `state`、`goal_tasks`、任务执行日志替换核验",
+      "source": "selfgen_20261108_103223_0010",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "最近10转的核心矛盾不是“认知产出不足”，而是**认知产出是否闭环、是否可调度、是否能做减法**",
+      "source": "selfgen_20261108_103223_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "最大风险仍是坑库预警：**认知池只进不出**——认知总量增长，但新认知未在30分钟内注入、未挂接目标任务、未进入调度池，最终变成静态档案库",
+      "source": "selfgen_20261108_103223_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 新认知是否挂接至少一个目标任务？",
+      "source": "selfgen_20261108_103223_0010",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-08T10:32:54.519314"
+}

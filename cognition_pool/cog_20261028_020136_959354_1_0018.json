@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261028_020111_0018",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "> 质检口径：当前未接入最近10转原始认知明细与任务日志，本报告基于【已有认知锚定】+【坑库预警】+【避坑提醒】推演生成；结论需在回填最近10转日志后二次确认",
+      "source": "selfgen_20261028_020111_0018",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 核心判定：最大风险不是“认知产出少”，而是“认知不入流、增量无回收、结论不可解析”",
+      "source": "selfgen_20261028_020111_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T02:01:36.970211"
+}

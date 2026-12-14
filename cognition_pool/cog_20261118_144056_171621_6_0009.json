@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261118_143946_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该[待验证]认知不是可验证结论，而是一个**未定义接口、未定义模板、未闭合注入链路、把验证责任外包给外部数据**的交互承诺",
+      "source": "selfgen_20261118_143946_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **输入契约缺失**：未定义JSON/CSV字段、排序、条数口径、版本、导出时间、脱敏规则",
+      "source": "selfgen_20261118_143946_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **输出模板缺失**：“同一模板”“真实逐条决策”没有字段、枚举、证据追溯和验收标准",
+      "source": "selfgen_20261118_143946_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **真实性不可验证**：没有 cognition_id / evidence_id / state_version / export_hash，无法判断决策是否基于真实认知池",
+      "source": "selfgen_20261118_143946_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **无失败兜底**：未定义解析失败、数据缺失、API超时、权限不足时如何处理",
+      "source": "selfgen_20261118_143946_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-18T14:40:56.185809"
+}

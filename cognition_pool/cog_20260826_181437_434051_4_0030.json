@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260826_181324_0030",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "空字符串能进入坑库，说明写入链路只有“存储”没有“校验”，读取链路只有“执行”没有“复核”",
+      "source": "selfgen_20260826_181324_0030",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 没有修改点的坑位是“独1”，不能独立执行",
+      "source": "selfgen_20260826_181324_0030",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T18:14:37.462779"
+}

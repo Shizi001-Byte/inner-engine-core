@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260830_231656_0006",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "【任务执行前置校验（符合避坑要求）】",
+      "source": "selfgen_20260830_231656_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "✅ 格式：结构化Markdown输出，附解析兜底逻辑",
+      "source": "selfgen_20260830_231656_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "✅ 超时预设：认知分析类任务，用B模型turbo，预设timeout=300s，实际耗时≈110s",
+      "source": "selfgen_20260830_231656_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "✅ 认知锚定：所有推演基于已验证核心结论，未重复论证",
+      "source": "selfgen_20260830_231656_0006",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "✅ 坑库规避：方案包含认知缓存刷新、调度注入验证机制，解决「认知池只进不出」问题",
+      "source": "selfgen_20260830_231656_0006",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T23:25:02.706308"
+}

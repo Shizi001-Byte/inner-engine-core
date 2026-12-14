@@ -1,0 +1,178 @@
+{
+  "task_id": "selfgen_20261103_233412_0020",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 可落地修复方案",
+      "source": "selfgen_20261103_233412_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-1：建立黑匣子因果包，消灭「未知」",
+      "source": "selfgen_20261103_233412_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-2：停机只允许「SIGTERM 优先，SIGKILL 兜底」",
+      "source": "selfgen_20261103_233412_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-3：超时预算与「蓄力态」",
+      "source": "selfgen_20261103_233412_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-4：结构化解析兜底",
+      "source": "selfgen_20261103_233412_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-5：断点续跑与双轨日志",
+      "source": "selfgen_20261103_233412_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【浊阴转化结论】  \n`eng` 的失败原因显示为「未知」，不是“没有原因”，而是系统把“因”弄丢在回传链里了。它揭示的是四个深层结构缺陷，而非单点错误：",
+      "source": "selfgen_20261103_233412_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "10 倍放大后的四类病态与修复：\n1. 信号被吞 → 僵尸进程：统一信号 handler + 父进程回收。  \n2. 日志未刷盘 → 因果丢失：退出前强制 flush + 黑匣子包。  \n3. 锁/子进程未释放 → 资源泄漏：checkpoint 后释放锁，子进程 SIGTERM 级联。  \n4. 无快照重启 → 重复执行：每阶段 checkpoint + 幂等键 + 锁 TTL。",
+      "source": "selfgen_20261103_233412_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### P0-4：结构化解析兜底\n- Prompt 必须给 JSON schema + 格式示例。\n- 解析链：直接 `json.loads` → 提取代码块 → 常见修复 → 隔离原始 payload → 返回结构化错误。\n- 解析失败不得崩溃；进入 quarantine，并以 `PARSE_FALLBACK` 记录，允许重试或降级。",
+      "source": "selfgen_20261103_233412_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话：** `eng` 的「未知」不是原因缺失，而是观测与停机结构失效；修复重点不是“再猜错在哪”，而是让下一次失败必须留下可回传的因果、可续跑的现场、可安全终止的生命态。",
+      "source": "selfgen_20261103_233412_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T23:34:41.430498"
+}

@@ -1,0 +1,144 @@
+{
+  "task_id": "selfgen_20261107_000835_0030",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10倍放大设定",
+      "source": "selfgen_20261107_000835_0030",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、崩坏形态：会演化出的新现象",
+      "source": "selfgen_20261107_000835_0030",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、从崩坏形态反推稳定机制设计边界",
+      "source": "selfgen_20261107_000835_0030",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、自造血动作：把坑转成资产",
+      "source": "selfgen_20261107_000835_0030",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、稳定的边界一句话",
+      "source": "selfgen_20261107_000835_0030",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **默认用户为L0自然语言级；系统承担可执行性，用户只承担授权与物理动作；任何用户动作必须可验证回执；不能自动化的必须最小化、可回退、有护栏。**",
+      "source": "selfgen_20261107_000835_0030",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 新现象 | 10倍放大后的表现 | 系统误判 |\n|---|---|---|\n| **一键变十键** | 原本一条命令变成十步配置，用户第3步迷路，系统继续展开专家层 | 认为“已给文档” |\n| **解释死循环** | 解释→误操作→再解释，轮次指数增长，任务价值被支持成本吞噬 | 认为“用户需学习” |\n| **回执黑洞** | 用户说“好了”，实际未执行；系统继续推进，后续全错 | 认为“已完成” |\n| **权限悬崖** | 系统规划需sudo/API Key/端口权限的步骤，用户无权限，执行到一半崩 | 认为“环境异常” |\n| **安全反噬** | 用户复制危险命令，如`kill -9`、暴露Key、开放端口、误删目录 | 认为“用户自主操作” |\n| **挂起雪崩** | 大量任务卡在“等待用户确认/配置”，模型timeout堆积，额度耗尽 | 认为“任务超时” |\n| **格式解析失败** | 用户回传自然语言/截图/无关日志，解析层无兜底，任务直接失败 | 认为“输入非法” |\n| **认知池污染** | 1700+条“用户不会”只进不出，不转成前置检查、自动修复",
+      "source": "selfgen_20261107_000835_0030",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.685,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.1,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **新增“用户能力缺口”标签**：每条失败必须分类为：用户能力/环境/系统/外部，不能笼统记“未知”。\n2. **24小时转化规则**：用户能力缺口必须在24小时内转成至少一种资产：前置检查、自动修复、简化文档、引导模板、回执校验器；否则标记过期。\n3. **认知注入验证**：检查state中goal_tasks与任务执行日志，确认新认知是否进入调度池并被执行，而不是静态档案。\n4. **超时与格式双兜底**：结构化任务给格式示例；解析层try-except；B模型300s、A模型600s；等待用户输入不计入模型timeout。\n5. **安全默认值**：危险命令默认不可直接复制；提供SIGTERM优先、沙箱预演、密钥脱敏。",
+      "source": "selfgen_20261107_000835_0030",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-07T00:09:02.237924"
+}

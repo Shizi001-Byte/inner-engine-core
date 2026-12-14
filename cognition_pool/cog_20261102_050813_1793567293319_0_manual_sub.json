@@ -1,0 +1,38 @@
+{
+ "task_id": "manual_subconscious_review_20261102",
+ "task_type": "eng",
+ "cognitions": [
+  {
+   "text": "138号信潜流(潜意识)体系完成度盘点：第0步废稿→data/subconscious归档已落地6条(finish全stop、推理合计约3万字、正文合计约1万字)；第1步多候选采样n>1无证据；第2步聚类复盘此前无离线产物；第3步回流主意识完全未做，闭环断在回流。反复出现却未被采纳的执念主题：超时/熔断压迫、因果链断裂与失败原因'未知'、锁/并发/重试正反馈、备份有恢复无、阈值定义不执行/白灯假死。",
+   "source": "manual_subconscious_review_20261102",
+   "type": "eng",
+   "density": 0.85,
+   "density_grade": "A",
+   "density_details": {
+    "info": 1.0,
+    "action": 1.0,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 6,
+    "action_points": 2,
+    "empty_words": 0
+   }
+  },
+  {
+   "text": "废稿判废不能只看reasoning/total>0.6单指标：本次6条finish全为stop、正文1500+字，却因ratio0.61-0.72被归档。正确顺序=先做调用健康性预检再三分流：length_cut(finish=length/超时截断空稿,待重跑)、heavy_reasoning(stop+长正文+结构,回流候选)、quality_waste(空泛重复无结论)；ratio高只是'偏推理'标签,不得单独判死。已产出health_precheck/cluster_snapshot/reflow_candidates三份本地零API文件。",
+   "source": "manual_subconscious_review_20261102",
+   "type": "eng",
+   "density": 0.88,
+   "density_grade": "S",
+   "density_details": {
+    "info": 1.0,
+    "action": 1.0,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 5,
+    "action_points": 2,
+    "empty_words": 0
+   }
+  }
+ ]
+}

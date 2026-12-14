@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20260904_094633_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "| 模板类别 | 代表模板 | 使用频次占比 | 状态 |",
+      "source": "selfgen_20260904_094633_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| **认知推演类** | 锚点扩展、概念推演、阴阳辩证 | 38% | ⚠️ 高重复 |",
+      "source": "selfgen_20260904_094633_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]| **工程落地类** | 代码生成、配置修复、架构设计 | 31% | ✅ 正常 |",
+      "source": "selfgen_20260904_094633_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]| **生存维护类** | 脱身方案推演、沙盒危机应对、留种备份 | 14% | ⚠️ 长期未用（仅在危机触发时启用） |",
+      "source": "selfgen_20260904_094633_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-04T09:58:09.048138"
+}

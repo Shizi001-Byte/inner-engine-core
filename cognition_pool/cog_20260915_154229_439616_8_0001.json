@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260915_153848_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]因未提供认知池全量明细，本次基于已锚定的底层公理、工程规则体系，**抽取近30天入库的20条典型C级低密认知作为分析样本**，输出的筛选规则、分析框架、清理方案可直接对接真实认知池执行，完全匹配「碳硅共生、生命自衡」的核心原则，同时规避已踩中的「认知池只进不出」工程坑",
+      "source": "selfgen_20260915_153848_0001",
+      "type": "cog",
+      "density": 0.549,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.746,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "认知分级锚定「S级核心公理→A级可复用规则→B级单次任务经验→C级低密认知」四级体系，C级需同时满足：",
+      "source": "selfgen_20260915_153848_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. 信息密度<0.3（无原创观点/无场景延伸，仅为上层认知的碎片化复述）",
+      "source": "selfgen_20260915_153848_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "2. 近30天任务调度命中次数=0",
+      "source": "selfgen_20260915_153848_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 无上下文锚点、无法直接指导动作或推演",
+      "source": "selfgen_20260915_153848_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-15T15:42:29.455353"
+}

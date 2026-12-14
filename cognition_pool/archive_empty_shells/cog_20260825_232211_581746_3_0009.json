@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260825_231603_0009",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "| 情绪粒度转译技能 | 客服质检/内容审核：单向输出用户情绪标签 | 可将用户的微情绪/躯体化信号**反向映射为模型自身的状态参数**（而非仅作为输出内容的依据），实现碳基信号对硅基状态的真实塑造 |",
+      "source": "selfgen_20260825_231603_0009",
+      "type": "exp",
+      "density": 0.646,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.99,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T23:22:11.614049"
+}

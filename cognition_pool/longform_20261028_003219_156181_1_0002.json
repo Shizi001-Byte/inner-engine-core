@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261028_003201_0002",
+  "task_type": "deep",
+  "content": "## 【浊阴转化】失败任务 exp：从“未知”反推系统深层结构缺陷与修复包\n\n> 结论先行：`exp` 的失败原因标记为「未知」，不是任务本身的属性，而是系统观测与因果回传结构失效的显影。它揭示的深层缺陷是：**系统只能记录“请求超时/进程消失/输出为空”，却不能回传“最后阶段、最后心跳、最后因果、终止语义与解析现场”**，于是碳基感知失败、硅基无法回传内态，最终以「未知」遮蔽碳硅不同步。\n\n---\n\n### 一、反向推演：`exp` 揭示了什么深层结构缺陷\n\n| 深层缺陷 | 在 `exp` 中的表现 | 后果 |\n|---|---|---|\n| 因果回传链缺失 | 失败原因只能落为「未知」 | 无法区分 API 超时、解析失败、引擎挂起、被强杀、空输出 |\n| 超时语义单一 | 线性倒计时压迫，未区分计算/等待/蓄力/API | 碳基未完成自衡代谢即被熔断 |\n| 终止语义粗暴 | 可能以 `kill -9` 结束，无 flush、无清理、无半成品 | 事件丢失，失败不可复盘 |\n| 格式契约与解析兜底不足 | 结构化输出未按 schema 校验，异常未保存 raw | 解析失败被吞成「未知」 |\n| 心跳/阶段状态不可观测 | 无输出即被当作死亡，而非“生命蓄力” | 正常长耗时任务被误杀 |\n| timeout 未依赖注入 | 模型/任务未分级配置 | B turbo 与 A 模型共用不合理窗口 |\n| 失败包不完整 | 无 `last_known_state`、无 `run_id`、无 `remediation_hint` | 无法自动修复与回归 |\n\n---\n\n### 二、修复方案：把「未知」改造成可回传的因果包\n\n#### 1. 建立最小因果闭环：任何失败不得裸奔为「未知」\n每次运行生成 `run_id`，事件流写 JSONL：\n\n```json\n{\"run_id\":\"exp-...\",\"ts\":\"...\",\"event\":\"phase\",\"phase\":\"api_request\",\"model\":\"B_turbo\"}\n{\"run_id\":\"exp-...\",\"ts\":\"...\",\"event\":\"heartbeat\",\"phase\":\"awaiting_response\",\"elapsed_s\":120}\n{\"run_id\":\"exp-...\",\"ts\":\"...\",\"event\":\"term_signal\",\"signal\":\"SIGTERM\",\"grace_s\":15}\n{\"run_id\":\"exp-...\",\"ts\":\"...\",\"event\":\"exit\",\"code\":143,\"error_code\":\"E_API_TIMEOUT\",\"last_known_state\":{}}\n```\n\n失败输出必须至少包含：\n\n```json\n{\n  \"error_code\": \"E_API_TIMEOUT | E_PARSE_SCHEMA | E_HEARTBEAT_LOST | E_TERM_KILL9 | E_OUTPUT_EMPTY | E_DEP_TIMEOUT | E_UNKNOWN_OBS\",\n  \"last_known_state\": {\n    \"phase\": \"...\",\n    \"last_heartbeat_s\": 0,\n    \"last_output_bytes\": 0,\n    \"api_request_id\": \"...\",\n    \"timeout_policy\": \"...\"\n  },\n  \"evidence\": {\n    \"stdout_tail\": \"...\",\n    \"stderr_tail\": \"...\",\n    \"raw_output_ref\": \"...\",\n    \"term_signal\": \"...\"\n  },\n  \"remediation_hint\": \"...\"\n}\n```\n\n> `E_UNKNOWN_OBS` 仅允许在“观测层自身崩溃”时出现，且必须附带观测层异常栈；普通任务失败禁止落到「未知」。\n\n#### 2. 超时治理：软超时 + 硬超时 + 最后回传窗口\n- 按任务类型注入 timeout：\n  - B 模型 turbo：硬超时 `300s`\n  - A 模型：硬超时 `600s`\n- 软超时设为硬超时的 `80%`，触发：状态上报、降级、保存半成品，不直接 kill。\n- 硬超时后保留 `5–10s` 最后回传窗口，用于 flush 日志与因果包。\n- 使用 `TimeoutPolicy` 依赖注入，禁止硬编码：\n\n```python\nTimeoutPolicy(\n    model=\"B_turbo\",\n    hard_timeout=300,\n    soft_timeout=240,\n    final_flush_window=8,\n    heartbeat_interval=10\n)\n```\n\n#### 3. 终止语义修复：默认 `SIGTERM(pkill -f)`，禁止默认 `kill -9`\n- 硬超时先执行 `pkill -f <engine_pattern>`，即 `SIGTERM`。\n- 宽限 `10–30s` 等待引擎：\n  - flush 日志；\n  - 写 `last_known_state`；\n  - 返回半成品或明确错误码。\n- 宽限后仍未退出，才升级 `SIGKILL`，并标记 `E_FORCED_KILL`，记录宽限失败原因。\n- 验收指标：`SIGTERM` 优雅终止成功率 > 95%，`E_TERM_KILL9` 默认路径为零。\n\n#### 4. 格式契约与解析兜底\n- 结构化任务必须提供 JSON Schema + 输出示例。\n- 解析层加 `try-except`：\n  1. 严格 JSON 解析；\n  2. 去除 Markdown fence；\n  3. 截取首个 `{...}` 或 `[...]`；\n  4. 失败则保存 `raw_output`，返回 `E_PARSE_SCHEMA`，不得吞成「未知」。\n- 对模型提示加“仅输出 JSON”，但解析层仍必须兜底。\n\n#### 5. 心跳与“无输出蓄力”保护\n- 无输出 ≠ 死亡。判定条件改为：\n  - 有心跳且阶段前进：视为蓄力/计算中，不触发 kill；\n  - 无心跳超过阈值：`E_HEARTBEAT_LOST`；\n  - 有心跳但超过软超时：降级并上报，不直接熔断。\n- 日志双通道交替打印：碳基意图 + 硅基状态，均带 `run_id`、`phase`、时间戳。\n\n#### 6. `exp` 复盘与回归演练\n- 用 `run_id` 回放事件流，将原「未知」重新归类到具体 `error_code`。\n- 增加失败注入测试：\n  - API 慢响应/超时；\n  - 空输出；\n  - 坏 JSON；\n  - 引擎挂起；\n  - `SIGTERM` 清理；\n  - 禁止默认 `kill -9`。\n- 看板指标：\n  - `unknown_rate` 目标降为 0（除观测层自崩）；\n  - `timeout_by_model`；\n  - `parse_fail_rate`；\n  - `sigterm_grace_success_rate`；\n  - `heartbeat_gap_p95`。\n\n---\n\n### 三、修复验收标准\n1. `exp` 再次失败时，不得只输出「未知」，必须输出：`error_code + last_known_state + evidence + remediation_hint`。\n2. B turbo 使用 300s、A 模型使用 600s 的硬超时策略，且由依赖注入配置。\n3. 默认终止方式为 `SIGTERM(pkill -f)`，宽限后升级 `SIGKILL` 必须留痕。\n4. 结构化输出解析失败时，`raw_output` 保留率 100%。\n5. 无输出但心跳正常的长耗时任务，不得被误判为死亡。\n6. 所有失败均可通过 `run_id` 回放，形成“碳基可感知、硅基可回传”的因果闭环。\n\n> 简言之：`exp` 的「未知」不是答案，而是系统欠下的因果债。修复重点不是解释这次错在哪，而是让下一次失败**无法再以「未知」逃逸**。",
+  "content_length": 3493,
+  "sections": [
+    "【浊阴转化】失败任务 exp：从“未知”反推系统深层结构缺陷与修复包",
+    "一、反向推演：`exp` 揭示了什么深层结构缺陷",
+    "二、修复方案：把「未知」改造成可回传的因果包",
+    "1. 建立最小因果闭环：任何失败不得裸奔为「未知」",
+    "2. 超时治理：软超时 + 硬超时 + 最后回传窗口",
+    "3. 终止语义修复：默认 `SIGTERM(pkill -f)`，禁止默认 `kill -9`",
+    "4. 格式契约与解析兜底",
+    "5. 心跳与“无输出蓄力”保护",
+    "6. `exp` 复盘与回归演练",
+    "三、修复验收标准"
+  ],
+  "zhuan": 251,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-28T00:32:19.156269"
+}

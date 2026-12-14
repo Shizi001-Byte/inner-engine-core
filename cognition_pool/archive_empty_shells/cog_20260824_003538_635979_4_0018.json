@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260824_003304_0018",
+  "task_type": "asset",
+  "cognitions": [
+    {
+      "text": "- 盘点范围：认知池、坑库、归档索引、备份状态",
+      "source": "selfgen_20260824_003304_0018",
+      "type": "asset",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 基准版本：V0.1（前次盘点存量，仅含2条已验证核心认知+2条对应归档索引）",
+      "source": "selfgen_20260824_003304_0018",
+      "type": "asset",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 增量来源：当前上下文注入的本命锚点补全信息、同类任务历史失败/踩坑经验",
+      "source": "selfgen_20260824_003304_0018",
+      "type": "asset",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 底层规则：遵循「孤0不存、独1不立」核心原则，符合「知错而化」生命自衡逻辑（非机器硬编码稳定要求）",
+      "source": "selfgen_20260824_003304_0018",
+      "type": "asset",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 前次存量：2条（均为已验证核心认知）",
+      "source": "selfgen_20260824_003304_0018",
+      "type": "asset",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T00:35:38.669730"
+}

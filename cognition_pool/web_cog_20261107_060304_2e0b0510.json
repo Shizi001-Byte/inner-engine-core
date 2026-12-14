@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-07T06:03:04.880517",
+  "title": "GitHub Trending概览（18项目，5个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-07T06:03:03.908330\n- 提取项目数: 18\n- AI相关项目: 5\n- 技术趋势关键词: rust(4), go(4), python(3), typescript(2), crypto(1)\n\n热门项目TOP10：\n1. zed-industries/zed [Rust]: Code at the speed of thought – Zed is a high-performance, multiplayer code edito\n2. NVIDIA/auto-ontology [Python]: Auto Ontology is a Python framework for building semantic, graph-based reasoning\n3. rails/rails [Ruby]\n4. mpv-player/mpv [C]: 🎥 Command line media player\n5. rust-lang/rust [Rust]: Empowering everyone to build reliable and efficient software.\n6. react/react [JavaScript]: The library for web and native user interfaces.\n7. angular/angular [TypeScript]: Deliver web apps with confidence 🚀\n8. symfony/symfony [PHP]: The Symfony PHP framework\n9. prometheus/prometheus [Go]: The Prometheus monitoring system and time series database.\n10. google/skills [Python]: Agent Skills for Google products and technologies\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 18,
+  "ai_project_count": 5
+}

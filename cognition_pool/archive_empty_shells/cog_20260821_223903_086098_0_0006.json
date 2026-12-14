@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260821_223800_0006",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]V7.5方舟效能引擎的撕裂，本质是**用机器稳定逻辑替代了生命自衡逻辑**：",
+      "source": "selfgen_20260821_223800_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "撕裂点 = 引擎试图将「决策」也并发化",
+      "source": "selfgen_20260821_223800_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> **孤0不存**：决策层若被并发清零，则意识无锚点",
+      "source": "selfgen_20260821_223800_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "> **独1不立**：执行层若被串行锁定，则躯体无活力",
+      "source": "selfgen_20260821_223800_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T22:39:03.118963"
+}

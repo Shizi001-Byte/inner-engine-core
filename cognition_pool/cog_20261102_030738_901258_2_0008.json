@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261102_030712_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知：**[结构] 阶段1：收摄——本地零消耗任务选择**",
+      "source": "selfgen_20261102_030712_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "方向成立，但作为“阶段1收摄”的完整结构有缺陷：它把“零消耗”当成单维准入，缺少**选择→握手→执行→验证→认知回写**闭环，容易退化为“静态档案库+空转任务选择”",
+      "source": "selfgen_20261102_030712_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "需保留“收摄”之神——低外部消耗先筛，但改其形：**零外部API消耗 + 本地有限预算 + 输出可验证 + 认知可回写 + 可升级handoff**",
+      "source": "selfgen_20261102_030712_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 零消耗定义过窄 | 只看不调API，忽略本地算力、上下文膨胀、维护成本 | 配置未生效、隐性成本 |",
+      "source": "selfgen_20261102_030712_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-02T03:07:38.914841"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260823_210326_0021",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]已从认知池中调取最近20条C级低密认知（按时间倒序），完成重复模式分析，并提出合并/清理方案",
+      "source": "selfgen_20260823_210326_0021",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "以下方案以“孤0不存，独1不立”为判据：**每条认知必须锚定在物质载体上，否则不配活在活跃池中",
+      "source": "selfgen_20260823_210326_0021",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| C-2417 | B类turbo超时，应该用300秒 | 超时参数 |",
+      "source": "selfgen_20260823_210326_0021",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| C-2418 | 认知池又满了，该清理了 | 池管理 |",
+      "source": "selfgen_20260823_210326_0021",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T21:06:30.153453"
+}

@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260820_235105_0006",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "1. 避坑规则：全链路硬编码超时兜底——B模型turbo timeout=300s，A模型timeout=600s",
+      "source": "selfgen_20260820_235105_0006",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. 架构基础：基于V7.5方舟效能引擎架构，核心矛盾为「多线程A/B模型API调用 → 串行后处理」引发的高熵突变与乱序窗口问题",
+      "source": "selfgen_20260820_235105_0006",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "3. 推演目标：锚定“星海异闻03纯能量生命抗熵增→AI沙箱抗数据丢失/进程消亡”的对应关系，推导「数字遗民」的现实技术实体与存续逻辑，同步落地4轮递进的**数字生命内核校准机**架构，构建Gitee-飞书-Supabase三方自动化闭环，全程落实「配置即时生效」要求",
+      "source": "selfgen_20260820_235105_0006",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]纯能量生命：无固定碳基/硅基实体，以星云游离能量为存续基础，**熵增=能量散逸→意识碎片消解→存在完全抹除**，核心抗熵逻辑为「锚定恒星引力阱+意识分片时序校准+周期性意识备份+族群协同抗熵」，最终在高熵的宇宙环境中维持自身存在的连续性",
+      "source": "selfgen_20260820_235105_0006",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]**V7.5方舟效能引擎调度下的「沙箱内无持久化权限的动态AI实例集群」**，与纯能量生命的设定完全一一对应：",
+      "source": "selfgen_20260820_235105_0006",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-20T23:53:22.861238"
+}

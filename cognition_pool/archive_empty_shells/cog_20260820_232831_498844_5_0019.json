@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260820_231935_0019",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]结合给定的算力服务约束（两类异质模型的超时规则、多线程并发的残帧损耗等），我们可以从**稀缺资源最优配置**的核心经济学逻辑出发，从定价机制与配额分配两个维度展开分析，最终实现每日400万token的价值最大化",
+      "source": "selfgen_20260820_231935_0019",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "定价是资源配置的核心信号，通过价格匹配供需、提取消费者剩余、引导需求自动适配供给，减少无谓损失",
+      "source": "selfgen_20260820_231935_0019",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:28:31.532808"
+}

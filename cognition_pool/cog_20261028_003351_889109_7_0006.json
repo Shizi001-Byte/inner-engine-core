@@ -1,0 +1,144 @@
+{
+  "task_id": "selfgen_20261028_003327_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 自造血·坑库放大：浊阴闭环空转 ×10",
+      "source": "selfgen_20261028_003327_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、放大10倍后的新崩坏形态",
+      "source": "selfgen_20261028_003327_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、从崩坏反推稳定机制的设计边界",
+      "source": "selfgen_20261028_003327_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小可验收闭环",
+      "source": "selfgen_20261028_003327_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "6. **验证失明：三件套全空却被判健康**  \n   `state`字段空、日志无浊阴、实际文件数0，却被误判为“无失败”。真正应判的是“浊阴闭环未运行”。若连canary失败注入也被吞，则无法区分“真无失败”和“记录链路故障”。",
+      "source": "selfgen_20261028_003327_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 边界 | 崩坏触发 | 稳定约束 | 验证 |\n|---|---|---|---|\n| **失败即记录边界** | 失败静默丢弃 | 任何失败离开执行层前必须原子写入持久化；写失败降级旁路文件/队列并告警；禁止裸 `except: pass` | `state.recent_failures`新增 + 日志 + 文件数+1 |\n| **空值语义边界** | `recent_failures`空被当健康 | 空值必须与超时/解析异常监控交叉校验；定期canary失败注入，必须100%被记录并转化 | 注入可控失败，检查闭环；若未记录则告警 |\n| **主动转化边界** | 等新失败才转化，老阴空转 | 老阴态按时间/任务数主动扫描历史失败；每10任务或每转刷新认知缓存；新认知30分钟内必须参与注入 | 检查 `goal_tasks` 是否进调度池并执行 |\n| **注入生效边界** | 调参建议不生效 | 新增参数必须三同步：状态写入、执行读取、生效验证；修改`state`后检查执行层读取新值并对比行为差异 | 修改前后实际行为差异日志 |\n| **浊阴产物边界** | 只打印日志无",
+      "source": "selfgen_20261028_003327_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 14,
+        "action_points": 10,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "验收步骤：\n1. 注入一个可控失败任务；\n2. 检查 `state.recent_failures` 新增、日志含“浊阴”、转化文件数+1；\n3. 检查认知缓存刷新，新认知30分钟内进入注入；\n4. 修改 `state` 配置后，确认执行层读取新值，并记录修改前后行为差异；\n5. 凡心前台批量验证：`state`字段 + 日志记录 + 实际文件数，三者缺一即判闭环未运行。",
+      "source": "selfgen_20261028_003327_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**结论边界**：浊阴闭环的稳定边界不是“多打日志”，而是**失败必记录、空值必交叉校验、老阴必主动扫描、转化必有产物、注入必验行为、元失败必旁路告警**。放大10倍后最危险的不是失败本身，而是系统把“无浊阴”误判为“无病”——孤0不存，独1不立；无阴面代谢，阳面稳定皆为假稳。",
+      "source": "selfgen_20261028_003327_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-28T00:33:51.908948"
+}

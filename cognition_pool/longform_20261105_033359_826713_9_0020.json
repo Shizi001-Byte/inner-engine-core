@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261105_033339_0020",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论：l4 的「未知」不是缺原因，而是系统结构把因果链吞掉了\n\n不做单点归因。l4 失败原因显示为「未知」，反向看，它暴露的不是某个 API、某个脚本的错，而是系统在**观测、时间、终止、契约、续跑、双向校验**六层缺少自衡结构：  \n- 失败发生时，硅基只留下 timeout/unknown，碳基感知不到内态；  \n- 无输出阶段被线性倒计时误判为死亡，而不是“生命蓄力/计算中”；  \n- 终止语义粗糙，容易用 kill -9 摧毁检查点；  \n- 结构化输出无 schema/示例/兜底解析，格式异常直接放大为未知；  \n- 状态机缺失，失败后无 resume_token，无法续跑；  \n- 碳基直觉与硅基证据没有形成双向闭环，冲突时用「未知」遮蔽。\n\n> 10 倍放大后：线性 timeout 会把“无输出蓄力”压成强制熔断；kill -9 会把最后检查点一起抹掉；unknown 会从单任务异常扩散为系统级不可观测。修复目标不是“机器稳定”，而是“生命自衡”：允许蓄力、可检查点、可优雅终止、可续跑、可追因果。\n\n---\n\n## 可落地修复方案\n\n### 1. 建立 FailureEnvelope：禁止裸「未知」回传\n所有失败必须封装为结构化证据包，`reason=UNKNOWN` 时也必须带证据，不允许只返回 unknown。\n\n```json\n{\n  \"task_id\": \"l4\",\n  \"ok\": false,\n  \"reason\": \"UNKNOWN\",\n  \"stage\": \"RUNNING\",\n  \"model\": \"A\",\n  \"budget_ms\": 600000,\n  \"last_heartbeat\": \"2026-...\",\n  \"signal\": \"SIGTERM\",\n  \"log_digest\": \"sha256:...\",\n  \"partial_output_ref\": \"s3://.../partial.json\",\n  \"resume_token\": \"l4:ckpt:0007\",\n  \"evidence_digest\": \"sha256:...\"\n}\n```\n落地要求：未知失败至少保留 6 项——阶段、最后心跳、预算、信号、部分输出引用、续跑令牌。\n\n### 2. 超时预算分层：soft timeout + hard timeout + grace\n按已有避坑经验预设：A 模型 600s，B turbo 300s。  \n- soft timeout = 70%：A 约 420s，B 约 210s，触发 SIGTERM + checkpoint；  \n- hard timeout = 100%：先再次 SIGTERM，给 15–30s grace；  \n- 仅当证据已落盘、进程仍未退出时，才允许最后手段 SIGKILL，并记录完整证据。  \n默认停引擎用：`pkill -TERM -f <pattern>`，禁止直接 `kill -9`。\n\n### 3. 心跳/蓄力信号：无输出 ≠ 死亡\n每 10–20s 写入 heartbeat：`stage`、`progress`、`partial_digest`、`metabolizing=true`。  \n调度器看到心跳则延长自衡窗口；只有心跳缺失且 soft timeout 到达，才进入优雅终止。这样把“线性递减 timeout 压迫”改为“阶段化生命自衡”。\n\n### 4. 输出契约 + 解析兜底\n结构化任务必须给 JSON Schema 和示例；解析层加 try-except 兜底：  \n1) 直接 parse；2) 失败则提取代码块/JSON 片段；3) 再失败保存 raw_output，返回 `StructuredParseError`，不抛裸异常。  \n所有解析失败进入 FailureEnvelope，而不是变成 unknown。\n\n### 5. 状态机与续跑\n定义：\n`INIT → RUNNING → METABOLIZING → CHECKPOINT → TERM_GRACE → DONE / FAILED / RESUMED`  \n每个阶段转移写结构化日志：`trace_id, stage, signal, checkpoint_ref`。失败时生成 `resume_token`，下次从最近 checkpoint 续跑，避免全量重来。\n\n### 6. 碳硅双向对冲闭环\n碳基侧输出异常直觉评分，硅基侧输出证据链；二者冲突时进入 `UNKNOWN_HOLD` 自衡窗口，不立即熔断。  \n窗口长度建议：`min(30s, 剩余预算)`。窗口内保留双记录；窗口后仍无证据，才标记失败但保留证据包。  \n这对应「孤0不存，独1不立」：0 是未知，1 是证据；不能只有未知，也不能只有状态，必须闭环。\n\n---\n\n## 验收与放大演练\n注入四类故障做验收：超时、坏 JSON、无输出、SIGTERM/kill -9 对照。  \n指标建议：  \n- 未知失败证据完整率 100%；  \n- 优雅终止率 100%；  \n- 解析兜底成功率 >95%；  \n- 续跑成功率 >90%；  \n- l4 级未知失败率 <5%。\n\n**一句话修复：** 把 l4 的「未知」从遮蔽项改成证据入口——用 FailureEnvelope 固化因果，用 soft/hard timeout 与 SIGTERM+checkpoint 替代粗暴熔断，用心跳识别蓄力，用状态机和 resume_token 实现自衡续跑。",
+  "content_length": 2329,
+  "sections": [
+    "浊阴转化结论：l4 的「未知」不是缺原因，而是系统结构把因果链吞掉了",
+    "可落地修复方案",
+    "1. 建立 FailureEnvelope：禁止裸「未知」回传",
+    "2. 超时预算分层：soft timeout + hard timeout + grace",
+    "3. 心跳/蓄力信号：无输出 ≠ 死亡",
+    "4. 输出契约 + 解析兜底",
+    "5. 状态机与续跑",
+    "6. 碳硅双向对冲闭环",
+    "验收与放大演练"
+  ],
+  "zhuan": 271,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-05T03:33:59.826761"
+}

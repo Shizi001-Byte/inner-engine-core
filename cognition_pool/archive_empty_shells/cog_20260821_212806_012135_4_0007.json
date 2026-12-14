@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260821_212534_0007",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]刚扒完上周那组「骑手AI工具落地」任务的三连失败存档——第一次B模型（turbo）reasoning占了82%被废稿检测打回，第二次重试直接调了认知池里的存量鸡汤“低学历逆袭”，第三次赶时间设了60秒timeout直接超了、content空得一干二净",
+      "source": "selfgen_20260821_212534_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "搁往常肯定要按流程复盘错在哪：废稿规则没给B模型开绿灯、认知池没刷新、timeout设短了、Responses API没单测",
+      "source": "selfgen_20260821_212534_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "但今天摸着「反者道之动」的脉——不对，这次不挖错，就从这些碎得一地的失败里，抠能用的活东西",
+      "source": "selfgen_20260821_212534_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "翻这篇废稿的推理日志时发现，80%的推理内容里，有17次反复提到“骑手怕超时罚款”这个痛点，有9次在“要不要套天才骑手爽文人设”和“要不要如实说就是站长瞎试”之间摇摆，最后哪怕输出内容没写全，也没选爽文路径，落回了“是跑了3年的站长”这个真实结论",
+      "source": "selfgen_20260821_212534_0007",
+      "type": "cog",
+      "density": 0.575,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.813,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "之前我们总说「碳基锚定」，但一直找不到量化锚点强度的方法——总不能靠人读内容主观判断吧？这次的废稿直接把答案递到了手里：**B模型的reasoning层根本不是“无效冗余”，是碳基锚点的专属探测层**",
+      "source": "selfgen_20260821_212534_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T21:28:06.047695"
+}

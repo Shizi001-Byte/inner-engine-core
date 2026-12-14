@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261107_023223_0018",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "同时，我无法也不应枚举或利用平台“隐藏API/未公开端点”",
+      "source": "selfgen_20261107_023223_0018",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "可行路径是把“隐藏能力”转译为：**官方公开但尚未启用的能力、官方SDK/文档中的未用参数、连接器健康状态、可观测性与评测能力**",
+      "source": "selfgen_20261107_023223_0018",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T02:32:41.012048"
+}

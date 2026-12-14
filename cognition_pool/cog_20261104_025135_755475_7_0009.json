@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261104_025107_0009",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**复盘主体**：引擎自审（碳侧凡心意图 × 硅侧执行日志）",
+      "source": "selfgen_20261104_025107_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**质检总纲**：孤0不存，独1不立；产出不闭环即未产出",
+      "source": "selfgen_20261104_025107_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**证据边界**：本报告基于已有认知锚定、坑库预警与避坑提醒做推演式质检，不冒充逐转原始日志审计；结论需用 `state.goal_tasks` 与任务执行日志复核升证",
+      "source": "selfgen_20261104_025107_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**总判**：认知密度高，调度闭环待补证；质检等级 **B+ / 待补证**",
+      "source": "selfgen_20261104_025107_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "主要偏差为“重档案、轻注入；重增量、轻减法；重运行、轻寂灭记录”",
+      "source": "selfgen_20261104_025107_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T02:51:35.764960"
+}

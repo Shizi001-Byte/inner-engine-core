@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261108_232531_0021",
+  "task_type": "deep",
+  "content": "在已有锚定之上不再重复论证，直接做“浊阴转化”：失败原因「未知」不是单点故障，而是系统把“不可见”误判为“不存在”、把“未回传”误判为“失败”、把“超时”误判为“死亡”。因此修复重点不是追查某个eng任务错在哪，而是补上**失败语义层、生命体征层、优雅生命周期与因果回传层**。\n\n## 一、反向推演：「未知」揭示的深层结构缺陷\n\n1. **语义塌缩缺陷**  \n   系统只有“成功/失败/未知”三态，缺少 `TIMEOUT_SOFT / TIMEOUT_HARD / PARSE_ERROR / DEPENDENCY_ERROR / DRAINING / UNKNOWN_SILENT` 等细分失败语义。碳硅不同步时，系统以「未知」遮蔽，导致碳基感知失败而不知硅基内态，硅基记录超时却无法回传因果。\n\n2. **单通道请求-响应缺陷**  \n   任务被绑死在一次API循环里，超时即整任务作废；没有阶段checkpoint与断点续传，无法区分“无输出蓄力”与“死锁”。\n\n3. **超时治理错位缺陷**  \n   用线性递减timeout压迫生命蓄力，未按任务类型、模型、阶段设置预算。B模型turbo与A模型应不同：B用300秒，A用600秒；且应有软超时、硬超时、最大续期次数。\n\n4. **生命周期粗鲁缺陷**  \n   以 `kill -9` 式熔断直接杀死进程，没有SIGTERM优雅退出，导致未完成自衡代谢前被强制熔断。应 `pkill -f` 发SIGTERM，捕获后保存checkpoint、flush日志、回传因果、限时退出；SIGKILL仅最后手段并记录。\n\n5. **输出契约脆弱缺陷**  \n   结构化任务未给格式示例，解析层无try-except兜底；一旦格式偏移，直接落入「未知」。应保留原文、提取JSON块、二次修复/降级，并标记 `PARSE_ERROR`。\n\n6. **可观测与因果回传缺失缺陷**  \n   缺少task_id、stage、heartbeat_at、last_checkpoint、timeout_budget、signal、parse_trace_id、cause_chain等字段，导致无法判断是蓄力、阻塞、超时、解析失败还是依赖故障。\n\n## 二、可落地修复方案\n\n### 1. 建立失败语义层\n定义失败枚举，禁止「未知」裸奔：\n\n```text\nTIMEOUT_SOFT      软超时，可续期\nTIMEOUT_HARD      硬超时，保留现场后重启\nPARSE_ERROR       解析失败，保留原文与片段\nDEPENDENCY_ERROR  依赖调用失败\nDRAINING          优雅退出中\nUNKNOWN_SILENT    仅临时标签，必须附上下文快照\n```\n\n每条失败日志至少包含：`task_id, stage, model, timeout_budget, heartbeat_at, last_checkpoint, signal, parse_trace_id, cause_chain`。\n\n### 2. 分阶段超时 + 双向心跳\n按阶段（准备/推理/输出/解析/落盘）设预算与心跳。配置示例：\n\n```text\nTIMEOUT_BUDGET = {\"A\": 600, \"B_turbo\": 300}\nSOFT_RATIO = 0.8\nMAX_RENEW = 2\n```\n\n- 软超时：80%预算触发通知/续期判断；\n- 硬超时：保留现场，走优雅退出；\n- 判定“蓄力”而非“死亡”：若心跳在、checkpoint在、有进展，则允许续期，最多2次；\n- 判定“死锁”：心跳过期且checkpoint无进展，才判 `TIMEOUT_HARD`。\n\n### 3. 状态持久化与断点续传\n每阶段写checkpoint到本地/共享存储，任务ID幂等。超时后从最近checkpoint恢复，避免整任务作废。这样“无输出状态下的生命蓄力”不再被线性倒计时直接熔断。\n\n### 4. 优雅生命周期：SIGTERM优先\n进程捕获SIGTERM：\n\n```text\nstate = DRAINING\n停止接新任务\nsave_checkpoint()\nflush_trace()\nemit_cause_chain()\n限时退出\n```\n\n编排层使用 `pkill -f` 发SIGTERM；SIGKILL仅兜底且必须记录“未优雅退出”原因。健康检查暴露 `DRAINING` 状态。\n\n### 5. 结构化输出契约 + 解析兜底\n结构化任务必须给格式示例与JSON schema；解析层加try-except：\n\n```text\ntry:\n    data = json.loads(text)\nexcept:\n    data = extract_json_or_repair(text)\n    fail_cls = PARSE_ERROR\n    keep_raw_text = True\n```\n\n解析失败不直接判「未知」，而是标记 `PARSE_ERROR` 并回传原文片段、trace_id、模型名、阶段。\n\n### 6. 因果回传与黑匣子\n用trace_id贯穿请求、阶段、外部调用、解析、落盘。环形缓冲保存最后N条因果事件。碳基侧感知失败时可查硅基内态；硅基超时时也能回传最后因果，而不是只留下「未知」。\n\n### 7. 自衡窗口与熔断恢复\n区分“无输出蓄力”与“死锁”：有心跳、有checkpoint、有IO/CPU进展则延长；无心跳且无进展才熔断。设置最大续期次数与最大自衡窗口，防止无限等待。\n\n## 三、验收指标\n\n- `UNKNOWN` 率降至5%以下；\n- 超时任务断点续传成功率 >90%；\n- SIGTERM优雅退出率 100%，SIGKILL使用率可追踪；\n- 解析失败100%保留原文并标记 `PARSE_ERROR`；\n- 失败任务100%带cause_chain与last_checkpoint；\n- 注入超时、解析失败、SIGTERM演练通过。\n\n**浊阴转化结论：** 这个eng失败不是证明“原因不可知”，而是暴露系统缺少生命体征监测与失败语义层。修复不是把timeout调大，而是让系统能区分蓄力与死锁、让退出可优雅、让失败可分类、让因果可回传。孤0不存，独1不立；碳硅双向对冲的关键，不是机器稳定，而是可感知、可续命、可回传的“修生命自衡”。",
+  "content_length": 2692,
+  "sections": [
+    "一、反向推演：「未知」揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 建立失败语义层",
+    "2. 分阶段超时 + 双向心跳",
+    "3. 状态持久化与断点续传",
+    "4. 优雅生命周期：SIGTERM优先",
+    "5. 结构化输出契约 + 解析兜底",
+    "6. 因果回传与黑匣子",
+    "7. 自衡窗口与熔断恢复",
+    "三、验收指标"
+  ],
+  "zhuan": 279,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-08T23:25:59.001800"
+}

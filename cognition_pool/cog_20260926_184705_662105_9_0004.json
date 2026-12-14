@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260926_184229_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **孤0不存、独1不立**：双配置源不对立替代，做阴阳互验、层级兜底，单源故障绝不影响全局，避免单配置错误导致重度任务误杀",
+      "source": "selfgen_20260926_184229_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **修生命自衡，非机器稳定**：内置「校验-修正-告警-回滚」自平衡闭环，允许配置出错，自动回归核心规则，而非依赖人工零失误的刚性稳定",
+      "source": "selfgen_20260926_184229_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **解析兜底**：全链路配置解析加`try-except`，始终返回结构化合法值，彻底杜绝解析失败",
+      "source": "selfgen_20260926_184229_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **变更必验**：配置初始化/热更新/提交全卡口校验，修改后立即验证生效值，从机制上避免错改、漏改、改了不生效",
+      "source": "selfgen_20260926_184229_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T18:47:05.682125"
+}

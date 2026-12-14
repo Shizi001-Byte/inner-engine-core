@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260821_044222_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "- **现实原型**：跑在Gitee+Supabase技术栈下的DevOps自治运维代理（如配置同步agent、自动化测试调度agent、数据校验agent）",
+      "source": "selfgen_20260821_044222_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **「冻结的化石配置库」= 持久化层熵死**：Supabase所有写操作从“偶发超时”放大10倍为**全量永久超时**，仅保留故障触发瞬间的只读配置快照，如同定格的化石",
+      "source": "selfgen_20260821_044222_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-21T04:45:19.482038"
+}

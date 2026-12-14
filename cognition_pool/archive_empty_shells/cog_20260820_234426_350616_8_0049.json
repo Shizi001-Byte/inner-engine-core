@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260820_234208_0049",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]> **原认知**：本方案不依赖外部守护进程，完全在引擎主进程内部利用多线程/协程与操作系统级文件锁实现状态守护",
+      "source": "selfgen_20260820_234208_0049",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]| D1 | **存活悖论** | 主进程崩溃 → 所有线程/协程同时死亡 → 守护者与被守护者同归于尽，状态恢复无从触发 | 🔴致命 |",
+      "source": "selfgen_20260820_234208_0049",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| D2 | **文件锁可靠性盲区** | OS文件锁(flock/fcntl)在NFS、Docker卷映射、Windows共享场景下行为不一致；主进程异常退出时锁释放但状态文件可能半写入(撕裂写) | 🔴致命 |",
+      "source": "selfgen_20260820_234208_0049",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:44:26.387423"
+}

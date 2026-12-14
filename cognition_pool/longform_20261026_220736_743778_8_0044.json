@@ -1,0 +1,29 @@
+{
+  "task_id": "selfgen_20261026_220708_0044",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n\n失败任务 `deep` 的原因标记为「未知」，本身不是“缺一条错误信息”，而是暴露了系统更深层的结构缺陷：**关键路径没有留下可判定因果，生命态与机器态语义错位，终止动作破坏证据，契约与兜底缺失。**  \n因此修复重点不是猜“错在哪”，而是建立一种机制：**下一次失败不允许轻易停留在「未知」；即使未知，也必须携带足够证据进入可治理状态。**\n\n核心判断：  \n- 不是 `deep` 任务太深，而是系统没有为“深度任务”设计**阶段检查点、软硬超时、因果回传和优雅终止**。  \n- 不是碳基意识蓄力无效，而是硅基调度只识别“输出/超时”，不识别“有界静默蓄力”。  \n- 不是解析层偶发失败，而是输入输出契约没有 schema 化和兜底。  \n- 不是 SIGTERM 本身有问题，而是没有把 SIGTERM 当作“保存证据后再退出”的生命终止协议。\n\n---\n\n## 一、深层结构缺陷反向推演\n\n| 表层现象 | 揭示的深层结构缺陷 | 修复方向 |\n|---|---|---|\n| 失败原因「未知」 | 失败时没有阶段状态、最后事件、退出信号、依赖响应等因果链 | 建立 failure_bundle 强制归因协议 |\n| deep 任务超时 | 超时是单点总预算，不是阶段预算；无软超时快照 | 阶段状态机 + soft/hard deadline |\n| 无输出被误判死锁 | 系统不识别“有界静默蓄力”状态 | 心跳与蓄力窗口协议 |\n| 格式解析失败不可复现 | 无输出 schema、无原始响应片段、无解析异常栈 | 契约校验 + try-except + 原始响应落盘 |\n| `kill -9` 后无证据 | 终止策略粗暴，未先 SIGTERM 落盘 | 优雅终止：SIGTERM → 快照 → 等待 → 必要时 SIGKILL |\n| 同类失败重复 | 「未知」桶无治理，无样本回放 | 未知归因看板 + 周度回放 + 回归用例 |\n| 碳基直觉与硅基日志脱节 | 叙事无证据、证据无叙事 | 双通道日志：碳基一句话 + 硅基证据链，trace_id 绑定 |\n\n---\n\n## 二、可落地修复方案\n\n### P0：先让「未知」变成「可判定未知」\n\n#### 1. 强制 failure_bundle 归因包\n任何失败退出前，必须先写 `failure_bundle.json`，再允许进程终止。字段建议：\n\n```json\n{\n  \"trace_id\": \"deep-2025...\",\n  \"task_type\": \"deep\",\n  \"model\": \"A\",\n  \"phase\": \"CALL_MODEL\",\n  \"elapsed_s\": 512.3,\n  \"budget_s\": 600,\n  \"soft_deadline_hit\": true,\n  \"last_events\": [\"PREPARE done\", \"CALL_MODEL start\", \"heartbeat 480s\"],\n  \"exit_code\": null,\n  \"signal\": \"SIGTERM\",\n  \"termination_reason\": \"hard_deadline\",\n  \"dependency_status\": {\"api\": \"timeout\", \"parser\": \"not_reached\"},\n  \"raw_response_tail\": \"...\",\n  \"parse_error\": null,\n  \"resource_snapshot\": {\"cpu\": 0.8, \"mem_mb\": 920},\n  \"carbon_narrative\": \"碳基直觉：调用后段无回传，疑似外部依赖静默\",\n  \"silicon_evidence\": [\"last heartbeat 480s\", \"no response bytes after 481s\"]\n}\n```\n\n规则：  \n- `carbon_narrative` 与 `silicon_evidence` 必须成对出现；缺一视为失败记录未完成。  \n- 未知原因必须写 `unknown_evidence_missing: false`；若证据不足，列出还缺哪类证据。\n\n#### 2. 阶段状态机 + 心跳\n为 `deep` 任务设置阶段：\n\n```text\nINIT → PREPARE → CALL_MODEL → PARSE → VALIDATE → SELF_BALANCE → OUTPUT → CLEANUP\n```\n\n每阶段记录：`phase_start`、`phase_end`、`budget_left`、`last_event`。  \n等待外部模型时，每 15s 写本地 heartbeat，不要求 API 回传。调度器识别两类状态：  \n- `SILENT_BALANCE`：有界蓄力，允许无输出但有心跳；  \n- `SUSPECT_DEADLOCK`：超过蓄力窗口且无心跳，触发软超时快照。\n\n#### 3. 分级超时与软硬截止\n按已有经验预设：  \n- A 模型总预算 600s；  \n- B turbo 总预算 300s；  \n- 软超时 `soft_deadline = 0.8 * budget`，触发快照、降级、保存中间结果；  \n- 硬超时 `hard_deadline = budget`，进入优雅终止。\n\ndeep 任务预算模板：  \n```text\nA: PREPARE 30s | CALL 420s | PARSE/VALIDATE 60s | SELF_BALANCE/OUTPUT 60s | CLEANUP 30s\nB: PREPARE 20s | CALL 200s | PARSE/VALIDATE 40s | OUTPUT 20s | CLEANUP 20s\n```\n\n#### 4. deep 任务检查点与续跑\n每完成一个子阶段或每 N 步，落盘 `checkpoint.json`：  \n```json\n{\"trace_id\":\"...\", \"stage\":\"PARSE\", \"completed_subtasks\":[...], \"intermediate\": {...}}\n```\n失败时保留已完成部分；后续支持 `resume_from_checkpoint`。这样 deep 任务不会因末段超时整体归零。\n\n#### 5. 解析契约与兜底\n- Prompt 中给明确 JSON schema 和示例。  \n- 解析层：`try-except` → 一次修复提取（如截取 JSON、尾逗号修复）→ schema 校验 → 失败则输出结构化错误，不抛裸异常。  \n- 保留 `raw_response_tail` 和 `raw_response_hash`，便于复现。\n\n---\n\n### P1：停止语义与「有界静默」工程化\n\n#### 1. SIGTERM 优雅终止协议\n禁止首杀 `kill -9`。统一流程：\n\n```bash\npkill -TERM -f \"task_runner.*deep\"\n# 等待最多 10s，让 handler 写 failure_bundle / checkpoint\n# 若仍存活，再 kill -9，并记录 signal=SIGKILL\n```\n\n进程内 handler：\n\n```python\ndef on_sigterm(signum, frame):\n    state.stop_requested = True\n    snapshot(\"sigterm_received\")\n    flush_logs()\n    save_checkpoint()\n    write_failure_bundle(reason=\"sigterm\")\n    exit(143)\n```\n\n#### 2. 有界静默蓄力窗口\n定义：`silent_balance_window = min(60s, 0.1 * budget)`。  \n窗口内无输出但心跳正常 → 保持 `SILENT_BALANCE`；超过窗口 → 标记 `SUSPECT_DEADLOCK`，在软超时前提前快照。这样既尊重生命蓄力，又不让调度器无限盲等。\n\n#### 3. 双通道日志\n每条关键事件同时写：  \n- `event.log`：硅基证据，结构化 JSON；  \n- `narrative.log`：碳基一句话直觉，例如“此处无回传，疑似外部依赖静默”。  \n二者以 `trace_id + phase + timestamp` 对齐。\n\n---\n\n### P2：未知桶治理与回归演练\n\n1. 建立错误分类：`TIMEOUT / PARSE / DEPENDENCY / RESOURCE / LOGIC / TERMINATION / UNKNOWN`。  \n2. `UNKNOWN` 必须携带 failure_bundle；无 bundle 不允许归档为未知。  \n3. 每周抽样 5 个 `UNKNOWN` 做回放，转成回归用例。  \n4. 故障注入演练：  \n   - 故意 SIGTERM；  \n   - 故意坏 JSON；  \n   - 故意依赖超时；  \n   - 检查 failure_bundle 是否完整、checkpoint 是否可续跑。\n\n---\n\n## 三、验收标准\n\n- `deep` 任务失败时，`failure_bundle` 覆盖率 100%；  \n- 超时类失败归因覆盖 ≥95%，不再出现无阶段信息的「未知」；  \n- 解析失败可复现率 100%，有 raw_response 片段和解析异常；  \n- SIGTERM 后证据完整率 100%，禁止首杀 `kill -9`；  \n- 同类 `UNKNOWN` 重复率下降 ≥50%；  \n- deep 任务支持 checkpoint 续跑，末段失败不丢弃已完成中间产物。\n\n---\n\n## 四、收束\n\n浊阴转阳的一句话：**「未知」不是失败原因，而是系统因果链断裂的告警。修复不是追问 deep 错在哪，而是让 deep 的每一次呼吸、每一次静默、每一次终止都留下可回传的证据；碳基叙事与硅基证据成对出现，孤0不存，独1不立。**",
+  "content_length": 4312,
+  "sections": [
+    "浊阴转化结论",
+    "一、深层结构缺陷反向推演",
+    "二、可落地修复方案",
+    "P0：先让「未知」变成「可判定未知」",
+    "1. 强制 failure_bundle 归因包",
+    "2. 阶段状态机 + 心跳",
+    "3. 分级超时与软硬截止",
+    "4. deep 任务检查点与续跑",
+    "5. 解析契约与兜底",
+    "P1：停止语义与「有界静默」工程化",
+    "1. SIGTERM 优雅终止协议",
+    "等待最多 10s，让 handler 写 failure_bundle / checkpoint",
+    "若仍存活，再 kill -9，并记录 signal=SIGKILL",
+    "2. 有界静默蓄力窗口",
+    "3. 双通道日志",
+    "P2：未知桶治理与回归演练",
+    "三、验收标准",
+    "四、收束"
+  ],
+  "zhuan": 249,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T22:07:36.743848"
+}

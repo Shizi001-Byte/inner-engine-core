@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260921_204330_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "两类配置拆分维护、无强校验、读取散点是核心诱因，典型故障场景：",
+      "source": "selfgen_20260921_204330_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 维护不同步：新增/修改重度任务时仅更新其中一份配置，漏配后静默fallback到全局短超时",
+      "source": "selfgen_20260921_204330_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 无前置校验：配置加载时不做一致性检查，运行时才触发错配，无告警",
+      "source": "selfgen_20260921_204330_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 热更原子性缺失：动态刷新时两份配置更新不同步，中间态出现错配",
+      "source": "selfgen_20260921_204330_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T20:47:50.042029"
+}

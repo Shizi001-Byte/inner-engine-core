@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261102_084642_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "先说明：你给的待验证项只有元判断“方向正确但强度过载”，未给出原认知正文",
+      "source": "selfgen_20261102_084642_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下按“对该元判断做验证与降维修复”处理；若后续给出原命题，可直接套用模板替换“该认知”",
+      "source": "selfgen_20261102_084642_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "“作为目标契约成立、作为绝对断言不成立”这个判断本身方向正确，但仍有缺陷：缺少原认知对象、适用条件、反例阈值、证据置信度和注入调度闭环",
+      "source": "selfgen_20261102_084642_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复原则是：**把绝对断言降为条件化目标契约，保留方向神，去掉全称量词形；碳基直觉给方向，硅基算力做证伪与调度验证",
+      "source": "selfgen_20261102_084642_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T08:47:12.912058"
+}

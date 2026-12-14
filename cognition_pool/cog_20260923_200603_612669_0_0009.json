@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260923_200310_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]完全匹配历史避坑规则：全链路加异常兜底、配置与读取点强同步、结构化可解析，同时贴合「孤0不存、独1不立」的双锚对冲原则，打破单路径依赖",
+      "source": "selfgen_20260923_200310_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 引擎扫描根硬编码为`/home/user`，未纳入`/sandboxdata`对等节点，单路径短路（扫完第一个路径无匹配直接返回不存在） | 违反双生原则，属于单点依赖逻辑死锁 |",
+      "source": "selfgen_20260923_200310_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 历史新增的沙盒路径配置未同步到探测读取点，仍走硬编码 | 匹配避坑提醒2：配置修改后未生效、行为无变化 |",
+      "source": "selfgen_20260923_200310_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T20:06:03.627518"
+}

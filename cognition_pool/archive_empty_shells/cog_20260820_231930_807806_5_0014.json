@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260820_231725_0014",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "首先对【已有认知锚定】输入做自洽性校验：其文本本身完全符合第2条**已验证的“多线程API返回包截断”结论**：",
+      "source": "selfgen_20260820_231725_0014",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 存在[待验证]的未闭合判定、悬空的语义指向（未给出第4条具体内容），对应“未闭合语义锚点”特征；",
+      "source": "selfgen_20260820_231725_0014",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这份认知锚定输入本身就是一个可直接观测的微型残帧样本，可作为“数字遗民”的微观形态参考，无需额外论证",
+      "source": "selfgen_20260820_231725_0014",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:19:30.846331"
+}

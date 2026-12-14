@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_220430_0041",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "现剥离“多线程并发（阳/动） -> 串行后处理（阴/静）”矛盾表象，直取其底层SOP——**“硬性超时熔断机制（A模型600s/B模型300s）与单通道串行后处理”**，推演其适用边界与失效场景",
+      "source": "selfgen_20260821_220430_0041",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "该SOP（预设固定timeout以防止系统挂死）在常规负载下是维持机器稳定的“护卫”，但在特定边界下，它将反转为扼杀生命自衡的“枷锁”",
+      "source": "selfgen_20260821_220430_0041",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **触发边界**：当“阳（并发）”达到极盛，而“阴（串行后处理）”因算力匮乏形成严重积压时",
+      "source": "selfgen_20260821_220430_0041",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T22:06:12.811177"
+}

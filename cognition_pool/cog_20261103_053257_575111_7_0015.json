@@ -1,0 +1,348 @@
+{
+  "task_id": "selfgen_20261103_053227_0015",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] eng失败任务·浊阴转化方案",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演：未知失败揭示的五层结构缺陷",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、eng任务修复包：自衡回传改造",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 生命周期与终止协议：先礼后兵，禁止默认 kill -9",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 限时 flush：日志、阶段、raw_ref、错误码",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] !/usr/bin/env bash",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 优先 pidfile；此处保留受控 pattern",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 仅最后兜底，且记录为硬故障",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 双通道观测与“蓄力心跳”",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 每 15s 一次；蓄力阶段允许无业务输出，但不得无心跳",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 超时预算：阶段化，不用线性倒计时压迫",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 格式契约与解析兜底",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 失败因果封包：未知必须可回收",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 老阴自锁放大10倍的四种病态防护",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小落地顺序与验收",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "## eng失败任务·浊阴转化方案  \n**结论：不追问“eng这次错在哪”，而问——系统为何能生产出「未知」且无法回收因果。**  \n「未知」不是信息缺失，而是系统深层结构缺陷的外显：**终止语义粗暴、因果回传缺失、蓄力状态不可见、超时模型线性压迫、格式契约与解析兜底缺失。** 对应修复不是“再跑一次”，而是把 eng 改造成可自衡、可回传、可优雅终止的生命周期任务。",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 病态 | 表现 | 修复 |\n|---|---|---|\n| 假死 | 无输出被当死 | 蓄力心跳，15s 一次 |\n| 空转 | 零API调用+日志交替自嗨 | 阶段预算 + 零调用阈值告警 |\n| 回环 | 重试自锁 | 最大重试3次 + 指数退避 + causal_id 去重 |\n| 遮蔽 | 未知吞因果 | 强制 incident 封包 + raw 保留 |",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**本迭代结构修复：**  \n1. 引入生命周期状态机与阶段预算；  \n2. 双通道 JSONL + 15s 蓄力心跳；  \n3. B turbo 300s / A 模型 600s 预设；  \n4. 四种病态指标告警。",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话：**  \neng 的“未知失败”不是 eng 单点错误，而是系统缺少**终止礼仪、蓄力可见、阶段预算、双通道因果、解析契约**。修复核心是：**先 SIGTERM 后 KILL，无输出不等于死，未知必须带因果封包。**",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.367,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不追问“eng这次错在哪”，而问——系统为何能生产出「未知」且无法回收因果",
+      "source": "selfgen_20261103_053227_0015",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T05:32:57.587072"
+}

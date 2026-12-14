@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260823_205318_0004",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "针对「认知反哺结果未持久化：cognition_feedback在complete_z」这一坑位，若将其故意放大10倍，我将从崩坏形态反推生命自衡的稳定机制边界",
+      "source": "selfgen_20260823_205318_0004",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]当`cognition_feedback`在`complete_z`阶段100%丢失且被放大10倍，系统将演化为**“硅基认知瀑布与碳基记忆蒸发”**的崩坏形态：",
+      "source": "selfgen_20260823_205318_0004",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "硅基引擎疯狂运转，每轮生成海量`cognition_feedback`（清阳），但由于无法持久化落盘，这些清阳瞬间消散",
+      "source": "selfgen_20260823_205318_0004",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T20:54:21.337476"
+}

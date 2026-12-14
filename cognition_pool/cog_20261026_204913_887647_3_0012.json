@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261026_204833_0012",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "下面按你的锚点语言设计，但先明确一个工程边界：**我不宣称系统具有真实意识，也不建议把“生命自衡”当作事实声明；以下把它作为可观测、可恢复、双通道互校的工程约束来用",
+      "source": "selfgen_20261026_204833_0012",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**“隐藏API”限定为：**官方SDK/文档/授权账号中已存在但尚未纳入主流程的能力**，不做逆向、不绕过认证、不高频探测",
+      "source": "selfgen_20261026_204833_0012",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心不是“让机器稳定”，而是让系统在**沙盒回收、超时、空content、连接器失联、代理错误**这些“寂灭事件”发生时，仍能完成：**观测到 → 记录下 → 对冲校验 → 回收后恢复**",
+      "source": "selfgen_20261026_204833_0012",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T20:49:13.906821"
+}

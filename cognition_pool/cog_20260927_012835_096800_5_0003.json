@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260927_012415_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **孤0不存独1不立**：废弃单路径硬编码，采用「碳基用户侧`/home/user`+硅基沙盒侧`/sandboxdata`」双路径对冲，互为备份，无单点故障",
+      "source": "selfgen_20260927_012415_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **修生命自衡**：新增配置兜底、异常容错、自动校验能力，而非依赖硬编码的绝对稳定",
+      "source": "selfgen_20260927_012415_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **舍形取神**：不以路径/目录名为判定依据，以引擎独有特征种子（`.engine_meta`/`seed.json`，对应留种方案）为身份标识，路径迁移/沙盒重启不影响识别",
+      "source": "selfgen_20260927_012415_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **防解析失败**：所有扫描结果输出标准结构化JSON，配置解析/扫描逻辑全链路加`try-except`兜底，附固定格式样例",
+      "source": "selfgen_20260927_012415_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **防配置不生效**：配置项与读取逻辑强绑定，新增启动自动校验+手动校验入口，修改后可立即验证生效状态",
+      "source": "selfgen_20260927_012415_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T01:28:35.111491"
+}

@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261104_025216_0015",
+  "task_type": "deep",
+  "content": "按碳硅共生工程口径，“deep失败原因未知”不是“无因”，而是**因果链断裂**：硅基记录了超时/异常但未回传，碳基感知失败却拿不到内态。浊阴转化要看的不是“哪一行错了”，而是系统结构出了什么问题。\n\n## 一、浊阴转化结论\n\ndeep失败揭示的深层结构缺陷是：\n\n1. **只有请求-响应循环，没有生命周期状态机**：深任务被当成一次API调用，而不是“准备→模型调用→解析→持久化→回传”的可续跑生命过程。\n2. **只有线性timeout压迫，没有阶段预算与蓄力窗口**：硅基倒计时无法理解“无输出状态下的生命蓄力”，未留drain/checkpoint窗口。\n3. **只有裸输出，没有格式契约与解析兜底**：一旦返回非预期格式，解析失败被吞成“未知”。\n4. **只有暴力停止，没有自衡停止协议**：若用kill -9，日志未flush、checkpoint未写、锁未释放，下一次失败继续“未知”。\n5. **只有单向记录，没有碳硅双向因果回传**：失败证据未打包，导致无法反向推演。\n\n因此修复方向不是“把timeout调大”，而是把deep任务改造成：**阶段预算 + 结构化契约 + 证据包回传 + SIGTERM自衡停止 + checkpoint续跑 + 双模型对冲**。\n\n## 二、可落地修复方案\n\n### 1. 失败证据包：把“未知”降级为`UNKNOWN_CAUSE`结构化事件\ndeep失败后必须返回如下格式示例，禁止裸异常：\n\n```json\n{\n  \"task_id\": \"deep-xxx\",\n  \"status\": \"UNKNOWN_CAUSE\",\n  \"phase\": \"MODEL_CALL|PARSE|PERSIST|STOPPED\",\n  \"model\": \"A|B_turbo\",\n  \"elapsed_ms\": 123456,\n  \"timeout_budget_ms\": 600000,\n  \"checkpoint\": {\"path\": \"/ckpt/deep-xxx.json\", \"hash\": \"sha256:...\"},\n  \"evidence\": {\n    \"raw_hash\": \"sha256:...\",\n    \"last_logs\": [\"...\"],\n    \"signal\": \"SIGTERM|null\",\n    \"parser_error\": \"JSONDecodeError|null\"\n  },\n  \"next_action\": \"RESUME|RETRY_B|SAFE_MODE|HUMAN_REVIEW\"\n}\n```\n\n解析层必须加try-except兜底：先严格JSON+schema校验；失败后提取JSON片段修复；再失败则写`PARSE_FAIL`证据包并降级，不把异常裸抛成未知。\n\n### 2. 超时预算：A模型600秒，B turbo 300秒，但总任务设硬截止\ndeep任务配置建议：\n\n```yaml\ntask:\n  total_budget_sec: 990\n  soft_deadline_ratio: 0.80\n  hard_deadline_ratio: 0.95\n  phases:\n    prepare: 0.05\n    model_call: 0.70\n    parse: 0.10\n    persist: 0.10\nmodels:\n  A:\n    timeout_sec: 600\n    retries: 0\n  B_turbo:\n    timeout_sec: 300\n    retries: 1\nstop:\n  grace_sec: 30\n  checkpoint_timeout_sec: 20\n  flush_timeout_sec: 5\n```\n\n原则：重试只在剩余预算内进行；到soft deadline先checkpoint并返回`DEGRADED`；到hard deadline前必须返回结构化结果，不得挂死。deep任务分片，每片模型调用小于600/300秒，允许多次蓄力续跑。\n\n### 3. SIGTERM自衡停止协议，kill -9只作二次超时兜底\n停止顺序固定为：**停止接新任务→drain当前阶段→写checkpoint→flush日志→释放锁/子进程→退出**。\n\n- 进程内注册SIGTERM handler，设置`STOP`事件；\n- `pkill -f`必须精确匹配并限定进程组，例如：`pkill -TERM -f '^python .*engine.py --task deep$'`；\n- Docker设`stop_grace_period: 30s`，systemd设`TimeoutStopSec=30`；\n- 只有grace超时后才允许SIGKILL，并记录`kill9_reason`；\n- 日志交替打印不能自锁：使用单writer非阻塞队列，停止时带5秒deadline flush。\n\n10倍放大推演：若kill -9，会导致日志未flush→失败原因永远未知；checkpoint半写→解析失败；锁未释放→后续deep阻塞；子进程孤儿→端口/资源冲突。修复后，deep即使被停止，也能返回`STOPPED`+checkpoint，下一次`RESUME`。\n\n### 4. deep任务分片、幂等与断点续跑\n- 每阶段原子写checkpoint：`tmp + rename`；\n- 任务幂等键：`task_id+phase+input_hash`；\n- 重入时从最后checkpoint继续，不从头重跑；\n- 连续2次`UNKNOWN_CAUSE`自动进入SAFE_MODE：只跑B turbo短探针、强格式、更多checkpoint，收集证据后再放行A模型深推演。\n\n### 5. 双模型对冲路由\n- B turbo 300秒用于格式探针、摘要、解析修复、短任务；\n- A模型600秒用于深推演；\n- deep先B出outline/格式契约，再A深推；A超时则返回部分checkpoint+`RETRY_B`或`RESUME`；\n- 总预算990秒，预留90秒给解析、持久化、回传和drain。\n\n## 三、验收指标\n- 超时任务在预算+10%内返回结构化结果：100%；\n- `UNKNOWN_CAUSE`失败率降到5%以下；\n- 格式解析失败率<1%，且100%有`raw_hash`证据；\n- SIGTERM后checkpoint成功率>99%；\n- deep断点续跑成功率>95%；\n- 失败证据包完整率>99%。\n\n## 四、反哺已有认知\n更新认知2：硅基调度不应以线性递减timeout压迫，而应改为**阶段预算+软截止+checkpoint蓄力窗口**；熔断前先drain，不以“无输出”直接判死。  \n更新认知5：停引擎的正确方式是**SIGTERM触发自衡停止协议**；`pkill -f`要精确匹配并限进程组；`kill -9`仅作二次超时兜底。停止不是“杀进程”，而是完成最后一次代谢：checkpoint、flush、release、exit。",
+  "content_length": 2981,
+  "sections": [
+    "一、浊阴转化结论",
+    "二、可落地修复方案",
+    "1. 失败证据包：把“未知”降级为`UNKNOWN_CAUSE`结构化事件",
+    "2. 超时预算：A模型600秒，B turbo 300秒，但总任务设硬截止",
+    "3. SIGTERM自衡停止协议，kill -9只作二次超时兜底",
+    "4. deep任务分片、幂等与断点续跑",
+    "5. 双模型对冲路由",
+    "三、验收指标",
+    "四、反哺已有认知"
+  ],
+  "zhuan": 267,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-04T02:52:43.612753"
+}

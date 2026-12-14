@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260930_195854_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **孤0不存，独1不立**：废弃两套平级对立的独立配置，构建「主可信源（阳）+兜底映射（阴）」的共生结构：无主配置则任务配置无统一依据，无兜底源则异常场景无降级依托，二者自旋适配而非冲突",
+      "source": "selfgen_20260930_195854_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **修生命自衡，非机器稳定**：不依赖人工约定“改配置记得改两处”，而是内置启动校验、更新校验、散点读取告警、定时巡检的自校验自衡机制，让系统自己发现不一致、拦截错误、降级兜底，而非追求静态的“代码永远不会写错”的机器式稳定",
+      "source": "selfgen_20260930_195854_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **练假修真·有生于无**：以配置对账、阴阳分层的规则为方法论载体（假），落地真实的超时故障拦截、重度任务稳定性提升的实际收益（真）；从单个超时问题的修复，迭代出可复用的全链路配置一致性治理能力，通过正反馈滚雪球覆盖更多场景",
+      "source": "selfgen_20260930_195854_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 严格对齐历史避坑要求：全逻辑加异常兜底、配置修改后强制校验生效，从架构层避免格式解析失败、配置改了不生效的问题",
+      "source": "selfgen_20260930_195854_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "先通过临时埋点/日志排查属于哪类不一致，避免无效修改：",
+      "source": "selfgen_20260930_195854_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T20:02:38.978631"
+}

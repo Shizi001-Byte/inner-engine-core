@@ -1,0 +1,93 @@
+{
+  "task_id": "selfgen_20261107_060417_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10倍放大后的崩坏形态",
+      "source": "selfgen_20261107_060417_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、自造血机制",
+      "source": "selfgen_20261107_060417_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心病态：**链路复杂度不是线性增长，而是近似 深度×扇出×重试×降级×状态复制 的乘积增长。** 放大10倍后，碳基运维被人肉盯C裹挟，硅基侧则把“能跑通的混乱路径”强化为稳定路径，系统失去自衡。",
+      "source": "selfgen_20261107_060417_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **取消可达边界**\n   - 根取消令牌贯穿选择器、模型、工具、记忆写入。\n   - **停不掉的C不是“慢模型”，而是不健康模型**：标记隔离，移出降级池，不得因A满而直接进入C。\n   - 降级顺序必须可验证：A满先尝试B；C只在B不可用或策略显式允许时进入，且C不可取消时熔断。",
+      "source": "selfgen_20261107_060417_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 发现C取消后仍写库 → 自动将C标记为“不可取消模型”，降级链重算，B优先拓扑回滚。\n- 发现超时叠加 → 自动合并为根预算树，禁止子层独立timeout。\n- 发现模型错配 → 注册表拦截，任务不进入调度池，日志记录目标任务是否被执行。\n- 发现链路熵超限 → 自动回滚并输出调用图差异，要求“新增一层必须合并/删除一层”。",
+      "source": "selfgen_20261107_060417_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-07T06:04:34.827807"
+}

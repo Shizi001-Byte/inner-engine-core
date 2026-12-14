@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20261106_235521_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]** 原认知的“所有权令牌”应降维修复为“受限执行许可令牌”；“物理握手”必须落成双签挑战-应答+短TTL+参数绑定+默认拒绝+可审计回执",
+      "source": "selfgen_20261106_235521_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-06T23:55:48.267076"
+}

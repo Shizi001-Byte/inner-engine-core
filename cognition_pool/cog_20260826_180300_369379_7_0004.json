@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260826_180157_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "这条待验证认知的缺陷不在“能力是否公开”，而在三个地方：**“所有能力”没枚举、“自衡接口”没定义、“从未”不可证**",
+      "source": "selfgen_20260826_180157_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "冒号后面还缺资源清单，等于给了一个无法验证的断言",
+      "source": "selfgen_20260826_180157_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "按“孤0不存，独1不立”：单向调用是0，双向自衡是1",
+      "source": "selfgen_20260826_180157_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "验证不是给0贴标签，而是让0和1开始对冲",
+      "source": "selfgen_20260826_180157_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T18:03:00.394190"
+}

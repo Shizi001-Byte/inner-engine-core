@@ -1,0 +1,263 @@
+{
+  "task_id": "selfgen_20261119_122446_0031",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化结论",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、失败揭示的深层结构缺陷",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：先止血，保证“未知也有证据”",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 由主循环检测 stop_event 后退出",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：让失败可恢复、可隔离",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：用指标与演练防止复发",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、输出格式示例（供上层解析）",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、解析层 try-except 兜底示例",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、验收标准",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`deep` 失败且原因「未知」，不是单纯“某个步骤错了”，而是暴露了系统深层结构缺陷：  \n**因果不可回传、状态不可区分、生命周期不可控、输出契约不闭合、失败不可重入。**  \n因此修复重点不是追问“错在哪”，而是让系统做到：**即使不知道错因，也必须留下可诊断证据、可恢复断点、可优雅退出、可结构化降级。**",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 缺陷层 | 显影现象 | 反向推演 | 落地修复 |\n|---|---|---|---|\n| 观测层 | 失败原因未知 | 没有强制因果回传协议，异常被吞或只留自由文本 | 强制 `cause_code` 枚举；未知也写 `UNKNOWN_CAUSE + evidence_bundle` |\n| 状态层 | 无输出被误判死亡 | 碳基“蓄力/等待依赖”与硅基“死锁/超时”不可区分 | 引入状态机与心跳：`RUNNING / STRAINED / CHECKPOINT / DRAINING` |\n| 生命周期层 | 超时后强制熔断/被 kill -9 | 线性 timeout 压迫，SIGTERM 未接管，checkpoint 未 flush | 软/硬超时预算；SIGTERM 优雅停机；先 checkpoint 再退出 |\n| 契约层 | 返回格式不符合预期、解析失败 | 结构化输出无 schema、无示例、无兜底 | 固定 JSON schema + 格式示例 + `try-except` 解析降级 |\n| 调度层 | 同一失败重复出现 | 无幂等键、无断点续跑、毒丸任务未隔离 ",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "混沌演练：\n- 发送 SIGTERM，验证 checkpoint 与日志 flush。\n- 注入坏 JSON，验证解析降级。\n- 注入依赖超时，验证软/硬超时预算。\n- 模拟无输出但心跳存在，验证不误杀。\n- 10倍放大日志交替保护，验证不会把静态打印误判为存活。",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话：把“未知失败”从黑洞变成证据包，把“超时熔断”变成可蓄力、可 checkpoint、可优雅退出的生命周期；这才是从浊阴中反推系统结构缺陷后的可落地修复。**",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复重点不是追问“错在哪”，而是让系统做到：**即使不知道错因，也必须留下可诊断证据、可恢复断点、可优雅退出、可结构化降级",
+      "source": "selfgen_20261119_122446_0031",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-19T12:25:17.720773"
+}

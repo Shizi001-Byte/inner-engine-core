@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261026_204748_0010",
+  "task_type": "deep",
+  "content": "## 浊阴转化报告：任务 `exp` 失败（原因「未知」）\n\n**核心判断：** `exp` 的「未知失败」不是“某个点错了”，而是系统缺少 **失败代谢回路**：未知被当作遮蔽而不是待补因果；无输出被误判为死亡；超时是线性压迫；终止是暴力熔断；碳硅双通道没有可仲裁的事件链。  \n修复目标不是“解释 exp”，而是让下一次失败 **可归因、可交接、可续跑、可复现**。\n\n---\n\n### 一、从「未知」反向推演出的深层结构缺陷\n\n| 深层缺陷 | 失败揭示的系统问题 | 可落地修复 |\n|---|---|---|\n| **未知遮蔽** | 系统允许裸 `未知` 返回，说明失败语义协议缺失 | 禁止裸未知：所有失败必须落 `unknown_class + trace_id + failure_bundle` |\n| **无因果回传** | 硅基超时记录无法回传碳基感知，失败无事件链 | 建黑匣子：阶段时间线、心跳、last_success、request_id、raw_ref、信号、资源快照 |\n| **线性 timeout 压迫生命蓄力** | 无输出状态被倒计时直接判死 | 阶段自适应超时：B turbo 300s，A 模型 600s；70%告警快照，85% SIGTERM，95%二次 SIGTERM，100%+清理窗后才审计性 SIGKILL |\n| **终止协议暴力化** | 失败任务可能被 `kill -9` 直接熔断，无法保存因果 | 统一 `SIGTERM` 优雅退出；禁止默认 `kill -9`；必须 `pkill -TERM -f exp_task`，SIGKILL 必须留审计 |\n| **无输出=死亡误判** | 缺少心跳与代谢阶段标记 | 每 5s 心跳；阶段态写入 `METABOLIZING / WAIT_API / CHECKPOINTING`；无输出但有心跳不得判死 |\n| **碳硅不同步** | 碳基直觉与硅基日志无对照，失败后无法仲裁 | 双通道日志：`silicon_trace.jsonl` + `carbon_notes.log` 交替打印，带 seq/CRC；不一致进入保守快照 |\n| **输出契约缺失** | 结构化任务无 schema/示例，解析失败即未知 | 必须给 JSON schema + 格式示例；解析层 `try-except` 兜底并保存 raw_ref |\n| **不可续跑** | 失败后只能整任务重来，重试放大风险 | 检查点、幂等键、重试预算、可重试/不可重试分类、熔断 |\n| **不可复现** | 未知无法转成复现包 | 自动生成 `exp_failure_bundle.json`，离线重放 |\n\n---\n\n### 二、任务 `exp` 的最小落地 SOP\n\n#### P0：立即给 `exp` 包一层 `task_guard`\n\n必须记录：\n\n```text\ntrace_id = exp-<timestamp>-<hash>\nmodel = B_turbo | A_model\ntimeout_budget = 300s | 600s\nstage = INIT/INPUT/VALIDATE/API_CALL/WAIT/METABOLIZE/PARSE/CHECKPOINT/EXIT\nheartbeat_seq\nlast_success_checkpoint\nrequest_id / raw_ref / raw_hash\nsignal_received\ncarbon_notes\nsilicon_trace\nunknown_class\n```\n\n未知分类枚举至少包括：\n\n```text\nUNKNOWN_INPUT\nUNKNOWN_STAGE\nUNKNOWN_TIMEOUT\nUNKNOWN_TERMINATED\nUNKNOWN_PARSE\nUNKNOWN_DEPENDENCY\nUNKNOWN_SILENCE\n```\n\n**规则：`unknown_class` 为空不得返回「未知」。**\n\n#### P1：超时与终止协议\n\n- B 模型 turbo：总预算 **300s**；A 模型：**600s**。\n- 70%：告警 + 快照。\n- 85%：发 `SIGTERM`。\n- 95%：二次 `SIGTERM`。\n- 100% 后保留清理窗，仍存活才 `SIGKILL`，并写 `kill_audit.log`。\n\n信号处理必须做：\n\n```python\nSTOP = False\n\ndef on_term(signum, frame):\n    global STOP\n    STOP = True\n    save_checkpoint()\n    flush_carbon_and_silicon_logs()\n    sys.exit(143)\n\nsignal.signal(signal.SIGTERM, on_term)\n```\n\n启动终止命令：\n\n```bash\npkill -TERM -f 'exp_task'\n```\n\n不要默认：\n\n```bash\nkill -9 <pid>   # 禁止作为第一选择\n```\n\n#### P2：输出契约与解析兜底\n\n结构化任务 prompt 必须带格式示例。解析层：\n\n```python\ntry:\n    payload = json.loads(text)\n    validate(payload, EXPECTED_SCHEMA)\nexcept Exception as e:\n    payload = {\n        \"status\": \"parse_failed\",\n        \"raw_ref\": save_raw(text),\n        \"error\": repr(e),\n        \"unknown_class\": \"UNKNOWN_PARSE\"\n    }\n```\n\n#### P3：失败包自动生成\n\n失败时落盘：\n\n```text\nexp_failure_bundle.json\n├─ trace_id\n├─ model / timeout_budget\n├─ stage_timeline\n├─ heartbeat_timeline\n├─ last_success_checkpoint\n├─ request_ids\n├─ response_raw_ref / raw_hash\n├─ parser_error\n├─ signal_received\n├─ resource_snapshot\n├─ carbon_notes\n├─ silicon_trace\n└─ unknown_class\n```\n\n#### P4：断点续跑与重试预算\n\n- 幂等键：`trace_id + stage`\n- 检查点包含：输入 hash、完成阶段、API request id、部分输出。\n- 重试预算：最多 2 次。\n- 可重试：超时、5xx、连接中断。\n- 不可重试：schema 错、4xx、确定性解析失败。\n- 重试前必须检查 checkpoint，禁止整任务裸重跑。\n\n---\n\n### 三、验收标准\n\n1. `exp` 下一次失败必须 100% 有 `trace_id` 和 `failure_bundle`。\n2. 不允许裸「未知」；`unknown_class` 缺失率 < 5%。\n3. `SIGTERM` 优雅退出率 > 95%；`SIGKILL` 使用必须审计。\n4. 无输出但存活时，心跳可见，不得直接熔断。\n5. 结构化解析失败必须有 `raw_ref` + fallback，不得丢失原始响应。\n6. 重试必须有预算、幂等键和熔断。\n7. 失败包可离线重放，复现成功率达到可分析级别。\n\n---\n\n**结论：** `exp` 的「未知」应被转化为 `UNKNOWN_*` 分类与失败包；线性 timeout 改为阶段预算与软终止；暴力 `kill -9` 改为 `SIGTERM` 交接；无输出改为心跳蓄力；碳硅双通道日志用于对冲仲裁。  \n修复的不是一次 `exp`，而是系统的 **失败代谢回路**：让未知成为待补因果，让无输出成为可观测蓄力，让终止成为可续跑交接。",
+  "content_length": 3450,
+  "sections": [
+    "浊阴转化报告：任务 `exp` 失败（原因「未知」）",
+    "一、从「未知」反向推演出的深层结构缺陷",
+    "二、任务 `exp` 的最小落地 SOP",
+    "P0：立即给 `exp` 包一层 `task_guard`",
+    "P1：超时与终止协议",
+    "P2：输出契约与解析兜底",
+    "P3：失败包自动生成",
+    "P4：断点续跑与重试预算",
+    "三、验收标准"
+  ],
+  "zhuan": 246,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T20:48:18.326775"
+}

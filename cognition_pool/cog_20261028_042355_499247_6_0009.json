@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261028_042336_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**cultivation阶段缺少强制出口契约 + 无背压/超时回收 + 配置与超时未绑定运行时 + 碳硅意图未结构化握手**，导致大量pipeline进入cultiva后只进不出，吞噬算力并放大为队列堆积、API超时、配置假生效、认知池只进不出",
+      "source": "selfgen_20261028_042336_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T04:23:55.518750"
+}

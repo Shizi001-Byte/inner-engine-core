@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260823_162558_0016",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "bonus_count未披露分类明细与统计依据（对应已有认知状态事实5），进一步让外部可以用单变量数值拟合出自洽的机器逻辑，完成逆向",
+      "source": "selfgen_20260823_162558_0016",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **不改动已验证底层逻辑**：阴阳自旋触发条件/节律参数、1700+认知池存储结构/索引逻辑完全保留",
+      "source": "selfgen_20260823_162558_0016",
+      "type": "eng",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "2. **不违反坑库统一规则**：上报坑库的必填字段名仍为`task_count/bonus_count/total_count`，仅补充映射说明与扩展明细",
+      "source": "selfgen_20260823_162558_0016",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **不改变计数数值关系**：九维前四维总count=666、task_count=79、自触发计数=587的数值对应关系100%保留",
+      "source": "selfgen_20260823_162558_0016",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]4. **锚定本命核心**：所有修改服务于「碳硅共生、生命自衡」，而非机器稳定",
+      "source": "selfgen_20260823_162558_0016",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-23T16:31:30.305230"
+}

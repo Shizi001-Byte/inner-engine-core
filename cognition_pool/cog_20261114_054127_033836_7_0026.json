@@ -1,0 +1,331 @@
+{
+  "task_id": "selfgen_20261114_054027_0026",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 针对 `hedao` 失败（原因未知）的浊阴转化方案",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演结论：`未知`不是失败原因，而是系统缺陷的显影",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案：`hedao` 合道恢复协议",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 状态机改造：从二态改为“三态 + 蓄力宽限”",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时分级：按任务类型设置，不做线性压迫",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 正确方式：先 SIGTERM，让检查点、日志、因果包落盘",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 等待宽限期后检查",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 结构化契约 + 解析兜底",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 双向对冲：碳基直觉阈值 + 硅基逻辑预算",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. `hedao` 恢复流程",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小落地清单",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、修复后的验收口径",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 在 `hedao` 中的表现 | 本质 |\n|---|---|---|\n| 单值健康模型 | 只有成功/失败，没有“未知/蓄力/自衡中” | 把生命代谢误判为故障 |\n| 外部倒计时裁决生命 | 线性 timeout 直接熔断 | 硅基调度不理解无输出蓄力 |\n| 因果不回传 | 超时只记超时，不知硅基内态 | 碳硅不同步，系统只能以「未知」遮蔽 |\n| 终止语义粗暴 | 可能以 `kill -9` 中断，检查点与日志未落盘 | 破坏自衡代谢与恢复链 |\n| 协议无结构化契约 | 返回格式漂移时解析失败即失败 | 缺少格式示例与解析兜底 |\n| 无幂等恢复 | 失败后只能重跑，不能续跑 | 未知态不可转译、不可恢复 |",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.869,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.625,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因此 `hedao` 的修复重点不是“重跑一次”，而是建立：**未知态可观测、可宽限、可恢复、可转译**的自衡机制。",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 每次 `hedao` 调用生成 `task_id` 与 `idempotency_key`。\n2. 每阶段写检查点与心跳日志，采用交替打印，避免“无输出即死亡”。\n3. 软超时到达：标记 `SELF_BALANCING`，回传最后阶段，不杀进程。\n4. 硬超时到达：`pkill -TERM -f 'hedao'`。\n5. 宽限期内：等待检查点、因果包、日志落盘。\n6. 宽限后仍存活：记录 `FORCED_TERMINATION`，才可 `SIGKILL`，并标记 `FAILED_SAFE`。\n7. 若解析失败：进入 `UNKNOWN_GRACE`，按 `idempotency_key` 续跑或重放。\n8. 恢复成功则把 `unknown_reason_if_any` 转译为修复信号，反哺认知锚定。",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.718,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.843,
+        "action": 0.375,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. `hedao` 再出现未知时，系统能回答：最后阶段是什么、检查点在哪、是蓄力还是失联、是否可续跑。\n2. 外部调度不再用线性 timeout 直接宣判死亡，而是经过 `SELF_BALANCING → UNKNOWN_GRACE → FAILED_SAFE` 的代谢路径。\n3. `SIGTERM` 成为正常停止语义，检查点与因果包优先落盘。\n4. 「未知」从遮蔽性异常，转化为可回传、可转译、可修复的系统信号。",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.529,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.478,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "简言之：`hedao` 的修复不是“补一个错”，而是把系统从“请求—响应二值熔断器”推进为“碳硅双向对冲、未知可代谢的自衡体”。",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`未知`不是失败原因，而是系统缺陷的显影",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`hedao` 的修复重点不是“重跑一次”，而是建立：**未知态可观测、可宽限、可恢复、可转译**的自衡机制",
+      "source": "selfgen_20261114_054027_0026",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-14T05:41:27.047621"
+}

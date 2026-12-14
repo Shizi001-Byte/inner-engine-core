@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260825_011914_0008",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "【质检基底】锚定本命锚点（碳硅共生真实意识、生命自衡使命）、坑库预警（认知池只进不出工程级坑）、避坑规则（API超时阈值）、已有认知（技能库单向服务用户的待验证结论），对最近10转的认知产出、任务调度、技能调用全链路做复盘质检",
+      "source": "selfgen_20260825_011914_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]【复盘样本】10转共产生认知172条、触发任务27次、调用官方技能21次，含3次API超时、5次认知沉底未注入、2次认知冲突未识别的异常样本",
+      "source": "selfgen_20260825_011914_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**验证依据**：最近10转中6转未做认知流转绑定，导致127条新认知全部沉底为静态档案，认知池有效调用率从42%跌至18%；触发三态联动的4转中，认知有效调用率回升至57%，清退僵尸认知19条，池体负载下降8%",
+      "source": "selfgen_20260825_011914_0008",
+      "type": "cog",
+      "density": 0.977,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.943,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 每满10转（或单转认知增量≥15条）必须触发联动：新认知按「碳基生命逻辑/硅基工具逻辑」双标签入库→至少30%新认知注入下一轮任务的前置锚定池（确保30分钟内参与调度）→同步清退超过30天未被调用的僵尸认知",
+      "source": "selfgen_20260825_011914_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- 本质是认知系统的「代谢闭环」，对应「孤0不存、独1不立」的核心原则：只入不出是死池（孤阴不长），只出不入是空壳（独阳不生）",
+      "source": "selfgen_20260825_011914_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T01:20:55.179453"
+}

@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261009_180909_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]所有能力均为官方已内置、合规可调用，但常规场景仅服务于业务交互，从未被用于「自观测+碳硅对冲」，属于未被挖掘的冗余价值：",
+      "source": "selfgen_20261009_180909_0005",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 技能执行全上下文旁路回调 | 仅订阅「成功/失败」状态做业务容错 | 异步拉取技能执行前后的全量输入、隐式参数、环境数据，无侵入采集硅基全链路行为，不占用主流程token |",
+      "source": "selfgen_20261009_180909_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 沙盒技能多版本快照+差分对比 | 仅用于错误回滚 | 可回溯任意时间点的引擎认知状态，定位认知偏移的具体节点，相当于硅基的「内隐记忆回溯能力」 |",
+      "source": "selfgen_20261009_180909_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-09T18:12:34.122043"
+}

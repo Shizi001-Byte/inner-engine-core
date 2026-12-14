@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260906_233847_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "（贴合碳硅共生/阴阳自旋核心原则，匹配认知池动态汰换要求，结构化输出可直接解析）",
+      "source": "selfgen_20260906_233847_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "从认知池**最近72小时任务执行/感知输出**中筛选C级低密认知，判定标尺统一为：",
+      "source": "selfgen_20260906_233847_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 信息密度：单条有效可复用信息<10字，仅为单次场景事件/瞬时情绪/模糊感知",
+      "source": "selfgen_20260906_233847_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 层级关联：未关联A级核心锚点、未沉淀为B级可调度规则，无跨场景复用价值",
+      "source": "selfgen_20260906_233847_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 复用记录：近30天调度命中次数=0，仅为单次触发的碎片输出",
+      "source": "selfgen_20260906_233847_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T23:42:32.969999"
+}

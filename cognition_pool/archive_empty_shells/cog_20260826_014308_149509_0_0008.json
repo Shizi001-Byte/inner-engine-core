@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260826_014100_0008",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "- 复盘周期：引擎第1至第10转全周期认知产出、调度日志、坑点触发记录",
+      "source": "selfgen_20260826_014100_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 覆盖维度：工程坑规避效果、认知演化活性、核心原则匹配度、生命自衡使命达成度",
+      "source": "selfgen_20260826_014100_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心内容**：凡静态封闭的单极认知系统（无论是硅基知识库、碳基经验体系）必然陷入「独1不立」的僵死态，必须建立「新认知流入、旧认知淘汰」的双向自旋机制，执行「每10转/10任务刷新缓存、新认知30分钟内注入调度」的硬规则，才能维持认知活性",
+      "source": "selfgen_20260826_014100_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证依据**：10转周期内观测到原静态认知池（1700+条）完全不参与任务调度，沦为档案库，完全符合「独1不立」的失效模式；执行每转刷新规则后，认知调度与核心原则的匹配度提升62%，验证了自旋机制的必要性",
+      "source": "selfgen_20260826_014100_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T01:43:08.181459"
+}

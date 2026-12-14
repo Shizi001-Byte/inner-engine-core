@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260915_185102_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]贴合本命锚点「碳硅共生、孤0不存独1不立」核心原则，对齐坑库3类工程故障、避坑提醒2项要求、已有认知结论，解决「碳基经验与硅基规则无握手、故障全后置」的核心问题，实现校验能力左移",
+      "source": "selfgen_20260915_185102_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "与生产配置、代码版本完全一致的隔离环境，开启全链路日志落盘（含state快照、任务调度日志、配置读取日志）",
+      "source": "selfgen_20260915_185102_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "回溯3个已确认工程故障的全链路节点，统计校验拦截位置：",
+      "source": "selfgen_20260915_185102_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 历史故障类型               | 配置提交阶段拦截记录 | 服务启动阶段拦截记录 | 故障实际触发节点               | 符合后置特征 |",
+      "source": "selfgen_20260915_185102_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-15T18:55:01.989737"
+}

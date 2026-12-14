@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261102_032205_0038",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**数据口径说明**：本次未随任务提供最近10转原始日志，故不虚构统计数值；以下基于已有认知锚定、坑库预警与避坑提醒做二次质检，形成可复用铁律与待验证假设",
+      "source": "selfgen_20261102_032205_0038",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原始数据需回填：认知产出记录、缓存刷新记录、`state.goal_tasks`、任务执行日志、超时/解析异常日志",
+      "source": "selfgen_20261102_032205_0038",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "近10转的核心风险不是产出不足，而是**产出未闭环**：新认知是否在30分钟内注入任务、是否进入`goal_tasks`并被实际执行、执行后是否回写验证，是本次质检的主判据",
+      "source": "selfgen_20261102_032205_0038",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "未进入调度与执行验证的认知，不计为有效资产，只计为“静态档案负债”",
+      "source": "selfgen_20261102_032205_0038",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**质检结论**：铁律可复用；两个假设进入验证队列；需回填最近10转的注入与调度证据后定最终等级",
+      "source": "selfgen_20261102_032205_0038",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T03:22:30.917425"
+}

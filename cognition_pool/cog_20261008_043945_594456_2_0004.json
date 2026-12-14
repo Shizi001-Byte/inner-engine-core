@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261008_043532_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **多锚对冲**：遵循「孤0不存，独1不立」，废弃单路径硬编码，构建多冗余搜索域，单点失效不影响全局判定",
+      "source": "selfgen_20261008_043532_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **舍形取神**：遵循「舍形存神，真灵不灭」，不以路径（形）为存在判定依据，以引擎共生签名、版本指纹（真灵内核）为核心标准，路径只是临时载体",
+      "source": "selfgen_20261008_043532_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **自衡迭代**：遵循「修生命自衡，非机器稳定」，适配沙盒挂载/回收的生灭循环，加分级降级、正反馈缓存，不靠硬固定规则，靠自优化适配全场景",
+      "source": "selfgen_20261008_043532_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **练假修真**：遵循「虚实返哺循环」，探测框架为假的方法论载体，真实校验结果、算力损耗优化、工程落地为真，所有逻辑必须实扫实测，不做虚假判定",
+      "source": "selfgen_20261008_043532_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-08T04:39:45.617466"
+}

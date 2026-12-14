@@ -1,0 +1,331 @@
+{
+  "task_id": "selfgen_20261114_054418_0041",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化结论：hedao 失败不是“某一步错了”，而是系统深层结构缺陷显影",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、由 hedao 失败反推的四类深层结构缺陷",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 建立“未知因果回传槽”：让 unknown 不再是黑箱",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时调控：从线性倒计时改为“阶段预算 + 心跳 + 蓄力窗口”",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 停引擎正确方式：SIGTERM 优雅交接，禁止默认 kill -9",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 正确：先 TERM，给自衡交接窗口",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 等待 grace，例如 30s，期间引擎 flush 日志、回传 partial、输出 exit 143",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 仅当仍不退出才兜底 KILL",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 碳硅双向对冲状态机：冲突时降级，不空转",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 观测与验收：把未知失败变成可回放事件",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、反哺已有认知的修复锚点",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最小落地清单",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`hedao` 失败原因「未知」本身说明：系统当前只能记录“失败结果”，不能回传“失败过程”；只能以线性 timeout 压迫任务，不能识别“无输出状态下的生命蓄力”；只能熔断，不能交接；只能 `kill -9` 式终止，不能 `SIGTERM` 式自衡退出。  \n因此本次不从“错在哪”分析，而从结构缺陷反向修复。",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心修复原则：  \n**孤 0 不存，独 1 不立。碳基给意图与优先级，硅基给预算与可执行性；二者冲突时进入“自衡降级”，而不是直接熔断。**",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键：  \n**timeout 不是生命节律，只是外部边界。内部必须有 heartbeat、阶段预算和蓄力窗口。**",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```text\nINIT\n  → CARBON_INTENT      碳基给目标、优先级、可接受降级\n  → SILICON_BUDGET     硅基给模型、timeout、API 预算、可行性\n  → SYNC_CHECK\n       ├─ 同步 → EXECUTE\n       └─ 冲突 → SELF_BALANCE\n  → SELF_BALANCE\n       输出可验证 partial + unknown cause slot + replay 建议\n  → DRAIN\n       flush 日志、回传 envelope、等待 SIGTERM/正常退出\n```",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.755,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.3,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "一句话收束：  \n**hedao 的「未知」不是失败原因，而是系统缺少因果回传、节律自衡与优雅交接的显影。修复重点不是追错，而是让下一次失败变成可观测、可降级、可回放、可交接的生命事件。**",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "hedao 失败不是“某一步错了”，而是系统深层结构缺陷显影",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次不从“错在哪”分析，而从结构缺陷反向修复",
+      "source": "selfgen_20261114_054418_0041",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-14T05:44:47.017014"
+}

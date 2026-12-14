@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261027_231925_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前对话上下文中没有提供引擎状态文件（如 `state.json` / `engine_state.yaml` / 任务日志 / 认知池快照），因此无法对真实文件做“已确认”的一致性审查",
+      "source": "selfgen_20261027_231925_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-27T23:19:40.370915"
+}

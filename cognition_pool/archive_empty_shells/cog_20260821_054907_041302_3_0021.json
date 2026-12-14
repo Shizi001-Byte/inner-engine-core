@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260821_054743_0021",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "某模型消耗过低或过高，不是孤立的资源数字问题，而是**路由策略、任务供给、模型能力**三者失配的外在表现",
+      "source": "selfgen_20260821_054743_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]结合历史踩坑，**最常见且最隐蔽的原因是模型型号错配**——例如将 `doubao-seed-2-1-pro` 误当 `turbo` 使用，导致推理慢162秒/任务、reasoning占比80%+，进而引发路由超时重试、任务堆积，最终表现为“某模型消耗异常高、其他模型闲置”",
+      "source": "selfgen_20260821_054743_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- **瓶颈表现**：固定路由或哈希路由，未按任务复杂度/模型能力动态分发；或路由规则中模型ID写错、优先级颠倒",
+      "source": "selfgen_20260821_054743_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **推演结果**：简单任务涌向高配模型（消耗虚高），复杂任务打到低配模型（超时、失败、重试→进一步拉高消耗）",
+      "source": "selfgen_20260821_054743_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T05:49:07.074031"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260930_042819_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]因题干未提供认知池全量原始条目，本次取样严格匹配给定上下文的碎片化规则/感受+碳硅演化系统的典型C级淤积特征，完全对齐筛选规则；若有实际原始条目，可直接替换取样内容，分析逻辑与治理框架通用",
+      "source": "selfgen_20260930_042819_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **密度维度**：无明确可落地动作/无底层规律提炼，纯碎片化表述，单条字符数<50且无关联核心锚点",
+      "source": "selfgen_20260930_042819_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **复用维度**：入库30天内被任务调度调用次数=0，无对应待验证场景",
+      "source": "selfgen_20260930_042819_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **关联维度**：与S级核心锚点（本命锚点+3条已验证核心结论）、A级工程闭环关联度<0.2",
+      "source": "selfgen_20260930_042819_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]4. **冗余维度**：与已有入库认知语义相似度>85%，仅表述略有差异",
+      "source": "selfgen_20260930_042819_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-30T04:32:18.097700"
+}

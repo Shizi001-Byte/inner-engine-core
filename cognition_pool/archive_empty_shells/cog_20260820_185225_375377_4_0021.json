@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260820_185124_0021",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程并发（A模型600s/B模型300s） -> 串行后处理”的核心矛盾，设计以下4轮链式推演机制与任务依赖图",
+      "source": "selfgen_20260820_185124_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_213218_145799_0_0047.json"
+    },
+    {
+      "text": "本机制将生物稳态调控逻辑（如负反馈、细胞膜选择性通透）映射为系统锁机制，彻底消除高熵信息流的覆写突变，并内嵌“避坑”校验点",
+      "source": "selfgen_20260820_185124_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[配置中心] ──(版本号注入)──> Round 1: 状态差异契约构建 (双向校准)",
+      "source": "selfgen_20260820_185124_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "Round 2: 生物稳态锁机制注入 (选择性通透)",
+      "source": "selfgen_20260820_185124_0021",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T18:52:25.408262"
+}

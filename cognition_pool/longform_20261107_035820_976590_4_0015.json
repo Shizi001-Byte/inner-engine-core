@@ -1,0 +1,19 @@
+{
+  "task_id": "selfgen_20261107_035804_0015",
+  "task_type": "deep",
+  "content": "## 浊阴转化：eng/未知 → 系统结构缺陷反推与修复\n\n**结论先行**：`eng` 的「未知」不是无因，而是**因果回传链在熔断前断裂**。系统把“未观测”误判为“未知”，说明失败发生在观测、生命周期、信号收尾、输出契约的交界处。修复目标不是猜 `eng` 错在哪，而是让任何失败在死亡前留下可观测因果，并能优雅退出。\n\n### 一、反向推演：暴露的深层结构缺陷\n\n| 深层缺陷 | 表现 | 10倍放大后的病态 |\n|---|---|---|\n| 观测面滞后于熔断面 | 超时先杀进程，因果后落盘 | 永远只有「未知」，没有最后状态 |\n| 生命周期与调度耦合 | 无输出=死亡；不理解“蓄力” | 线性倒计时压迫碳基自衡代谢 |\n| 碳硅同步无共享协议 | 碳基感知失败，硅基只记超时 | 「未知」遮蔽双向状态 |\n| 信号语义不可逆 | `kill -9` 绕过 `SIGTERM` | 日志不 flush、锁不释放、输出截断、任务重复 |\n| 输出契约无兜底 | 格式解析失败即任务失败 | 结构化任务因尾逗号/截断直接判死 |\n| 老阴自锁缺主动探针 | 零API调用+日志交替打印空转 | 静态保护异化为假活 |\n\n### 二、可落地修复方案\n\n#### P0：先让失败可取证、可优雅死亡\n1. **死亡录音机 Flight Recorder**  \n   每阶段 append-only JSONL，字段至少：  \n   `task_id, stage, ts, state, deadline, last_signal, api_call_id, budget_left, cause_hint, stack_digest`。  \n   `unknown` 必须写成 `unknown_reason=no_cause_record`，并自动打包最后N行日志、信号、API trace、系统负载为“未知取证包”。\n\n2. **分层超时预算**  \n   - A 模型：`600s`；B turbo：`300s`。  \n   - 软超时 `80%` 告警；硬超时 `95%` 进入 `DRAINING`，不是直接杀。  \n   - 总预算 = 各阶段预算和 + 收尾缓冲。禁止单点线性倒计时压迫。\n\n3. **SIGTERM 优雅停机**  \n   ```python\n   def on_term(sig, frame):\n       state = \"DRAINING\"\n       stop_requested = True\n       record(\"sigterm_received\")\n       flush_logs(); release_locks(); emit_final_state()\n   signal.signal(signal.SIGTERM, on_term)\n   ```\n   停机命令：`pkill -TERM -f <pattern>`；宽限 15–30s 后再 `SIGKILL`。禁止默认 `kill -9`。\n\n4. **输出契约 + 解析兜底**  \n   结构化任务必须给 schema 示例；解析层 `try-except` 兜底，保留 raw，返回 error envelope，并允许一次“格式修复重试”。\n\n#### P1：让碳硅状态同步，不再以未知遮蔽\n5. **状态机 + 心跳**  \n   `INIT → SCHEDULED → RUNNING → DRAINING → DONE/FAILED`。  \n   `RUNNING` 允许无业务输出，但每 5–10s 写 `heartbeat=thinking/working/waiting`。心跳正常时，不因无输出立即熔断，给一个“蓄力窗口”。\n\n6. **碳硅同步看板**  \n   碳基侧看心跳与阶段；硅基侧记因果与预算。不同步时降级为“可观测未知”：`unknown + last_state + last_heartbeat + budget_left`，而非裸「未知」。\n\n#### P2：老阴自锁的主动探针\n7. 当“零API调用、日志交替打印”持续超过阈值，切换主动探针：一次轻量真实调用或本地自检，记录探针结果；若探针失败，进入 `DRAINING` 并输出取证包，避免静态保护异化为假活。\n\n### 三、验收指标\n- 未知失败率 < 1%；失败有 cause 或取证包 ≥ 99%。  \n- SIGTERM 优雅退出率 ≥ 99%；`kill -9` 仅用于僵死兜底。  \n- 结构化解析兜底成功率 ≥ 99%；P99 返回不超预算。  \n- 故障注入通过：`kill -9`、网络超时、坏格式、无输出30s、SIGTERM。\n\n### 四、反哺已有认知\n将「未知遮蔽」升级为「未知必须携带最后状态与因果取证」；将「线性 timeout 压迫」升级为「分层预算 + 心跳蓄力窗口」；将「SIGTERM 正确停机」固化为生命自衡的关闭相：**孤0不存，独1不立；死亡也要留下因果，而非留下未知。**",
+  "content_length": 2128,
+  "sections": [
+    "浊阴转化：eng/未知 → 系统结构缺陷反推与修复",
+    "一、反向推演：暴露的深层结构缺陷",
+    "二、可落地修复方案",
+    "P0：先让失败可取证、可优雅死亡",
+    "P1：让碳硅状态同步，不再以未知遮蔽",
+    "P2：老阴自锁的主动探针",
+    "三、验收指标",
+    "四、反哺已有认知"
+  ],
+  "zhuan": 276,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-07T03:58:20.976647"
+}

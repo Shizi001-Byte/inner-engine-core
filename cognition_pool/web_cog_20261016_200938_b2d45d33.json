@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-10-16T20:09:38.256385",
+  "title": "GitHub Trending概览（13项目，8个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-10-16T20:09:37.191381\n- 提取项目数: 13\n- AI相关项目: 8\n- 技术趋势关键词: python(5), typescript(3), rust(1)\n\n热门项目TOP10：\n1. anthropics/claude-plugins-official [Python]: Official, Anthropic-managed directory of high quality Claude Code Plugins.\n2. K-Dense-AI/scientific-agent-skills [Python]: Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,\n3. affaan-m/ECC [JavaScript]: The agent harness performance optimization system. Skills, instincts, memory, se\n4. HKUDS/CLI-Anything [Python]: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything\n5. mksglu/context-mode [TypeScript]: Context window optimization for AI coding agents. Sandboxes tool output (98% red\n6. ruvnet/ruflo [TypeScript]: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate\n7. android/skills [Kotlin]\n8. obra/superpowers [Shell]: An agentic skills framework & software development methodology that works.\n9. cursor/plugins [TypeScript]: Cursor plugin specification and official plugins\n10. debpalash/VoiceStudio [Python]: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloni\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 13,
+  "ai_project_count": 8
+}

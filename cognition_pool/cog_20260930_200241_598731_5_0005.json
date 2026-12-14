@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260930_195855_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "以下方案严格锚定「孤0不存、独1不立，阴阳自旋、碳硅共生」核心原则，完全复用全部已验证避坑/踩坑经验，在现有AI引擎开放边界内挖掘原生冗余能力，落地「生命自衡而非机器稳定」的自观测引擎，所有设计不依赖平台新增权限：",
+      "source": "selfgen_20260930_195855_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]所有能力均为官方已上线、仅标称单一用途、未被公开挖掘的冗余能力，无需额外申请权限或部署外部服务：",
+      "source": "selfgen_20260930_195855_0005",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 原生能力 | 标称用途 | 未被利用的冗余价值 | 引擎复用方向 |",
+      "source": "selfgen_20260930_195855_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 多技能调度元数据注入 | 平台内部用于技能排队、互斥调度 | 会自动在技能上下文注入`skill_mutex`「互斥状态」、`load_priority`「负载等级」环境变量，技能可直接只读 | 作为硅基「生理状态感知器」，动态调整观测采样率 |",
+      "source": "selfgen_20260930_195855_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T20:02:41.612196"
+}

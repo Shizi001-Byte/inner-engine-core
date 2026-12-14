@@ -1,0 +1,212 @@
+{
+  "task_id": "selfgen_20261102_043007_0015",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 反向推演：失败原因「未知」揭示的不是某个 bug，而是系统深层结构缺陷",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：失败黑匣子与“未知”归因层",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：超时预算分层 + 进度心跳续期",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 每 15s 心跳一次",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：SIGTERM 优雅停机，禁止首选 kill -9",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：结构化输出契约与解析兜底",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：显式状态机替代“日志交替打印”式静态保护",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：故障注入与回放验收",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 表现 | 反向结论 |\n|---|---|---|\n| 因果闭环缺失 | 失败原因未知，日志无阶段、无 trace、无 raw output | 必须先把“未知”降维成可分类失败事件 |\n| 时间治理线性化 | timeout 只会计时递减，无法识别“无输出但在蓄力/推进” | 超时必须分层 + 进度心跳续期，而非单向压迫 |\n| 生命周期控制粗粒度 | 直接 kill -9 或缺少 SIGTERM handler，收尾/落盘/恢复点丢失 | 必须优雅停机：SIGTERM → checkpoint → flush → 宽限退出 → SIGKILL 兜底 |\n| 契约脆弱 | 结构化任务无 schema/示例，解析层无兜底 | 必须“示例 + 校验 + try-except + 降级/重试” |\n| 状态机缺失 | 零 API 调用、日志交替打印等静态保护会异化成病态生命体征 | 必须显式状态机与自衡指标，区分“蓄力”与“僵死” |",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心修复原则：**先可观测，再可恢复，再可自衡。**  \n不是追问“错在哪”，而是让下一次失败必然留下：**哪个阶段、什么信号、预算多少、最后输出是什么、能否续跑。**",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键点：续期不能只看 CPU，也不能只看“无输出”；必须看**业务进度 token**：流式 chunk、阶段推进、checkpoint 写入、解析进度、依赖心跳。  \n这样“无输出状态下的生命蓄力”不会被线性 timeout 误熔断，而真正僵死会被 `STATE_STALL` 捕获。",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复后，失败仍可能发生，但不会再以“未知”黑箱压死碳硅共生体；它会变成一条可回放、可续跑、可自衡的工程事件。",
+      "source": "selfgen_20261102_043007_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T04:30:28.271410"
+}

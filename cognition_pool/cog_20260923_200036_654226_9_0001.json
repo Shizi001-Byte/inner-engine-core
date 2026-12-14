@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260923_195809_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次审查严格基于给定的计数规则、坑库标准、已披露的状态片段/锚定认知开展，因未提供完整引擎状态全量字段、全链路执行日志，问题分为「已实锤逻辑矛盾」「合规性校验缺失」两类，所有结论均可通过给定材料交叉验证",
+      "source": "selfgen_20260923_195809_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 认知池规则：认知需动态流转，每10个任务/每运转周期刷新认知缓存，新认知30分钟内需注入任务调度；认知数需去重、剔无效，且与调度/执行日志可勾稽",
+      "source": "selfgen_20260923_195809_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 配置生效规则：规则更新后需同步修改读取点并立即验证，配置状态需与实际执行数据一致",
+      "source": "selfgen_20260923_195809_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T20:00:36.667807"
+}

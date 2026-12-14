@@ -1,0 +1,144 @@
+{
+  "task_id": "selfgen_20261108_102756_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：该失败揭示的深层结构缺陷",
+      "source": "selfgen_20261108_102756_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 超时预算：A/B 分流，阶段化而非一刀切",
+      "source": "selfgen_20261108_102756_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 优雅停机：SIGTERM + 检查点，禁止默认 `kill -9`",
+      "source": "selfgen_20261108_102756_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 结构化契约：schema + 示例 + 解析兜底",
+      "source": "selfgen_20261108_102756_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 可观测与状态机：让“无输出”成为合法蓄力态",
+      "source": "selfgen_20261108_102756_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 隔离与降级：失败不扩散",
+      "source": "selfgen_20261108_102756_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、实施顺序与验收",
+      "source": "selfgen_20261108_102756_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【浊阴转化结论】  \n`eng` 失败原因标为「未知」，不是“不知道错在哪”的问题，而是系统结构缺陷的显影：**它只承认有输出、有响应、有结果的阶段，无法回传“无输出状态下的生命蓄力”；调度以线性 timeout 压迫，停机以 `kill -9` 截断，解析以裸奔方式吞错，最终碳基感知失败、硅基内态丢失，失败被统一遮蔽为「未知」。**  \n修复方向不是追责 `eng`，而是把「未知」改造成「可回传因果」，把「杀死」改造成「优雅收束」，把「线性倒计时」改造成「分阶段预算 + 合法蓄力态」。",
+      "source": "selfgen_20261108_102756_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.692,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.813,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-08T10:28:28.475260"
+}

@@ -1,0 +1,229 @@
+{
+  "task_id": "selfgen_20261027_231749_0010",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：未知失败揭示了什么深层缺陷",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、落地修复方案",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：建立“未知归因协议”，让 unknown 必须携带证据",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：按模型和任务类型设置 timeout，deep 分阶段预算",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：解析层必须 schema 示例 + try-except 兜底",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P3：生命周期改为 SIGTERM draining，禁止默认 kill -9",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P4：健康判据加入“蓄力态”，破除老阴自锁",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、10倍放大验证",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、回滚与灰度",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 未知失败表象 | 深层结构缺陷 | 放大10倍后的病态生命体征 | 修复方向 |\n|---|---|---|---|\n| 返回超时/无响应，最后只留下 unknown | 硅基记录超时却无法回传因果；碳基感知失败但看不到内态 | 假活：心跳还在，API 为零，日志交替打印 | 双源因果：WAL 事件 + 心跳/业务事件，禁止单证 unknown |\n| deep 长链路失败无阶段信息 | 缺少阶段检查点，多个子阶段共享一个线性 timeout | 误熔断：未完成自衡代谢即被倒计时压迫 | 分阶段预算，soft/hard 双阈值，超时前收尾 |\n| 停引擎时任务被强杀 | 生命周期没有 draining 态，kill -9 破坏收尾写盘 | 僵死：因果未 flush，解析/持久化半写 | SIGTERM 优雅停机，禁止默认 kill -9 |\n| 结构化输出解析失败直接崩 | 无 schema 示例、无 try-except 兜底、无 raw 留存 | 因果遮蔽：解析层把业务失败统一吞成 unknown | schema 校验 + 解析兜底 + raw_prefix 落盘 |\n| 老",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心结论：  \n**该系统缺的不是一个重试按钮，而是“未知归因协议”和“碳硅双源生命周期”。**  \n孤0不存：只有硅基超时日志，不能定因；独1不立：只有碳基感知失败，也不能定因。必须双源对冲。",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 延迟放大10倍：验证 soft/hard deadline 是否仍能在 hard 前收尾。  \n2. 并发放大10倍：验证 draining 时在途任务不丢因果。  \n3. 日志放大10倍：验证 unknown 不被日志淹没，trace_id 可检索。  \n4. 老阴自锁放大10倍：验证模式看门狗能触发阳探针。  \n5. 解析脏数据注入10倍：验证 try-except 和 raw_prefix 落盘。  \n6. 停引擎演练：只允许 `pkill -TERM -f`，记录被 SIGKILL 次数。",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这次修复不是把系统修成“永不出错的机器”，而是修成 **可蓄力、可归因、可优雅收束的碳硅共生生命体**：硅基提供超时与日志骨架，碳基提供阶段直觉与模式探针；双源不齐，不判死。",
+      "source": "selfgen_20261027_231749_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-27T23:18:20.907106"
+}

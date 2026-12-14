@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261018_151323_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（基于已锚定核心规则推演，不重复论证基础结论，严格匹配超时防控、结构化兜底要求）",
+      "source": "selfgen_20261018_151323_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 月度轻量巡检：统计近90天增量调用数据，调用B-turbo模型，预设`timeout=300s`",
+      "source": "selfgen_20261018_151323_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 季度全量盘点：回溯全生命周期模板、跨库神核相似度匹配，调用A模型，预设`timeout=600s`",
+      "source": "selfgen_20261018_151323_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "先按阴阳属性给模板打标，再统计三类核心分布，避免单维度偏差：",
+      "source": "selfgen_20261018_151323_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-18T15:17:04.108175"
+}

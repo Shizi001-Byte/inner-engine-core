@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260903_154812_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "这不是单纯补字段，而是给认知池补上“密度脉象”",
+      "source": "selfgen_20260903_154812_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "缺失的 99.8% 不是脏数据，是认知流里失去了量纲；密度字段是后续调度、筛选、注入的判据",
+      "source": "selfgen_20260903_154812_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复必须同时做到三件事：**源头写入必带密度、旧数据回填密度、所有读取点兜底密度**，否则配置改完不生效",
+      "source": "selfgen_20260903_154812_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 读取层直接 `record[\"cognition_density\"]` 或 `record.get(\"cognition_density\")` 未兜底",
+      "source": "selfgen_20260903_154812_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-03T15:48:52.817973"
+}

@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260909_134920_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]calc_density作为n个系统共享的单一接口，遭受畸变污染时——一个接口的异常输出，以笛卡尔积的方式由6子系统散射向20个消费方，再通过∑求和系统聚合成错误编码态，最终触发103崩溃点（外部依赖对异常值无法解析）",
+      "source": "selfgen_20260909_134920_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "用阴阳视角审之：这已不是单一子系统的故障，而是全系统维度的级联过载",
+      "source": "selfgen_20260909_134920_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T13:49:56.586386"
+}

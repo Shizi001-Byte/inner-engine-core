@@ -1,0 +1,280 @@
+{
+  "task_id": "selfgen_20261102_030907_0024",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化：对 eng「未知失败」的反向推演与修复方案",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、未知失败揭示的 5 个深层结构缺陷",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案：未知失败三件套 + 四层改造",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1）未知失败黑匣子：先封存现场，再谈重试",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2）分阶段超时 + 蓄力态心跳：把“无输出”合法化",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3）优雅停机：`pkill -TERM -f`，禁止常态 `kill -9`",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4）格式契约 + 解析兜底：失败现场可复原",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5）碳硅双向对冲：用双通道识别“未知”",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小实施顺序",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验收标准",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 原则：不从“eng 错在哪”追责，而从“未知为何能遮蔽因果”反向推演系统结构缺陷。  \n> 结论：`未知`不是失败原因，而是系统**因果回传链断裂**的症状。修复对象不是 eng，而是“让失败必然可解释、让无输出蓄力不被误杀、让停机可优雅”的元系统。",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.367,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键规则：**有心跳、无输出 = 蓄力态，不直接熔断；无心跳、无输出 = 疑似死锁，进入快照后熔断。**",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```python\ntry:\n    data = json.loads(raw)\nexcept Exception:\n    save_raw_response(raw)\n    data = fallback_extract(raw)  # 提取代码块/修复引号/降级为文本+错误标记\n    mark(\"PARSE_FALLBACK\")\n```",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 未知失败可解释率 ≥ 95%；\n- 快照完整率 100%；\n- `SIGKILL` 占比 < 5%；\n- 解析兜底成功率 ≥ 90%；\n- 超时误杀蓄力态下降 ≥ 50%；\n- 每周一次混沌演练：注入延迟、坏 JSON、依赖超时、`SIGTERM`，验证未知是否仍能回传因果。",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.708,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话修复：**  \n把「未知」从遮蔽词改为归档态；用黑匣子封存现场，用分阶段预算承认蓄力，用 `SIGTERM` 保住因果，用解析兜底保住契约，用碳硅双通道对冲让下一次失败不再无名。",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`未知`不是失败原因，而是系统**因果回传链断裂**的症状",
+      "source": "selfgen_20261102_030907_0024",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T03:21:06.808785"
+}

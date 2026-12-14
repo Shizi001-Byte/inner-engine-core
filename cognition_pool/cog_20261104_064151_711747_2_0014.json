@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261104_064112_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知方向正确，但作为“可执行协议”仍不完整，存在工程级缺陷，不能直接上线",
+      "source": "selfgen_20261104_064112_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**缺陷成立点**：关键路径未枚举、裁决链冲突/超时兜底未定义、可观测/降级/升级无量化阈值、水印草稿无 schema 与下游拒绝机制、配置生效与认知注入未闭环、0.5B 型号错配与超时预算未隔离、0.5B 置信度未校准及抗提示注入未验证",
+      "source": "selfgen_20261104_064112_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> **0.5B 只做可观测、可降级、可升级的第一层止血带/分诊器/带水印草稿器；其输出仅作为候选标签、置信度、理由与草稿，必须带水印、TTL、trace_id、model_id、config_hash，且 final_by=null",
+      "source": "selfgen_20261104_064112_0014",
+      "type": "eng",
+      "density": 0.942,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.855,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]关键路径由规则引擎硬规则前置判定，禁止 0.5B 单独分诊或放行",
+      "source": "selfgen_20261104_064112_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "最终裁决只能由规则引擎/大模型A/碳基产生，并写入 final_decision_by；冲突时安全硬规则优先，关键路径升碳基，A 超时则规则引擎兜底但副作用阻塞并标记“待终审”",
+      "source": "selfgen_20261104_064112_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T06:41:51.723840"
+}

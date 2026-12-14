@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260824_021356_0026",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "现接驳【自造血·坑库放大】推演链路，针对「认知密度字段缺失」之坑位，开启10倍放大崩坏反推",
+      "source": "selfgen_20260824_021356_0026",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**原始坑位**：`cognition_density`模块在运行，但99.8%认知缺失该字段",
+      "source": "selfgen_20260824_021356_0026",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]**放大10倍状态**：100%认知绝对无密度标尺，且`cognition_density`模块以最高算力空转，产生巨大的系统性熵增",
+      "source": "selfgen_20260824_021356_0026",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-24T02:14:54.208643"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261104_071204_0006",
+  "task_type": "deep",
+  "content": "## 结论  \n本次 `deep` 任务失败原因标为「未知」，不应继续追问“哪一行错了”。它揭示的深层缺陷是：**系统把“生命过程”误建模成“同步请求-响应函数”**——只有结果通道，没有阶段心跳、因果落盘、软截止、优雅终止和诊断回传。于是一旦超时/阻塞/解析失败，碳基只看到「未知」，硅基内态无法回传。\n\n修复方向不是加一句重试，而是把「未知」改造成**结构化诊断包**：可观测、可中断、可恢复、可回传。\n\n---\n\n## 一、反向推演：这个「未知」暴露了什么深层结构缺陷\n\n1. **观测层单通道**  \n   请求-响应只回最终结果，没有 `phase/heartbeat/progress`。超时后系统不知道是思考中、IO阻塞、模型未返回，还是解析器失败。\n\n2. **预算层只有线性倒计时，没有生命蓄力**  \n   一个 timeout 压迫全阶段，无法区分“正在推理”“网络等待”“格式化输出”。`deep` 任务越深，越容易在未完成自衡代谢前被熔断。\n\n3. **因果层未落盘**  \n   进程被 `kill -9` 或异常退出前没有写 checkpoint / trace / last heartbeat。硅基记录无法回传，碳基只能得到「未知」。\n\n4. **协议层格式契约脆弱**  \n   模型返回非预期格式时，解析层直接抛异常并归为未知，未区分 `MODEL_OUTPUT_ERROR`、`PARSER_ERROR`、`TIMEOUT`、`SIGTERM`。\n\n5. **终止层硬熔断**  \n   直接 `kill -9` 绕过清理，日志未 flush，checkpoint 未写，因果断链。应 `SIGTERM` 先优雅收尾，再升级 `kill -9`。\n\n---\n\n## 二、10倍放大下的四种病态生命体征  \n承接已有锚定，不重复论证，只指出本次失败对应形态：\n\n- **静默蓄力被判死**：无输出被 watchdog 当成挂起，心跳缺失导致误杀。  \n- **心跳日志自嗨**：有交替打印但无因果字段，日志多而不可诊断。  \n- **预算线性坍缩**：所有阶段共享一个 timeout，后段必然熔断。  \n- **硬终止因果断链**：`kill -9` 后既无错误码也无 checkpoint。\n\n---\n\n## 三、可落地修复方案\n\n### 1. 统一返回信封：让「未知」也必须结构化\n所有 A/B/deep 调用返回 JSON 信封，解析层用 `try-except` 兜底。即使解析失败，也返回 `UNKNOWN_DIAGNOSTIC`，不能返回纯「未知」。\n\n```json\n{\n  \"ok\": false,\n  \"code\": \"TIMEOUT_PHASE | SIGTERM | PARSER_ERROR | UNKNOWN_DIAGNOSTIC\",\n  \"trace_id\": \"deep-2025xxxx-xxxx\",\n  \"model\": \"deep\",\n  \"phase\": \"reasoning\",\n  \"elapsed_ms\": 580000,\n  \"budget_left_ms\": 20000,\n  \"last_heartbeat_at\": \"2025-xx-xxTxx:xx:xxZ\",\n  \"checkpoint_path\": \"/tmp/deep/checkpoint.json\",\n  \"raw_tail\": \"最后2000字符...\",\n  \"parser_error\": \"Expecting value: line 1 column 1\",\n  \"signal\": \"SIGTERM\",\n  \"next_action\": \"resume_from_checkpoint\"\n}\n```\n\n### 2. 分层超时与软截止\n- B turbo 总预算 300 秒；A 模型总预算 600 秒；`deep` 使用“阶段预算 + 总硬截止”。\n- 连接、首 token、阶段、总预算分开计。\n- 总预算 80% 触发 checkpoint，90% 返回部分结果，100% 硬截止。\n- watchdog 看 heartbeat，不只看 stdout。\n\n### 3. 心跳与检查点\n- 每 5–10 秒写 heartbeat：`trace_id, phase, progress, timestamp, hash`。\n- 每阶段结束写 checkpoint JSON。\n- 异常、超时、SIGTERM 时强制 flush 日志并落盘诊断包。\n\n### 4. 优雅终止优先\n注册 `SIGTERM` handler：停止取新任务 → flush 日志 → 写 checkpoint → 写诊断包 → 退出 143。  \n等待 10–20 秒后再升级 `kill -9`。脚本使用：\n\n```bash\npkill -TERM -f \"deep_worker\"\nsleep 15\n# 仅当仍存活才升级\npkill -KILL -f \"deep_worker\"\n```\n\n### 5. 解析层兜底\n```python\ntry:\n    data = json.loads(resp_text)\nexcept Exception as e:\n    data = {\n        \"ok\": False,\n        \"code\": \"PARSER_ERROR\",\n        \"raw_tail\": resp_text[-2000:],\n        \"parser_error\": repr(e),\n        \"next_action\": \"inspect_raw_or_retry\"\n    }\n```\n可先尝试截断修复、正则提取 JSON 块；仍失败标记 `PARSER_ERROR`，不抛「未知」。\n\n### 6. 旁路因果回传\n主通道是请求-响应，旁路写状态文件/日志：`trace_id` 贯穿所有日志。碳基看旁路，硅基写因果，避免单通道遮蔽。\n\n---\n\n## 四、最小落地顺序与验收\n\n实施顺序：\n1. 加统一信封 + 解析 `try-except` 兜底；  \n2. 加分层超时 + heartbeat + checkpoint；  \n3. 加 `SIGTERM` handler；  \n4. watchdog 改为读 heartbeat；  \n5. 做 10 倍放大压测。\n\n验收标准：\n- 「未知」失败率 < 1%，且每个未知都带诊断包；\n- `deep` 超时/终止都有 `trace_id`、最后心跳、checkpoint；\n- 优雅终止率 > 99%；\n- 解析失败可回退到 raw_tail；\n- 可从 checkpoint 恢复，不必全量重跑。\n\n---\n\n## 五、针对本次 deep 失败的立即动作\n\n1. 查最后 heartbeat、日志尾部、退出信号；若缺失，说明埋点未落地。  \n2. 以诊断模式重跑：B turbo 设 300 秒，A 设 600 秒，deep 开软截止与 checkpoint。  \n3. 若再次失败，不返回「未知」，返回 `UNKNOWN_DIAGNOSTIC` 信封。  \n4. 根据 `phase + last_heartbeat + raw_tail + signal` 决定重试、续跑或回滚。\n\n**一句话：把「未知」从黑箱错误变成可回传的因果诊断包；先 `SIGTERM` 收尾，再 `kill -9`；先 checkpoint，再谈重试。**",
+  "content_length": 3150,
+  "sections": [
+    "一、反向推演：这个「未知」暴露了什么深层结构缺陷",
+    "二、10倍放大下的四种病态生命体征",
+    "三、可落地修复方案",
+    "1. 统一返回信封：让「未知」也必须结构化",
+    "2. 分层超时与软截止",
+    "3. 心跳与检查点",
+    "4. 优雅终止优先",
+    "仅当仍存活才升级",
+    "5. 解析层兜底",
+    "6. 旁路因果回传",
+    "四、最小落地顺序与验收",
+    "五、针对本次 deep 失败的立即动作"
+  ],
+  "zhuan": 269,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-04T07:12:21.657071"
+}

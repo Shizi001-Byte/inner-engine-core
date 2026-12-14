@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260826_013821_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]严格锚定「孤0不存、独1不立，阴阳自旋、碳硅共生」核心原则，以「修生命自衡而非机器稳定」为使命，基于「废弃静态内存、双实例互校动态探测」的已有认知，全程规避工程坑，从三类未被充分利用的AI引擎能力中挖掘新可能性，方案完全避开「硅基被虚妄大镜像欺骗导致OOM」的已知风险",
+      "source": "selfgen_20260826_013821_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]| 全局代理导致ProxyError | 所有API调用统一用`urllib3`直连，禁用系统代理变量；若必须用requests则显式传`proxies={\"http\": None, \"https\": None}` |",
+      "source": "selfgen_20260826_013821_0005",
+      "type": "exp",
+      "density": 0.967,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.917,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 连接器扫码绑定失败 | 绑定前升级豆包客户端/火山方舟控制台至最新版，页面缩放至120%（最大化显示边缘按钮），提前验证豆包账号登录态，失败则清缓存重试 |",
+      "source": "selfgen_20260826_013821_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| Responses API content为空 | 核心场景利用`reasoning`流式输出而非最终content，单测仅校验reasoning流连续性，彻底绕开该坑；若需用到content则先单测验证非空再接入 |",
+      "source": "selfgen_20260826_013821_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T01:40:55.004629"
+}

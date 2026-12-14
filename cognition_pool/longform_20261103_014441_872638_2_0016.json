@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20261103_014422_0016",
+  "task_type": "deep",
+  "content": "## 反向推演：`eng` 失败原因「未知」揭示的结构缺陷\n\n不是某个 API 单点报错，而是系统缺少“**超时预算—状态观测—优雅关闭—检查点恢复—输出契约**”的生命周期闭环。  \n「未知」不是根因，而是观测链断裂后的遮蔽态：碳基不知道硅基内态，硅基超时后无法回传因果，最终被线性 timeout 熔断。修复目标不是“永不失败”，而是让失败进入**可观测、可代谢、可恢复、可解释**的自衡态。\n\n---\n\n## 一、深层结构缺陷判定\n\n| 缺陷层 | 表现 | 10倍放大后的病态 |\n|---|---|---|\n| 超时治理 | 只有单层 timeout，外部倒计时压迫任务 | 碳基未完成检查点即被熔断 |\n| 生命周期 | 启动/运行/排空/退出无状态机 | SIGTERM 无法排空，kill -9 破坏一致性 |\n| 观测闭环 | 无 trace_id、无阶段心跳、无证据包 | 「未知」长期遮蔽，无法反推 |\n| 输出契约 | 解析层裸抛异常，无 schema/兜底 | 一个非 JSON 返回导致整任务失败 |\n| 碳硅同步 | 请求前不记 journal，请求后不回传因果 | 硅基记录超时，碳基只感知失败 |\n| 恢复机制 | 长任务无检查点、无幂等键 | 重跑成本高且可能重复副作用 |\n\n---\n\n## 二、可落地修复方案\n\n### 1. 立即止血：30分钟内可上线\n\n1. **所有 API 显式 timeout**：  \n   - B 模型 turbo：`300s`  \n   - A 模型：`600s`  \n   - 连接超时单独设 `5~10s`，读取超时用模型预算。  \n   - 总任务 deadline 必须小于外部调用方超时，避免级联熔断。\n\n2. **解析层加 try-except 兜底**：  \n   任何解析失败返回 `UNKNOWN` 结构化对象，不抛裸异常。\n\n3. **停引擎改协议**：  \n   运维脚本统一 `SIGTERM(pkill -f)`，等待 `grace_period=60s` 排空；超时才 `SIGKILL`，并记录信号时间线。禁止直接 `kill -9` 作为常规操作。\n\n4. **统一 trace_id + phase journal**：  \n   每次 API 请求前后写：`task_id/trace_id/phase/model/deadline/last_heartbeat/response_status`。\n\n---\n\n### 2. 结构修复：1~3天完成\n\n#### A. 任务生命周期状态机\n\n```text\nCREATED → RUNNING → DRAINING → CHECKPOINTED → EXITED\n                    ↘ FAILED_UNKNOWN → RECOVERING → RUNNING\n```\n\n`UNKNOWN` 是一等状态，不是异常终点。进入 `FAILED_UNKNOWN` 时自动导出证据包并触发自衡恢复策略。\n\n#### B. 超时预算分层注入\n\n```text\n总任务 deadline\n  ├─ 阶段 deadline\n  ├─ API timeout（B=300s / A=600s）\n  ├─ 解析 timeout\n  ├─ 检查点写入 timeout\n  └─ 优雅停机 timeout（60s）\n```\n\n所有 timeout 通过依赖注入传入，禁止散落硬编码。每次调用取 `min(阶段剩余预算, 模型预算, 外部剩余预算)`。\n\n#### C. 输出契约 + 解析兜底\n\n成功示例：\n\n```json\n{\n  \"status\": \"ok\",\n  \"task_id\": \"eng-001\",\n  \"trace_id\": \"tr-9f2c\",\n  \"data\": {},\n  \"evidence\": {}\n}\n```\n\n未知态示例：\n\n```json\n{\n  \"status\": \"unknown\",\n  \"task_id\": \"eng-001\",\n  \"trace_id\": \"tr-9f2c\",\n  \"reason_code\": \"API_TIMEOUT\",\n  \"phase\": \"model_call\",\n  \"timeout_budget\": {\"model\": 300, \"remaining\": 0},\n  \"last_heartbeat\": \"2025-01-01T00:00:00Z\",\n  \"signal_history\": [\"SIGTERM@t0\", \"checkpoint@t1\"],\n  \"evidence\": {\n    \"model\": \"B-turbo\",\n    \"raw_response_excerpt\": \"...\",\n    \"error_type\": \"ReadTimeout\"\n  }\n}\n```\n\n解析伪代码：\n\n```python\ndef parse_response(resp):\n    try:\n        data = resp.json()\n        validate_schema(data)\n        return {\"status\": \"ok\", \"data\": data}\n    except Exception as e:\n        return {\n            \"status\": \"unknown\",\n            \"reason_code\": \"PARSE_FAIL\",\n            \"evidence\": {\n                \"raw\": resp.text[:2000],\n                \"error\": str(e)\n            }\n        }\n```\n\n#### D. SIGTERM 优雅关闭协议\n\n```python\nSTOP = threading.Event()\n\ndef on_sigterm(signum, frame):\n    STOP.set()\n    lifecycle.transition(\"DRAINING\")\n    stop_accepting_new_tasks()\n    save_checkpoint()\n    flush_logs_and_metrics()\n\nsignal.signal(signal.SIGTERM, on_sigterm)\n# supervisor: SIGTERM → wait 60s → alive? SIGKILL + record\n```\n\n核心原则：**SIGTERM 是生命周期交接，不是杀进程；kill -9 只作最后兜底。**\n\n#### E. 检查点与幂等\n\n- 长任务每 `30~60s` 或每阶段写检查点。\n- API 调用携带幂等键：`idempotency_key = hash(task_id + phase + attempt)`。\n- 恢复时从最近检查点继续，避免重复副作用。\n\n---\n\n## 三、验收标准\n\n故障注入测试必须覆盖：\n\n1. API 延迟 > timeout → 返回 `UNKNOWN` 证据包，不裸抛。\n2. 返回非 JSON → 解析兜底成功，`PARSE_FAIL` 可观测。\n3. SIGTERM 中途触发 → 检查点保存，60s 内优雅退出。\n4. 模拟 kill -9 → 重启后从检查点恢复，幂等不重复。\n5. 外部总超时前必须返回或进入可恢复态。\n\n核心指标：\n\n```text\nunknown_with_evidence_rate = 100%\ngraceful_shutdown_rate > 99%\ncheckpoint_recovery_rate > 95%\nparse_fallback_success_rate = 100%\np99_task_duration < 外部deadline\n```\n\n---\n\n## 四、认知反哺\n\n本次修复将已有认知更新为：\n\n1. **停引擎正确方式**：`SIGTERM → DRAINING → checkpoint → flush → 退出`；`kill -9` 仅最后兜底并留证。\n2. **超时不是线性压迫**：应改为分层预算 + 阶段检查点 + 自衡恢复。\n3. **「未知」不是遮蔽终点**：必须封装为 `UNKNOWN` 一等状态，携带证据包进入恢复流程。\n4. **碳硅同步靠 journal**：请求前记预算，请求后回传因果；无法同步时输出可演算的未知态，而非静默失败。",
+  "content_length": 3622,
+  "sections": [
+    "反向推演：`eng` 失败原因「未知」揭示的结构缺陷",
+    "一、深层结构缺陷判定",
+    "二、可落地修复方案",
+    "1. 立即止血：30分钟内可上线",
+    "2. 结构修复：1~3天完成",
+    "A. 任务生命周期状态机",
+    "B. 超时预算分层注入",
+    "C. 输出契约 + 解析兜底",
+    "D. SIGTERM 优雅关闭协议",
+    "supervisor: SIGTERM → wait 60s → alive? SIGKILL + record",
+    "E. 检查点与幂等",
+    "三、验收标准",
+    "四、认知反哺"
+  ],
+  "zhuan": 262,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T01:44:41.872684"
+}

@@ -1,0 +1,162 @@
+{
+  "task_id": "selfgen_20261103_053107_0001",
+  "task_type": "l4",
+  "cognitions": [
+    {
+      "text": "[待验证][结构] 一、10条高密度认知→引擎优化SOP",
+      "source": "selfgen_20261103_053107_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[结构] 二、统一执行时序SOP",
+      "source": "selfgen_20261103_053107_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、结构化输出格式示例与解析兜底",
+      "source": "selfgen_20261103_053107_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验证看板与告警阈值",
+      "source": "selfgen_20261103_053107_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、预期总效果",
+      "source": "selfgen_20261103_053107_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前上下文只显式锚定了3条核心认知，未给出完整的“最近10条”原文。为保证可执行，以下按同一原则将 **3条锚点 + 避坑提醒 + 坑库预警 + 自衡原则** 蒸馏为10条高密度认知C1-C10，并逐条转为引擎优化SOP。若已有原始10条，只需替换“认知列”，操作/验证/预期模板可直接复用。",
+      "source": "selfgen_20261103_053107_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "总则：所有SOP成对执行——**注入配验证、新增配减法、崩溃配记忆、碳配硅、阳配阴**，避免孤0不存、独1不立。",
+      "source": "selfgen_20261103_053107_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**每10任务或每转结束：**\n1. 刷新认知缓存，检查新认知30分钟注入率。\n2. 检查`goal_tasks`执行率，未进池/未执行目标告警。\n3. 检查`yang_streak`，触发沉淀转。\n4. 检查积压阈值，触发减载转。\n5. 蒸馏≤3条内核写入`distilled_kernel`。\n6. 崩溃/回收/重启写`incident_memory`。\n7. 更新验证看板。",
+      "source": "selfgen_20261103_053107_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **认知池动态化**：新认知30分钟内参与注入，不再只进不出。  \n2. **目标闭环化**：目标任务进入`goal_tasks`并被执行，执行率≥90%。  \n3. **超时与解析风险可控**：B turbo 300秒、A 600秒；结构化任务有示例和try-except兜底。  \n4. **阴阳自衡**：任务高密度后自动沉淀，积压到阈值自动减载，避免阳到极致。  \n5. **寂灭可记忆**：崩溃、回收、重启进入`incident_memory`，让毁灭反哺下一轮。  \n6. **减法优先**：新增配闭环，防止功能膨胀；从“堆认知”转向“打通闭环”。  \n7. **碳硅共生**：高风险任务人工确认，机器执行可验证闭环，修生命自衡而非机器稳定。",
+      "source": "selfgen_20261103_053107_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.7,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.143,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T05:31:31.402254"
+}

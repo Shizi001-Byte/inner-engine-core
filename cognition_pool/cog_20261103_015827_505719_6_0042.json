@@ -1,0 +1,195 @@
+{
+  "task_id": "selfgen_20261103_015806_0042",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化：把“未知失败”当作证据缺口，而非错误归因",
+      "source": "selfgen_20261103_015806_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：终止协议——`SIGTERM` 优雅退场，禁止直杀",
+      "source": "selfgen_20261103_015806_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：分级超时与“蓄力态”",
+      "source": "selfgen_20261103_015806_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：阴阳双通道观测与证据链",
+      "source": "selfgen_20261103_015806_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：格式契约与解析兜底",
+      "source": "selfgen_20261103_015806_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：混沌演练与验收",
+      "source": "selfgen_20261103_015806_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "按“孤0不存，独1不立”：单独的 `0`（无输出/无API）不能判死，单独的 `1`（一次成功/一次日志）不能判活。修复目标不是“机器稳定”，而是“生命自衡”：让沉默可解释、终止可恢复、未知可审计。",
+      "source": "selfgen_20261103_015806_0042",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**10倍放大 `kill -9` 后的病态链**：因果断裂 → 检查点丢失 → 锁/句柄未释放 → 孤儿进程 → 重复执行 → 日志截断 → 观测黑洞 → 恢复误判 → 碳基直觉失锚 → 再次未知。  \n所以必须把 `SIGTERM` 做成一级生命协议，`SIGKILL` 仅作为最后保险。",
+      "source": "selfgen_20261103_015806_0042",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.699,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.685,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 请求中显式给 `response_schema` 和示例；\n- 解析层 `try-except` 分层：\n  1. 直接 `json.loads`；\n  2. 提取代码块/修复尾逗号等轻量修复；\n  3. 失败则保留 `raw_text`，返回 `parse_degraded`；\n  4. 不可重试入死信队列，带原始响应哈希。\n- 解析失败也必须是结构化错误，不能抛成裸异常。",
+      "source": "selfgen_20261103_015806_0042",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.75,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.286,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这次失败不是“某处写错”，而是系统没有为“沉默中的蓄力”和“终止前的因果回传”建模。  \n修复的关键不是加一个更大 timeout，而是建立：**阶段化预算 + 双通道心跳 + 原子检查点 + SIGTERM退场协议 + 解析降级证据链**。  \n如此，`0` 不被误判为死，`1` 不被误判为活；终止不再是删除，未知不再是遮蔽。",
+      "source": "selfgen_20261103_015806_0042",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "必须把 `SIGTERM` 做成一级生命协议，`SIGKILL` 仅作为最后保险",
+      "source": "selfgen_20261103_015806_0042",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T01:58:27.521202"
+}

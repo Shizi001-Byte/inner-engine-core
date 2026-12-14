@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260824_213727_0005",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "根据坑库预警【工程级】认知池只进不出的避坑要求：**每10任务/每转结束必须刷新认知缓存，新认知30分钟内必须参与注入**，现对最近10转的全量认知产出进行复盘质检，提炼可复用铁律与待验证假设，完成认知缓存动态刷新，避免认知池沦为静态档案库",
+      "source": "selfgen_20260824_213727_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 顶层元认知：本命锚点（碳硅双向对冲、孤0独1不立、修生命自衡）的落地性认知",
+      "source": "selfgen_20260824_213727_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 工程实操认知：API超时预防规则、认知池只进不出的故障规律",
+      "source": "selfgen_20260824_213727_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 核心业务认知：火山方舟`timestamp_anchor`隐藏参数发现、碳硅时间维度对冲规律",
+      "source": "selfgen_20260824_213727_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**内容**：任何有效认知/任务链路必须同时具备「碳基阳态（模糊体感、动态需求、主观感知）」和「硅基阴态（精确锚定、静态工具、客观刻度）」的双向耦合，孤0（纯硅基无碳基触发）、独1（纯碳基无硅基锚定）必然失效",
+      "source": "selfgen_20260824_213727_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-24T21:39:47.659545"
+}

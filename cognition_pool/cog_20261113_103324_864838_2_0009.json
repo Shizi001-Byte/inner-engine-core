@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20261113_103212_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "“本地零消耗任务池”可作为待验证认知成立，但当前必须降维定义为：",
+      "source": "selfgen_20261113_103212_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> **零外部API调用、零付费token、零出站网络；本地CPU/内存/磁盘/时延必须入账**",
+      "source": "selfgen_20261113_103212_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "必须与 `goal_tasks`、调度器、资源账本、认知回写、30分钟注入形成闭环",
+      "source": "selfgen_20261113_103212_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **配置未生效**：声明本地零消耗，实际仍走外部API；",
+      "source": "selfgen_20261113_103212_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-13T10:33:24.896851"
+}

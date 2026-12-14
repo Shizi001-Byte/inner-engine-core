@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-11-16T19:38:59.744254",
+  "title": "AI项目分析（10个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **dream-num/univer** [TypeScript]\n   Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI ag\n\n2. **ag-ui-protocol/ag-ui** [TypeScript]\n   AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.\n\n3. **google-labs-code/stitch-skills** [TypeScript]\n   A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with codin\n\n4. **backnotprop/plannotator** [TypeScript]\n   The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents \n\n5. **ChromeDevTools/chrome-devtools-mcp** [TypeScript]\n   Chrome DevTools for coding agents\n\n6. **alibaba/open-code-review** [Go]\n   Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-lev\n\n7. **Tencent/LoopForge** [Go]\n   Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local wo\n\n8. **ggml-org/ggml** [C]\n   Tensor library for machine learning\n\n9. **GoogleChrome/modern-web-guidance-src** [TypeScript]\n   Keep your coding agent up to date with the latest web best practices\n\n10. **NVIDIA/SkillEvaluator** [Python]\n   Multi-tier framework for evaluating AI agent skills with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live \n\nAI项目占比: 10/12 = 83.3%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "dream-num/univer",
+    "ag-ui-protocol/ag-ui",
+    "google-labs-code/stitch-skills",
+    "backnotprop/plannotator",
+    "ChromeDevTools/chrome-devtools-mcp",
+    "alibaba/open-code-review",
+    "Tencent/LoopForge",
+    "ggml-org/ggml",
+    "GoogleChrome/modern-web-guidance-src",
+    "NVIDIA/SkillEvaluator"
+  ]
+}

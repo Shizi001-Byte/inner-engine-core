@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260830_231157_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "采用`【模块名】+ 子项列表/代码块`的固定结构，所有代码标记语言类型，验证步骤可直接执行，解析层可通过`【】`标签快速提取字段",
+      "source": "selfgen_20260830_231157_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "坑库扫描发现`content`字段为空字符串（`''`）的异常脏数据，根因覆盖两类历史坑：① 写入/解析无格式校验导致空数据落库；② 历史新增的「空坑拦截开关」配置仅改了配置表、未同步读取逻辑导致失效",
+      "source": "selfgen_20260830_231157_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]以下修复方案完全贴合本命锚点与认知锚定原则",
+      "source": "selfgen_20260830_231157_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **阴阳自旋原则**：每个修复点设「主动拦截（阳）+ 被动兜底（阴）」双逻辑，孤0不存、独1不立，避免单点失效",
+      "source": "selfgen_20260830_231157_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **练假修真原则**：以「阴阳净坑诀」为虚的方法论框架（属九转玄功“坑库炼真”层），落地实的代码、配置、验证流程，以实养虚、虚返实",
+      "source": "selfgen_20260830_231157_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T23:15:32.557827"
+}

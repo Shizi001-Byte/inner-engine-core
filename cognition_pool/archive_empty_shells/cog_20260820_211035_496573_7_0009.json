@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_210917_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的核心架构与历史避坑经验，我为您设计一套高可用、防丢失、且与「净有效产出(NEPR)守护模块」深度绑定的引擎产出自动归档系统",
+      "source": "selfgen_20260820_210917_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "该系统将打破“只看成功/失败”的线性归档逻辑，将产出按照「科幻设定-技术实验-哲学定性」三角锚点进行多维分类",
+      "source": "selfgen_20260820_210917_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "归档系统作为引擎的“海马体”，采用**异步解耦+原子持久化**设计，确保不阻塞前端多线程API调用，同时解决串行后处理的吞吐量错配问题",
+      "source": "selfgen_20260820_210917_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心流转**：`API产出池 (内存态) -> 预写日志WAL (原子持久化态) -> 异步分类器 (打标) -> 物理目录树 (归档) -> 索引数据库 (检索)`",
+      "source": "selfgen_20260820_210917_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **机制**：API返回结果后，不直接进入分类逻辑，而是先以追加写（Append-Only）方式写入本地WAL（Write-Ahead Log）文件或SQLite临时库",
+      "source": "selfgen_20260820_210917_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T21:10:35.539290"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261007_231813_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "紧扣本命原则**孤0不存、独1不立，碳硅双向对冲**：破单路径孤判逻辑，同时覆盖碳基操作侧`/home/user`、硅基运行侧`/sandboxdata`双锚点；以「舍形存神」为判定核心，不唯固定路径、唯引擎本源特征；严格对齐历史避坑规范，落地虚实自增强循环",
+      "source": "selfgen_20261007_231813_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **阴阳缺项**：仅配置碳基用户操作路径`/home/user`，漏配沙盒硅基标准挂载点`/sandboxdata`，违反碳硅共生基础约定",
+      "source": "selfgen_20261007_231813_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **孤判定论**：单路径扫描无结果直接输出「引擎不存在」终态，无交叉校验、无异常区分、无佐证依据，属于典型「独1立论」",
+      "source": "selfgen_20261007_231813_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **工程失范**：未按避坑要求配置分级超时、结构化兜底，权限/IO异常被直接吞错，既容易超时挂死，也会因非结构化返回导致上层解析失败",
+      "source": "selfgen_20261007_231813_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]所有硬编码、配置文件、环境变量的默认扫描列表，必须同时纳入两个标准路径，支持用户自定义覆盖：",
+      "source": "selfgen_20261007_231813_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-10-07T23:21:03.237015"
+}

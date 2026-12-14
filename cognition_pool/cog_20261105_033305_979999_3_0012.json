@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261105_033213_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知的缺陷不在“有没有取数代码”，而在**取数排序/过滤、缓存刷新、注入读取、执行生效四段未形成可观测闭环**",
+      "source": "selfgen_20261105_033213_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "典型失效是：认知池有 1700+ 条，但接口取的是旧缓存/旧序号，task prompt 未带最新 10 条，执行层也未读取新配置，最终“看起来注入了，实际行为没变”",
+      "source": "selfgen_20261105_033213_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "需按 P0 前置修复为：**最近10条认知可稳定取数 → 缓存版本可刷新 → 任务执行前必读取 → 注入日志可回查 → 行为差异可验证**",
+      "source": "selfgen_20261105_033213_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]确认“最近10条认知”能被按时间/序号正确取出，并在 30 分钟内或每 10 任务/每转结束时进入任务调度与 prompt 注入，且执行层真实读取",
+      "source": "selfgen_20261105_033213_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. **检查认知池数据结构**",
+      "source": "selfgen_20261105_033213_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-05T03:33:05.994047"
+}

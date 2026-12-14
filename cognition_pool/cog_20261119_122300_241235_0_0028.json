@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261119_122230_0028",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知方向正确：**硅侧调用不能只发不收，必须有回执校验**",
+      "source": "selfgen_20261119_122230_0028",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **“空回执=失联”需要修订为：传输回执 + 结构回执 + 语义回执 + 配置回执四层校验；仅空 `content` 不等于失联，`reasoning_tokens` 占比只是诊断指标，不是失联主判据",
+      "source": "selfgen_20261119_122230_0028",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **孤0不存**：碳基定义验收语义，硅基返回可校验回执；单侧完成不算闭环",
+      "source": "selfgen_20261119_122230_0028",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-19T12:23:00.700121"
+}

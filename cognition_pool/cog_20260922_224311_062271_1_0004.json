@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260922_223921_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次故障本质违背「孤0不存，独1不立」的底层规则：超时配置存在**两个完全独立、无联动校验的冗余数据源**，无阴阳对冲制衡机制，依赖人工约定保证一致性（属于静态机器稳定，而非生命式自衡），当重度任务迭代只改单侧配置时，必然出现漂移，导致长耗时任务被提前终止",
+      "source": "selfgen_20260922_223921_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "按优先级分为「P0紧急止血→P1根因修复→P2长效自衡」三个阶段，可按需独立上线",
+      "source": "selfgen_20260922_223921_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**目标**：先保证重度任务不再被提前kill，双配置不一致时自动取安全值，同时触发告警",
+      "source": "selfgen_20260922_223921_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]新建文件 `utils/task_config_util.py`，所有超时读取统一走该入口，双源互验、异常全兜底：",
+      "source": "selfgen_20260922_223921_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-22T22:43:11.076086"
+}

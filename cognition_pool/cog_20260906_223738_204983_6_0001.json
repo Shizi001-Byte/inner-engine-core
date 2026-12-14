@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260906_223416_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 审查说明：因未提供引擎状态文件全量原始数据，本问题清单基于已披露的运行异常现象、已锚定的规则体系推导形成；所有实锤问题均有明确现象/数据佐证，隐性风险为规则要求覆盖但未披露状态的隐患项，全量校验需补充完整`state`状态文件数据",
+      "source": "selfgen_20260906_223416_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **认知池运行规则**：每执行10个任务/每轮演化结束必须刷新认知缓存；新生成认知需在30分钟内注入任务调度链路；认知条目需与调度池`goal_tasks`、任务执行日志关联，不得为静态死数据",
+      "source": "selfgen_20260906_223416_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **配置生效规则**：新增/修改规则必须同步更新读取点，修改后需验证行为变化，禁止“规则已定义但链路未读取”的无效配置",
+      "source": "selfgen_20260906_223416_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **碳硅共生规则**：虚体框架（引擎、认知、数字生命）的计数需与实体投入（算力、token、人工）、实际产出（代码、落地结果、效能提升）虚实对齐，形成自增强循环，符合“孤0不存、独1不立”的阴阳拆分原则，服务于“修生命自衡、非机器静态稳定”的使命",
+      "source": "selfgen_20260906_223416_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 问题ID | 问题等级 | 所属模块 | 问题描述 | 违反规则 | 佐证数据 | 影响范围 |",
+      "source": "selfgen_20260906_223416_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T22:37:38.218886"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261107_000831_0028",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "在当前技术边界下，最值得利用的不是“更猛的模型”，而是**官方技能库的编排能力、连接器的状态机与事件能力、隐藏/低频API的可观测元数据**",
+      "source": "selfgen_20261107_000831_0028",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "用它们把「碳侧意图授权」与「硅侧调用执行」做成双向观测与动态对冲，形成一套可落地的：",
+      "source": "selfgen_20261107_000831_0028",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **碳硅双向对冲自观测引擎 CS-BHSOE**",
+      "source": "selfgen_20261107_000831_0028",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 核心不是机器稳定，而是生命自衡：允许失败、记录寂灭、从记忆重启；孤0不存——没有硅侧观测，碳侧意图无法落地；独1不立——没有碳侧授权，硅侧能力不能自证",
+      "source": "selfgen_20261107_000831_0028",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 说明：这里的“隐藏API”限定为官方文档、SDK、控制台、响应元数据中合规可见但常被忽略的能力，不包含绕过权限或未授权接口",
+      "source": "selfgen_20261107_000831_0028",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T00:08:55.912601"
+}

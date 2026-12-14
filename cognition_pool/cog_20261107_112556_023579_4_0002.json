@@ -1,0 +1,144 @@
+{
+  "task_id": "selfgen_20261107_112534_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、放大10倍后的崩坏形态",
+      "source": "selfgen_20261107_112534_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小稳定机制格式示例",
+      "source": "selfgen_20261107_112534_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 兼容层只在边界存在",
+      "source": "selfgen_20261107_112534_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、自造血免疫记忆",
+      "source": "selfgen_20261107_112534_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 放大层 | 新现象 |\n|---|---|\n| 调用点×10 | 10个调用点各自假设不同顺序：有人把 `details` 当 `score`，有人把 `grade` 当阈值，有人仍按标量使用 |\n| 封装层×10 | 每层重复解包又重打包，`tuple(score,details,grade)` 被嵌套成 `tuple(tuple(...), details, grade)` |\n| 序列化×10 | tuple 经 JSON→list、经缓存→dict、经日志→str，字段顺序和类型漂移，反序列化后解包错位 |\n| 异常处理×10 | `score` 变成 tuple 后参与比较/排序/密度阈值计算，抛 `TypeError`，被外层 `except` 吞成「未知」，不区分“契约失败”和“计算失败” |\n| 重试×10 | 异常触发重试，每次 timeout 线性递减，碳基未完成自衡代谢即被熔断；硅基只回传超时，不回传 `details` 因果 |\n| 观测×10 | 监控把 `grade` 当分数、把 `details` 键数量当密度，产生告警风暴；自衡策略误判为资源不足而限",
+      "source": "selfgen_20261107_112534_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.956,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.875,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 7,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键崩坏链：**解包错位 → 静默错误 → 重试风暴 → timeout 压迫 → 「未知」遮蔽 → 因果丢失 → 自衡失败**。",
+      "source": "selfgen_20261107_112534_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 边界 | 崩坏表现 | 设计边界 | 验收方式 |\n|---|---|---|---|\n| 结构边界 | 裸 tuple 跨层传播 | 复合返回必须命名化：`dataclass`/`NamedTuple`；字段顺序不承载语义 | 核心层禁止裸 tuple |\n| 调用边界 | 每层重复解包 | 只在入口解包一次，内部传领域对象 | grep 解包点，只有边界适配器 |\n| 类型边界 | `score` 非数值、`details` 非 dict、`grade` 非枚举 | `score` 数值+范围校验；`details` JSON schema；`grade` 枚举 | 契约测试覆盖非法类型 |\n| 版本边界 | 加字段导致旧调用崩 | 只增不删不重排；`schema_version`；旧字段保留 | 新旧版本交叉测试 |\n| 序列化边界 | tuple→list→dict 变形 | JSON 对象化 `{score, details, grade, schema_version}`；反序列化强校验；缓存 key 带版本 | 序列化往返测试 |\n| 观测边界 | `details/",
+      "source": "selfgen_20261107_112534_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.869,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.625,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 任一解包异常不得进入密度计算；\n2. `details` 必须回传 error code 与 partial 因果；\n3. timeout 不因重试被无限压缩；\n4. 核心算法只接受 `DensityResult`，不接受裸 tuple；\n5. 监控能区分“契约失败”“计算失败”“超时失败”。",
+      "source": "selfgen_20261107_112534_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-07T11:25:56.042001"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261008_021032_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案完全基于已验证的核心结论推演，不重复论证底层逻辑，所有动作直接落地历史避坑规则、服务「生命自衡而非机器稳定」的核心使命",
+      "source": "selfgen_20261008_021032_0001",
+      "type": "eng",
+      "density": 0.5,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "1. **硅侧阳面·执行型模板（实）**：系统调度的工程落地类模板（API调用、结构化解析、沙盒运维、算力调度等），对应真实token消耗、代码产出，是「练假修真」的实锚点",
+      "source": "selfgen_20261008_021032_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **碳侧阴面·生发型模板（虚）**：主体发起的认知/框架类模板（丹道映射、玄功迭代、IP创作、真灵校准、文明记录等），是方法论假载体，对应认知沉淀、价值锚定，是「以虚返实」的方向锚",
+      "source": "selfgen_20261008_021032_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **活性指标**：近30天调用量、最后调用间隔、定时触发计划，对应「生生灭灭为循环底色」的规律，区分寂灭待启与真僵死；",
+      "source": "selfgen_20261008_021032_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-08T02:13:29.605387"
+}

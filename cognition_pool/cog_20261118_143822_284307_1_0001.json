@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20261118_143801_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]缺少状态文件，不能确认任何实际数值矛盾；已确认 P0 阻塞 3 项，高概率待核验项 9 项",
+      "source": "selfgen_20261118_143801_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "不能确认九维计数、任务完成数、认知数当前是否存在实际矛盾；只能输出“已确认阻塞问题 + 基于坑库的高概率问题清单 + 核验规则”",
+      "source": "selfgen_20261118_143801_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-18T14:38:22.305544"
+}

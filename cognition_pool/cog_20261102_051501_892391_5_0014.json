@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261102_051435_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以【本命锚点】校准：孤0不存，独1不立",
+      "source": "selfgen_20261102_051435_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "该待验证认知不能直接判真；先降维成“可观测握手”，再修复公式",
+      "source": "selfgen_20261102_051435_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "练假修真：公式是假，配置指纹、回执、超时、认知注入与人工确认才是真",
+      "source": "selfgen_20261102_051435_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**待验证认知状态：PARTIAL / BLOCKED_PARTIAL",
+      "source": "selfgen_20261102_051435_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "` 处截断，`M` 及 `C/S/G/H` 未定义，公式当前不可直接验证",
+      "source": "selfgen_20261102_051435_0014",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T05:15:01.906888"
+}

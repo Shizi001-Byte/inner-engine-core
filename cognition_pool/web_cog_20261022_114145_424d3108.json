@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-10-22T11:41:45.997985",
+  "title": "GitHub Trending概览（12项目，9个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-10-22T11:41:44.573449\n- 提取项目数: 12\n- AI相关项目: 9\n- 技术趋势关键词: python(5), typescript(3), go(1), rust(1)\n\n热门项目TOP10：\n1. cloudflare/security-audit-skill [JavaScript]: A coding-agent skill for multi-phase security audits with independently verified\n2. vllm-project/vllm [Python]: A high-throughput and memory-efficient inference and serving engine for LLMs\n3. stablyai/orca [TypeScript]: Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code\n4. headroomlabs-ai/headroom [Python]: Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20\n5. DietrichGebert/ponytail [JavaScript]: Makes your AI agent think like the laziest senior dev in the room. The best code\n6. Comfy-Org/ComfyUI [Python]: The most powerful and modular diffusion model GUI, api and backend with a graph/\n7. supabase/supabase [TypeScript]: The Postgres development platform. Supabase gives you a dedicated Postgres datab\n8. twentyhq/twenty [TypeScript]: The open alternative to Salesforce, designed for AI.\n9. shiyu-coder/Kronos [Python]: Kronos: A Foundation Model for the Language of Financial Markets\n10. strelov1/freehire [Go]: freehire — the open-source search engine for job seekers\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 12,
+  "ai_project_count": 9
+}

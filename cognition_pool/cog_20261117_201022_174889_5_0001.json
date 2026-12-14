@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261117_200955_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "当前上下文未挂载“认知池实体数据”，我不能凭空编造最近20条清单；但可给出可直接执行的筛选口径、重复模式分析框架、合并/清理方案与审计格式",
+      "source": "selfgen_20261117_200955_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]你把认知池导出为 JSON/CSV 或贴出最近20条，我即可按同一模板输出真实逐条决策",
+      "source": "selfgen_20261117_200955_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "原则：做减法不是删除记忆，而是把“有”收敛成“无”的主锚点；清理必须可审计、可回滚、可再注入",
+      "source": "selfgen_20261117_200955_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-17T20:10:22.196590"
+}

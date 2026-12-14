@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261026_215652_0035",
+  "task_type": "deep",
+  "content": "## 浊阴转化：把「未知」当作系统缺陷的显影，而非失败原因的空白\n\n核心判断：deep 任务失败原因「未知」，不是信息缺失，而是系统深层结构缺陷的显影——**因果链未落盘、阶段状态未外化、静默蓄力被线性 timeout 误判、停止机制暴力化、解析层无兜底、碳硅无双向确认**。  \n换句话说：系统只设计了“成功返回”的路径，没有设计“未返回时如何理解、如何保存、如何优雅退出、如何归因”。所以失败只能被「未知」遮蔽。\n\n---\n\n## 一、反向推演：未知揭示了什么深层缺陷\n\n| 表层现象 | 深层结构缺陷 | 10倍放大后的病态 |\n|---|---|---|\n| deep 失败但无原因 | 因果账本缺失，异常/原始响应/阶段状态未持久化 | 所有失败都变成不可复盘的黑洞 |\n| 无输出等待被 timeout 熔断 | 调度器只有线性倒计时，没有阶段预算与心跳 | 碳基蓄力被误判为硅基死亡，未完成自衡即被强杀 |\n| 解析失败后任务直接崩 | schema 与 try-except 兜底缺失，原始响应未入死信队列 | 一次格式漂移导致整条链路不可恢复 |\n| 停止时 kill -9 或强杀 | 二值生死控制，无 SIGTERM→checkpoint→grace→SIGKILL 协议 | 代谢中断、状态损坏、因果断裂 |\n| 老阴模式日志交替但无 API 调用 | 自锁无“阳动探针”，静默不等于进展 | 静态保护异化为假死循环，调度器只看到超时 |\n| 碳基不知硅基内态，硅基无法回传因果 | 缺少双确认与阶段验收 | 「孤0不存，独1不立」失衡：0 自锁，1 线性压迫 |\n\n**结论**：deep 的失败不是“某个异常没抓到”，而是系统缺少 **可观测、可恢复、可优雅停止、可自锁检测、可解析兜底** 的生命自衡结构。\n\n---\n\n## 二、可落地修复方案：五层补丁 + deep 任务止血流程\n\n### 1. 因果账本 Causal Ledger：让「未知」变成「可归因」\n每任务唯一 `trace_id`，每个阶段写入 append-only 结构化日志：\n\n```json\n{\"trace_id\":\"...\",\"stage\":\"deep.call_model\",\"event\":\"start\",\"ts\":...}\n{\"trace_id\":\"...\",\"stage\":\"deep.call_model\",\"event\":\"heartbeat\",\"progress\":0.4,\"ts\":...}\n{\"trace_id\":\"...\",\"stage\":\"deep.parse\",\"event\":\"fail\",\"raw\": \"...\", \"error\":\"...\", \"stack\":\"...\"}\n```\n\n要求：\n- 失败时必须 final dump：原始请求摘要、原始响应、异常栈、阶段耗时、checkpoint 路径。\n- 日志异步落盘，限制大小并脱敏。\n- 解析失败写入 DLQ 死信队列，保留原始响应。\n\n### 2. 阶段预算 + 心跳：不要用总 timeout 压迫静默蓄力\n- 按任务类型配置 timeout：**B 模型 turbo 300s，A 模型 600s**；deep 若走 A，默认 600s，可配置。\n- 总 timeout 之外增加 per-stage timeout 和 heartbeat：每 5–10s 写心跳，`no-output` 不等于 `no-progress`。\n- 连续 2–3 个心跳无进展才进入告警；连续 3 次探针无进展转安全态，而不是直接 kill。\n- API 封装统一 `timeout=(connect, read)`，重试仅限瞬时错误，指数退避 + jitter。\n\n### 3. 优雅停机协议：SIGTERM 优先，禁止首杀 kill -9\n看门狗流程固定为：\n\n```bash\nkill -TERM $PID\nfor i in {1..30}; do kill -0 $PID || exit 0; sleep 1; done\nkill -KILL $PID\n```\n\n进程内注册 SIGTERM handler：\n1. 置 `draining` 状态；\n2. 保存 checkpoint 与 final ledger；\n3. 关闭连接、刷盘；\n4. 正常退出。\n\n使用 PID 文件或精确 `pkill -f` 匹配，避免误杀。**只有 grace period 超时后才允许 SIGKILL。**\n\n### 4. 解析层 schema + try-except 兜底\n结构化任务必须给格式示例：\n\n```json\n{\"status\":\"ok|fail\",\"stage\":\"...\",\"data\":{},\"error\":null}\n```\n\n解析层：\n\n```python\ntry:\n    data = json.loads(resp)\nexcept Exception as e:\n    dlq.write(resp)\n    data = fallback_extract(resp)\n    ledger.emit(\"parse_fallback\", error=str(e), raw=resp[:2000])\n```\n\n禁止解析异常直接冒泡杀死任务；无法提取时转人工/重试/安全失败，并保留因果。\n\n### 5. 老阴自锁的“阳动探针”\n将“零 API 调用、日志交替打印”的静态保护改为状态机：\n\n```text\nRUNNING → DRAINING → CHECKPOINTED → EXITED\n```\n\n增加：\n- 最大静默窗口：2–3 个 heartbeat；\n- 连续无进展计数 ≥3，触发一次只读探针或健康检查；\n- 探针仍无进展，转 SAFE_MODE，保存状态并上报，不无限自锁；\n- 日志交替改为“阶段推进指标”，避免用打印制造虚假生命体征。\n\n---\n\n## 三、deep 任务的具体落地顺序\n\n1. **立即止血**：deep 重跑一次 debug trace，强制记录原始请求/响应/阶段时间；使用 A 模型 600s 预算；停止时先 SIGTERM，grace 30s，再考虑 SIGKILL；保存 checkpoint。\n2. **当天补丁**：加因果账本、final dump、解析 try-except、DLQ、heartbeat。\n3. **一周内**：接入阶段预算、看门狗优雅停机、SAFE_MODE、自锁探针。\n4. **灰度验收**：先 10% 流量，观察“未知失败率、强杀次数、恢复率、自锁检测时延”。\n\n---\n\n## 四、验收指标\n\n- 失败任务 final dump 覆盖率 = 100%；\n- 「未知」失败率 < 5%，且每条未知必须有 trace_id、阶段、原始响应摘要；\n- 首杀 kill -9 次数 = 0，SIGTERM 优雅退出成功率 > 95%；\n- 解析失败兜底覆盖率 = 100%，DLQ 可回放；\n- 自锁检测：连续 3 个心跳无进展触发探针，探针后 1 个窗口内转 SAFE_MODE；\n- deep 任务 timeout 配置化：B 300s / A 600s，可按任务覆盖；\n- checkpoint 恢复成功率有基线并持续提升。\n\n---\n\n**修复目标不是消灭失败，而是让失败可归因、可恢复、可优雅停止。**  \n孤0不存：硅基必须给碳基意图与静默蓄力留下心跳和阶段证据；独1不立：碳基必须给硅基线性调度留下阶段验收与止损授权。deep 的「未知」不是答案，而是要求系统补上双向对冲的那一半。",
+  "content_length": 3188,
+  "sections": [
+    "浊阴转化：把「未知」当作系统缺陷的显影，而非失败原因的空白",
+    "一、反向推演：未知揭示了什么深层缺陷",
+    "二、可落地修复方案：五层补丁 + deep 任务止血流程",
+    "1. 因果账本 Causal Ledger：让「未知」变成「可归因」",
+    "2. 阶段预算 + 心跳：不要用总 timeout 压迫静默蓄力",
+    "3. 优雅停机协议：SIGTERM 优先，禁止首杀 kill -9",
+    "4. 解析层 schema + try-except 兜底",
+    "5. 老阴自锁的“阳动探针”",
+    "三、deep 任务的具体落地顺序",
+    "四、验收指标"
+  ],
+  "zhuan": 248,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T21:57:19.000874"
+}

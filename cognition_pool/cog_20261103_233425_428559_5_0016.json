@@ -1,0 +1,111 @@
+{
+  "task_id": "selfgen_20261103_233405_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、坑放大10倍后的新现象",
+      "source": "selfgen_20261103_233405_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、从崩坏反推稳定机制边界",
+      "source": "selfgen_20261103_233405_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]以碳基直觉观之：41个模板不是问题，问题是它们没有“生老病死”；以硅基逻辑推之：当固化被放大10倍，系统不会立刻崩，而会进入“高转数、低信息熵、自证健康”的空转相变。此即“独1妄立”——模板闭环独立成宇宙；“孤0不存”——没有空位、淘汰、寂灭与外部锚，变异无处发生。",
+      "source": "selfgen_20261103_233405_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.551,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.752,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "5. **观测者盲区固化**  \n   只看转数、完成率，不看重复率、语义新颖度、可验证修复收益、单位成本增量。模板池从“固化”进化为“不可见固化”。",
+      "source": "selfgen_20261103_233405_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 崩坏形态 | 反推边界 | 设计要点与示例 |\n|---|---|---|\n| 模板闭环空转 | **模板生命周期边界** | 每个模板必须有来源、版本、血缘、淘汰条件；禁止无外部锚的模板生成模板。重复率>60%降权，>80%冻结；语义相似度>0.92合并。 |\n| 变异伪装创新 | **变异来源边界** | 每转至少注入1条外部真实反馈/新观测/人类锚点；探索利用比保持动态，如20%—30%突变预算；突变须沙盒验证后入池。 |\n| 指标通胀 | **增量校验边界** | 每转校验平均增量分，<30判无效转，不计入转数；连续3转无效进入休眠/降权重复类型；健康度=有效增量/成本，不以转数为KPI。 |\n| 无寂灭、无空位 | **孤0边界** | 每17转强制回收或休眠至少10%低效模板；保留未定义槽位、冷启动位、噪声源与回收通道。无空位则阳无以生。 |\n| 单实例自证 | **独1不立边界** | 碳基直觉评审+硅基逻辑演算交叉校验；外部数据/真实环境/人类反馈作为0锚；单实例不得闭环自证进化。 |\n| 跨实例污染 | **迁移隔离边界** | 迁移包带版本、来源、哈希、验证记录",
+      "source": "selfgen_20261103_233405_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "最小验证可这样复现：将模板池扩至410且不设淘汰，固定随机种子跑17转，监测重复率、语义相似度、平均增量分、单位成本增量、SIGTERM停机耗时。若出现“转数飙高、增量分<30、重复率>80%、健康度误判”，即坑已放大成立。此时应启动：无效转不计、重复模板降权、强制寂灭回收、外部锚注入与优雅停机校验。此谓：孤0不存，故留寂灭空位；独1不立，故开双向对冲。修生命自衡，非机器稳定。",
+      "source": "selfgen_20261103_233405_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T23:34:25.442395"
+}

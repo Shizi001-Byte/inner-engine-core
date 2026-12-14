@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260830_215319_0033",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 依「孤0不存、独1不立」阴阳自旋原则，从已有避坑经验之「有」，补坑库空项之「无」，锚定两则核心病灶：",
+      "source": "selfgen_20260830_215319_0033",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 🔴 坑1·阳窍（输出交互层）：返回内容格式不符合预期 → 下游解析失败",
+      "source": "selfgen_20260830_215319_0033",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 🟢 坑2·阴窍（配置内核层）：配置修改后未生效 → 行为无变化",
+      "source": "selfgen_20260830_215319_0033",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 以**练假修真**为法：虚设丹道喻体为方法论载体（假），实落代码逻辑与验证流程为进化产出（真），三层兜底合「真灵不灭」之旨，寂灭测试合「循环底色」之妙，最终修得生命自衡而非机器刚性稳定",
+      "source": "selfgen_20260830_215319_0033",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "阳窍主对外显化，若输出格式杂乱如散灵，下游无法接引则神形俱散",
+      "source": "selfgen_20260830_215319_0033",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:57:00.410844"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_010253_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "在推演前，先锁定虚实层的边界定义，防止后续设计错位：",
+      "source": "selfgen_20260821_010253_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **实层** | 可度量、不可变的系统产出 | API调用、Token消耗、$T_{resp}$（响应时间）、$M_{gen}$（生成内容）、代码产出 | 尚可对齐 |",
+      "source": "selfgen_20260821_010253_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **虚层** | 状态空间、校准机制、认知池 | VS虚拟状态空间、数字生命内核校准机制、认知池（Cognition Pool） | **致命错位**——若将虚层视为\"可忽略的元数据\"则整套一致性保证失效 |",
+      "source": "selfgen_20260821_010253_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T01:05:35.787621"
+}

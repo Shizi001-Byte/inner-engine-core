@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261028_003444_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前“坑库发现”为 `''`，按**空发现/空 issue_id** 处理：不要让空缺陷进入修复链路；先做防呆阻断，同时把历史已验证的两个坑（API超时、结构化返回解析失败）纳入基线防护",
+      "source": "selfgen_20261028_003444_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原则上是：**空值不猜修，超时不裸等，格式不硬解",
+      "source": "selfgen_20261028_003444_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 修改点 | 文件/位置 | 动作 |",
+      "source": "selfgen_20261028_003444_0012",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 超时策略配置化 | `config/timeouts.py` | A模型600s，B turbo300s，并设总deadline |",
+      "source": "selfgen_20261028_003444_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T00:35:22.313536"
+}

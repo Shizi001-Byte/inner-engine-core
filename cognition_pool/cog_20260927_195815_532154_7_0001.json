@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260927_195457_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "本方案严格基于已锚定的核心认知、历史踩坑规则推演，未重复论证底层结论；结构化设计兼容解析兜底、超时配置要求",
+      "source": "selfgen_20260927_195457_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "统一按「有无复用性、是否为核心锚点投影、调用密度」三维判定：",
+      "source": "selfgen_20260927_195457_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 密级C级：非核心锚定认知、无跨场景复用性、仅单次任务触发的碎片化感知/临时报错/未验证猜想",
+      "source": "selfgen_20260927_195457_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 低密度：30天内调用次数=0、关联任务数≤1、无上下游认知链路、与已锚定核心结论重合度≥60%",
+      "source": "selfgen_20260927_195457_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-27T19:58:15.548706"
+}

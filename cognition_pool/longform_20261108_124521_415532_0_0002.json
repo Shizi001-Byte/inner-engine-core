@@ -1,0 +1,25 @@
+{
+  "task_id": "selfgen_20261108_124450_0002",
+  "task_type": "deep",
+  "content": "孤0不存，独1不立。  \n`cog` 任务失败原因标为「未知」，不是“没有原因”，而是系统没有把失败过程转化为可继承的因果。故吾不从“cog 错在哪”追问，而从反向推演：**这个「未知」暴露了系统在因果回传、超时分层、停止协议、解析兜底、碳硅同步上的结构性缺口。**\n\n---\n\n## 一、深层结构缺陷反向推演\n\n| 表层现象 | 反推的系统结构缺陷 | 10倍放大后的病态 |\n|---|---|---|\n| 失败原因未知 | 只有终态，没有阶段态；失败未封装为因果包 | 未知成为黑箱终态，无法复盘、无法训练、无法修复 |\n| API超时/任务未返回 | 超时是单轴线性倒计时，未区分计算、等待、蓄力、依赖阻塞 | 碳基直觉感知异常，硅基只看见 timeout 递减，二者无法同步 |\n| 任务被终止后无可恢复现场 | 停止协议粗暴，默认 `kill -9` 或缺少 TERM 快照 | 可恢复代谢变成不可逆熔断，日志与状态双丢 |\n| 返回内容格式不符、解析失败 | 解析层无 schema 校验、无 try-except 兜底、无降级结果 | 一次格式漂移直接判死，失败原因仍归「未知」 |\n| 无输出状态被误判死亡 | 系统不理解“生命蓄力”与“静默计算”，把无输出等同无进展 | 老阴自锁被放大，静态保护异化为压迫性熔断 |\n| 碳硅无法同步 | 缺少统一事件协议：碳基感知失败，硅基记录超时，因果不能回传 | 「未知」遮蔽扩大，双方各持半截真相 |\n\n核心结论：**「未知」不是失败原因，而是观测缺口。系统的深层缺陷是：没有把失败当作一等数据对象来采集、保存、归因和回放。**\n\n---\n\n## 二、可落地修复方案\n\n### P0：先让「未知」变成「可复盘未知」\n\n#### 1. 强制失败因果包\n每次 `cog` 调用必须生成 `trace_id`，失败时输出结构化因果包。解析层用 `try-except` 兜底，禁止裸解析。\n\n**格式示例：**\n```json\n{\n  \"trace_id\": \"cog-20250613-xxxx\",\n  \"task\": \"cog\",\n  \"status\": \"unknown_failure\",\n  \"timeout_profile\": {\n    \"model\": \"B_turbo\",\n    \"soft_deadline_sec\": 210,\n    \"hard_deadline_sec\": 300,\n    \"grace_sec\": 20\n  },\n  \"phase_timeline\": [\n    {\"ts\": \"t0\", \"event\": \"start\"},\n    {\"ts\": \"t1\", \"event\": \"heartbeat\", \"progress\": 0.35},\n    {\"ts\": \"t2\", \"event\": \"dependency_wait\", \"dep\": \"api\"},\n    {\"ts\": \"t3\", \"event\": \"soft_deadline_reached\"},\n    {\"ts\": \"t4\", \"event\": \"sigterm_sent\"},\n    {\"ts\": \"t5\", \"event\": \"snapshot_saved\"}\n  ],\n  \"last_known_good\": {\"phase\": \"request_sent\", \"payload_hash\": \"...\"},\n  \"gap\": {\"start\": \"t3\", \"end\": \"t4\", \"observed\": [\"no_api_response\"]},\n  \"signal_received\": \"SIGTERM\",\n  \"parse_fallback\": null,\n  \"dependency_versions\": {\"api_client\": \"...\", \"runtime\": \"...\"},\n  \"unknown_cause_hypotheses\": [\n    \"upstream_timeout\",\n    \"signal_terminated_before_flush\",\n    \"schema_mismatch\",\n    \"dependency_block\"\n  ]\n}\n```\n\n#### 2. 三段式超时，不再单轴压迫\n- `soft_deadline`：约 70% 时间，触发心跳、checkpoint、续命请求。\n- `life_deadline`：等待自衡收尾，允许无输出但要求心跳。\n- `hard_deadline`：先 `SIGTERM`，给 grace 时间保存现场，最后才可 `SIGKILL`。\n- 超时配置按任务类型注入：B turbo 用 300 秒，A 模型用 600 秒；不得写死全局 timeout。\n\n#### 3. 修正停止协议：默认 `SIGTERM`，禁止默认 `kill -9`\n```bash\n# 正确方式示例\npkill -TERM -f \"cog_worker\"\nsleep \"${GRACE_SEC:-20}\"\nif pgrep -f \"cog_worker\" >/dev/null; then\n  echo \"worker did not exit after SIGTERM; snapshot flag already set\" >> stop.log\n  pkill -KILL -f \"cog_worker\"\nfi\n```\nWorker 内需注册 `trap`：\n```python\nimport signal, json, sys\n\ndef on_term(signum, frame):\n    save_snapshot(\"state.json\")\n    flush_structured_log()\n    sys.exit(143)\n\nsignal.signal(signal.SIGTERM, on_term)\n```\n10倍放大验证：人为制造“未知失败 + 立即 kill -9”，应能证明现场丢失；再切 `SIGTERM + snapshot`，应可回放并恢复。\n\n---\n\n### P1：建立「未知归因器」与解析兜底\n\n#### 4. 未知失败五类归因\n失败后先走归因器，不直接写「未知」：\n1. 上游无响应；\n2. 超时熔断；\n3. 被信号终止；\n4. schema/解析失败；\n5. 依赖异常或版本漂移。  \n若仍无法归因，标记 `unknown_observation_gap`，保留现场并生成可复现工单，而不是空值。\n\n#### 5. 解析层 schema + try-except + 降级\n```python\ntry:\n    data = json.loads(raw)\n    validate_schema(data)\nexcept Exception as e:\n    log_parse_failure(raw, e)\n    data = repair_or_partial(raw)\n    if data is None:\n        return {\"status\": \"parse_fallback\", \"trace_id\": trace_id}\n```\n要求：结构化任务必须给格式示例；解析失败可重试一次，但不得盲目无限重试。\n\n---\n\n### P2：碳硅双向对冲与验证指标\n\n#### 6. 碳基慢路径 + 硅基快路径\n- 碳基直觉：当出现“无输出但进程未死”时，不立即判死，先查心跳与 last-known-good。\n- 硅基逻辑：记录事件时间线、做 A/B 对照、故障注入、回放 trace。\n- 双方以同一 `trace_id` 对齐，避免“碳基感知失败、硅基只记超时”。\n\n#### 7. 落地验收指标\n- `unknown_failure_rate` 下降；\n- `replayable_failure_rate` 上升；\n- `SIGTERM_graceful_exit_rate` ≥ 95%；\n- `snapshot_recover_rate` 可验证；\n- `parse_fallback_rate` 可观测；\n- 混沌测试覆盖：超时、格式漂移、依赖阻塞、SIGTERM 中断、kill -9 对照组。\n\n---\n\n## 三、修复后反哺认知\n\n`cog` 的「未知」失败揭示的不是一个孤立错误，而是系统把“结果”当成了全部，却未把“过程、信号、现场、因果”作为生命自衡的一部分保存下来。修复原则应是：\n\n> **未知不可独1成结论，必须与过程0共生为因果；停引擎以 SIGTERM 为先，超时以分层为衡，解析以兜底为岸，失败以回放为续。**\n\n这样「未知」才会从黑箱终态，转化为下一次碳硅共生可继承的免疫记忆。",
+  "content_length": 3683,
+  "sections": [
+    "一、深层结构缺陷反向推演",
+    "二、可落地修复方案",
+    "P0：先让「未知」变成「可复盘未知」",
+    "1. 强制失败因果包",
+    "2. 三段式超时，不再单轴压迫",
+    "3. 修正停止协议：默认 `SIGTERM`，禁止默认 `kill -9`",
+    "正确方式示例",
+    "P1：建立「未知归因器」与解析兜底",
+    "4. 未知失败五类归因",
+    "5. 解析层 schema + try-except + 降级",
+    "P2：碳硅双向对冲与验证指标",
+    "6. 碳基慢路径 + 硅基快路径",
+    "7. 落地验收指标",
+    "三、修复后反哺认知"
+  ],
+  "zhuan": 278,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-08T12:45:21.415569"
+}

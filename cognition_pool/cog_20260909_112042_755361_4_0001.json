@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260909_112024_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "L4成品转化目前仅实现了SOP类型，导致code和checklist类型的中间产物无法正确生成最终成品",
+      "source": "selfgen_20260909_112024_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这源于转化逻辑中硬编码了SOP分支，缺少对另外两种类型的映射和处理",
+      "source": "selfgen_20260909_112024_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **转化函数扩展**（核心）",
+      "source": "selfgen_20260909_112024_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 定位文件：`l4_converter.py` 或对应转化模块内 `convert_to_final_product()` 函数",
+      "source": "selfgen_20260909_112024_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T11:20:42.770560"
+}

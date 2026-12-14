@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261026_214250_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]针对“坑库发现 `''`”（空发现/空字符串）不能做定向修复，应改为：**空发现不触发定向修复，走默认防御 + 自动补录坑库**；同时修掉一个高风险点——**空 pattern 用 `in` 匹配会误命中所有输入**",
+      "source": "selfgen_20261026_214250_0017",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 空 `finding`：返回 `NoPitFinding(reason=\"empty\")`，不执行坑库定向修复，但任务仍走默认防御，并记录指标 `pit_empty_finding_total`",
+      "source": "selfgen_20261026_214250_0017",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 已知坑仍按历史经验兜底：B turbo 超时 300s，A 模型 600s；结构化解析必须加 schema 校验和 `try-except` 兜底",
+      "source": "selfgen_20261026_214250_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T21:43:18.533373"
+}

@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-09-06T02:52:45.159601",
+  "title": "GitHub Trending概览（16项目，11个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-09-06T02:52:44.391825\n- 提取项目数: 16\n- AI相关项目: 11\n- 技术趋势关键词: typescript(5), python(4)\n\n热门项目TOP10：\n1. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n2. affaan-m/ECC [JavaScript]: The agent harness performance optimization system. Skills, instincts, memory, se\n3. DietrichGebert/ponytail [JavaScript]: Makes your AI agent think like the laziest senior dev in the room. The best code\n4. NousResearch/hermes-agent [Python]: The agent that grows with you\n5. fmtlib/fmt [C]: A modern formatting library\n6. anthropics/skills [Python]: Public repository for Agent Skills\n7. cathrynlavery/diagram-design [HTML]: 38 editorial diagram types for Claude Code, Codex, and Pi. Self-contained HTML +\n8. anomalyco/opencode [TypeScript]: The open source coding agent.\n9. ruvnet/ruflo [TypeScript]: 🌊 The original agent meta-harness. Deploy intelligent multi-player swarms, coord\n10. humanlayer/skills [TypeScript]\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 16,
+  "ai_project_count": 11
+}

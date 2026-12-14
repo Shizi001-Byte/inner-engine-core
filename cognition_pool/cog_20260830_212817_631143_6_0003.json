@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260830_212216_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- 破「独1不立」：打破引擎单方面写state的垄断，新增**版本仲裁层（0）** 与写操作（1）配对",
+      "source": "selfgen_20260830_212216_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 合「阴阳自旋」：引擎写（阳）与外部修改（阴）通过版本号协商，谁新听谁，循环演化",
+      "source": "selfgen_20260830_212216_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 符「练假修真」：以丹道「丹核/封篆/改命符」为虚构框架（假），落地文件锁/原子写/降级逻辑（真）",
+      "source": "selfgen_20260830_212216_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 守「避坑原则」：结构化输出+全链路try-except兜底，明确所有读取点修改要求+可执行验证步骤",
+      "source": "selfgen_20260830_212216_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:28:17.657497"
+}

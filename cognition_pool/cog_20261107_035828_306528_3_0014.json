@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261107_035803_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向正确，但**不足以直接判定为“已验证”**",
+      "source": "selfgen_20261107_035803_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "它只覆盖了“入口统一”和“禁用 SDK 内部重试”，存在以下缺陷：",
+      "source": "selfgen_20261107_035803_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **“统一入口”不等于配置生效**：仍可能出现脚本、测试、异步任务绕过 `invoke_model()` 直连 SDK",
+      "source": "selfgen_20261107_035803_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **“禁止散落默认 timeout”缺少配置源**：没有定义模型注册表、A/B/pro/turbo/light 的超时矩阵，容易再次硬编码",
+      "source": "selfgen_20261107_035803_0014",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "3. **“禁用 SDK 内部重试或统”语义截断**：必须补全为“禁用 SDK 内部重试，统一外层重试/熔断/幂等策略”",
+      "source": "selfgen_20261107_035803_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T03:58:28.321349"
+}

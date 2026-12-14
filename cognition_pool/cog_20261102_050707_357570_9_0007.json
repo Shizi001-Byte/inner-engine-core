@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261102_050649_0007",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**质检对象**：引擎最近10转认知产出",
+      "source": "selfgen_20261102_050649_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**数据说明**：本次未注入最近10转原始 state / goal_tasks / 执行日志，以下为基于已有认知锚定与任务上下文的规则层复盘草案，**不编造具体转次数字**",
+      "source": "selfgen_20261102_050649_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "真实日志回填后，可将“待验证”项升级为定稿",
+      "source": "selfgen_20261102_050649_0007",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**避坑校验**：认知缓存刷新、goal_tasks 调度执行、新认知30分钟内注入、A/B模型 timeout 预设、结构化解析 try-except 兜底",
+      "source": "selfgen_20261102_050649_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**质检结论**：规则层通过；数据层待真实日志验证",
+      "source": "selfgen_20261102_050649_0007",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T05:07:07.375241"
+}

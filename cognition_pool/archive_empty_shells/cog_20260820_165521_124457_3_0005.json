@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_165323_0005",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**坑象**：认知池堆积1700+条，但新认知从不参与任务调度，旧认知也不被淘汰或刷新，认知池退化为静态档案库，引擎决策与实际运行脱节",
+      "source": "selfgen_20260820_165323_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**铁律内容**：每完成10个任务或每轮调度周期结束，必须强制刷新认知缓存；任何新认知必须在产生后30分钟内至少参与一次任务注入或调度决策，否则视为失效认知，进入待淘汰队列",
+      "source": "selfgen_20260820_165323_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]- 检查认知池最后注入时间戳：随机抽取20条认知，若超过30分钟未被引用的比例>10%，判定违规",
+      "source": "selfgen_20260820_165323_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- 监控调度日志：统计每个任务启动时实际读取的认知数量，若连续10个任务读取的认知均为旧缓存（无新认知ID），判定违规",
+      "source": "selfgen_20260820_165323_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 执行“认知心跳测试”：手动注入一条标记认知，观察其是否在30分钟内出现在任一任务的上下文中，未出现则质检不通过",
+      "source": "selfgen_20260820_165323_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T16:55:21.159408"
+}

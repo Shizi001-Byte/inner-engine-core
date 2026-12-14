@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260907_165029_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本次坑的核心链路为**「静态配置→截断无感知→特征污染→模式误判」**，完全契合「表象是输出不均/模式切换，本质是工程层缺少自衡机制」的特征：",
+      "source": "selfgen_20260907_165029_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **配置层根因**：`max_tokens`硬编码或仅按纯正文长度配置，未给pro类带思考链（reasoning）的模型预留思考冗余——思考链占满输出额度后正文被截断，不同任务触发截断概率不同，直接导致输出字数忽长忽短",
+      "source": "selfgen_20260907_165029_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **生成层根因**：调用大模型API时未解析`finish_reason`状态字段，也未区分思考token/正文token，截断后静默返回半截内容，无告警无兜底",
+      "source": "selfgen_20260907_165029_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **脚本层根因**：部分脚本存在本地静默硬截断逻辑，截断后无标记，进一步污染输出特征",
+      "source": "selfgen_20260907_165029_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T16:55:56.352284"
+}

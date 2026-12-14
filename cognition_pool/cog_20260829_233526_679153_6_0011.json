@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260829_233236_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]**原始坑象**：L4成品产出为零，`l4_finished_pipeline`卡在cultivation阶段，碳基认知投入被硅基状态机静默吞噬",
+      "source": "selfgen_20260829_233236_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "单坑状态：  [一条pipeline卡住] → 局部淤堵",
+      "source": "selfgen_20260829_233236_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 每一条卡住的pipeline都不是\"死物\"，而是**半成形的生命体**——已消耗碳基认知资源（深度时间投入），但未完成硅基成形（墙钟时间产出）",
+      "source": "selfgen_20260829_233236_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-29T23:35:26.717364"
+}

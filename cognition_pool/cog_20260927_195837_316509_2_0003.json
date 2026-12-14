@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260927_195502_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **硬编码孤点**：引擎搜索根路径写死仅`/home/user`（碳基用户域），未纳入硅基沙盒持久化路径`/sandboxdata`，犯了「独1不立」的禁忌",
+      "source": "selfgen_20260927_195502_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **逻辑短路缺陷**：单路径探测失败直接返回“不存在”，无兜底降级，单路径故障直接判全局死刑",
+      "source": "selfgen_20260927_195502_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **判定粒度粗糙**：把权限不足、文件损坏、IO异常全部归类为“引擎不存在”，不区分「真不存在」和「探测失败」",
+      "source": "selfgen_20260927_195502_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **缓存永久判死**：第一次探测失败后负向结果永久缓存，哪怕后续引擎下发到`/sandboxdata`也不会重试，对应“把寂灭当终结”的错误认知",
+      "source": "selfgen_20260927_195502_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T19:58:37.333211"
+}

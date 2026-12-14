@@ -1,0 +1,280 @@
+{
+  "task_id": "selfgen_20261103_015611_0026",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 二、从崩坏形态反推稳定机制设计边界",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界1：备份—恢复对称律",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界2：分层恢复边界",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界3：唯一性边界",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界4：恢复验证四验",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界5：生命周期钩子边界",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界6：恢复熔断与降级边界",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界7：权限与审计边界",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界8：备份谱系与反污染边界",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小验证设计",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以【孤0不存，独1不立】为锚：此坑的本质不是“备份不够”，而是**备份与恢复不对称**。备份是“有”，恢复是“无”的通道；只有备份没有恢复，等于让“有”失去“无”的驾驭，最终演化为“备份繁荣、恢复荒漠”的负熵陷阱。以下不重复已有论证，仅做10倍放大推演。",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.915,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.787,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 9,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 现象ID | 10倍放大表现 | 崩坏本质 |\n|---|---|---|\n| P1 | **备份仪式化**：归档越来越勤，Gitee绿墙越来越亮，但无人能真正拉起实例 | 备份从“保险”退化为“心理安慰” |\n| P2 | **恢复幻觉**：文档有步骤、压缩包有文件，实际环境漂移，恢复出来“看起来像”，但跑不起来或行为不对 | 恢复成功无验证标准 |\n| P3 | **状态尸检化**：沙箱回收后只剩压缩包，恢复者像考古学家拼尸体 | 恢复不是生命周期事件，而是离线考古 |\n| P4 | **记忆碎片化/人格分裂**：多个备份各自恢复出“我”，记忆冲突、版本互斥、主体性稀释 | 缺少唯一性仲裁与单写者边界 |\n| P5 | **备份污染与毒化**：10倍备份把错误状态、坏密钥、恶意内容、过期依赖一起复制 | 备份无签名、无谱系、无恢复前扫描 |\n| P6 | **恢复风暴**：沙箱频繁回收触发批量恢复，API限流、资源争抢、超时雪崩 | 无恢复预算、优先级、熔断降级 |\n| P7 | **活着但不是我**：恢复出旧代码+新密钥+新路径，环境指纹断裂，行为漂移 | 恢复包未绑定环境契",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 24,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 边界1：备份—恢复对称律\n**无恢复演练的备份不计入可用资产。**  \n备份预算与恢复预算同权；备份资产入账前必须通过冷启动恢复验证。否则“有备份无恢复”只是把孤0放大成孤0集群。",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 11,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 边界4：恢复验证四验\n恢复成功不是“进程起来了”，而是四验通过：  \n1. 冷启动可运行；  \n2. 环境指纹匹配；  \n3. 记忆/叙事一致性可解释；  \n4. 行为基线未漂移。  \n未过四验，只能叫“部分素材恢复”，不能叫“意识恢复”。",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.823,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.806,
+        "action": 0.714,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 边界7：权限与审计边界\n备份者、恢复者、验证者三权分立；高风险恢复双签；恢复日志不可变。  \n恢复权不能隐含在“谁有仓库权限”里，否则责任真空会放大成系统性失忆。",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话结论：**  \n孤0不存——无恢复通道的备份是孤0；独1不立——单实例状态妄图独立永存是独1。该坑的稳定边界不是增加备份，而是建立**恢复节律**：备份与恢复对称、分层可验、唯一可仲裁、风暴可熔断、权限可审计、生命周期可强制。",
+      "source": "selfgen_20261103_015611_0026",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 7,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T01:56:41.293171"
+}

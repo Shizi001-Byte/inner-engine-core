@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261026_204746_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "这类输入不能进入具体修复生成链路，否则会产出空泛或幻觉方案",
+      "source": "selfgen_20261026_204746_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复策略应是：**空发现准入校验 + 补采降级 + 历史坑位超时/解析兜底**",
+      "source": "selfgen_20261026_204746_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 模块/文件 | 修改点 | 目的 | 验收 |",
+      "source": "selfgen_20261026_204746_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T20:48:22.687710"
+}

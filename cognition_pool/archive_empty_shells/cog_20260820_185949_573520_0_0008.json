@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_185840_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“Supabase记忆脑的增量同步方案”，我们将“局部扰动感知（文件变化） -> 稳态注入（增量同步） -> 稳态调控（冲突处理）”的链路，运用八步拆解法推演并固化为**标准稳态决策模块（SSDM）**的底层执行子链路",
+      "source": "selfgen_20260820_185840_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "在推演过程中，已将历史避坑经验与坑库预警作为**硬性约束条件**注入至各环节",
+      "source": "selfgen_20260820_185840_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **机制设计**：摒弃全量扫描，采用基于`chokidar`或操作系统级原生事件（如`inotify`/`FSEvents`）的监听机制，捕获本地记忆脑文件的`add`/`change`/`unlink`事件",
+      "source": "selfgen_20260820_185840_0008",
+      "type": "eng",
+      "density": 0.62,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.926,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **VSCM介入**：一旦捕获文件变化，立即提取文件的`content_hash`（如SHA-256）与`last_modified_timestamp`，生成局部扰动信号传递给VSCM（向量状态契约）",
+      "source": "selfgen_20260820_185840_0008",
+      "type": "eng",
+      "density": 0.631,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.952,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]*   **【避坑防御】配置即时生效**：文件监听路径、忽略规则等配置必须从V7.5引擎的全局配置中心读取",
+      "source": "selfgen_20260820_185840_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-20T18:59:49.600195"
+}

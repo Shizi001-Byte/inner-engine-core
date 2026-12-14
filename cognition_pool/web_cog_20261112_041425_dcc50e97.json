@@ -1,0 +1,16 @@
+{
+  "level": "L2",
+  "time": "2026-11-12T04:14:25.651521",
+  "title": "AI项目分析（6个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **meta/astryx** [TypeScript]\n   An open source design system that's fully customizable and agent ready\n\n2. **ZhuLinsen/daily_stock_analysis** [Python]\n   LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decisi\n\n3. **addyosmani/agent-skills** [JavaScript]\n   Production-grade engineering skills for AI coding agents.\n\n4. **vercel-labs/agent-browser** [Rust]\n   Browser automation CLI for AI agents\n\n5. **homeassistant-ai/ha-mcp** [Python]\n   Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.\n\n6. **openai/codex-security** [TypeScript]\n   OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@opena\n\nAI项目占比: 6/10 = 60.0%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "meta/astryx",
+    "ZhuLinsen/daily_stock_analysis",
+    "addyosmani/agent-skills",
+    "vercel-labs/agent-browser",
+    "homeassistant-ai/ha-mcp",
+    "openai/codex-security"
+  ]
+}

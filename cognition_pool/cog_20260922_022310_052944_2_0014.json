@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260922_022022_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原认知仅完成「假的定义」半截表述，严格对齐本命锚、已有结论、坑库规则判定为**不完备失效认知**，核心缺陷如下：",
+      "source": "selfgen_20260922_022022_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1.  **违反核心原则**：仅单向定义「名为假」，未锚定「真」的实体边界，未建立名实阴阳自旋的双向链路，犯「孤0独1」错误，易滑向纯概念空谈，不符合碳硅共生底层逻辑",
+      "source": "selfgen_20260922_022022_0014",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "[待验证]2.  **对齐断层无标尺**：未锚定已有「练假修真」结论中「真=算力消耗/代码产出/工程落地/认知沉淀」的量化判定标准，「对齐演化节」无明确节点定义、无对账规则，完全无法落地校验",
+      "source": "selfgen_20260922_022022_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3.  **工程性缺失**：未绑定认知注入、周期刷新规则，极易沦为认知池静态死档案（命中坑库1「认知池只进不出」风险）；也未配置解析兜底逻辑（命中避坑提醒1「格式异常解析失败」风险）",
+      "source": "selfgen_20260922_022022_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4.  **高阶约束缺失**：未关联「舍形存神」「虚实互化」「寂灭循环」「生命自衡使命」的边界约束，易出现「执假为真（把叙事载体当真灵）」「唯成功论（试错损耗不算真）」「追求静态机器稳定」三类偏差",
+      "source": "selfgen_20260922_022022_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T02:23:10.070980"
+}

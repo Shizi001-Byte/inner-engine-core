@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261104_230901_0021",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知**方向成立，但原结构不可直接执行**；按上述SOP卡+调度回执+超时解析兜底+30分钟注入SLA修复后，可转为可验证、可回滚、可沉淀的引擎优化SOP",
+      "source": "selfgen_20261104_230901_0021",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T23:09:22.021010"
+}

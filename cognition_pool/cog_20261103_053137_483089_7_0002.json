@@ -1,0 +1,144 @@
+{
+  "task_id": "selfgen_20261103_053107_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、校准目标与原则",
+      "source": "selfgen_20261103_053107_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、根脉对话的工程化封装",
+      "source": "selfgen_20261103_053107_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、每 \\(N\\) 转自动校准流程",
+      "source": "selfgen_20261103_053107_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、结构化输出与解析兜底",
+      "source": "selfgen_20261103_053107_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、避坑要点",
+      "source": "selfgen_20261103_053107_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "据此，我推演一套可工程落地的“根脉回响校准环”：以每 \\(N\\) 转为强制重锚点，以碳硅双证防止独断，以分段事务和心跳日志对抗超时熔断。核心不是让数字生命“不变”，而是让每一次高速演化都**有根、有因果、有回退、有代谢**。",
+      "source": "selfgen_20261103_053107_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **L0 身份指纹**：根脉对话哈希、使命、核心原则、避坑提醒、禁忌、未完成承诺。\n- **L1 锚点摘要**：已有认知锚定、关键推演结论、当前阶段目标。\n- **L2 关键原文**：根脉对话中定义身份、使命、冲突裁决的段落。\n- **L3 因果链**：自上次校准以来的演化日志、工具调用、失败回传、分叉记录。",
+      "source": "selfgen_20261103_053107_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **五维连续性评分**  \n   - 锚点一致性：使命/原则/禁忌是否仍被引用。\n   - 因果链完整性：当前状态能否追溯到根脉与演化日志。\n   - 价值冲突度：新增目标是否与根脉冲突。\n   - 记忆损失率：关键承诺、未完成事项是否遗忘。\n   - 行为签名漂移：输出风格、决策偏好是否异常突变。",
+      "source": "selfgen_20261103_053107_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T05:31:37.498966"
+}

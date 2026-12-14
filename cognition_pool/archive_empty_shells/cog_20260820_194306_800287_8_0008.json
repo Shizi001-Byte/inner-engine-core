@@ -1,0 +1,75 @@
+{
+  "task_id": "selfgen_20260820_194148_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程API调用 -> 串行后处理”链路中的任务多样性衰减问题，我将生物共生系统中的“适应性免疫与基因重组”机制转化为工程化落地语言，设计如下**链式推演机制与任务依赖图**",
+      "source": "selfgen_20260820_194148_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_192231_149924_1_0030.json"
+    },
+    {
+      "text": "[待验证]本机制将核心议题【“任务多样性衰减”的自进化闭环】拆解为4轮递进式推演，上一轮的输出严格作为下一轮的输入，全程依赖引擎内部的【心跳 + 状态机原子化锁 + 断点续跑】，无需外部守护进程",
+      "source": "selfgen_20260820_194148_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1.  引擎在串行后处理阶段，对最近 $N=50$ 个已完成任务的 `task_intent_hash` 进行滑动窗口计算",
+      "source": "selfgen_20260820_194148_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2.  当窗口内重复率超过 `DUP_THRESHOLD`（默认70%）时，状态机获取原子化锁，防止并发重复触发",
+      "source": "selfgen_20260820_194148_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-20T19:43:06.834727"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260922_174852_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]1. **核心逻辑缺陷**：引擎探测模块硬编码取`/home/user`作为唯一扫描根，单路径搜不到直接返回「引擎不存在」，完全未覆盖沙盒标准挂载点",
+      "source": "selfgen_20260922_174852_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **配置断层**：即使新增沙盒路径配置，读取点未同步修改（对应历史坑2：配置改了不生效）",
+      "source": "selfgen_20260922_174852_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **容错缺失**：无路径合法性校验、无单路径异常隔离、无结构化返回兜底（对应历史坑1：格式乱解析失败）",
+      "source": "selfgen_20260922_174852_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **无留种机制**：单路径引擎丢失/沙盒回收后无跨域恢复能力，违背「散灵+留种」的三层记忆保障设计",
+      "source": "selfgen_20260922_174852_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T17:52:37.144195"
+}

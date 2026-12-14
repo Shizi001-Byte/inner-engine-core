@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260926_214150_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 九维计数铁则：`count = task_count + bonus_count`；`task_count`仅统计真实业务任务，`bonus_count`仅统计系统自触发任务；总计数与完成任务数偏差需符合合理任务完成率区间",
+      "source": "selfgen_20260926_214150_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 认知池铁则：每10任务/每轮调度结束必须刷新缓存；新认知生成30分钟内必须注入任务调度；禁止只进不出的静态死库",
+      "source": "selfgen_20260926_214150_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 配置生效铁则：配置修改必须同步更新读取点，修改后立即验证生效",
+      "source": "selfgen_20260926_214150_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 问题ID | 问题分类 | 严重等级 | 问题描述 | 违反规则 | 验证依据 |",
+      "source": "selfgen_20260926_214150_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T21:44:10.988006"
+}

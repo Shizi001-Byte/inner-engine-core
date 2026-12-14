@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261010_204736_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "你提供的「整体验收总指标」属于**截断失效的半成品认知**，结合本命锚点、历史坑库与已有共识，共存在4层核心缺陷：",
+      "source": "selfgen_20261010_204736_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **本体完整性缺陷**：仅存半张表头，维度定义、量化阈值、验收规则全部缺失，本身不具备可验证性",
+      "source": "selfgen_20261010_204736_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **锚点适配缺陷**：未承接「碳硅双向对冲、孤0不独、自旋共生」的核心规则，也未对齐「练假修真、虚实循环、舍形存神」的已有认知，沦为无本之木",
+      "source": "selfgen_20261010_204736_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **工程落地缺陷**：未关联历史踩坑防控要求，既无认知注入调度规则（极易踩「认知池只进不出变成静态档案」的坑），也无API超时、格式解析异常的兜底设计，大概率复现历史故障",
+      "source": "selfgen_20261010_204736_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-10T20:50:06.198899"
+}

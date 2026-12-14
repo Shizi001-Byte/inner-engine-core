@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260820_223646_0045",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于已验证的认知锚定与避坑策略，当前方舟引擎的核心议题设定为：**「基于正反馈循环的引擎自进化机制构建」**",
+      "source": "selfgen_20260820_223646_0045",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结合耗散结构与自组织理论，引擎的自进化是一个「消耗→产出→反哺→更多消耗」的相变过程",
+      "source": "selfgen_20260820_223646_0045",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "R2[Round 2: 构建「产出→反哺」正反馈闭环] -->|闭环逻辑架构图| R3",
+      "source": "selfgen_20260820_223646_0045",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:38:00.107979"
+}

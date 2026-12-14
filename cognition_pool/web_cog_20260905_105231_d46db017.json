@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-09-05T10:52:31.114247",
+  "title": "GitHub Trending概览（17项目，11个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-09-05T10:52:30.245742\n- 提取项目数: 17\n- AI相关项目: 11\n- 技术趋势关键词: python(7), go(2), typescript(2)\n\n热门项目TOP10：\n1. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n2. DietrichGebert/ponytail [JavaScript]: Makes your AI agent think like the laziest senior dev in the room. The best code\n3. fmtlib/fmt [C]: A modern formatting library\n4. affaan-m/ECC [JavaScript]: The agent harness performance optimization system. Skills, instincts, memory, se\n5. anthropics/skills [Python]: Public repository for Agent Skills\n6. blader/humanizer [Python]: Agent skill that removes signs of AI-generated writing from text\n7. NousResearch/hermes-agent [Python]: The agent that grows with you\n8. JuliusBrussee/caveman [Go]: 🪨 why use many token when few token do trick — Claude Code skill that cuts 65% o\n9. magnitudedev/magnitude [TypeScript]: Open source inference server that runs the best local models for your hardware, \n10. bikini/exploitarium [Python]: A single archive of public exploit PoCs and vulnerability research writeups. At \n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 17,
+  "ai_project_count": 11
+}

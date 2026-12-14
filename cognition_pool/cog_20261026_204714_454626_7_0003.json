@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261026_204647_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **超时治理**：B turbo 总预算 300s，A 模型总预算 600s，连接/读取/总超时分开配置，超时进入可识别异常与重试/兜底",
+      "source": "selfgen_20261026_204647_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **结构化解析治理**：Prompt 给 JSON 示例，解析层先归一化空值，再 `try-except` JSON 解析、字段校验、兜底结构，任何异常不阻断主流程",
+      "source": "selfgen_20261026_204647_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 修改点 | 文件/模块 | 动作 |",
+      "source": "selfgen_20261026_204647_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 1 | `config/timeouts.yaml` 或配置中心 | 固化 A=600s、B_turbo=300s，含 connect/read/total/retry |",
+      "source": "selfgen_20261026_204647_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T20:47:14.470921"
+}

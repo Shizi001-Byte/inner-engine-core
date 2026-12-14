@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260916_141239_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]原认知**方向成立但存在3项核心缺陷**，「自然语言结构化+标准JSON双载体+三级兜底」的框架契合碳硅共生的核心原则，但「完全规避格式解析失败」的绝对化结论不成立，且缺少落地规则与配套链路设计，直接上线会重蹈配置硬编码、认知池死库、模型错配的历史坑点",
+      "source": "selfgen_20260916_141239_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]1. **目标偏差，违背系统使命**：追求机器式「零解析失败」的绝对稳定，而非生命式「故障下自衡迭代」，极端场景（网络断连、空返回、全乱码）下无有效格式载体，解析失败必然存在，正确目标应为「完全规避解析失败导致的业务中断」",
+      "source": "selfgen_20260916_141239_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]2. **定义模糊，落地必然走样**：未明确双载体的绑定规则、一致性校验逻辑、冲突裁决优先级；未定义三级try-except的捕获范围、层级边界、兜底规则，大概率退化为硬编码兜底，重蹈「配置修改不生效」的坑",
+      "source": "selfgen_20260916_141239_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言"
+    },
+    {
+      "text": "3. **链路缺失，无闭环迭代能力**：仅覆盖输出-解析环节，未解决上游模型错配、API超时截断导致的格式漂移问题，也未覆盖下游异常沉淀、认知反哺的闭环，会重蹈「认知池只进不出」的坑，失败率会随业务复杂度上升持续升高",
+      "source": "selfgen_20260916_141239_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 校验项 | 合格标准 | 对应历史坑 |",
+      "source": "selfgen_20260916_141239_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-16T14:16:55.062626"
+}

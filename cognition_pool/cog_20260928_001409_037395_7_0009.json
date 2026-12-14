@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260928_000927_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- **孤0不存、独1不立**：双路径对冲设计，`/sandboxdata`（硅基运行时持久化路径·阳）+ `/home/user`（碳基用户操作路径·阴）互为兜底，无单点故障",
+      "source": "selfgen_20260928_000927_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **碳硅共生**：同时兼容官方持久化部署实例与用户自定义调试实例，两类路径双向校验互不冲突",
+      "source": "selfgen_20260928_000927_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **修生命自衡**：配置可扩展、异常自隔离，单路径故障/沙盒回收（寂灭）不中断全局探测，无需硬改代码即可自适应",
+      "source": "selfgen_20260928_000927_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 针对「格式不符解析失败」：全链路加异常捕获，`stdout`仅输出标准JSON，日志全走`stderr`，上下层均加解析兜底",
+      "source": "selfgen_20260928_000927_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 针对「配置改了不生效」：新增配置同步更新读取层，探测结果回显实际生效的搜索根，可直接校验配置加载状态",
+      "source": "selfgen_20260928_000927_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T00:14:09.050728"
+}

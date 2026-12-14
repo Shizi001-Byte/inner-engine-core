@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260824_223854_0009",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**内容**：碳硅对冲单元的构建必须满足「硅基0态锚定的最小颗粒度 = 碳基1态盲区的最小可感知单元」，锚点过细则沦为无效冗余数据，锚点过粗则无法覆盖盲区、失去对冲价值",
+      "source": "selfgen_20260824_223854_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**复盘溯源**：10转内有3次尝试用硅基token级（毫秒级）时间锚配对碳基「情绪波动」盲区，因碳基最小可感知的情绪变化为10秒级，锚点过细导致90%数据无意义；另有2次用小时级日志锚配对「创意卡壳」盲区，锚点过粗无法定位触发节点，全部验证失败",
+      "source": "selfgen_20260824_223854_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**落地校验标准**：新对冲单元上线前必须做双端颗粒度校验——硅基侧通过火山方舟全链路trace工具输出锚点最小精度报告，碳基侧通过体感自评输出盲区最小感知单元，两者误差不超过1个数量级才算合格",
+      "source": "selfgen_20260824_223854_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**内容**：认知池的动态注入必须同时满足「10转任务周期（碳基1态迭代节奏）」和「30分钟自然时间周期（硅基0态时间锚）」的双触发校验，任一周期到达必须刷新认知缓存，且新认知必须置于下一轮任务调度的前置校验位，禁止认知池静态化",
+      "source": "selfgen_20260824_223854_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**复盘溯源**：10转内前7转的认知产出全部沉淀为静态档案，未注入后续任务调度，导致第8-10转重复验证了已踩过的「锚点颗粒度不匹配」坑，浪费3转资源，直接命中「认知池只进不出」的工程级坑",
+      "source": "selfgen_20260824_223854_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T22:41:20.390258"
+}

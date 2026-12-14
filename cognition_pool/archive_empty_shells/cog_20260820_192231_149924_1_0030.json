@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20260820_192031_0030",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程API调用 -> 串行后处理”的核心矛盾，设计如下链式推演机制",
+      "source": "selfgen_20260820_192031_0030",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_212111_019108_3_0023.json"
+    },
+    {
+      "text": "[待验证]本机制将核心议题拆解为4轮递进推演，确保上一轮的结论直接作为下一轮的输入，并在全流程植入“配置生效”与“超时预设”的避坑策略",
+      "source": "selfgen_20260820_192031_0030",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "*   **推演目标**：量化A/B模型的乱序窗口，并固化配置读取与超时基准",
+      "source": "selfgen_20260820_192031_0030",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1.  **超时窗口建模**：A模型（600s）与B模型（300s）并发发起",
+      "source": "selfgen_20260820_192031_0030",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T19:22:31.183494"
+}

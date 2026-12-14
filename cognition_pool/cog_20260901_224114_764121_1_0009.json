@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260901_224031_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "修复目标不是“修一个空值”，而是建立 **空值可解析、配置可生效、输出可兜底** 的三层闭环",
+      "source": "selfgen_20260901_224031_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T22:41:14.781143"
+}

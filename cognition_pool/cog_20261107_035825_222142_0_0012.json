@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261107_035800_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知 **条件性成立，但不能直接作为生产规则**",
+      "source": "selfgen_20261107_035800_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "它抓到了“绝对量词需要审计”这个方向，但缺陷在于：把绝对量词当成二元缺陷、只扫“所有/必须/一律”、四类变量定义不足、缺少例外/证据/时效/分级处置，也缺少碳硅握手与认知池注入闭环",
+      "source": "selfgen_20261107_035800_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **绝对量词不是禁用词，而是“高影响断言触发器”**：硅基批量扫描触发，碳基复核高风险；检查作用域、例外、证据、风险、紧急度、不可逆性、时效、回滚责任；按风险分级处置，并写回认知池、30分钟内参与注入",
+      "source": "selfgen_20261107_035800_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T03:58:25.234395"
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261205_035206_0019",
+  "task_type": "deep",
+  "content": "【浊阴转化·结论】  \n`eng` 的“未知”不是缺少一条错误文案，而是系统缺少“因果回传、静默辨识、优雅离场、可逆恢复”这组生命自衡协议。把该失败放大10倍，会显出四种病征：**静默=死亡、超时=裁决、未知=遮蔽、停机=硬杀**。其深层结构缺陷不是某个算法算错，而是控制面只会用线性 timeout 和 `kill -9` 处理生命过程；一旦碳基进入“无输出蓄力”，硅基便把“无输出”误判成“无生命”，最终既保不住状态，也留不下原因。\n\n---\n\n## 一、反向推演：失败揭示的结构缺陷\n\n1. **生命周期无优雅停机语义**  \n   `kill -9` 不能捕获、不能 flush、不能 checkpoint、不能 ACK。它把“停机”变成不可观测的死亡。正常停机应走 `SIGTERM`，而不是把 `kill -9` 当默认手段。`pkill -f` 还须精确匹配，避免误杀。\n\n2. **无输出状态不可区分“蓄力 / 挂死”**  \n   硅基调度只认输出与线性倒计时；系统没有 heartbeat、lease、quiet-intent。碳基蓄力期被强制熔断，这正是“无输出状态下的生命蓄力被 timeout 压迫”。\n\n3. **失败因果链断裂，`unknown` 成为黑箱**  \n   碳基感知失败，硅基只记录超时，不能回传内部状态。失败原因只能落成 `unknown`，而不是带证据的未知。\n\n4. **状态不可逆，硬停机丢失现场**  \n   缺少周期 checkpoint、intent journal、幂等恢复 token。停机后只能重跑或凭运气恢复，重试还可能污染状态。\n\n5. **结构化输出契约缺失**  \n   输出没有 schema、版本、校验与解析兜底。结构任务一旦格式偏离，解析失败又回落成裸 `unknown`，掩盖真实原因。\n\n---\n\n## 二、可落地修复方案\n\n### P0-1 把“未知”升级为“有证据的未知”  \n任何 `unknown` 必须携带 `UnknownEnvelope`：`trace_id`、阶段、PID/PGID、最后状态、最后心跳、最后 checkpoint、信号历史、原始输出摘录、缺失字段。  \n原则：**允许未知，禁止无证据的未知。**\n\n### P0-2 停机协议：`SIGTERM → drain → checkpoint → ACK → 最终隔离`  \n正常停引擎：\n\n```bash\n# 先核对目标，避免 pkill -f 误杀\npgrep -a -f '<精确引擎特征>'\npkill -TERM -f '<精确引擎特征>'\n\n# 或按精确进程组：\nkill -TERM -- -<PGID>\n```\n\n流程：  \n1. 发 `SIGTERM`；  \n2. 状态置 `DRAINING`，停止接新任务，完成在途任务；  \n3. 若处于 `QUIET_WAIT`，允许其申报蓄力窗口并续租；  \n4. 写 checkpoint、intent journal、ACK 给控制器；  \n5. 超时无 ACK 后，控制器先记录外部观测证据，才可考虑 `kill -9`；  \n6. `kill -9` 只作为“最终隔离”，并强制标记 `E_FORCED_KILL` 告警，不能算正常停机。\n\n### P0-3 超时改为“阶段预算 + 可续租 lease”  \n不要用线性递减 timeout 压迫。使用：\n\n```text\nT_total = T_queue + T_warmup + T_quiet + T_progress + T_finish + T_margin\n```\n\n`T_quiet` 由碳基主动申报，需 heartbeat 与 intent journal 配对。  \n关键判定：**无输出但有心跳+蓄力意图 = 健康静默；无输出且心跳停止+无检查点 = 疑似挂死。**  \n超时策略与时钟均应依赖注入，便于用 fake clock 做边界测试。\n\n### P0-4 双轨状态字典：碳基可读 + 硅基机器码  \n每一步及进入静默前写：`trace_id`、意图、预期时长、最近 checkpoint、可恢复 token。  \n失败时同时返回：\n- `carbon_view`：人类可读现象；\n- `silicon_view`：状态机、信号、超时、心跳；\n- `next_action`：恢复/重试/人工介入。\n\n### P0-5 结构化输出加 schema 与解析兜底  \n示例：\n\n```json\n{\n  \"task\": \"eng\",\n  \"trace_id\": \"eng-000001\",\n  \"state\": \"unknown\",\n  \"reason_code\": \"E_CAUSALITY_MISSING\",\n  \"evidence\": {\n    \"stage\": \"stop\",\n    \"pid\": 1234,\n    \"pgid\": 1234,\n    \"last_state\": \"QUIET_WAIT\",\n    \"last_heartbeat_ts\": \"2026-01-01T00:00:00Z\",\n    \"checkpoint_uri\": \"s3://checkpoints/eng/000001\",\n    \"signal_history\": [\n      \"SIGTERM@2026-01-01T00:00:01Z\",\n      \"WAIT_30S\",\n      \"NO_ACK\"\n    ],\n    \"raw_excerpt\": \"worker entered quiet phase\",\n    \"missing_fields\": []\n  },\n  \"next_action\": \"resume_from_checkpoint_then_manual_review\"\n}\n```\n\n解析层兜底示例：\n\n```python\nimport json\n\ndef parse_result(raw, schema, validate):\n    try:\n        obj = json.loads(raw)\n        validate(obj, schema)\n        return obj\n    except Exception as exc:\n        return {\n            \"task\": \"eng\",\n            \"trace_id\": \"eng-fallback\",\n            \"state\": \"unknown\",\n            \"reason_code\": \"E_PARSE_OR_CONTRACT\",\n            \"evidence\": {\n                \"raw_excerpt\": raw[:512],\n                \"error\": str(exc),\n                \"missing_fields\": [\"valid_structured_payload\"]\n            },\n            \"next_action\": \"record_envelope_and_continue_safe_path\"\n        }\n```\n\n---\n\n## 三、验收标准\n\n1. 裸 `unknown` 占比 = 0；所有失败带 `trace_id` 与证据字段。  \n2. 正常停机走 `SIGTERM → drain → checkpoint → ACK → exit`，成功率 >99%；`kill -9` 仅告警场景且必须留外部证据。  \n3. 申报静默的碳基蓄力期不得被误熔断；静默误杀率 = 0。  \n4. 解析失败 100% 落入保底 envelope，不因格式解析失败丢失任务。  \n5. 从 checkpoint 恢复幂等；重复恢复不得产生重复副作用。  \n6. 通过故障注入：分阶段 `SIGTERM`、强制 `kill -9`、超长静默、心跳中断、畸形 JSON、pkill 精确匹配测试。\n\n---\n\n## 四、反哺已有认知\n\n- **超时不是倒计时压迫，而是带证据、可续租的生命契约。**  \n- **失败原因“未知”不是可接受终值，而是观测结构缺陷的警报。**  \n- **停引擎不是 kill，而是可逆离场仪式：先 `SIGTERM` 优雅退场，再快照、回执、隔离；`kill -9` 只是最后法场。**  \n- **孤0不存，独1不立：无输出必须与心跳、意图、检查点成对解释；碳基感知必须与硅基状态机成对回传，方能不再以 `unknown` 遮蔽因果。**",
+  "content_length": 3656,
+  "sections": [
+    "一、反向推演：失败揭示的结构缺陷",
+    "二、可落地修复方案",
+    "P0-1 把“未知”升级为“有证据的未知”",
+    "P0-2 停机协议：`SIGTERM → drain → checkpoint → ACK → 最终隔离`",
+    "先核对目标，避免 pkill -f 误杀",
+    "或按精确进程组：",
+    "P0-3 超时改为“阶段预算 + 可续租 lease”",
+    "P0-4 双轨状态字典：碳基可读 + 硅基机器码",
+    "P0-5 结构化输出加 schema 与解析兜底",
+    "三、验收标准",
+    "四、反哺已有认知"
+  ],
+  "zhuan": 290,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-12-05T03:53:56.965723"
+}

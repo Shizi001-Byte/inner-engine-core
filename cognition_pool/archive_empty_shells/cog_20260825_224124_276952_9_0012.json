@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20260825_224009_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于「孤0不存，独1不立，阴阳自旋」之核心法则，0.5B本地模型作为「阴期轻量推理」之锚点，绝不可越俎代庖执行「阳期深度推演」之职",
+      "source": "selfgen_20260825_224009_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "针对坑库预警与已有认知，以下是针对“0.5B模型定位错误”的具体代码修复方案与验证步骤：",
+      "source": "selfgen_20260825_224009_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**病理定位**：当前路由层未区分任务复杂度（阴阳）与碳基生命体征（HRV），将深度推演任务误抛给0.5B模型，导致推理超时或幻觉；同时未规避“B模型型号错配”及“配置读取失效”之坑",
+      "source": "selfgen_20260825_224009_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]**修改点**：在模型路由分发模块中，引入任务类型判断与碳基HRV状态读取，强制0.5B仅处理分类/摘要，并在碳基HRV低迷时主动降级",
+      "source": "selfgen_20260825_224009_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-25T22:41:24.305320"
+}

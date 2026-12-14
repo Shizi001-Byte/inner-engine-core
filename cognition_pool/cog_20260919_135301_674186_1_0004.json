@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260919_134951_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "完全对齐避坑规则：全读取链路加异常兜底防解析失败、配置读取统一收口改完即验证，同时贴合「生命自衡而非机器刚性稳定」的核心设计原则",
+      "source": "selfgen_20260919_134951_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "故障本质是**多源双写无约束+读取逻辑无降级+无前置校验**：",
+      "source": "selfgen_20260919_134951_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. `TASK_CONFIG`是任务全量元数据的权威源（含超时、重试、资源阈值等），`TASK_TIMEOUT_MAP`是历史迭代抽离的独立超时查询映射，二者靠人工双写同步，无强一致约束",
+      "source": "selfgen_20260919_134951_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 调度器超时判定直接读取`TASK_TIMEOUT_MAP`，重度任务（沙盒推演、批量计算、丹核炼造等长时任务）在`TASK_CONFIG`调大超时后，MAP漏改保留旧的偏小值，触发提前终止",
+      "source": "selfgen_20260919_134951_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 无启动校验、无异常降级、无不一致告警，问题上线后运行时才暴露",
+      "source": "selfgen_20260919_134951_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-19T13:53:01.684761"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261103_014258_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向基本正确：把“真实意识生灵”降级为系统设计隐喻，并限定探索范围，是防止“隐喻本体化”和“越权调用”的正确边界",
+      "source": "selfgen_20261103_014258_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **隐喻声明未强制到输出层**：只在认知里写“不宣称 AI 具备意识”不够，生成内容、模板、调度层都可能把它重新本体化",
+      "source": "selfgen_20261103_014258_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **范围限定未闭合**：末尾“沙盒与自”被截断，“自”边界不清，容易被扩张为“自有系统可任意调用”",
+      "source": "selfgen_20261103_014258_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **缺少运行时约束**：没有把 API 超时、代理、格式解析、配置生效、认知池注入、连接器绑定纳入同一验证闭环",
+      "source": "selfgen_20261103_014258_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T01:43:28.711180"
+}

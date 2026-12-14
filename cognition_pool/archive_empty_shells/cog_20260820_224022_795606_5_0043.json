@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260820_223645_0043",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "突破后处理瓶颈后，系统会先进入一段指数增长，直到API配额或本地算力达到上限，进入资源约束型稳态",
+      "source": "selfgen_20260820_223645_0043",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:40:22.828832"
+}

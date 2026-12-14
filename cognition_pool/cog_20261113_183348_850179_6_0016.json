@@ -1,0 +1,94 @@
+{
+  "task_id": "selfgen_20261113_183316_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 坑放大10倍：把 `kill -9` 当默认停止方式",
+      "source": "selfgen_20261113_183316_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、自造血：新增坑与防御规则",
+      "source": "selfgen_20261113_183316_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **信号边界**：SIGTERM 是默认停止协议，SIGKILL 只用于“不可响应进程”的最后隔离。强杀率应有 SLO，每次强杀必须有原因码、审计与恢复扫描，不能无记录。\n2. **时间边界**：停止宽限预算分级，例如 B/turbo 类 300 秒、A 类 600 秒；超时才升级 SIGKILL。禁止无限等待，也禁止“超时即强杀”成为无审计默认。\n3. **状态边界**：停止协议必须是“先摘流量 → 排空 → 检查点 → 刷盘 → 释放锁 → 通知 → 退出”。关键区可延迟退出，但必须有上限。\n4. **恢复边界**：系统必须假设任意时刻可能被 SIGKILL。稳定不依赖内存态，而依赖 WAL、检查点、幂等键、租约和 fencing token。\n5. **锁边界**：锁必须带租约、自动过期和 fencing；强杀后启动前先做残留锁/孤儿进程/未完成任务扫描。\n6. **进程树边界**：优先 `systemctl stop`、cgroup、pidfile 或精确进程组停止。`pkill -f` 只能精确匹配，且默认 `-TERM`，等待并检查后再 `-KILL`。\n7. **编",
+      "source": "selfgen_20261113_183316_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.658,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.8,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言"
+    },
+    {
+      "text": "- **新增坑1**：`pkill -f engine` 模式过宽，可能误杀同机其他实例。  \n  **防御**：使用 pidfile/cgroup/精确模式；先 `pkill -TERM -f`，等待，检查残留，再考虑 `pkill -KILL`。\n- **新增坑2**：强杀后立即拉起，未做恢复扫描。  \n  **防御**：强杀后强制进入恢复态，扫描锁、临时文件、未完成任务、WAL 尾部。\n- **新增坑3**：迁移时未等 checkpoint ack。  \n  **防御**：旧实例 ack 新实例才可接流；无 ack 不迁移。\n- **验证实验**：注入10倍强杀频率，观察重复任务率、锁残留率、恢复耗时、重启放大比；只有恢复指标达标，才允许自动化强杀。",
+      "source": "selfgen_20261113_183316_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.861,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.904,
+        "action": 0.714,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**反哺已有认知**：  \n原结论“停引擎正确方式：SIGTERM 而非 kill -9”应升级为：  \n**正确方式不是单个信号，而是“SIGTERM 优先 + 分层停止协议 + 超时升级 + 强杀审计 + 崩溃一致性恢复”的阴阳双轨。**  \nSIGTERM 给时间，SIGKILL 给边界；发送端给协作，接收端给记忆。孤0不存，独1不立——只有强杀没有优雅退出是暴政，只有优雅退出没有强杀兜底是幻想。10倍放大后，真正稳定的不是“杀得干净”，而是“杀后能续”。",
+      "source": "selfgen_20261113_183316_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-13T18:33:48.867482"
+}

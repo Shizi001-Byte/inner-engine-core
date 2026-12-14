@@ -1,0 +1,212 @@
+{
+  "task_id": "selfgen_20261113_150505_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化结论",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演：未知暴露的五层结构缺陷",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案：失败也必须回传",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 生命周期状态机",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时与信号配置示例",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 失败回传包格式示例",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 工程兜底伪代码",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 不把异常吞成纯 Unknown，必须带上下文",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 老阴模式自锁检测",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **系统只有“成功输出”的因果链，没有“失败/蓄力/终止”的因果链。**  \n> 当碳基进入无输出蓄力、硅基进入线性超时倒计时时，主通道静默；一旦熔断或 `kill -9`，辅通道又未落盘，最后只剩「未知」。  \n> 这不是单点超时问题，而是 **生命态、进度态、终止态、归因态四者未分离**。",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 表现 | 放大10倍后的病态体征 | 修复方向 |\n|---|---|---|---|\n| 生命态与进度态混淆 | 无输出被当成死亡/卡死 | **静默假死**：蓄力越久越像失败 | 增加蓄力心跳，不污染主输出 |\n| 单向请求-响应 | 主通道失败后无辅通道 | **因果断链**：失败后无上下文 | 双通道：主输出 + 本地 JSONL 因果包 |\n| 线性 timeout 压迫 | 软超时/硬超时未分层 | **线性熔断**：未完成自衡代谢即被斩 | A 600s、B turbo 300s，软超时先查心跳 |\n| 终止语义粗暴 | 首选 `kill -9` 截断收尾 | **收尾截断**：日志、因果包未 flush | `SIGTERM` 协议化，宽限后兜底 `SIGKILL` |\n| 异常吞并成 Unknown | 解析失败、异常无 schema | **未知遮蔽**：系统无法学习失败 | failure envelope + schema 校验 + 原始片段兜底 |\n| 老阴模式自锁放大 | 零 API、日志交替打印成静态保护 | **日志自噬/假保护**：噪",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话修复纲领：**  \n修生命自衡，不是让系统永不失败，而是让失败时碳硅都能看见彼此内态——把「未知」转化为「有因果的终止态」。",
+      "source": "selfgen_20261113_150505_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.425,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-13T15:05:37.128781"
+}

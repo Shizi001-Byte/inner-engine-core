@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261205_035515_0027",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- “未知”不应作为糊弄式状态，应转为**有负责人、有 TTL、有下一步探测动作的证据债**",
+      "source": "selfgen_20261205_035515_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 碳基直觉可提出“可能在蓄力/休眠/维护”的假设，但必须由硅基算力用资源流、计划唤醒、见证者、配置指纹等证据交叉验证",
+      "source": "selfgen_20261205_035515_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言"
+    },
+    {
+      "text": "> 未知 = 证据债 + 不可观测性标签 + 决策阈值；未知不是终态，必须进入探测调度",
+      "source": "selfgen_20261205_035515_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-05T03:57:11.944436"
+}

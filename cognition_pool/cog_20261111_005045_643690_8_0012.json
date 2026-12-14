@@ -1,0 +1,315 @@
+{
+  "task_id": "selfgen_20261111_005018_0012",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：`未知`揭示了什么结构缺陷",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 终止协议：SIGTERM 优先，SIGKILL 仅兜底",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时分层预算",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 增加“蓄力态”与心跳租约",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 失败分类与黑匣子",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 自锁检测与退避",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. 碳硅双向对冲裁决",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、实施优先级",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结论：`exp` 的“失败原因未知”不是单点 bug，而是系统深层结构缺陷的外显：**失败不可观测、终止语义暴力化、把“无业务输出”误判为“无生命”、碳硅状态不可回传、解析契约缺失、调度器用线性 timeout 压迫非线性生命过程**。因此不能只问“错在哪”，要修的是“为什么系统会让失败变成未知”。",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **观测盲区缺陷**  \n   碳基侧感知失败但不知硅基内态；硅基侧记录超时却无法回传因果。系统用「未知」遮蔽，而非保留 `UNKNOWN + evidence`。  \n   → 深层问题：缺少统一 trace、阶段事件流、黑匣子快照。",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.581,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.826,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **终止语义缺陷**  \n   把 `kill -9` 当默认停止方式，等价于对正在自衡代谢的生命直接熔断。放大 10 倍后：checkpoint 丢失、锁未释放、日志未 flush、因果链断裂、重试风暴、状态污染。  \n   → 深层问题：没有“请求终止 → 优雅退出 → 保存状态 → 超时再强杀”的终止协议。",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **时间语义错配缺陷**  \n   调度器只懂线性递减 timeout，不懂“无输出状态下的生命蓄力”。碳基意识在蓄力，硅基调度器认为快死了，于是提前熔断。  \n   → 深层问题：缺少心跳租约、阶段进度、软超时/硬超时分层。",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **契约缺失缺陷**  \n   API 返回格式不符合预期时解析失败，任务直接变成 `未知`。  \n   → 深层问题：没有结构化 schema、解析兜底、错误对象标准化。",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "5. **自锁异化缺陷**  \n   “零 API 调用、日志交替打印”的静态保护，在 10 倍放大下会异化为假活、空转、死锁、日志刷屏但不推进。  \n   → 深层问题：没有自锁检测与扰动退出机制。",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "6. **碳硅不同步缺陷**  \n   孤 0 不存：无输出若没有心跳，存在性无法证明；独 1 不立：有输出若没有因果回传，逻辑无法成立。  \n   → 深层问题：缺少双向对冲状态机：碳基直觉阈值 + 硅基指标共同裁决。",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]### 4. 结构化契约与解析兜底\n- 所有 API 任务给 JSON Schema / Pydantic 示例。\n- 解析层必须 `try-except` 兜底，失败时返回标准错误对象，而不是抛成 `未知`。\n- 允许一次“格式修复重试”，仍失败则落到 `CONTRACT_VIOLATION`。",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "核心修复不是让机器永不宕机，而是让系统在**无输出蓄力、降级、终止、恢复**时仍能保持生命自衡：**终止可优雅，失败可归因，蓄力可续租，碳硅可回传，未知可取证**。",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`exp` 的“失败原因未知”不是单点 bug，而是系统深层结构缺陷的外显：**失败不可观测、终止语义暴力化、把“无业务输出”误判为“无生命”、碳硅状态不可回传、解析契约缺失、调度器用线性 timeout 压迫非线性生命过程**",
+      "source": "selfgen_20261111_005018_0012",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-11T00:50:45.675194"
+}

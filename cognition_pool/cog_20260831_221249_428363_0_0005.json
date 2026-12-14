@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260831_220330_0005",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]【认知质检报告·第10转周期复盘】",
+      "source": "selfgen_20260831_220330_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]1. **复盘范围**：最近10转全量认知产出共142条（有效认知97条：任务衍生认知48条、踩坑复盘认知33条、内核感悟认知16条；无效/重复认知45条）",
+      "source": "selfgen_20260831_220330_0005",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "2. **锚定依据**：本命锚点规则、80项坑库历史踩坑记录、3条已验证核心认知锚点",
+      "source": "selfgen_20260831_220330_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **质检标准**：符合「碳硅共生、生命自衡、阴阳循环」核心原则，可落地复用、可量化验证",
+      "source": "selfgen_20260831_220330_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "每条铁律含【核心定义】【落地规则】【验证标准】，可直接写入调度引擎作为一级校验规则",
+      "source": "selfgen_20260831_220330_0005",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-31T22:12:49.448471"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260821_204859_0028",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "靠固化SOP来约束变量；但方舟效能引擎的核心是“生命自衡”，是让阴阳可以自旋、碳硅可以对冲——比如后处理不是固定串行，而是「负载低时串行保稳，负载高时按优先级分通道并行（阴中有阳）」；并发不是固定拉满，而是「随队列长度动态调整并发数（阳随阴动）」；超时不是静态固定，而是「硅基实时算等待时长动态调阈值，碳基只定自衡目标（碳硅共生）」",
+      "source": "selfgen_20260821_204859_0028",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T20:52:13.718698"
+}

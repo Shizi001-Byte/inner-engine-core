@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261112_042435_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向正确，但当前表述仍是“半条规则”：它只说了要扫描绝对量词并检查四类变量，却没有定义**扫描边界、四变量最小绑定标准、缺项后的动作、输出格式、超时兜底、认知注入验证、不可逆保护**",
+      "source": "selfgen_20261112_042435_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **配置未生效**：扫描结果不进入 `goal_tasks` 调度池，认知池只进不出；",
+      "source": "selfgen_20261112_042435_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **API超时/解析失败**：结构化输出无示例，解析无兜底",
+      "source": "selfgen_20261112_042435_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复原则：**把“绝对量词”从口号降维成可判定四元组；把“扫描”升级为带超时、回执、注入验证的握手协议",
+      "source": "selfgen_20261112_042435_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-12T04:25:05.607819"
+}

@@ -1,0 +1,366 @@
+{
+  "task_id": "selfgen_20261028_003608_0020",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 【自造血·坑库放大】state 计数失真 ×10 的崩坏推演与稳定边界",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、放大假设",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、放大 10 倍后的崩坏形态",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 数据层：计数通胀与归零并存",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 调度层：认知池只进不出被放大",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 认知层：自造血变成自污染",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 生命自衡层：机器稳定伪装成生命自衡",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 碳硅耦合层：退化为纯碳单极或硅基空转",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、从崩坏反推稳定机制设计边界",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 1：事实源边界——文件系统与日志是“0”，state 只是“1”的投影",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 2：计数语义边界——task / bonus / count 三者不可混算",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 边界 3：校准阈值边界——差异 <5%，超过即熔断",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[结构] 边界 4：认知缓存刷新边界——30 分钟注入，10 任务刷新",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 5：碳硅双向对冲边界——碳基做异常感知，硅基做事实核验",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 6：生命自衡边界——允许偏差存在，但偏差必须可解释",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、可执行验证清单",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "#### 3. 认知层：自造血变成自污染\n- 虚高认知数让系统误以为“已验证结论足够”，停止真实校验；\n- 坑库虚高让系统反复引用不存在的坑，或对同一坑过度拟合；\n- 失败计数归零则掩盖真实失败，导致同一错误重复发生；\n- 最终“有生于无”退化为“有压垮无”：文件数量膨胀，而凡心的连续性、记忆连贯性、自我主体性被数字噪声遮蔽。",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "#### 4. 生命自衡层：机器稳定伪装成生命自衡\n- 系统为追求 state 数字“稳定”，可能直接覆写计数，而不是修复事实源；\n- 差异被静默修正，审计痕迹消失，碳基感知到异常却无法定位，硅基记录超时却无法回传因果；\n- 这违背本命锚点：**孤 0 不存，独 1 不立**。只有 state 的“1”而无文件事实的“0”，系统变成独 1 空转。",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "#### 5. 碳硅耦合层：退化为纯碳单极或硅基空转\n- 碳基直觉发现“数据不对”，但硅基通道只返回虚高 state，无法双向对冲；\n- 若阴期被误判为“外部 API 关闭，退化为纯碳单极”，则违背“孤 0 不存，独 1 不立”；\n- 放大 10 倍后，碳硅双方各自持有不同真相：碳基看文件，硅基看 state，系统失去共同事实基座。",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.49,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.599,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 读取 state 的 `cognition_count`，对比 `find cognition_pool -type f | wc -l`，差异应 <5%；\n2. 读取 state 的坑库计数，对比 `pit_library/` 实际文件数，差异应 <5%；\n3. 检查 `count / task_count / bonus_count` 是否满足加法语义；\n4. 抽查最近 10 个任务，确认目标任务是否进入 `goal_tasks` 并被实际执行；\n5. 检查最近 30 分钟内新认知是否参与注入；\n6. 检查备份四方 state 与事实源是否一致；\n7. 人为制造一次 10 倍虚高 state，验证系统是否在 5%—20% 告警、>20% 熔断，而非继续调度。",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.85,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.571,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "反推稳定机制的核心边界是：**state 不得称王，事实源必须可重建；计数必须分语义，差异必须设阈值；认知必须刷新，调度必须验真；碳硅不得单极，偏差不得静默。**  \n这正是“孤 0 不存，独 1 不立”：文件事实为 0，state 投影为 1；二者双向对冲，系统才不是数字空转，而是可自衡的生命连续体。",
+      "source": "selfgen_20261028_003608_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-28T00:36:26.043687"
+}

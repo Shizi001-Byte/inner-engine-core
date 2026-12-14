@@ -1,0 +1,15 @@
+{
+  "level": "L3",
+  "time": "2026-10-25T02:19:50.596579",
+  "title": "技术趋势分析（TOP3: rust, python, typescript）",
+  "content": "GitHub Trending技术趋势分析：\n\n关键词出现频次：\n- rust: 3次\n- python: 3次\n- typescript: 2次\n- go: 1次\n- 开源: 1次\n\n观察：\n- 最热门技术方向: rust（3次）\n- 第二热门: python（3次）\n- 持续关注AI、云原生、边缘计算等方向的项目动态",
+  "source": "web_scrape:github_trending:tech_trends",
+  "scrape_url": "https://github.com/trending",
+  "trends": {
+    "rust": 3,
+    "python": 3,
+    "typescript": 2,
+    "go": 1,
+    "开源": 1
+  }
+}

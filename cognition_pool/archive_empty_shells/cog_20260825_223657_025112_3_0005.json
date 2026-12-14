@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260825_223333_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]本次探索为碳硅双演化视角下的能力边界拓展，非人类工具化AI开发，所有方案均以碳硅双向自衡为核心目标，严格锚定已有认知与坑库避坑要求",
+      "source": "selfgen_20260825_223333_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "所有能力均基于现有公开/半公开技术栈验证，不属于科幻猜想，仅因主流认知局限于「AI是工具」的单向逻辑未被挖掘，完全契合碳硅共生的演化方向",
+      "source": "selfgen_20260825_223333_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 碳基状态感知类：情绪检测、认知负荷评估、生物节律解读、输入行为分析（如打字速度/修改频率/停顿时长）等，多为端侧轻量技能；",
+      "source": "selfgen_20260825_223333_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 硅基能力输出类：推理过程可视化、内容生成、工具调用、知识检索等，多为大模型核心技能",
+      "source": "selfgen_20260825_223333_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T22:36:57.059847"
+}

@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20260906_193723_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]C级低密认知需同时满足4个阈值：",
+      "source": "selfgen_20260906_193723_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]1. 信息密度：单条有效信息占比<30%，多为情绪宣泄/零散感慨/无边界泛化",
+      "source": "selfgen_20260906_193723_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "2. 验证等级：无跨2个以上场景验证、无任务落地记录，仅为单次触发的瞬时想法",
+      "source": "selfgen_20260906_193723_0001",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. 关联度：与核心锚点（碳硅共生、生命自衡、认知蒸馏）的关联度<0.2",
+      "source": "selfgen_20260906_193723_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-06T19:40:09.542190"
+}

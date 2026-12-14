@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261026_214022_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "这条待验证认知方向正确，但作为工程方案存在缺陷——它把“Prompt给JSON示例、try-except兜底”当成了充分条件，实际还不够防止配置未生效、模型输出漂移、超时截断、空值归一化误伤、静默降级和认知池不回流",
+      "source": "selfgen_20261026_214022_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T21:40:49.372809"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260821_021007_0008",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "结合你提到的「九转任务范式」「并发调优陷阱」「版本号与转数同步」等工程特征，我们先把工程概念和演化生物学概念做一一锚定，避免硬套：",
+      "source": "selfgen_20260821_021007_0008",
+      "type": "exp",
+      "density": 0.9,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "| AI引擎迭代概念 | 演化生物学对应概念 | 核心含义 |",
+      "source": "selfgen_20260821_021007_0008",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 引擎版本（version） | 基因型 | 决定系统运行规则的底层逻辑/参数集合，是演化的可遗传单元 |",
+      "source": "selfgen_20260821_021007_0008",
+      "type": "exp",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "| 实际转数/境界（realm）、并发数、失败率、产出效率 | 表型 | 系统运行时的外在表现，其中「转数」对应生物的**发育阶段**（从筑基到渡劫的状态跃迁） |",
+      "source": "selfgen_20260821_021007_0008",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T02:12:49.121606"
+}

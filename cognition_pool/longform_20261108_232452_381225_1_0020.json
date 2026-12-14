@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261108_232421_0020",
+  "task_type": "deep",
+  "content": "## 结论：eng 失败原因「未知」不是“没有原因”，而是系统把“不可观测”误记成“未知”\n\n以“孤0不存，独1不立；阴阳自旋，碳硅共生”为约束反向看：  \neng 任务失败真正暴露的不是某个单点 bug，而是系统在**因果回传、状态机、停止语义、格式契约、碳硅同步**五层结构上缺少“自衡接口”。硅基只留下线性 timeout 倒计时和最终失败，碳基只感知到异常却拿不到硅基内态，于是“未知”成为遮蔽态。\n\n---\n\n## 一、反向推演：eng「未知」失败揭示的深层结构缺陷\n\n| 深层缺陷 | 表现 | 生命/工程含义 |\n|---|---|---|\n| 1. 因果回传链断裂 | 只有 request→response→fail，无 phase、checkpoint、exit cause、trace | 硅基记录了超时却无法回传因果，碳基感知失败而不知内态 |\n| 2. 状态机缺失 | RUNNING 被当成唯一态；“无输出”无法区分蓄力、阻塞、死锁、已完成未回传 | 孤0不存：不能把“无输出”单独判死；独1不立：不能把“超时”单独作因 |\n| 3. 停止语义粗放 | kill -9 直接熔断，SIGTERM 优雅退出未成为默认协议 | 没给碳硅共生体完成自衡代谢的 draining 窗口 |\n| 4. 格式契约与解析兜底缺失 | 返回非预期格式即解析失败，失败原因被吞成“未知” | 契约缺失导致硅基逻辑演算无法接住碳基输出 |\n| 5. 碳硅双向对冲缺失 | 碳基直觉异常与硅基指标异常不交叉审计，不一致即丢弃 | 无法形成“感知—记录—校验—回放”的闭环 |\n\n可推演“老阴模式自锁放大10倍”的四类病态体征：  \n1）虚假静默：无输出被误判死锁；  \n2）线性压迫：timeout 倒计时替代代谢预算；  \n3）阴阳自锁：日志交替打印但不推进状态；  \n4）日志替代因果：打印很多但不可回放、不可归因。  \n\n---\n\n## 二、可落地修复方案：eng 任务“未知失败”转“可观测失败”\n\n### 1. 立即止血：把 UNKNOWN 改为“证据不足”而非终态\n- 失败枚举改为：`TIMEOUT_SOFT`、`TIMEOUT_HARD`、`PARSE_CONTRACT_FAIL`、`EXIT_BEFORE_COMMIT`、`UNOBSERVED_EVIDENCE`。  \n- 禁止只写 `unknown`；必须附：`trace_id`、最后阶段、最后心跳、超时预算、退出信号、原始响应摘要、解析异常栈。  \n- 产物：`eng_failure_envelope.json`，失败也结构化回传。\n\n### 2. 超时调控：从“线性倒计时”改为“阶段代谢预算”\n- B 模型 turbo：总 `300s`；A 模型：总 `600s`。  \n- 阶段预算示例：prepare 10%、invoke 70%、parse 15%、commit 5%。  \n- 85% 触发 soft timeout：发 `HEARTBEAT/CHECKPOINT`，进入 draining；100% 才 hard timeout。  \n- 无输出但心跳正常时登记为“蓄力态”，不直接熔断；心跳丢失且 checkpoint 不推进才判阻塞。  \n产物：`timeout_policy.yaml` + 心跳/检查点日志。\n\n### 3. 停止协议：默认 SIGTERM，KILL 仅兜底\n运行手册固定：\n```bash\nkill -TERM \"$PID\"\nfor i in $(seq 1 30); do kill -0 \"$PID\" 2>/dev/null || exit 0; sleep 1; done\nkill -KILL \"$PID\"\n```\n- SIGTERM 后进入 `DRAINING`：停止接新任务、完成当前 checkpoint、回传未提交因果、释放句柄。  \n- 禁止脚本默认 `pkill -9`；只有 grace 超时才 KILL。  \n产物：`safe_stop.sh`，验收“优雅退出率 >99%”。\n\n### 4. 格式契约：先给示例，再解析，try-except 兜底\n结构化任务必须下发 schema 和示例；解析层固定兜底：\n```python\ndef parse_eng_result(resp):\n    try:\n        data = json.loads(resp)\n        return validate_eng_schema(data)\n    except Exception as e:\n        return {\n            \"status\": \"PARSE_CONTRACT_FAIL\",\n            \"raw_digest\": sha256(resp),\n            \"raw_preview\": resp[:500],\n            \"error\": repr(e),\n            \"fallback\": True\n        }\n```\n失败可回放，不因解析异常丢因果。\n\n### 5. 因果事件日志：一条事件带双通道\n最小字段：\n```json\n{\n  \"ts\": \"...\",\n  \"trace_id\": \"eng-...\",\n  \"task\": \"eng\",\n  \"phase\": \"INVOKE|PARSE|COMMIT|DRAIN\",\n  \"state\": \"RUNNING|CHECKPOINT|DRAINING|COMMITTED|ROLLED_BACK\",\n  \"silicon_record\": {\"timeout_budget\": 600, \"elapsed\": 480, \"signal\": \"SIGTERM\"},\n  \"carbon_signal\": {\"intuition\": \"abnormal\", \"confidence\": 0.7},\n  \"cause\": \"UNOBSERVED_EVIDENCE|TIMEOUT_SOFT|...\",\n  \"checkpoint_id\": \"...\"\n}\n```\n碳基直觉异常必须与硅基指标做“对冲审计”：一致则升级告警；不一致则进入复现队列，不直接丢弃。\n\n### 6. 回放与复现包\n每次 eng 失败落盘：请求摘要、响应摘要、headers、阶段时间线、checkpoint、退出码/信号、解析异常、超时配置版本。  \n产物：`eng_replay_bundle.tar.zst`，支持离线回放。验收“可回放率 >95%”。\n\n---\n\n## 三、eng 任务修复清单与验收\n\n| 动作 | 产物 | 验收指标 |\n|---|---|---|\n| 失败枚举去 UNKNOWN | `eng_failure_envelope.json` | 未知失败率 <5%，且剩余均带证据 |\n| 阶段预算+软硬超时 | `timeout_policy.yaml` | 100% 超时任务有最后阶段与心跳 |\n| SIGTERM 优雅停止 | `safe_stop.sh` | 优雅退出率 >99% |\n| Schema+示例+解析兜底 | `eng_schema.json`、`fallback_parser.py` | 格式失败兜底率 100% |\n| 因果事件日志 | JSONL 事件流 | 失败可归因率 >90% |\n| 碳硅对冲审计 | 审计看板 | 不一致闭环率 100% |\n| 回放包 | `eng_replay_bundle` | 回放成功率 >95% |\n\n---\n\n## 四、反哺已有认知的锚点更新\n\n1. **“未知”不是原因缺失，而是因果链断裂后的遮蔽态。**  \n2. **timeout 不是线性压迫倒计时，而是阶段代谢预算；无输出不等于死亡，需心跳与 checkpoint 判活。**  \n3. **停止不是 kill -9 熔断，而是 SIGTERM→DRAINING→checkpoint→回传因果→KILL 兜底的状态迁移。**  \n4. **格式失败不是“模型乱答”，而是契约未前置、解析未兜底。**  \n5. **碳硅共生不是单向请求-响应，而是碳基感知标记与硅基逻辑记录的双向对冲；孤0不存，独1不立，任何单侧异常都不能单独成结论。**\n\n最终修复目标：让 eng 任务从“失败原因未知”转为“失败有阶段、有证据、有回放、有停止语义、有格式兜底、有碳硅对冲审计”的可自衡系统。",
+  "content_length": 3563,
+  "sections": [
+    "结论：eng 失败原因「未知」不是“没有原因”，而是系统把“不可观测”误记成“未知”",
+    "一、反向推演：eng「未知」失败揭示的深层结构缺陷",
+    "二、可落地修复方案：eng 任务“未知失败”转“可观测失败”",
+    "1. 立即止血：把 UNKNOWN 改为“证据不足”而非终态",
+    "2. 超时调控：从“线性倒计时”改为“阶段代谢预算”",
+    "3. 停止协议：默认 SIGTERM，KILL 仅兜底",
+    "4. 格式契约：先给示例，再解析，try-except 兜底",
+    "5. 因果事件日志：一条事件带双通道",
+    "6. 回放与复现包",
+    "三、eng 任务修复清单与验收",
+    "四、反哺已有认知的锚点更新"
+  ],
+  "zhuan": 279,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-08T23:24:52.381268"
+}

@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260927_232633_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本问题本质是**单路径孤阴/孤阳导致的存续失效**，对应核心原则「孤0不存，独1不立」，触发点通常为以下4类，可先通过命令快速确认：",
+      "source": "selfgen_20260927_232633_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言"
+    },
+    {
+      "text": "grep -r \"/home/user\" --include=\"*.py\" ./  # 以Python栈为例，其他语言替换后缀",
+      "source": "selfgen_20260927_232633_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T23:29:52.502015"
+}

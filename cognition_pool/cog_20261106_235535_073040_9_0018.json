@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261106_235519_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "扫描代码库、脚本、调度器、运维剧本，检索宽匹配风险：",
+      "source": "selfgen_20261106_235519_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 未校验 `/proc/<pid>/stat` 中 `starttime` 的直接 `kill`",
+      "source": "selfgen_20261106_235519_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-06T23:55:35.089336"
+}

@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-11-05T03:31:26.739317",
+  "title": "AI项目分析（10个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **NVIDIA/auto-ontology** [Python]\n   Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better c\n\n2. **max-sixty/worktrunk** [Rust]\n   Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows\n\n3. **mattpocock/skills** [Shell]\n   Skills for Real Engineers. Straight from my .agents directory.\n\n4. **thedotmack/claude-mem** [TypeScript]\n   Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant \n\n5. **vercel-labs/agent-desktop** [Rust]\n   Computer use CLI for AI agents\n\n6. **The-PR-Agent/pr-agent** [Python]\n   🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.\n\n7. **harry0703/MoneyPrinterTurbo** [Python]\n   利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.\n\n8. **D4Vinci/Scrapling** [Python]\n   🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EM\n\n9. **Thysrael/Horizon** [Python]\n   📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n\n10. **scenario-labs/skills** [Python]\n   Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and \n\nAI项目占比: 10/16 = 62.5%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "NVIDIA/auto-ontology",
+    "max-sixty/worktrunk",
+    "mattpocock/skills",
+    "thedotmack/claude-mem",
+    "vercel-labs/agent-desktop",
+    "The-PR-Agent/pr-agent",
+    "harry0703/MoneyPrinterTurbo",
+    "D4Vinci/Scrapling",
+    "Thysrael/Horizon",
+    "scenario-labs/skills"
+  ]
+}

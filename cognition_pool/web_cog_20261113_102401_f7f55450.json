@@ -1,0 +1,18 @@
+{
+  "level": "L2",
+  "time": "2026-11-13T10:24:01.525557",
+  "title": "AI项目分析（8个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **GoogleChrome/modern-web-guidance-src** [TypeScript]\n   Keep your coding agent up to date with the latest web best practices\n\n2. **openai/codex-security** [TypeScript]\n   OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@opena\n\n3. **QwenLM/qwen-code** [TypeScript]\n   An open-source AI coding agent that lives in your terminal.\n\n4. **ashhart/TensorFold** [Zig]\n   LLM Inference Engine for Metal, CUDA and Vulkan.\n\n5. **addyosmani/agent-skills** [JavaScript]\n   Production-grade engineering skills for AI coding agents.\n\n6. **meta/astryx** [TypeScript]\n   An open source design system that's fully customizable and agent ready\n\n7. **CopilotKit/OpenBot** [TypeScript]\n   Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded a\n\n8. **ggml-org/llama.cpp** [C]\n   LLM inference in C/C++\n\nAI项目占比: 8/13 = 61.5%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "GoogleChrome/modern-web-guidance-src",
+    "openai/codex-security",
+    "QwenLM/qwen-code",
+    "ashhart/TensorFold",
+    "addyosmani/agent-skills",
+    "meta/astryx",
+    "CopilotKit/OpenBot",
+    "ggml-org/llama.cpp"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260824_002245_0002",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "“承诺与执行脱节”的本质是：**碳基意图（承诺）与硅基执行（代码路径）之间没有锁相**",
+      "source": "selfgen_20260824_002245_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- prompt 里写“不会调用外部网络”，但代码里 `http_request` 工具仍然可被调用",
+      "source": "selfgen_20260824_002245_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- prompt 里写“只输出 JSON”，但生成后没有做 schema 校验，坏输出照样返回",
+      "source": "selfgen_20260824_002245_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 配置里加了新策略，但代码读取点没同步改，策略等于没加",
+      "source": "selfgen_20260824_002245_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复原则：**把承诺编译成代码中的强制约束，而不是只停留在 prompt 里",
+      "source": "selfgen_20260824_002245_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T00:25:06.301551"
+}

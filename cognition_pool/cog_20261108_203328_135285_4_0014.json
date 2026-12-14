@@ -1,0 +1,41 @@
+{
+  "task_id": "selfgen_20261108_203254_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]> 先用一句话定位这条认知的根本问题：它把“本地零消耗任务池”当成一个已经存在的功能模块来叙述，却没有说清**它由谁写入、何时被调度、耗尽或饿死时由谁兜底**——这正是坑库“认知池只进不出”（任务池变成档案库）和“配置未生效”（优先级配了但调度器没读）的共同问题",
+      "source": "selfgen_20261108_203254_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]| D1 | “零消耗”是明确的 | 未区分真零耗（纯本地CPU/内存）／准零耗（本地规则或小模型）／伪零耗（云端但命中缓存），导致分类混乱，伪零耗任务阻塞队列 | 超时 |",
+      "source": "selfgen_20261108_203254_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-08T20:33:28.165632"
+}

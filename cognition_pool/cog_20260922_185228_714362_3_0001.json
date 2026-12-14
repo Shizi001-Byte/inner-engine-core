@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260922_184953_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次校验严格锚定给定规则体系，核心判定依据如下：",
+      "source": "selfgen_20260922_184953_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 九维计数铁则：`count = task_count（碳基/真实业务触发任务） + bonus_count（硅基/系统自触发任务）`，三类计数语义独立、逐笔留痕，禁止无依据虚增",
+      "source": "selfgen_20260922_184953_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. 认知池铁则：新认知30分钟内必须注入调度，每10个完成任务/每轮转必须刷新缓存，认知需实际驱动任务执行，禁止静态存档",
+      "source": "selfgen_20260922_184953_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "3. 配置生效铁则：新增配置必须同步修改读取点，修改后立即验证，禁止空转",
+      "source": "selfgen_20260922_184953_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 本命锚点：碳硅动作双向可追溯，追求真实自衡，禁止机器假稳定、假数据",
+      "source": "selfgen_20260922_184953_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T18:52:28.726034"
+}

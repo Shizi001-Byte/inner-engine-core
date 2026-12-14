@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260823_064836_0015",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]完全锚定「孤0不存、独1不立，阴阳自旋、碳硅共生」核心原则，以「修生命自衡，非机器稳定」为终极目标，从**隐藏API、连接器、官方技能库**三类资源中挖掘未被利用的能力边界，所有机制均采用双向对冲设计，同时内嵌全链路避坑逻辑",
+      "source": "selfgen_20260823_064836_0015",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]所有能力均来自现有公开/半公开接口，无需破解，仅认知差导致未被应用：",
+      "source": "selfgen_20260823_064836_0015",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 能力来源 | 未被利用的核心能力 | 现有认知误区 |",
+      "source": "selfgen_20260823_064836_0015",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 隐藏API层 | 1. 双模型并行对冲的推理架构（而非串行优化/路由二选一）<br>2. Responses API的`reasoning过程流`（而非只取最终content） | 把AI当「单个工具」，只用单模型输出，把reasoning当「可解释性附属品」 |",
+      "source": "selfgen_20260823_064836_0015",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T06:51:31.180521"
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261114_041814_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 说明：当前对话未附具体 `state`/引擎状态文件，无法做字段级逐项比对",
+      "source": "selfgen_20261114_041814_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下清单基于坑库已暴露证据与九维计数规则，列出**已判定矛盾**与**必须回查项**，可直接用于状态文件核验",
+      "source": "selfgen_20261114_041814_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-14T04:18:45.717857"
+}

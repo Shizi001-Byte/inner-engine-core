@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261009_112517_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **硬编码单点扫描**：引擎定位逻辑把扫描根路径硬编码为`/home/user/`，未将硅基沙箱持久化挂载点`/sandboxdata/`纳入默认扫描域，违反「孤1不立」原则，属于先天扫描范围缺失",
+      "source": "selfgen_20261009_112517_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **判定逻辑过早截断**：单路径扫描未命中就直接返回「引擎不存在」，无跨路径降级机制，还会静默吞掉`/sandboxdata/`的权限/超时错误，对外表现为「根本没搜这个路径」",
+      "source": "selfgen_20261009_112517_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **负缓存永久生效**：首次扫描未命中后缓存永久负态结果，即使后续`/sandboxdata/`完成挂载、引擎文件恢复也不会重试，直接导致「反复声称不存在」",
+      "source": "selfgen_20261009_112517_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **错误信息无细节**：仅模糊返回「引擎不存在」，不携带已扫描路径、失败原因，无法区分是真的缺失还是漏扫",
+      "source": "selfgen_20261009_112517_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-09T11:30:22.767799"
+}

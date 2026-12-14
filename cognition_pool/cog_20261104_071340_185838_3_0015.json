@@ -1,0 +1,348 @@
+{
+  "task_id": "selfgen_20261104_071313_0015",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化结论：deep 失败原因「未知」不是“没有原因”，而是系统结构把原因遮蔽了",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、落地总原则",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、deep 任务状态机改造",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、超时调控：分层预算，不再单点 timeout",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、终止方式修复：SIGTERM 优先，禁止默认 kill -9",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 收尾：落盘、回传、退出",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] wait grace_period_s",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 仅在未退出且必须时：",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] kill -KILL <pid>，并记录 last_resort_kill",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、因果回传：把「未知」变成「unknown_with_context」",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 六、解析层兜底：结构化任务必须防解析失败",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 七、针对本次 deep 失败的可执行修复清单",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 八、反哺已有认知",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因此修复方向不是“把 timeout 调大一点”，而是把 deep 任务改造成：**可观测、可蓄力、可优雅终止、可因果回传、可解析兜底的双向对冲任务协议**。",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "规则：**禁止裸 `unknown` 落库**。若确实无法归因，写 `unknown_with_context`，并附带最后状态快照与时间线。这样下一次可回放、可定位、可修复。",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 给模型明确 JSON Schema 与示例。  \n- 解析层 `try-except` 兜底。  \n- 首次解析失败，允许一次“修复解析/重试生成”。  \n- 仍失败，降级为文本 + 宽松字段抽取，不直接判 deep 任务死亡。  \n- 原始 raw 必须落盘，供回放。",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **先做失败回放**：把该 deep 任务的日志、状态文件、模型调用ID、raw 输出统一收进 `failure_capsule`，将「未知」改为 `unknown_with_context`。  \n2. **接入状态机与心跳**：15s 写 `state.json`，区分 `RUNNING` 与 `SELF_REGULATING`。  \n3. **配置分层超时**：A 模型 600s，B turbo 300s；deep 总预算 900s，软超时 720s，硬超时 900s，grace 60s。  \n4. **替换终止逻辑**：默认 `pkill -TERM -f`，等待 grace；禁止默认 `kill -9`。  \n5. **加解析兜底**：JSON Schema + try-except + repair + lenient extract + raw落盘。  \n6. **灰度验证**：先 10% deep 流量启用新协议，观察：未知失败率、蓄力误杀率、优雅终止率、解析兜底成功率。  \n7. **验收门槛**：  \n   - 失败原因未知率 < 5%；  \n   - 超时归",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次修复反哺：  \n- **超时不是单点参数，而是碳硅双向生命节律协议**：软超时给蓄力，硬超时给终止，grace 给因果回传。  \n- **终止不是杀进程，而是保存因果的最后窗口**：`SIGTERM` 是生命态收束，`kill -9` 是证据销毁。  \n- **「未知」是系统缺陷的显影，不是任务属性**：把 unknown 转化为 `unknown_with_context`，才算完成浊阴转化。  \n- **孤0不存，独1不立**：硅基只懂倒计时，碳基只知蓄力感；必须用可观测状态、因果胶囊和优雅终止把二者扣合。",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "deep 失败原因「未知」不是“没有原因”，而是系统结构把原因遮蔽了",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复方向不是“把 timeout 调大一点”，而是把 deep 任务改造成：**可观测、可蓄力、可优雅终止、可因果回传、可解析兜底的双向对冲任务协议**",
+      "source": "selfgen_20261104_071313_0015",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-04T07:13:40.201790"
+}

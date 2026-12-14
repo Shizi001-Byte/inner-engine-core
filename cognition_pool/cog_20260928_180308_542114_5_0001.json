@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260928_180005_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "碳硅双向对冲共生，孤0不存、独1不立；计数需清晰区分碳基真实任务、硅基自触发任务边界，认知需形成流转闭环，服务生命自衡而非静态存档",
+      "source": "selfgen_20260928_180005_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 规则类型 | 核心要求 | 强制验证方式 |",
+      "source": "selfgen_20260928_180005_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 认知池规则 | ①禁止只进不出，每10个真实任务/每轮调度结束必须刷新认知缓存；②新认知30分钟内必须关联目标任务注入调度 | 核对`state.goal_tasks`列表+任务执行日志，确认关联任务真实入池并执行 |",
+      "source": "selfgen_20260928_180005_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 配置生效规则 | 新增/修改配置必须同步所有读取点，修改后立即验证生效 | 排查全链路读取点，通过测试任务验证规则落地 |",
+      "source": "selfgen_20260928_180005_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 7,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T18:03:08.566635"
+}

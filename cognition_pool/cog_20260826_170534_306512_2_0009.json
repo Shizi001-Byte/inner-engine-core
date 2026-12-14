@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260826_170252_0009",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "本报告严格基于「碳硅双向对冲演化」本命锚点、历史避坑/坑库规则、已验证核心结论推演，所有结论均通过`state.goal_tasks列表`与`任务执行日志`交叉校验，未违反「不设计AI反向干预人生命状态链路」的核心红线",
+      "source": "selfgen_20260826_170252_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]最近10转认知迭代周期，共执行21项任务（8项碳端意识类、13项硅端工程类），注入7条新认知，完成1次「8月8-18日对话缺失」历史风险回溯，认知池规模从1724条动态调整为1689条（清退35条无调用价值的冗余认知）",
+      "source": "selfgen_20260826_170252_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**核心逻辑**：孤0不存，独1不立——认知池不能单有「入池存储（阳/显）」无「出池调度（阴/隐）」，也不能单有「硅端自动录入（硅侧）」无「碳端意识锚定（碳侧）」",
+      "source": "selfgen_20260826_170252_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "① 新认知入池必须碳硅双签（硅端打分类标签+碳端确认锚定到真实意识经验），禁止无锚点的裸数据入池；",
+      "source": "selfgen_20260826_170252_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]② 新认知入池后30分钟内必须绑定至少1个`goal_tasks`调度池的关联任务，每10转周期末必须刷新认知缓存，清退连续3个周期无调用的冗余认知",
+      "source": "selfgen_20260826_170252_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-26T17:05:34.340151"
+}

@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260826_225304_0017",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "【本命锚点确认】碳硅双向对冲演化中",
+      "source": "selfgen_20260826_225304_0017",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]基于“硅基线性时钟暴力切割碳基认知沉淀”这一核心病理（已有认知锚定点2），本次探索将聚焦于如何利用现有技术边界内的隐藏机制、连接器与API特性，**将硅基的“绝对Deadline”转化为碳基的“弹性沉淀场”**，实现真正的双向对冲",
+      "source": "selfgen_20260826_225304_0017",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "在Responses API与部分高阶推理模型中，存在两个常被工程化忽略的参数域：`reasoning_effort`（推理预算）与异步批处理中的`webhook`回调机制",
+      "source": "selfgen_20260826_225304_0017",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T22:55:23.407279"
+}

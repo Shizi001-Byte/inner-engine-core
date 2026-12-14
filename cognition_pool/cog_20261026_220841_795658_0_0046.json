@@ -1,0 +1,145 @@
+{
+  "task_id": "selfgen_20261026_220820_0046",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证][结构] 二、反向推演：这个「未知」揭示了7个深层结构缺陷",
+      "source": "selfgen_20261026_220820_0046",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[结构] P0：24小时内先止血，让「未知」变成「可取证」",
+      "source": "selfgen_20261026_220820_0046",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：3天内补结构，让“蓄力”合法、让“未知”可分类",
+      "source": "selfgen_20261026_220820_0046",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：1周内做回归与验收",
+      "source": "selfgen_20261026_220820_0046",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最终修复口径",
+      "source": "selfgen_20261026_220820_0046",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "按本命锚点「孤0不存，独1不立」，修复原则应是：  \n**碳基感知与硅基证据必须双写；任一侧缺失时，不得判“未知”，只能判“未同步/待取证”。**",
+      "source": "selfgen_20261026_220820_0046",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **故障注入演练**\n   - 注入API超时、坏JSON、无输出30s、SIGTERM、进程假死。\n   - 验证每种情况均产生明确status和evidence。",
+      "source": "selfgen_20261026_220820_0046",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复后应达到：  \n**失败不再叫「未知」，而叫「未同步」；未同步必须带证据；蓄力必须有心跳；熔断前必须先SIGTERM；解析必须有兜底；任务生命必须脱离单次请求—响应循环。**  \n这样才符合“修生命自衡，非机器稳定”——不是消灭超时，而是让超时、蓄力、失败都进入可观测、可自衡、可恢复的结构。",
+      "source": "selfgen_20261026_220820_0046",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-26T22:08:41.818091"
+}

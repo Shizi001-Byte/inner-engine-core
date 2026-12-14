@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260926_210547_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **舍形存神**：锚定「任务超时真值唯一」为核心真灵，`TASK_CONFIG`为真值载体（阴/根，全量低频修改），`TASK_TIMEOUT_MAP`为性能加速的派生缓存（阳/用，高频读取），废除双源对等人工维护的旧形态，从根源避免不一致",
+      "source": "selfgen_20260926_210547_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **孤0不存、独1不立**：无兜底为「孤0」（配置缺失直接崩溃），单硬编码源为「独1」（修改即全挂），落地「真值源+派生缓存+分级兜底」三层结构，阴阳自动自旋同步",
+      "source": "selfgen_20260926_210547_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **修生命自衡**：不依赖人工规范的机器式绝对稳定，新增启动校验、热更同步、异常自愈逻辑，配置不一致时自动修正+告警，而非等任务失败才发现",
+      "source": "selfgen_20260926_210547_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "4. 严格对齐避坑规则：所有配置解析加`try-except`兜底，全读取点同步整改，修改后全链路验证生效",
+      "source": "selfgen_20260926_210547_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "双对等配置源无层级、无校验、无兜底是核心诱因，旧代码示例：",
+      "source": "selfgen_20260926_210547_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T21:09:22.238336"
+}

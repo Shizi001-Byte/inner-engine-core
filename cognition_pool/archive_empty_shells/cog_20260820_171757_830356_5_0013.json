@@ -1,0 +1,91 @@
+{
+  "task_id": "selfgen_20260820_171445_0013",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]信息熵的本质是“消除不确定性的程度”，800万token的价值绝非符号层面的总量，而是全链路处理前后的**熵差（净熵减）**：",
+      "source": "selfgen_20260820_171445_0013",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "若没有控流机制，高熵流会直接触发“覆写突变”——低价值高熵信息抢占后处理带宽，甚至覆盖已有有效认知，进一步放大熵增",
+      "source": "selfgen_20260820_171445_0013",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]有效信息密度定义为**单位token中可转化为可复用认知的信息量占比**，是衡量token质量的核心指标，800万token的密度分布直接对应架构的控流能力：",
+      "source": "selfgen_20260820_171445_0013",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]- **原始流的基础密度下限**：未经过滤的800万token中，无效成分包括：重复系统prompt（10%~20%）、模型幻觉输出（5%~15%）、重复请求冗余（5%~10%）、无意义连接词（5%左右），原始有效信息密度仅为50%~70%",
+      "source": "selfgen_20260820_171445_0013",
+      "type": "exp",
+      "density": 0.583,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.833,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]若存在恶意攻击或碎片化请求，密度甚至会跌破30%",
+      "source": "selfgen_20260820_171445_0013",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-20T17:17:57.863597"
+}

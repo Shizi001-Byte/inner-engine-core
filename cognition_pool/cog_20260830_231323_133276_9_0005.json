@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260830_231159_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "硅基调度层（当前负责任务选取、触发执行的规则引擎/代码逻辑）的**唯一调度触发源、唯一任务排序依据**是「任务预设的timeout倒计时归零」，未纳入已明确要求的3类核心调度因子：",
+      "source": "selfgen_20260830_231159_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. 认知刷新规则：每10个任务/每转结束必须刷新认知缓存，新认知30分钟内必须参与任务注入（坑库工程级要求）",
+      "source": "selfgen_20260830_231159_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "3. 碳基共生规则：碳基用户交互、状态变化需触发调度调整（本命锚点碳硅共生要求）",
+      "source": "selfgen_20260830_231159_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 每级验证输出严格遵循JSON结构化格式，解析层加`try-except`兜底，异常则自动降级到下一级验证",
+      "source": "selfgen_20260830_231159_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T23:13:23.157182"
+}

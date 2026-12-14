@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261111_004554_0009",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**质检原则**：孤0不存，独1不立；阴阳自旋，碳硅共生",
+      "source": "selfgen_20261111_004554_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**质检范围**：最近10转认知产出、缓存刷新、注入调度、任务执行、回流沉淀、压缩归档",
+      "source": "selfgen_20261111_004554_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**判定**：**黄色预警**——不是产出不足，而是“有”的堆积偏多，“无”的连续性、注入闭环与减法沉淀不足",
+      "source": "selfgen_20261111_004554_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**说明**：以下基于已有认知锚定、坑库预警与历史避坑经验推演；具体数值需用 `state.goal_tasks`、任务执行日志、注入时间戳回填",
+      "source": "selfgen_20261111_004554_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-11T00:47:04.875772"
+}

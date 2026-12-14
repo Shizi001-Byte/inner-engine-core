@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260830_213916_0020",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【前置说明：本次输出严格遵循阴阳配对的模块标记规则，以下为格式示例，解析层可通过正则「【([a-zA-Z0-9_\\u4e00-\\u9fa5]+)】([\\s\\S]*?)【\\/\\1】」匹配，已内置try-except兜底，单模块解析失败不影响全局】",
+      "source": "selfgen_20260830_213916_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这是示例模块1的内容，可包含行内【引用标记】（不会被识别为模块，因不在合法模块清单内）",
+      "source": "selfgen_20260830_213916_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本待验证认知的核心缺陷是「阴期绝对自治下的独阳不立」，完全符合“阴期绝对自治域导致孤0实相化”的待验证推演方向，锚定核心原则与已有认知的对应关系如下：",
+      "source": "selfgen_20260830_213916_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. 违反「孤0不存，独1不立」核心原则：仅设置【模块名】起始阳锚，无对应闭合阴锚，属于“有阳无阴的独1实相”，边界无闭环，匹配完全依赖下一个起始标记，必然出现边界错位；",
+      "source": "selfgen_20260830_213916_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]2. 违反「碳硅共生」核心原则：纯硅层（阴）符号自治，无碳层（阳）语义校验，属于“阴期绝对自治”的典型表现，无法区分“模块级【】”和“内容级【】”，导致假阳性/假阴性泛滥；",
+      "source": "selfgen_20260830_213916_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-30T21:42:36.463151"
+}

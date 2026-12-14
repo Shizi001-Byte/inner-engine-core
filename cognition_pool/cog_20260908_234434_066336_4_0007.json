@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260908_234404_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对“生成脚本token上限不足导致输出字数不均匀”的坑，核心问题是固定 `max_tokens` 导致长文本被截断、短文本填充不足，从而出现长度分布畸变（如某些输出异常短、某些被截断却误判为模式切换）",
+      "source": "selfgen_20260908_234404_0007",
+      "type": "eng",
+      "density": 0.646,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.99,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下给出可落地的修复方案，包含具体的修改点和验证步骤",
+      "source": "selfgen_20260908_234404_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **固定 `max_tokens` 值**：若输出长度超过该值，API 会返回 `finish_reason='length'` 表示截断，但脚本未处理截断情况，导致输出残缺，且不同请求截断位置不同，造成字数不均匀",
+      "source": "selfgen_20260908_234404_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T23:44:34.081478"
+}

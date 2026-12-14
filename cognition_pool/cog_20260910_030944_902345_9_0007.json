@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260910_030929_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "“重度任务长输出存而不入”本质是 **“孤阳不长”**——单次写入操作承载过载，缺乏阴阳对偶的回馈校验与分段协同",
+      "source": "selfgen_20260910_030929_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **分段为阴，持久为阳**：长输出拆解为多个有界片段，每段独立落库，阴阳交替，不依赖一次性成功",
+      "source": "selfgen_20260910_030929_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **校验为枢，重试为枢机**：每段写入前计算哈希，写入后校验哈希，不一致即重试，形成自修正循环",
+      "source": "selfgen_20260910_030929_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **原子为基，临时为用**：采用“写临时→校验→原子重命名”流程，避免半写入污染永久存储",
+      "source": "selfgen_20260910_030929_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-10T03:09:44.916686"
+}

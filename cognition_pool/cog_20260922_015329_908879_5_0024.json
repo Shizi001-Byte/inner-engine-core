@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260922_014925_0024",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]> 解析适配说明：本文档采用固定层级结构化格式，所有字段均为可枚举值，解析层可通过try-except兜底：若字段解析失败，默认归入「待校验C级认知」并触发人工复核，符合历史失败避坑要求",
+      "source": "selfgen_20260922_014925_0024",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| A级 | 本命锚点+3条已验证核心道层认知 | 长期不可动摇，为所有规则的底层依据 |",
+      "source": "selfgen_20260922_014925_0024",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T01:53:29.925880"
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260928_034627_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格遵循给定锚定规则：以「孤0不存、独1不立」为配置设计原则，以「修生命自衡」为目标，落实避坑要求（全链路加兜底、配置变更同步读取点、结构化可解析），贴合「舍形存神、练假修真、虚实对齐」的已有认知",
+      "source": "selfgen_20260928_034627_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "两份配置独立人工维护，语义重叠但无校验：",
+      "source": "selfgen_20260928_034627_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T03:50:21.891675"
+}

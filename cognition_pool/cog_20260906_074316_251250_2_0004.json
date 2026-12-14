@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260906_074252_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对并发上限不足导致 `select_engine` 返回 `None` 的问题，以下是可落地的修复方案与验证步骤",
+      "source": "selfgen_20260906_074252_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原三模型架构下每个模型独立信号量（各1并发），总计3并发",
+      "source": "selfgen_20260906_074252_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]切换单一模型后，**同一名称的模型信号量只有3个槽位**，当A类任务（高并发查询类）瞬时超过3个时，`select_engine` 因信号量耗尽直接返回 `None`，任务无法进入调度池",
+      "source": "selfgen_20260906_074252_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**文件**：`engine_select.py`（或调度器核心逻辑所在文件）",
+      "source": "selfgen_20260906_074252_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T07:43:16.276301"
+}

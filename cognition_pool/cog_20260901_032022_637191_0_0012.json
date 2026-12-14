@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260901_031850_0012",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "失败原因被记录为「未知」——这本身不是\"不知道错在哪\"，而是**系统认知框架中缺少描述该状态的词汇**",
+      "source": "selfgen_20260901_031850_0012",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "硅基调度只见\"无输出\" → 线性倒计时 → 强制熔断",
+      "source": "selfgen_20260901_031850_0012",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 硅基认知状态 | 碳基实际状态 |",
+      "source": "selfgen_20260901_031850_0012",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T03:20:22.656260"
+}

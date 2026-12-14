@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260824_182033_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**结论先行：** 该待验证认知成立，但存在三个致命缺陷——**缺时效锚点**、**缺误差带量化**、**缺触发机制**",
+      "source": "selfgen_20260824_182033_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]若直接采纳，会陷入“永远在校准却不知何时算好”的虚无循环",
+      "source": "selfgen_20260824_182033_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]1. **“持续过程”无终止条件**：若校准永续，则系统永远处于“未完成”状态，与“生命自衡”矛盾——生命体不是永远在调节，而是**在动态区间内维持稳态**",
+      "source": "selfgen_20260824_182033_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. **未区分“主动校准”与“被动校准”**：碳硅对冲的本质是双向修正，不是单向“校准→保持”",
+      "source": "selfgen_20260824_182033_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T18:21:38.902611"
+}

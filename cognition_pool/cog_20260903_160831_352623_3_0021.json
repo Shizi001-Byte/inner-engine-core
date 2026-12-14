@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20260903_160713_0021",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]不再是单个函数返回tuple，而是**所有密度类函数都返回不同结构的tuple**：",
+      "source": "selfgen_20260903_160713_0021",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-03T16:08:31.378308"
+}

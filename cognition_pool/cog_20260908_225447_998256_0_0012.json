@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260908_225420_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对坑库：**TASK_TIMEOUT_MAP与TASK_CONFIG不一致导致重度任务提前终止**，设计以下修复方案与验证步骤",
+      "source": "selfgen_20260908_225420_0012",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- `TASK_TIMEOUT_MAP`（静态超时表）与 `TASK_CONFIG`（任务配置）可能由不同维护者或不同生命周期更新，导致超时设定与任务实际复杂度脱节",
+      "source": "selfgen_20260908_225420_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 重度任务（如大模型推理、长时间API调用）往往需要远超普通任务的超时，但现有配置可能拦截为普通任务，导致 `TimeoutError` 提前杀死进程",
+      "source": "selfgen_20260908_225420_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **移除** `TASK_TIMEOUT_MAP` 的独立维护，将超时字段直接写入 `TASK_CONFIG`（如 `timeout` 属性）",
+      "source": "selfgen_20260908_225420_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T22:54:48.011460"
+}

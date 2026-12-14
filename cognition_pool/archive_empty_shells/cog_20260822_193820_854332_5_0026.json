@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260822_193435_0026",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "多个模块共享同一份被污染的同步状态，错误不再孤立",
+      "source": "selfgen_20260822_193435_0026",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "A模块读到的「已同步」驱动B模块执行清理，B模块清理后又反向覆盖C模块的本地数据",
+      "source": "selfgen_20260822_193435_0026",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "最终全引擎状态退化为「自我一致的虚构历史」——没有外部真实参照，但内部逻辑自洽",
+      "source": "selfgen_20260822_193435_0026",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:38:20.884520"
+}

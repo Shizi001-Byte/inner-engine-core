@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260822_193031_0018",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "> 复盘范围：最近10转的认知产出、工程落地、碳硅交互、任务调度全链路数据",
+      "source": "selfgen_20260822_193031_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 质检基准：本命锚点核心原则、已有认知锚定结论、历史坑库避坑规则",
+      "source": "selfgen_20260822_193031_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心规则**：所有任务启动前必须完成两步前置操作——① 刷新当轮认知缓存（执行「每转结束小更/每10转大更」双节点机制，新增认知30分钟内注入调度池）；② 根据调用模型预设超时阈值（turbo模型300秒、A模型600秒），二者缺一不可",
+      "source": "selfgen_20260822_193031_0018",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**复用场景**：所有认知类、工程类任务的前置调度环节，可直接套用",
+      "source": "selfgen_20260822_193031_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-22T19:32:58.272450"
+}

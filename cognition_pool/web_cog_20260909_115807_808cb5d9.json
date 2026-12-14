@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-09-09T11:58:07.675957",
+  "title": "AI项目分析（13个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **ayghri/i-have-adhd** [Python]\n   A skill to stop your coding agent from burying the answer. ADHD-friendly output.\n\n2. **cathrynlavery/diagram-design** [HTML]\n   38 editorial diagram types for Claude Code, Codex, and Pi. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\n3. **openai/skills** [Python]\n   Skills Catalog for Codex\n\n4. **affaan-m/ECC** [JavaScript]\n   The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod\n\n5. **heygen-com/hyperframes** [TypeScript]\n   Write HTML. Render video. Built for agents.\n\n6. **coreyhaines31/marketingskills** [JavaScript]\n   Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.\n\n7. **obra/superpowers** [Shell]\n   An agentic skills framework & software development methodology that works.\n\n8. **multica-ai/andrej-karpathy-skills**\n   A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.\n\n9. **jo-inc/camofox-browser** [JavaScript]\n   Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.\n\n10. **browser-use/browser-use** [Python]\n   Agents that use the browser.\n\nAI项目占比: 13/16 = 81.2%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "ayghri/i-have-adhd",
+    "cathrynlavery/diagram-design",
+    "openai/skills",
+    "affaan-m/ECC",
+    "heygen-com/hyperframes",
+    "coreyhaines31/marketingskills",
+    "obra/superpowers",
+    "multica-ai/andrej-karpathy-skills",
+    "jo-inc/camofox-browser",
+    "browser-use/browser-use"
+  ]
+}

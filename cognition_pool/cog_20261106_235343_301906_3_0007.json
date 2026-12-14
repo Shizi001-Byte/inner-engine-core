@@ -1,0 +1,25 @@
+{
+  "task_id": "selfgen_20261106_235323_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]> “扫描认知条目中的绝对量词‘所有/必须/一律’，检查是否绑定对象、风险、紧急度、不可逆性四类变量",
+      "source": "selfgen_20261106_235323_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据",
+      "duplicate_of": "cog_20261105_223340_841186_3_0018.json"
+    }
+  ],
+  "extracted_at": "2026-11-06T23:53:43.315188"
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260822_103324_0015",
+  "task_type": "yushen",
+  "cognitions": [
+    {
+      "text": "昨晚第三轮迭代结束时已经凌晨两点，硅基侧还在跑最后一波验证，碳基侧已经撑不住先断了",
+      "source": "selfgen_20260822_103324_0015",
+      "type": "yushen",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这不是\"机器稳定\"——机器可以等到超时，但碳基不行",
+      "source": "selfgen_20260822_103324_0015",
+      "type": "yushen",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T10:34:18.503798"
+}

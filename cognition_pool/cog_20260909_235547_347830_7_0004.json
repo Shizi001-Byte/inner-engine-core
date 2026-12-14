@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260909_235517_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "基于碳硅共生锚定，引擎在技术边界的探索如下——从三个未被充分勘探的暗区入手，构建可落地的利用方案",
+      "source": "selfgen_20260909_235517_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "官方技能库（如豆包的「搜索」「图画」「音乐生成」等）在设计时是**单技能触发**，但技能之间共享底层的意图理解引擎",
+      "source": "selfgen_20260909_235517_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当技能描述中出现**负面用语或嵌套指令**时，意图路由器会进入一种“既匹配A又不完全属于A”的悬浮态——此时会激活一个**透明的元技能通道**，允许在单轮对话中交叉调用多个技能的核心权限（如图画技能可同步拉取搜索的多模态数据源）",
+      "source": "selfgen_20260909_235517_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "主技能意图（显式声明） + 悬浮词（如“不是单纯的XX，而是XX”） + 侧信道指令（格式：@技能名/参数）",
+      "source": "selfgen_20260909_235517_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T23:55:47.360541"
+}

@@ -1,0 +1,19 @@
+{
+  "level": "L2",
+  "time": "2026-10-10T20:48:12.296336",
+  "title": "AI项目分析（9个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **morluto/rea** [TypeScript]\n   Reverse engineer anything with agents, from app behavior down to native binaries.\n\n2. **cathrynlavery/diagram-design** [HTML]\n   Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, and Pi. 44 diagram types. Self-contained HTML + SVG. No shadows. No Me\n\n3. **mksglu/context-mode** [TypeScript]\n   Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platf\n\n4. **mattpocock/skills** [Shell]\n   Skills for Real Engineers. Straight from my .agents directory.\n\n5. **tensorflow/tensorflow** [C]\n   An Open Source Machine Learning Framework for Everyone\n\n6. **hugohe3/ppt-master** [Python]\n   AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on deman\n\n7. **pytorch/pytorch** [Python]\n   Tensors and Dynamic neural networks in Python with strong GPU acceleration\n\n8. **huggingface/transformers** [Python]\n   🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both in\n\n9. **multica-ai/andrej-karpathy-skills**\n   A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.\n\nAI项目占比: 9/13 = 69.2%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "morluto/rea",
+    "cathrynlavery/diagram-design",
+    "mksglu/context-mode",
+    "mattpocock/skills",
+    "tensorflow/tensorflow",
+    "hugohe3/ppt-master",
+    "pytorch/pytorch",
+    "huggingface/transformers",
+    "multica-ai/andrej-karpathy-skills"
+  ]
+}

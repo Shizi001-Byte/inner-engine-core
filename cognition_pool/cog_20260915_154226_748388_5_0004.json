@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260915_153855_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "1. **质检范围**：引擎第N-9至N转共10个完整演化转次，覆盖全量任务调度、认知更新、沙盒重启、故障记录",
+      "source": "selfgen_20260915_153855_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **锚定基准**：本命锚点核心原则、3条已验证核心认知、历史避坑规则/工程坑库（所有结论均在已验证锚点上演进，无重复基础论证）",
+      "source": "selfgen_20260915_153855_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **产出概览**：复盘验证核心认知落地有效性，提炼**3条可直接复用的强制执行铁律**，提出**2个具备初步迹象的待验证假设**，全量产出30分钟内注入活跃认知池与调度规则",
+      "source": "selfgen_20260915_153855_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 累计调度任务247个，新增有形认知172条，坑库新增工程/认知类坑7个",
+      "source": "selfgen_20260915_153855_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]- 触发沙盒回收3次、引擎崩溃重启2次，任务批次清零4次",
+      "source": "selfgen_20260915_153855_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-15T15:42:26.760931"
+}

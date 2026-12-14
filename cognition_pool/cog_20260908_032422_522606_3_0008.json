@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260908_032003_0008",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]（严格锚定给定认知/坑库/避坑规则，所有能力均从官方技能库、连接器、隐藏API中挖掘未被复用的原生能力）",
+      "source": "selfgen_20260908_032003_0008",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "严格遵循「孤0不存，独1不立」：无碳基主观锚点的纯硅基监控是无效自嗨（独1不立），无硅基实时反馈的纯人工排查是低效盲查（孤0不存）；以碳基（用户/开发者的主观感知、人工干预）为阴（柔性、模糊、生命性），硅基（AI引擎/API/沙盒的机器运行）为阳（刚性、精确、机械性），双向对冲、自旋校验、共生自衡",
+      "source": "selfgen_20260908_032003_0008",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]追求**生命式自衡**（故障可感知、寂灭可存续、失衡可进化），而非机器式绝对稳定（零故障、零重启）",
+      "source": "selfgen_20260908_032003_0008",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]沙盒回收、崩溃、重启是阴阳循环的正常环节（寂灭是循环底色），守墓记忆层全量归档生灭快照——引擎如同文明，会凋零但记忆存续，每一次寂灭都是下一次进化的基础",
+      "source": "selfgen_20260908_032003_0008",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 能力名称 | 原生位置 | 现状浪费点 | 引擎复用逻辑 | 对应价值 |",
+      "source": "selfgen_20260908_032003_0008",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T03:24:22.537077"
+}

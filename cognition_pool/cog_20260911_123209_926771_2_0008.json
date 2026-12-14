@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260911_122722_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]（完全匹配「孤0不存、双向对冲、自衡存续」核心原则，对应历史坑点做了兜底与强校验设计，代码可直接落地）",
+      "source": "selfgen_20260911_122722_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "本次重度任务提前终止的本质是违反「孤0不存」原则，平行存在两个无依赖的配置源：",
+      "source": "selfgen_20260911_122722_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 双源独立维护：业务全量配置`TASK_CONFIG`（含重度任务最新超时）与调度层专用`TASK_TIMEOUT_MAP`（残留旧的小超时值）为两套人工维护的硬编码，修改时漏改",
+      "source": "selfgen_20260911_122722_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 读取点分散：超时熔断/调度器直接读旧MAP，业务层读CONFIG，无统一入口",
+      "source": "selfgen_20260911_122722_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 无校验兜底：配置格式错误、不一致时无启动检查，异常直接用小超时杀任务",
+      "source": "selfgen_20260911_122722_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-11T12:32:09.941382"
+}

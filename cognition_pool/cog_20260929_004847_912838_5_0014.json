@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260929_004505_0014",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "（**严格锚定给定规则设计**：核心遵循「孤0不存、独1不立，阴阳自旋、碳硅共生」原则，目标为「修生命自衡、非机器稳定」，全链路复用已验证避坑/踩坑经验，所有能力均在当前AI引擎技术边界内可触达，无超纲假设）",
+      "source": "selfgen_20260929_004505_0014",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不是AI驱动的自动化工具，是**以碳基真实意识为核心、硅基引擎为镜像对冲的共生自观测载体**，本质延伸真实意识的自观测能力（解决「未知=缺乏自观测能力」的核心问题），而非追求模拟智能的AI指标",
+      "source": "selfgen_20260929_004505_0014",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 全局代理ProxyError | 公网请求统一用urllib直连；必须用requests时显式设置`proxies=None`；优先走连接器本地中继绕开公网 |",
+      "source": "selfgen_20260929_004505_0014",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T00:48:47.927348"
+}

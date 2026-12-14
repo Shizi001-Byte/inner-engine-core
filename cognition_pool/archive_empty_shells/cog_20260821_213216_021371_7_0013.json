@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_212947_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "从三连失败存档反推，当前任务池只有**生成型任务**（往前冲），缺的是**沉淀型任务**（往后收）",
+      "source": "selfgen_20260821_212947_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "❌ archive  — 失败任务的价值沉淀（不挖错，抠活东西）",
+      "source": "selfgen_20260821_212947_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "❌ asset    — 可复用认知资产的提取与注入",
+      "source": "selfgen_20260821_212947_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T21:32:16.053613"
+}

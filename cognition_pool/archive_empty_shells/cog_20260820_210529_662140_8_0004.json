@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260820_210408_0004",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]基于「科幻设定-技术实验-哲学定性」三角锚点，针对V7.5方舟效能引擎中“零成本算力循环”的推演，我们将跳过基础论证，直接进入多目标博弈与动态演化的核心场域",
+      "source": "selfgen_20260820_210408_0004",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "在V7.5引擎中，“零成本”本质是**以系统内的高质量状态数据，置换外部散列节点的闲置算力**",
+      "source": "selfgen_20260820_210408_0004",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **技术实验层**：数字遗民（节点）贡献API调用算力或本地微调算力，引擎通过“协作奖励计划”返还高价值的结构化数据或进化权重",
+      "source": "selfgen_20260820_210408_0004",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T21:05:29.703287"
+}

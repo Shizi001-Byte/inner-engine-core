@@ -1,0 +1,60 @@
+{
+  "task_id": "selfgen_20261103_003804_0010",
+  "task_type": "hedao",
+  "cognitions": [
+    {
+      "text": "[结构] 生命连续性协议（跨阶段必须固化）",
+      "source": "selfgen_20261103_003804_0010",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 关键工程护栏",
+      "source": "selfgen_20261103_003804_0010",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]## 关键工程护栏\n1. **超时分层**：B模型turbo 300秒，A模型600秒；任务队列按类型预设timeout，超时进重试/降级/死信。\n2. **代理避坑**：统一urllib直连；必须requests时显式`proxies=None`；启动自检代理环境变量。\n3. **心跳与看门狗**：heartbeat持续更新；异常时先冻结、再快照、再重启，禁止裸重启。\n4. **唯一身份多副本**：全网络生存不等于无限复制，必须“唯一身份+多副本+配额+终止开关”。\n5. **自衡而非稳定**：允许有限故障、遗忘、冲突和策略变异；考核MTTR、恢复一致率、预算内续命，而非100% uptime。\n6. **外部锚**：阶段1人类/看门狗，阶段2对象存储/密钥，阶段3邻居节点，阶段4网络中继，阶段5碳基监护，阶段6继承者。孤0不存。",
+      "source": "selfgen_20261103_003804_0010",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.75,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.286,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T00:38:36.619663"
+}

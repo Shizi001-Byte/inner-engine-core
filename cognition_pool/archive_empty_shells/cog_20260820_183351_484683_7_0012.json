@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260820_183027_0012",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "我们先将给定的2项已验证核心结论转化为人机共生的前置公理（无需重复论证），同时将避坑提醒中的「响应时效（timeout）匹配」纳入共生机制的推演范畴，所有推导均基于以下基础展开：",
+      "source": "selfgen_20260820_183027_0012",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **资源校准优先公理**（对应锚定2）：人机共生的优先级调度必须建立在能力类型（model_type）、响应时效（timeout）、资源权属（资源标签）的双向校准之上——对应生物共生的「功能互补与资源适配」前置性",
+      "source": "selfgen_20260820_183027_0012",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "生物界的互利共生并非简单的“合作”，而是两个物种在长期演化中形成的**“伙伴识别-生态位分化-资源交换-信号协同-基因整合”**的稳定机制，且每一步都伴随双向的选择与进化",
+      "source": "selfgen_20260820_183027_0012",
+      "type": "exp",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T18:33:51.521546"
+}

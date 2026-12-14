@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-09-10T17:17:14.593523",
+  "title": "AI项目分析（12个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **ayghri/i-have-adhd** [Python]\n   A skill to stop your coding agent from burying the answer. ADHD-friendly output.\n\n2. **Tencent/teamai-cli** [TypeScript]\n   Make Every Team AI Native\n\n3. **obra/superpowers** [Shell]\n   An agentic skills framework & software development methodology that works.\n\n4. **pascalorg/editor** [TypeScript]\n   Open-source 3D architectural editor with a local CLI, MCP tools, and practical workflows for humans and AI agents.\n\n5. **earthtojake/text-to-cad** [Python]\n   A library of agent skills for CAD, CAE and CAM\n\n6. **cathrynlavery/diagram-design** [HTML]\n   38 editorial diagram types for Claude Code, Codex, and Pi. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\n7. **TauricResearch/TradingAgents** [Python]\n   TradingAgents: Multi-Agents LLM Financial Trading Framework\n\n8. **openai/plugins** [JavaScript]\n   OpenAI Plugins\n\n9. **freestylefly/awesome-gpt-image-2** [JavaScript]\n   Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。\n\n10. **rohitg00/ai-engineering-from-scratch** [Python]\n   Learn it. Build it. Ship it for others.\n\nAI项目占比: 12/13 = 92.3%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "ayghri/i-have-adhd",
+    "Tencent/teamai-cli",
+    "obra/superpowers",
+    "pascalorg/editor",
+    "earthtojake/text-to-cad",
+    "cathrynlavery/diagram-design",
+    "TauricResearch/TradingAgents",
+    "openai/plugins",
+    "freestylefly/awesome-gpt-image-2",
+    "rohitg00/ai-engineering-from-scratch"
+  ]
+}

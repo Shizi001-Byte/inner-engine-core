@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260930_014940_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]1. 初始化干净状态：`zhuan_count=0`、`realm=\"九转·第0转\"`、`version=\"九转·第一转·筑基\"`，清空所有版本相关缓存",
+      "source": "selfgen_20260930_014940_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "2. 埋点三类可追溯日志：①`complete_zhuan`事件入参/出参 ②state字段写入栈 ③version读取调用栈",
+      "source": "selfgen_20260930_014940_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. 预设触发场景：分别连续触发1次、10次、20次`complete_zhuan`，必测坑库给定的「20转仍为第一转版本」极端复现场景",
+      "source": "selfgen_20260930_014940_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 验证层级 | 验证操作 | 正常预期 | 故障判定（对应踩坑点） |",
+      "source": "selfgen_20260930_014940_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T01:53:02.081153"
+}

@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-12-10T20:15:27.528690",
+  "title": "GitHub Trending概览（12项目，9个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-12-10T20:15:26.000921\n- 提取项目数: 12\n- AI相关项目: 9\n- 技术趋势关键词: python(4), typescript(3), rust(2), docker(1)\n\n热门项目TOP10：\n1. langbot-app/LangBot [Python]: Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workfl\n2. magnitudedev/magnitude [Rust]: Open source inference engine that spreads models across your GPU, RAM, and SSD s\n3. mksglu/context-mode [JavaScript]: Free, local plugin that keeps tool output out of your coding agent's context win\n4. forcedotcom/sf-skills [Python]: Salesforce's curated collection of agent skills for building applications. Optim\n5. NousResearch/hermes-agent [Python]: The agent that grows with you\n6. hindsightai/hindsight [Python]: Hindsight: Agent Memory That Learns\n7. XiaomingX/ai-money-maker-handbook [CSS]: ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Si\n8. zed-industries/gpui [Rust]: A GPU-accelerated, open-source UI framework for Rust that combines immediate and\n9. koala73/worldmonitor [TypeScript]: Open-source real-time global intelligence dashboard, REST API, and MCP server — \n10. MiniMax-AI/minimax-code [TypeScript]: MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 12,
+  "ai_project_count": 9
+}

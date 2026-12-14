@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260922_171458_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "问题本质是**双配置源平行维护无校验、读取逻辑分散无收口、重度场景无兜底**，具体触发场景：",
+      "source": "selfgen_20260922_171458_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 双写不同步：新增/调整重度任务时仅更新了「任务元数据TASK_CONFIG」或「类型超时映射TASK_TIMEOUT_MAP」其⼀",
+      "source": "selfgen_20260922_171458_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 读取规则乱：不同业务模块（调度器、执行器、终止器）各自读取不同配置源，优先级不统一",
+      "source": "selfgen_20260922_171458_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 异常静默：配置漏配/格式错误时静默 fallback 到全局短超时，无告警直接触发终止",
+      "source": "selfgen_20260922_171458_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 无防线：终止逻辑到点直接杀，没有二次校验拦截误判",
+      "source": "selfgen_20260922_171458_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T17:19:22.702765"
+}

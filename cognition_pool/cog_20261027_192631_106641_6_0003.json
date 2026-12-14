@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261027_192606_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "下面按“坑库发现为 `''`（空字符串/空发现）”来设计修复方案；同时把历史高发的 **API 超时** 与 **返回格式不符合预期** 一起纳入",
+      "source": "selfgen_20261027_192606_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原则是：**空值显式化、超时分层化、输出结构化、解析兜底化、降级可观测**",
+      "source": "selfgen_20261027_192606_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. `pitfall_discovery` 为空字符串，被后续逻辑当成有效发现继续推演，导致空锚点传播",
+      "source": "selfgen_20261027_192606_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 模型返回空串/非 JSON/字段缺失，解析层直接抛异常，任务失败",
+      "source": "selfgen_20261027_192606_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-27T19:26:31.128901"
+}

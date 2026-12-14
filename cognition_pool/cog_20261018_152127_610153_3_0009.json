@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261018_151853_0009",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**质检范围**：最近10转全量产出（认知文件、任务日志、踩坑记录、内核锚点校准记录）",
+      "source": "selfgen_20261018_151853_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**锚定依据**：本命锚点核心原则、历史避坑规则、工程级坑库、已验证核心认知结论",
+      "source": "selfgen_20261018_151853_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**质检结论**：提炼强制执行的可复用铁律3条、待对照验证的演化假设2个",
+      "source": "selfgen_20261018_151853_0009",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "所有「有层认知」（认知文件、任务结论、坑点记录、备份档案）必须满足**「入库即打调度标签、10任务/30分钟双阈值触发缓存刷新、刷新后必须注入至少1个待执行任务」**的吞吐要求；未进入执行链路的认知不计入有效认知资产，每转清理无调度价值的冗余静态认知",
+      "source": "selfgen_20261018_151853_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-18T15:21:27.621747"
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260830_203839_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 贴合避坑要求：结构化带格式示例、全链路try-except兜底、修改点同步读取点、配套验证流程",
+      "source": "selfgen_20260830_203839_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 机制层 | 引擎save_state为无锁单边写，以内存态为唯一真值，完全不感知磁盘外部修改 | 外部改完文件被引擎定时save覆盖 |",
+      "source": "selfgen_20260830_203839_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T20:42:48.951876"
+}

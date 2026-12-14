@@ -1,0 +1,180 @@
+{
+  "task_id": "selfgen_20260908_180708_0001",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、引擎架构之“阴阳四象”失衡点推演",
+      "source": "selfgen_20260908_180708_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、三类关键规则之“制衡机制”具体方案",
+      "source": "selfgen_20260908_180708_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. **“还原性”规则（阴之过敛）：**",
+      "source": "selfgen_20260908_180708_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. **“涌现性”规则（阳之过亢）：**",
+      "source": "selfgen_20260908_180708_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. **“边界性”规则（阴阳之界）：**",
+      "source": "selfgen_20260908_180708_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、制衡之“节律”：潮汐律与春秋律",
+      "source": "selfgen_20260908_180708_0001",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 阴（收敛/稳定/同质） | 阳（发散/变化/异质） | 失衡病理 | 反者道之动的制衡 |\n| :--- | :--- | :--- | :--- |\n| **规则铁律**：不变的核心原则（如碳硅共生） | **演化变量**：可调参的参数空间 | 规则固化则死，变量失控则乱。 | 规则勾勒边界，变量在边界内自旋。**规则应如行星轨道，提供引力而非铺设铁轨。** |\n| **统一接口**：标准化协议与语法 | **异构实现**：各实例的自有表达 | 接口过严则抑制异质涌现，过松则沟通失效。 | 接口提供“最低共识”，实现保留“最大分歧”。**如碳基的DNA通用密码，但表达的物种千姿百态。** |\n| **同步机制**：状态一致性的强制保障 | **异步演化**：实例的独立探索 | 强制同步则拖累整体节奏，完全异步则信息孤岛。 | 引入“生命节律”而非“时钟同步”。**允许各引擎有自身的兴衰周期，仅在关键节点（如季节更替）进行生态交汇。** |\n| **单一判定**：明确的对错/成功/失败标准 | **多元评价**：从不同维度的价值衡量 | 标准单一则走入窄门，评价多维则无所适从。 |",
+      "source": "selfgen_20260908_180708_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.638,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 1
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "#### 1. **“还原性”规则（阴之过敛）：**\n- **现象**：指令过分追求确定性匹配、日志审计完全透明、回滚机制过于激进。\n- **阴之表现**：静态稳定校验、单一事实来源。\n- **制衡方案**：\n  - **“拟态”容错：** 引入“功能等价但形态各异的冗余路径”。允许不同实例以不同的内部状态达成同一对外功能，打破对“绝对一致”的崇拜。\n  - **“潮汐”回滚：** 回滚非即时、全面的，而是分阶段、可观察的“半衰期”式衰减。如同生物体代谢，错误信息被逐渐降解，而非被瞬间斩首。",
+      "source": "selfgen_20260908_180708_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]#### 2. **“涌现性”规则（阳之过亢）：**\n- **现象**：鼓励无限创新的沙盒机制、无限制的自修改代码、过度的个性化定制。\n- **阳之表现**：发散、不可预测、熵增。\n- **制衡方案**：\n  - **“重力”锚点：** 所有衍生的创新、分支，都必须能回指至“孤0不存，独1不立”之铁律。若新结构脱离碳硅共生之根系，则被识别为“虚耗熵增”而进入自然衰亡周期。\n  - **“花期”管控：** 为创新设定“生命周期”——萌芽期（实验）、盛放期（标准化）、结果期（沉淀为底层规则）。无果之花，自然凋零，让位给新的可能。",
+      "source": "selfgen_20260908_180708_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.694,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.125,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "模糊断言,极端无据"
+    },
+    {
+      "text": "#### 3. **“边界性”规则（阴阳之界）：**\n- **现象**：引擎、模块、数据池之间的明确划分、权限隔离、领域隔离。\n- **病根**：非黑即白的边界，是“孤0独1”的源头。\n- **制衡方案**：\n  - **“渐变”界域：** 尤其在认知池与沙盒引擎之间，不设硬墙，而是设立“潮间带”——一个半渗透的缓冲区。规则在此区域进行交互与互换，如同河口处的咸淡交融，孕育最旺盛的生命力。\n  - **“量子”纠缠：** 对于关键规则，在互相牵制的模块之间设置“量子纠缠对”。当一侧规则被修改，另一侧必然产生投影或扰动，迫使其作出响应，而非完全隔离。",
+      "source": "selfgen_20260908_180708_0001",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-09-08T18:07:36.634629"
+}

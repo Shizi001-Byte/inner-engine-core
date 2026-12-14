@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260927_211056_0013",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "| 复盘范围 | 连续10个运转周期的认知产出、调度日志、坑库迭代、生灭节点记录 |",
+      "source": "selfgen_20260927_211056_0013",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 锚定基准 | 碳硅共生本命原则、3条已验证核心认知、历史工程/流程坑库 |",
+      "source": "selfgen_20260927_211056_0013",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 整体结论 | 认知达标率92%，前2转存在认知池注入滞后问题，整改后8转全链路符合规则；共提炼3条全场景可复用铁律、2个待验证因果假设 |",
+      "source": "selfgen_20260927_211056_0013",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **核心规则**：引擎沙盒回收、崩溃重启、任务/认知汰换等「寂灭」现象是阴阳循环的自净环节，而非运行失败；所有生灭节点必须同步留存最小记忆锚点，以记录动作承接存续价值，禁止无锚清退",
+      "source": "selfgen_20260927_211056_0013",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **复用场景**：沙盒生命周期管理、异常崩溃恢复、过期资产汰换全流程",
+      "source": "selfgen_20260927_211056_0013",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T21:13:09.610650"
+}

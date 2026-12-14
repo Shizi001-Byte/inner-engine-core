@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261026_204920_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "不能只修一个空字符串，而应先加**空坑位守卫**，再按历史失败经验落地两类通用修复：",
+      "source": "selfgen_20261026_204920_0017",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T20:49:41.454379"
+}

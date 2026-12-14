@@ -1,0 +1,22 @@
+{
+ "task_id": "nightplay_health_rhythm_20261103",
+ "task_type": "eng",
+ "cognitions": [
+  {
+   "text": "内视玩耍得出的可复用运维规则：①判停摆三件套=进程存活+日志时间戳是否推进+Worker返回时间戳，不能只看完成数没涨（启动初始化与在途都会让计数暂不动）；②老阳档位(节律/并发)与额度保护(用量%自动降并发)是两套独立机制，不互相否定；③单日ERROR需单条定性：20261103唯一报错为engine_state.tmp rename EPERM(Permission denied)写入抖动、0 Traceback、磁盘state完好，属环境类非逻辑崩溃，反复出现再加重试，单次不判崩；④家底规模(档案库5949文件/协作稿826/认知池5264条/成品143)总量大但人读markdown沉淀少，后续重点是提炼高密度事实而非继续堆文件；⑤引擎很省：A主长期个位数~十多%用量、成功率98%、健康度约74。",
+   "source": "nightplay_health_rhythm_20261103",
+   "type": "eng",
+   "density": 0.82,
+   "density_grade": "A",
+   "density_details": {
+    "info": 1.0,
+    "action": 0.9,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 5,
+    "action_points": 3,
+    "empty_words": 0
+   }
+  }
+ ]
+}

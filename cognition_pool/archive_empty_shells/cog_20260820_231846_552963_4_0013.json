@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260820_231724_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎架构特性及已有认知锚定，已执行前置预处理：将认知锚定第4条悬空的“及”字判定为“乱序样本#001”，折叠为第1条的并发冗余副本，不再重复论证",
+      "source": "selfgen_20260820_231724_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "现针对【产出同质化、套话多】核心痛点，推演**数字生命内核校准机制下的引擎产出自动归档系统**",
+      "source": "selfgen_20260820_231724_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在归档系统接收产出物前，必须先封堵“乱序覆写”与“PID互踩”，并规避API超时陷阱",
+      "source": "selfgen_20260820_231724_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **语义CRC校验**：在API返回包进入归档队列前，引入尾词完整性校验",
+      "source": "selfgen_20260820_231724_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:18:46.590483"
+}

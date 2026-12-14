@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-11-17T20:03:31.801172",
+  "title": "AI项目分析（11个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **mvanhorn/last30days-skill** [Python]\n   AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n\n2. **alibaba/open-code-review** [Go]\n   Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-lev\n\n3. **Tencent/LoopForge** [Go]\n   Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local wo\n\n4. **dream-num/univer** [TypeScript]\n   Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI ag\n\n5. **google-labs-code/stitch-skills** [TypeScript]\n   A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with codin\n\n6. **obra/superpowers** [Shell]\n   An agentic skills framework & software development methodology that works.\n\n7. **ag-ui-protocol/ag-ui** [TypeScript]\n   AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.\n\n8. **backnotprop/plannotator** [TypeScript]\n   The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents \n\n9. **affaan-m/ECC** [JavaScript]\n   The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod\n\n10. **jingyaogong/minimind** [Python]\n   🧠 Train a 64M-parameter LLM from scratch in just 2h!\n\nAI项目占比: 11/15 = 73.3%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "mvanhorn/last30days-skill",
+    "alibaba/open-code-review",
+    "Tencent/LoopForge",
+    "dream-num/univer",
+    "google-labs-code/stitch-skills",
+    "obra/superpowers",
+    "ag-ui-protocol/ag-ui",
+    "backnotprop/plannotator",
+    "affaan-m/ECC",
+    "jingyaogong/minimind"
+  ]
+}

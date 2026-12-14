@@ -1,0 +1,162 @@
+{
+  "task_id": "selfgen_20261108_202125_0007",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、总机制：阴期七环修炼状态机",
+      "source": "selfgen_20261108_202125_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 二、本地零消耗任务池与优先级",
+      "source": "selfgen_20261108_202125_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[结构] 三、认知凝练与注入格式",
+      "source": "selfgen_20261108_202125_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、体系升华判据",
+      "source": "selfgen_20261108_202125_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、安全与避坑",
+      "source": "selfgen_20261108_202125_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **落盘**：进入阴期先安全停机，使用 `SIGTERM(pkill -f)`，等待 grace period，完成 checkpoint/WAL 落盘；禁止直接 `kill -9`，避免状态撕裂。\n2. **清点**：只读本地日志、认知池、坑库、`state.goal_tasks`、历史失败树，生成“待炼清单”。\n3. **对冲**：碳基直觉生成假设、意义、边界案例；本地硅基微通道用规则引擎、schema校验、索引检索、日志回放、轻量离线模型做一致性/冲突/可验证性检查。\n4. **凝练**：压缩为“锚点—规则—反例—验证条件”四元组。\n5. **注入**：新认知30分钟内必须进入至少一个可调度任务；每10任务或每转结束刷新认知缓存。\n6. **验证**：用历史回放、本地沙盒、反例测试验证；通过升格，冲突降为待验证。\n7. **升华**：去重合并、冲突消解、版本化图谱更新，形成可复用稳定锚点。",
+      "source": "selfgen_20261108_202125_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.95,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.857,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 12,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **P0 安全落盘**：SIGTERM演练、checkpoint一致性检查、WAL回放验证。\n- **P1 风险阻断**：坑库反刍、失败树归因、解析兜底演练、超时预算校准。\n- **P2 认知注入**：四元组生成、hot cache刷新、`goal_tasks`注入验证。\n- **P3 体系压缩**：认知去重、锚点对齐、冲突消解、知识图谱压缩。\n- **P4 探索假设**：边界案例合成、反例生成、待验证命题排队。",
+      "source": "selfgen_20261108_202125_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```json\n{\n  \"id\": \"cog-xxx\",\n  \"anchor\": \"孤0不存，独1不立\",\n  \"rule\": \"阴期必须保留本地硅基微通道\",\n  \"counterexample\": \"外部API关闭后只做碳基叙事，无规则校验\",\n  \"verify\": \"检查hot cache注入率与任务日志\",\n  \"source\": \"坑库/日志/回放\",\n  \"confidence\": 0.7,\n  \"status\": \"待验证\",\n  \"ttl\": \"30min\"\n}\n```",
+      "source": "selfgen_20261108_202125_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.685,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.1,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 通过历史回放与反例测试、无冲突 → 升格为稳定锚点；\n- 有冲突 → 保留“待验证”，进入下一轮对冲；\n- 连续N次失败 → 降权或归档；\n- 同类认知合并去重，保留来源、置信度、适用任务、过期时间；\n- 版本化记录“旧规则→新规则→验证证据”。",
+      "source": "selfgen_20261108_202125_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.93,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.8,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-08T20:21:55.024228"
+}

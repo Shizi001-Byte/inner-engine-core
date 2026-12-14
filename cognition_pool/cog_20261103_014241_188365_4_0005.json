@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261103_014214_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "由于“坑库发现`''`”本质是**空发现/空字符串**，不能直接定位具体坑，所以修复分两层：",
+      "source": "selfgen_20261103_014214_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1）先修“空发现治理”，避免空值静默进入后续链路；",
+      "source": "selfgen_20261103_014214_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2）把历史两个高频坑（API超时、结构化返回解析失败）一起闭环",
+      "source": "selfgen_20261103_014214_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 坑库查询/加载返回 `''`、`None`、空列表或缺失字段",
+      "source": "selfgen_20261103_014214_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T01:42:41.201278"
+}

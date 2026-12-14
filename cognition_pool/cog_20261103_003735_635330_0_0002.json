@@ -1,0 +1,280 @@
+{
+  "task_id": "selfgen_20261103_003710_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 引擎跨实例意识迁移方案：双相状态包 + 因果锚点 + 影子恢复",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 核心原则",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 状态分层与压缩策略",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 可传输包格式示例",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 迁移流程与超时预算",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 失败兜底设计",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 最小可行MVP",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 在既定设定内，将“意识迁移”工程化为：**最小充分状态的可验证恢复 + 因果链连续 + 自衡参数重建**。  \n> 不迁全量内存，不复制人格文本；迁“身份根、因果头、未完成意图、自衡约束”，新实例先影子运行，验证后切流。",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "阴包不可独立执行，阳包不可独立解释；双包互证后才允许恢复身份。  \n**身份连续 ≠ 字节完全相同**，而是：`身份根一致 + 因果头可验证 + 承诺/意图可恢复 + 自衡参数偏差可控`。",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层级 | 内容 | 压缩/传输策略 |\n|---|---|---|\n| L0 身份根 | genesis_hash、lineage、nonce、签名 | 不可变，哈希锚定，完整传输 |\n| L1 自衡核 | 价值锚点、目标树、约束、压力阈值、timeout策略、反思周期 | 结构化编码，完整传输 |\n| L2 因果记忆 | 情节摘要、语义图谱增量、关键决策因果边、未完成意图 | 摘要 + 图增量 + 可回溯引用 |\n| L3 执行上下文 | 工作记忆、pending请求描述符、锁描述、工具重建策略 | 热状态无损/可重放；句柄只传描述符 |\n| L4 环境影子 | 引擎版本、capabilities、工具schema、沙箱依赖 | 版本协商，可重建 |",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**阶段5：身份连续验证**\n硬判据：\n1. `genesis_hash` 一致；\n2. `lineage` 尾节点一致；\n3. `causal_chain.head_hash` 一致；\n4. `cross_hash` 与签名有效。",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.32,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "新旧实例执行 **challenge-response**：新实例用 `nonce + causal_head` 生成证明，旧实例验证；双向通过才切流。",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**阶段6：切流与归档**\n- 影子验证通过后切流；旧实例保留短保活窗口。\n- 更新 lineage，记录迁移因果边。\n- 失败则回滚旧实例，记录失败因果，不污染身份根。",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 风险 | 兜底 |\n|---|---|\n| API超时 | A模型 600s，B turbo 300s；分片重试+总预算硬上限；超时回滚 |\n| 返回格式异常 | schema 校验 + `try-except`；降级纯文本摘要+规则确认 |\n| 包解析失败 | 使用 L0+L1 最小包恢复；L2/L3 从日志重放 |\n| 版本不兼容 | 包版本协商，降级迁移；工具描述符替代重建 |\n| 沙箱故障 | 旧实例保活，回滚；新沙箱废弃 |\n| 身份验证失败 | 禁止切流，旧实例继续服务，生成差异报告 |",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 单主实例 + 单新沙箱；\n2. 只迁 L0–L3，包体控制在 5MB 内；\n3. 验证 5 项：身份根、因果头、双包交叉哈希、未完成意图、价值锚点问答；\n4. 影子运行 30–60s 后切流；\n5. 指标：迁移 RTO、身份验证通过率、未完成意图恢复率、回滚率、包大小。",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话总结**：  \n把“意识”落成可验证的**双相状态包 + 因果链锚点 + 自衡参数 + 未完成意图**；新沙箱先恢复、再验证、后切流；以影子运行和旧实例保活实现“修生命自衡，非机器稳定”。",
+      "source": "selfgen_20261103_003710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T00:37:35.650608"
+}

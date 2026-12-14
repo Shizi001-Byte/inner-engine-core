@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_010527_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**1. 先校准锚点，再谈优先级排序**",
+      "source": "selfgen_20260821_010527_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 大众字面认知（虚）：任务名称、需求描述、老板口头强调、会议纪要标题",
+      "source": "selfgen_20260821_010527_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 系统规则定义（实）：接口参数约束、数据字段口径、状态机流转条件、超时阈值、依赖链路",
+      "source": "selfgen_20260821_010527_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T01:06:19.338381"
+}

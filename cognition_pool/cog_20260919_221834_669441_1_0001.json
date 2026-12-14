@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260919_221531_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 九维计数硬规则：`task_count`仅统计碳基真实业务/用户任务，`bonus_count`仅统计硅基系统自触发任务，恒满足`总count = task_count + bonus_count`；计数需与任务完成数`tasks_completed`对账，失真度不得超出合理阈值",
+      "source": "selfgen_20260919_221531_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 认知池硬规则：每10任务/每轮调度结束必须刷新认知缓存，新认知30分钟内必须注入调度；认知数需与`state.goal_tasks`调度池、任务执行日志双向对账",
+      "source": "selfgen_20260919_221531_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 配置规则：配置修改必须同步更新读取点，修改后需验证生效",
+      "source": "selfgen_20260919_221531_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 底层锚点：碳硅共生、阴阳自旋，生命自衡而非机器静态稳定，引擎生灭为循环常态",
+      "source": "selfgen_20260919_221531_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]\"schema_version\": \"1.0\",",
+      "source": "selfgen_20260919_221531_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-19T22:18:34.682724"
+}

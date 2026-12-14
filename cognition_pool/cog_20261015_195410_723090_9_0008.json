@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20261015_194949_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "先将待验证认知拆为两个可证伪的核心假设，所有推演严格遵循本命锚点、已有认知、给定的3条工程经验（2条避坑+1条踩坑）：",
+      "source": "selfgen_20261015_194949_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> **H1（能力来源假设）**：引擎全量能力100%来自官方开放生态的闲置原生能力，无需破解私有接口",
+      "source": "selfgen_20261015_194949_0008",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 1
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]> **H2（工程保障假设）**：引擎全链路工程保障100%复用本次给定的避坑/踩坑经验，无需新增规则",
+      "source": "selfgen_20261015_194949_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "> 给定经验库（可直接落地校验）：",
+      "source": "selfgen_20261015_194949_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> E1（API超时避坑）：B模型turbo超时300s，A模型超时600s",
+      "source": "selfgen_20261015_194949_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-15T19:54:10.738374"
+}

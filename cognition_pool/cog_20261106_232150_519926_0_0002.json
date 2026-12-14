@@ -1,0 +1,195 @@
+{
+  "task_id": "selfgen_20261106_232130_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：未知失败揭示的系统缺陷",
+      "source": "selfgen_20261106_232130_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：今天即可落地的 Wrapper",
+      "source": "selfgen_20261106_232130_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 正确方式：先 SIGTERM，等待落盘，再兜底",
+      "source": "selfgen_20261106_232130_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 超时仍未退出，再 KILL",
+      "source": "selfgen_20261106_232130_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：一周内补齐状态机与自锁检测",
+      "source": "selfgen_20261106_232130_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：双通道事件与验收",
+      "source": "selfgen_20261106_232130_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、验收标准",
+      "source": "selfgen_20261106_232130_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复方向不是“加大 timeout”，而是建立：**阶段化状态机 + 双通道因果日志 + 软硬超时 + 优雅停止 + 输出契约 + 断点续跑 + 自锁看门狗**。",
+      "source": "selfgen_20261106_232130_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 表层现象 | 深层结构缺陷 | 修复方向 |\n|---|---|---|\n| 失败原因未知 | 无 `trace_id`、无阶段事件、无因果链 | 全链路 JSONL 事件与 `failure_bundle` |\n| API 超时即失败 | timeout 未按任务/模型分级，未设软硬阈值 | B turbo 300s，A 600s；80%软超时，100%硬超时 |\n| 无输出被判死 | 无法识别“生命蓄力态”与真卡死 | 心跳 + 静默阈值 + 阶段进度证据 |\n| 停止后现场丢失 | 使用 `kill -9`，未走 SIGTERM 优雅停止 | `pkill -f` SIGTERM → 等待 → 快照 → KILL 兜底 |\n| 返回格式解析失败 | 无格式示例、无 try-except 兜底 | schema 契约 + 修复重试一次 + 结构化错误返回 |\n| 老阴自锁被放大 10 倍 | 静态保护异化为病态交替，无外部看门狗 | 同状态切换/零 API 日志交替超基线 10 倍即判 SELF_LOCK |\n| 失败即全丢 | 无 checkpoint、无幂等续跑 | 每阶段",
+      "source": "selfgen_20261106_232130_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.728,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.222,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```python\ndef parse_structured(raw):\n    try:\n        return json.loads(raw)\n    except Exception:\n        repaired = try_schema_repair_once(raw)  # 给一次格式修复提示或本地修复\n        try:\n            return validate_schema(repaired)\n        except Exception as e:\n            return {\n                \"status\": \"SCHEMA_FAIL\",\n                \"raw_hash\": hash(raw),\n                \"error\": str(e),\n                \"next_action\": \"degrade_or_resume\"\n            }\n```",
+      "source": "selfgen_20261106_232130_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.484,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.44,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 任一 `eng` 失败必须产出 `failure_bundle`，不得只留「未知」。\n2. B turbo 默认 300s，A 默认 600s；80% 软超时预警，100% 硬中止。\n3. 停止流程 100% 先 SIGTERM，等待落盘后再 KILL；日志中无默认 `kill -9`。\n4. 结构化输出解析失败不崩溃，返回 `SCHEMA_FAIL` 并进入降级或修复重试。\n5. 自锁可在基线 10 倍内被外部看门狗识别并保留现场。\n6. 失败任务支持从最近 checkpoint 幂等续跑。",
+      "source": "selfgen_20261106_232130_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-06T23:21:50.561943"
+}

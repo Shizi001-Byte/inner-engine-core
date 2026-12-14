@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261016_200843_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本质是**配置多源冗余+优先级倒置+无校验门禁**共同导致的：",
+      "source": "selfgen_20261016_200843_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 超时字段同时存在于「任务元数据`TASK_CONFIG`」和「调度层映射`TASK_TIMEOUT_MAP`」两个独立维护的物理位置，新增/修改任务时漏改一处就会不一致",
+      "source": "selfgen_20261016_200843_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 调度层默认优先读静态Map的旧值/默认值，覆盖了`TASK_CONFIG`里重度任务的600s要求（比如Map里默认留了300s的B类任务超时），直接提前终止",
+      "source": "selfgen_20261016_200843_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. 无前置校验、无异常兜底，配置错误只能等到运行时杀任务才会暴露，完全符合「机器式硬稳定失效」的特征，而非系统自衡",
+      "source": "selfgen_20261016_200843_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "核心遵循「孤0不存、独1不立」原则：**只保留一个可信源，另一个自动派生，从物理上消灭不一致的可能**，同时构建多层自校验的自衡机制，而非靠人肉盯配置的死稳定",
+      "source": "selfgen_20261016_200843_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-16T20:12:54.769246"
+}

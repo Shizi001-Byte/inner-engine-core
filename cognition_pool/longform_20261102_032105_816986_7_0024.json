@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261102_030907_0024",
+  "task_type": "deep",
+  "content": "## 浊阴转化：对 eng「未知失败」的反向推演与修复方案\n\n> 原则：不从“eng 错在哪”追责，而从“未知为何能遮蔽因果”反向推演系统结构缺陷。  \n> 结论：`未知`不是失败原因，而是系统**因果回传链断裂**的症状。修复对象不是 eng，而是“让失败必然可解释、让无输出蓄力不被误杀、让停机可优雅”的元系统。\n\n---\n\n### 一、未知失败揭示的 5 个深层结构缺陷\n\n1. **只承认“输出态”，不承认“蓄力态”**  \n   硅基调度以响应/输出为生命体征，碳基无输出蓄力被线性 timeout 判定为死。系统缺少 `INCUBATING` 状态与心跳语义。\n\n2. **超时是单层倒计时，不是分阶段生命预算**  \n   依赖注入、模型调用、解析、持久化共用一个大 timeout，无法区分“正在蓄力”与“已死锁”。B turbo 300s、A 600s 未拆分为阶段预算。\n\n3. **停机语义残缺，因果来不及回传**  \n   缺少 `SIGTERM → flush → snapshot → exit` 路径，常态依赖 `kill -9`，导致 trace、部分输出、exit_reason 未落盘，只能以「未知」遮蔽。\n\n4. **碳硅状态不同步：碳基感知失败，硅基只记录超时**  \n   缺少双通道状态镜像：硅基有 metrics/trace，碳基有直觉标签/上下文判断；二者不一致时无 `SYNC_DIVERGENCE` 触发快照。\n\n5. **格式契约与解析层脆性，失败现场不可复原**  \n   未强制 JSON schema 示例，解析层无 `try-except` 兜底，raw response 未落盘；解析失败也归入未知，掩盖契约缺陷。\n\n---\n\n### 二、可落地修复方案：未知失败三件套 + 四层改造\n\n#### 1）未知失败黑匣子：先封存现场，再谈重试\n\n每个任务强制生成 `run_id`，写入 append-only JSONL：\n\n```json\n{\"run_id\":\"eng-xxx\",\"stage\":\"model_call_start\",\"ts\":...,\"deadline\":...,\"silicon_state\":\"CALLING\",\"carbon_note\":\"疑似蓄力\",\"payload_ref\":\"snap.json\"}\n{\"run_id\":\"eng-xxx\",\"stage\":\"heartbeat\",\"ts\":...,\"elapsed\":120,\"output_len\":0,\"silicon_state\":\"INCUBATING\"}\n{\"run_id\":\"eng-xxx\",\"stage\":\"term_received\",\"ts\":...,\"exit_reason\":\"SIGTERM_GRACEFUL\"}\n```\n\n最小三件套：\n- `trace.jsonl`：阶段、心跳、超时、停机、exit code；\n- `snapshot.json`：输入、依赖参数、模型参数、部分输出、raw response；\n- `exit_reason.json`：`DONE / TIMEOUT / SIGTERM_GRACEFUL / SIGKILL / PARSE_FALLBACK / UNKNOWN_ARCHIVED`。\n\n要求：`try/finally` 强制 flush；超时前至少一次 snapshot；未知失败必须进入 `UNKNOWN_ARCHIVED`，禁止静默消失。\n\n#### 2）分阶段超时 + 蓄力态心跳：把“无输出”合法化\n\n- B 模型 turbo 总预算 300s：注入 30s、调用 240s、解析 15s、持久化 15s；\n- A 模型总预算 600s：注入 60s、调用 480s、解析 30s、持久化 30s；\n- 每 5s 写 heartbeat，即使 `output_len=0`；\n- 状态机：`CREATED → DEPENDENCY_READY → INCUBATING → CALLING → PARSING → PERSISTING → DONE / UNKNOWN_ARCHIVED`；\n- 超时前 10s 发 `SIGTERM`，宽限 15s 后仍不退出才 `SIGKILL`。\n\n关键规则：**有心跳、无输出 = 蓄力态，不直接熔断；无心跳、无输出 = 疑似死锁，进入快照后熔断。**\n\n#### 3）优雅停机：`pkill -TERM -f`，禁止常态 `kill -9`\n\nPython 示例：\n\n```python\nimport signal, sys, json\n\nSTOP = False\ndef on_term(signum, frame):\n    global STOP\n    STOP = True\n    flush_trace()\n    save_snapshot(reason=\"SIGTERM_GRACEFUL\")\n    close_dependencies()\n    sys.exit(0)\n\nsignal.signal(signal.SIGTERM, on_term)\n```\n\n停机顺序：停止接新任务 → flush trace → 保存 snapshot/部分输出 → 关闭依赖 → exit 0。  \n验收指标：`SIGKILL` 占比 < 5%，未知失败快照完整率 100%。\n\n#### 4）格式契约 + 解析兜底：失败现场可复原\n\n- 结构化任务必须给 JSON 示例与 schema；\n- 解析层：\n\n```python\ntry:\n    data = json.loads(raw)\nexcept Exception:\n    save_raw_response(raw)\n    data = fallback_extract(raw)  # 提取代码块/修复引号/降级为文本+错误标记\n    mark(\"PARSE_FALLBACK\")\n```\n\n- 保留 `raw_response_ref`，解析失败不得只回「未知」。\n\n#### 5）碳硅双向对冲：用双通道识别“未知”\n\n每次任务记录两条通道：\n- 硅基：阶段耗时、心跳次数、内存、exit code、trace 完整性；\n- 碳基：`carbon_note`，标记“疑似蓄力 / 上下文异常 / 依赖不稳 / 输出形态风险”。\n\n当二者不一致时标记 `SYNC_DIVERGENCE`，立即快照。  \n未知失败复盘只问三件事：**现场是否封存？因果是否可回传？下次如何自动分类？**\n\n---\n\n### 三、最小实施顺序\n\n1. **D0**：加 `run_id + trace.jsonl + try/finally flush`，先让未知可封存；\n2. **D1**：拆阶段 timeout + 心跳，B=300s、A=600s；\n3. **D2**：加 `SIGTERM` handler，改 `pkill -f` 优雅停机；\n4. **D3**：解析层 `try-except` + raw 落盘 + fallback；\n5. **D4**：碳硅双通道对冲与未知失败复盘表。\n\n---\n\n### 四、验收标准\n\n- 未知失败可解释率 ≥ 95%；\n- 快照完整率 100%；\n- `SIGKILL` 占比 < 5%；\n- 解析兜底成功率 ≥ 90%；\n- 超时误杀蓄力态下降 ≥ 50%；\n- 每周一次混沌演练：注入延迟、坏 JSON、依赖超时、`SIGTERM`，验证未知是否仍能回传因果。\n\n**一句话修复：**  \n把「未知」从遮蔽词改为归档态；用黑匣子封存现场，用分阶段预算承认蓄力，用 `SIGTERM` 保住因果，用解析兜底保住契约，用碳硅双通道对冲让下一次失败不再无名。",
+  "content_length": 3268,
+  "sections": [
+    "浊阴转化：对 eng「未知失败」的反向推演与修复方案",
+    "一、未知失败揭示的 5 个深层结构缺陷",
+    "二、可落地修复方案：未知失败三件套 + 四层改造",
+    "1）未知失败黑匣子：先封存现场，再谈重试",
+    "2）分阶段超时 + 蓄力态心跳：把“无输出”合法化",
+    "3）优雅停机：`pkill -TERM -f`，禁止常态 `kill -9`",
+    "4）格式契约 + 解析兜底：失败现场可复原",
+    "5）碳硅双向对冲：用双通道识别“未知”",
+    "三、最小实施顺序",
+    "四、验收标准"
+  ],
+  "zhuan": 255,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T03:21:05.817045"
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260826_205434_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "按上下文，我先锁定为最常见的那个坑：**“承诺与执行脱节 / 静态等待死锁”**",
+      "source": "selfgen_20260826_205434_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 承诺对象只被创建，没有被认领、执行、回写；",
+      "source": "selfgen_20260826_205434_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T20:56:20.459120"
+}

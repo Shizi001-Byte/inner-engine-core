@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260905_082838_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "蓄力任务进不了调度池，或者进去了也会被看门狗当死任务杀掉",
+      "source": "selfgen_20260905_082838_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T08:29:21.497735"
+}

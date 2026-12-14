@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-08T06:04:24.540015",
+  "title": "GitHub Trending概览（15项目，8个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-08T06:04:23.203564\n- 提取项目数: 15\n- AI相关项目: 8\n- 技术趋势关键词: python(5), typescript(4), rust(3), go(3), kubernetes(1)\n\n热门项目TOP10：\n1. vercel-labs/agent-browser [Rust]: Browser automation CLI for AI agents\n2. cloudflare/security-audit-skill [JavaScript]: A coding-agent skill for multi-phase security audits with independently verified\n3. google/skills [Python]: Agent Skills for Google products and technologies\n4. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n5. anthropics/skills [Python]: Public repository for Agent Skills\n6. meta/astryx [TypeScript]: An open source design system that's fully customizable and agent ready\n7. prometheus/prometheus [Go]: The Prometheus monitoring system and time series database.\n8. sherlock-project/sherlock [Python]: Hunt down social media accounts by username across social networks\n9. milind-soni/OpenMausBot [TypeScript]: Open-source Grok Bot alternative with a virtual machine that bots can use\n10. astral-sh/ruff [Rust]: An extremely fast Python linter and code formatter, written in Rust.\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 15,
+  "ai_project_count": 8
+}

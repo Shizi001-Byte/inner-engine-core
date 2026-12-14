@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261103_232945_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "我按你已暴露的两类历史失败落地修复：**API 超时**、**返回格式不符合预期解析失败**",
+      "source": "selfgen_20261103_232945_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若后续补录了具体现象，只需替换触发条件，修复骨架不变",
+      "source": "selfgen_20261103_232945_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **超时治理**：统一调用封装，按模型配置 timeout：B turbo=300s，A=600s；支持上游 deadline 传递；只对超时/429/5xx 做有限重试，重试总时长不得超过任务 deadline",
+      "source": "selfgen_20261103_232945_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **结构化解析兜底**：提示词强约束 JSON schema；解析层做 code fence 清洗、JSON 截取、Pydantic 校验、一次修复重试、最终降级返回，禁止解析异常冒泡成 500",
+      "source": "selfgen_20261103_232945_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T23:30:13.922685"
+}

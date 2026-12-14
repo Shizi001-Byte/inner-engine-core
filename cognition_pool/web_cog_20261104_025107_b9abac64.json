@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-04T02:51:07.122853",
+  "title": "GitHub Trending概览（13项目，9个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-04T02:51:05.801503\n- 提取项目数: 13\n- AI相关项目: 9\n- 技术趋势关键词: python(4), rust(3), typescript(2), go(1)\n\n热门项目TOP10：\n1. thedotmack/claude-mem [TypeScript]: Persistent Context Across Sessions for Every Agent – Captures everything your ag\n2. vercel-labs/agent-desktop [Rust]: Computer use CLI for AI agents\n3. max-sixty/worktrunk [Rust]: Worktrunk is a CLI for Git worktree management, designed for parallel AI agent w\n4. JustVugg/colibri [C]: A hierarchical inference engine for frontier MoE models: hot experts on the GPU \n5. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n6. p-e-w/heretic [Python]: Training-free language model modification: Remove censorship, suppress slop, red\n7. spotify/portal-ai-plugins [TypeScript]\n8. floci-io/floci [Java]: Light, fluffy, and always free - The AWS Local Emulator alternative\n9. Usagi-org/ai-goofish-monitor [Python]: 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。\n10. anomalyco/hex [Rust]: Local voice dictation for mac, windows and linux\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 13,
+  "ai_project_count": 9
+}

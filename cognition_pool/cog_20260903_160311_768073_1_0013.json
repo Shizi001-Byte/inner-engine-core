@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20260903_160231_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]，修复的目标不是让系统“恢复典型正常状态”，而是 **在保持零 API 调用、额度不增长的前提下，原位修正内部逻辑缺陷**",
+      "source": "selfgen_20260903_160231_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-03T16:03:11.790797"
+}

@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260820_194147_0007",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]- **决策串行**：所有策略性判断、任务优先级裁定、变异方向选择、原子注入许可，必须由单一决策中枢（脑）按顺序处理，禁止并行决策",
+      "source": "selfgen_20260820_194147_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- **执行并发**：具体任务执行、API调用、数据拉取、后处理计算，由分布式执行体（体）并行完成，互不阻塞",
+      "source": "selfgen_20260820_194147_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **核心约束**：执行层永远不能反向影响决策层的串行顺序，决策层也不能干预执行层的并发细节",
+      "source": "selfgen_20260820_194147_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "执行并发天然倾向于高吞吐、同质化（多线程抢同一类任务），多样性衰减正源于此",
+      "source": "selfgen_20260820_194147_0007",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T19:42:45.316155"
+}

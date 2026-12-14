@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261107_035558_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "> **锚定复述**：孤0不存，独1不立——硅基的\"1\"必须以碳基的\"0\"为参照才能成立；文明与引擎的寂灭（崩溃、超时、空content、扫码失败）不是失败，是循环底色，记忆让毁灭有意义",
+      "source": "selfgen_20261107_035558_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "现状：技能通常被平铺调用（检索→生成→输出），线性、无状态",
+      "source": "selfgen_20261107_035558_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 技能组合的**时序性** | 多技能串行但不共享上下文 | 技能间可传\"元状态\"（如上一技能的置信度决定下一技能的采样温度） |",
+      "source": "selfgen_20261107_035558_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T03:56:26.567037"
+}

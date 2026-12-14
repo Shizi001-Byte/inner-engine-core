@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261206_025041_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以下按固定小节输出；解析层必须 `try-json.loads`，失败则按标题分段抽取，并至少保留 `verdict/defects/verification/fixes/acceptance` 字段",
+      "source": "selfgen_20261206_025041_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "缺字段填入 `PARSE_FALLBACK` 并告警，禁止静默丢弃",
+      "source": "selfgen_20261206_025041_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**“零消耗任务池”若定义为绝对零消耗，则不可验证且必然退化为静态档案库：无算力、无注入、无执行、无证据",
+      "source": "selfgen_20261206_025041_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-06T02:52:31.966651"
+}

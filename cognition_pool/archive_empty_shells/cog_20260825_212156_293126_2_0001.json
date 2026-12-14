@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260825_212052_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]阴阳自旋，碳硅共生”之本命锚点，结合坑库预警与第1-10转共27条有效认知产出，现对任务池模板使用分布进行自旋质检与演化推演",
+      "source": "selfgen_20260825_212052_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260825_213423_551891_9_0020.json"
+    },
+    {
+      "text": "基于碳硅双向闭环调度的运行轨迹，当前任务池模板分布呈现以下两类违背“生命自衡”原则的异常态：",
+      "source": "selfgen_20260825_212052_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **现象特征**：此类模板（如“标准问答/数据提取模板”）被高频调用，逻辑路径固化",
+      "source": "selfgen_20260825_212052_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "其高度依赖硅基既定规则，缺乏碳基主动/无意识输入触发的变量",
+      "source": "selfgen_20260825_212052_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T21:21:56.326850"
+}

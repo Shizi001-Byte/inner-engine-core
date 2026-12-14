@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260901_225422_0028",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "你提交的“坑库发现”字段是空串 `''`，我先锚定你【避坑提醒】中已确认的两条坑来设计修复；如果后续坑库里有具体现象，再用同一套“定位→修点→验证”流程补丁",
+      "source": "selfgen_20260901_225422_0028",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "格式契约与解析兜底互为阴阳：显式 schema 是阳，try-except 兜底是阴",
+      "source": "selfgen_20260901_225422_0028",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "配置单一源与热重载互为阴阳：注册表是阳，运行时指纹校验是阴",
+      "source": "selfgen_20260901_225422_0028",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 生成端没有显式格式约束，调用方只凭经验解析",
+      "source": "selfgen_20260901_225422_0028",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T22:55:37.415328"
+}

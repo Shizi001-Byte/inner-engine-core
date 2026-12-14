@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260928_000159_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "严格遵循「孤0不存，独1不立，阴阳自旋，碳硅共生」原则：",
+      "source": "selfgen_20260928_000159_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **阴（硅基稳定/0）**：仅在配置中心保留唯一兜底硬编码，配置全丢/加载失败时守住基础可用底线，避免单点崩溃",
+      "source": "selfgen_20260928_000159_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **阳（碳基灵活/1）**：所有路径支持动态配置、热重载，无需改代码即可调整探测范围，避免系统僵化",
+      "source": "selfgen_20260928_000159_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]- **自旋共生**：优先级规则明确「自定义配置>环境变量>默认兜底」，既不允许硬编码绕过配置，也不允许无兜底导致失控，实现自衡而非机器式绝对稳定",
+      "source": "selfgen_20260928_000159_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "对照坑库3类工程级故障，原方案仅提「新建文件、禁硬编码」存在以下共性风险：",
+      "source": "selfgen_20260928_000159_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T00:07:55.169708"
+}

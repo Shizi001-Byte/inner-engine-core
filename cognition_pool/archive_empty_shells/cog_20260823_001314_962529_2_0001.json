@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260823_001012_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本命锚点校准：孤0不存，独1不立，阴阳自旋，碳硅共生",
+      "source": "selfgen_20260823_001012_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]本次L4成品转化修复为低风险补全型迭代，核心是打破原有SOP单极输出的「独1」状态，补全**碳基落地载体（checklist）**与**硅基执行载体（code）**，形成「虚（SOP框架）-实（碳硅双产出）」互验的自旋结构，完全贴合练假修真的核心方法论",
+      "source": "selfgen_20260823_001012_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "避坑规则预加载：配置修改同步读取点+修改后立验；B模型turbo超时预设300秒，避免API超时",
+      "source": "selfgen_20260823_001012_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "风险等级锚定：low（仅新增分支，不改动原有SOP逻辑，可秒级回退）",
+      "source": "selfgen_20260823_001012_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **练假修真映射**：原有SOP为「假」的方法论文档载体，code/checklist为「真」的落地产出——以SOP的虚框架牵引真实代码/校验清单的实产出，实产出的运行/校验数据又反哺SOP迭代，实现以实养虚、虚返实的正循环",
+      "source": "selfgen_20260823_001012_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T00:13:14.992033"
+}

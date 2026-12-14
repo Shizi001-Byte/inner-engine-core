@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260908_004755_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 九维计数规则：每维`总count = 真实任务task_count + 系统自触发bonus_count`，两类计数口径严格隔离，禁止混统/重复计数/跨维串数",
+      "source": "selfgen_20260908_004755_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 任务对齐规则：真实任务完成数`tasks_completed`与`task_count`偏差≤5%（合理失败/重试阈值），调度池、执行日志、计数三者需1:1匹配",
+      "source": "selfgen_20260908_004755_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 认知流转规则：总认知数=已归档+活跃注入+待审核，每10任务/每调度轮刷新认知缓存，新认知30分钟内必须注入调度",
+      "source": "selfgen_20260908_004755_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 状态通用规则：配置修改需同步读取点并验证生效，状态文件需结构化可解析",
+      "source": "selfgen_20260908_004755_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T00:50:26.553274"
+}

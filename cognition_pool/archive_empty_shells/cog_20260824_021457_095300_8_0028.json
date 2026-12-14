@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260824_021358_0028",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "将原始坑位「转阴评分结果未持久化（老阳→少阴的状态丢失）」放大10倍，从崩坏反推稳",
+      "source": "selfgen_20260824_021358_0028",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]在高速演化中，`calc_transition_score`（状态跃迁计算）不仅丢失了一次“老阳→少阴”的转阴评分，而是**系统性地丢失了所有阴阳自旋的中间态**",
+      "source": "selfgen_20260824_021358_0028",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-24T02:14:57.124489"
+}

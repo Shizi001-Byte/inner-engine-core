@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261102_030902_0021",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "D2 不应只做文本补全，而应升级为“异常枚举完整性规则 + schema 校验 + catch-all 兜底 + 配置生效断言 + 认知缓存注入验证”的工程闭环",
+      "source": "selfgen_20261102_030902_0021",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T03:21:00.454880"
+}

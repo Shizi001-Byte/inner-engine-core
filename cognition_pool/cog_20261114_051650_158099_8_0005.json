@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261114_051618_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知方向正确，但目前是**口号级结论**，存在工程缺陷：",
+      "source": "selfgen_20261114_051618_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. “软超时快照、硬超时熔断”未绑定**状态机、阈值关系、持久化快照、可恢复路径**，容易退化成“线性 DeadLine 换皮”",
+      "source": "selfgen_20261114_051618_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. “未知=因果链缺失”未定义**可观测字段、补链闭环、注入调度机制**，容易复现坑库中的“认知池只进不出”",
+      "source": "selfgen_20261114_051618_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 硬超时熔断若未强制从 `state` 读取冷却参数，会复现坑库第 1 条：`fuse_cooldown_override=300` 但实际硬编码 120 秒",
+      "source": "selfgen_20261114_051618_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. API timeout 与硬超时关系未定义，可能 API 先超时斩断，导致快照/熔断未落盘",
+      "source": "selfgen_20261114_051618_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-14T05:16:50.174264"
+}

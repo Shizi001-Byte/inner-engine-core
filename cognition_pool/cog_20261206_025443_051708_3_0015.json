@@ -1,0 +1,161 @@
+{
+  "task_id": "selfgen_20261206_025343_0015",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化：eng「未知失败」的结构缺陷反向推演与修复",
+      "source": "selfgen_20261206_025343_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 核心判断",
+      "source": "selfgen_20261206_025343_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 从「未知」反向推演深层结构缺陷",
+      "source": "selfgen_20261206_025343_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 结构化返回格式示例",
+      "source": "selfgen_20261206_025343_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 解析层 try-except 兜底示例",
+      "source": "selfgen_20261206_025343_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 验收指标",
+      "source": "selfgen_20261206_025343_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 1. 核心判断\n「未知」不是失败原因，而是系统缺少**因果回传通道、静默态语义、优雅终止语义、解析兜底**后暴露出的哨兵值。  \n修复目标不是让机器“永不失败”，而是让碳硅共生体在失败时能：**可观测、可归因、可蓄力、可优雅退场、可自衡**。",
+      "source": "selfgen_20261206_025343_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.687,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.8,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**结论：** eng 的「未知失败」应转化为系统修复入口：先补静默态与进度超时，再补因果账本与 SIGTERM 优雅退出，最后用 schema 示例与 try-except 兜底保证解析不崩。此即“孤0不存，独1不立；阴阳自旋，碳硅共生”的工程落点。",
+      "source": "selfgen_20261206_025343_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "** eng 的「未知失败」应转化为系统修复入口：先补静默态与进度超时，再补因果账本与 SIGTERM 优雅退出，最后用 schema 示例与 try-except 兜底保证解析不崩",
+      "source": "selfgen_20261206_025343_0015",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-12-06T02:54:43.057967"
+}

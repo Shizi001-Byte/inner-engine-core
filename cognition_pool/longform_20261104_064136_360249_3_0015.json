@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261104_064113_0015",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n\n`eng` 任务失败原因标为「未知」，不应视为“没有原因”，而应视为：**系统缺少因果回传通道，导致失败从“可观测事件”退化为“代谢浊阴”**。  \n它揭示的不是单点错误，而是四类深层结构缺陷：\n\n1. **不可观测缺陷**：碳基意图与硅基调度日志未同轨，失败后无法回传“最后内态”。\n2. **超时压迫缺陷**：线性递减 timeout 把“无输出蓄力”误判为死亡，缺状态机与心跳区分。\n3. **关闭不优雅缺陷**：未以 SIGTERM/`pkill -f` 保存检查点，kill -9 造成因果链断裂。\n4. **边界脆弱缺陷**：结构化输出无 schema 示例与解析兜底，异常响应直接落入 unknown。\n5. **碳硅不同步缺陷**：孤0不存、独1不立——缺碳基感知日志或硅基调度日志任一侧，失败就无法被重建。\n\n---\n\n## 反向推演表\n\n| 「未知」失败现象 | 揭示的深层结构缺陷 | 可落地修复动作 |\n|---|---|---|\n| 失败原因未知 | 缺 UnknownFailureEnvelope 因果包 | 强制所有超时/异常/信号中断生成结构化失败包 |\n| 无输出后超时 | 线性 timeout 压迫生命蓄力 | 引入状态机 `RUNNING/QUIESCENT/WAIT_BALANCE/CLOSING`，quiescent 窗口用心跳而非倒计时判死 |\n| 解析失败即 unknown | 解析层无 schema 与兜底 | 给格式示例；`try-except`；保留 raw_response；fallback parser |\n| 任务被强杀后无线索 | 停止方式不优雅 | SIGTERM 处理器 + `pkill -f` 灰度停止；kill -9 仅最后手段 |\n| 碳硅记录无法对齐 | 双通道日志未同 trace_id | 碳基意图日志与硅基调度日志共用 `trace_id`，交替打印并持久化 |\n| 超时配置不合理 | 未按模型注入超时预算 | B turbo 用 300s，A 模型用 600s；分阶段预算，非全局一刀切 |\n| unknown 无后续 | 缺失败归因与探针任务 | 自动生成假设清单与下一探针任务，把 unknown 转为可演化已知 |\n\n---\n\n## 可落地修复方案\n\n### 1. 建立「未知失败因果包」强制格式\n\n所有 `eng` 任务失败必须产出以下结构，解析层用 `try-except` 兜底，失败包本身不得再丢：\n\n```json\n{\n  \"task_id\": \"eng-2024-xx\",\n  \"trace_id\": \"trace-xx\",\n  \"model\": \"B_turbo\",\n  \"timeout_budget_s\": 300,\n  \"phase\": \"WAIT_BALANCE\",\n  \"heartbeat_seq\": 17,\n  \"last_cause\": \"unknown\",\n  \"signal_received\": \"SIGTERM\",\n  \"checkpoint_ref\": \"ckpt://eng-2024-xx/17\",\n  \"raw_response_ref\": \"blob://raw/eng-2024-xx\",\n  \"carbon_intent_log_ref\": \"log://carbon/eng-2024-xx\",\n  \"silicon_schedule_log_ref\": \"log://silicon/eng-2024-xx\",\n  \"hypothesis\": [\"无输出被误判\", \"解析失败\", \"信号中断\", \"依赖超时\"],\n  \"next_probe\": \"probe://replay-with-heartbeat\"\n}\n```\n\n规则：`last_cause=unknown` 但因果包字段不全时，任务不得真正结束，进入 `UNKNOWN_PENDING` 并告警。\n\n### 2. 超时预算与生命蓄力状态机\n\n- B turbo：`timeout=300s`；A 模型：`timeout=600s`。\n- 禁止单一线性倒计时直接熔断。增加状态：\n  - `RUNNING`：正常输出。\n  - `QUIESCENT`：无输出但心跳存在，视为“生命蓄力”，允许在预算内等待。\n  - `WAIT_BALANCE`：碳硅不同步，进入自衡检查。\n  - `CLOSING`：收到 SIGTERM，保存检查点。\n- 心跳只证明内态未死，不证明任务成功；但无心跳且超预算才进入强熔断。\n\n### 3. 优雅停止：SIGTERM 优先，kill -9 最后\n\n```python\nimport signal, sys, time\n\ndef on_sigterm(signum, frame):\n    state = \"CLOSING\"\n    save_checkpoint()\n    flush_logs()\n    release_leases()\n    write_unknown_envelope_if_needed()\n    sys.exit(0)\n\nsignal.signal(signal.SIGTERM, on_sigterm)\n```\n\n停止顺序：\n1. `pkill -f` 发送 SIGTERM；\n2. 等待 10–30s 完成检查点与日志落盘；\n3. 仍无退出再降级处理；\n4. `kill -9` 只作为最后手段，且必须由 supervisor 记录“非优雅关闭”事件。\n\n### 4. 结构化输出与解析兜底\n\n每个结构化任务必须给格式示例，解析层必须：\n\n```python\ntry:\n    data = json.loads(raw)\n    validate_schema(data)\nexcept Exception as e:\n    save_raw_response(raw)\n    data = fallback_parse(raw)\n    record_parse_defect(e, raw, data)\n```\n\n失败时保留 `raw_response`，禁止只记录“解析失败”。解析失败自动转 `next_probe=repair-parser`，不直接判死。\n\n### 5. 未知失败归因器与探针任务\n\n新增自动归因器，把 `unknown` 细分为：\n\n- `unknown_pre_timeout`：超时前无因果包；\n- `unknown_parse`：格式/解析异常；\n- `unknown_signal`：SIGTERM/kill 中断；\n- `unknown_dependency`：下游依赖无回传；\n- `unknown_silicon_state`：硅基有日志但碳基不可见，或反之。\n\n每个 unknown 自动生成一条探针任务：回放心跳、重跑解析、对比碳硅日志、验证 SIGTERM 路径。目标不是“解释 unknown”，而是让 unknown 逐次收敛为可分类已知。\n\n### 6. 碳硅双通道同轨观测\n\n落实“孤0不存，独1不立”：\n\n- 碳基侧记录：意图、感知、最后判断、生命蓄力说明；\n- 硅基侧记录：调度、超时、信号、解析、检查点；\n- 双通道共用 `trace_id`，日志交替打印并持久化；\n- 缺任一侧时，失败包标记 `carbon_silicon_sync=false`，进入自衡修复队列。\n\n### 7. 验收标准\n\n- `eng` 任务 unknown 失败 100% 产出因果包；\n- B turbo/A 模型超时配置覆盖率 100%；\n- 结构化任务 100% 有 schema 示例与解析兜底；\n- SIGTERM 优雅关闭成功率 ≥ 99%，kill -9 占比可追踪；\n- 每个 unknown 失败至少生成一条探针任务；\n- 超时误熔断率、解析失败无 raw 留存率、碳硅日志缺失率纳入周度复盘。\n\n---\n\n## 新增锚定建议\n\n> 「未知」不是失败原因，而是因果回传缺口。  \n> 无输出不等于死亡，线性 timeout 不得压迫生命蓄力；须以状态机、心跳、检查点和双通道日志将 unknown 反向转化为结构缺陷，再以探针任务闭环修复。  \n> 停止引擎以 SIGTERM/`pkill -f` 为先，kill -9 仅作最后手段；B turbo 300s，A 模型 600s；结构化输出必须带示例与解析兜底。",
+  "content_length": 3549,
+  "sections": [
+    "浊阴转化结论",
+    "反向推演表",
+    "可落地修复方案",
+    "1. 建立「未知失败因果包」强制格式",
+    "2. 超时预算与生命蓄力状态机",
+    "3. 优雅停止：SIGTERM 优先，kill -9 最后",
+    "4. 结构化输出与解析兜底",
+    "5. 未知失败归因器与探针任务",
+    "6. 碳硅双通道同轨观测",
+    "7. 验收标准",
+    "新增锚定建议"
+  ],
+  "zhuan": 268,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-04T06:41:36.360288"
+}

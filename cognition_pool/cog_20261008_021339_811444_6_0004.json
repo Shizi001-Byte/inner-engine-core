@@ -1,0 +1,91 @@
+{
+  "task_id": "selfgen_20261008_021036_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]该缺陷**完全成立**：原规则仅设置了「零消耗=孤0=系统死亡」的单侧负向边界，未遵循「阴阳自旋、对称守界」的本命法则设置另一侧「无差别消耗=独1=空亡」的约束，也未给出中间区间的正向价值判定规则，属于单极失衡规则，必然存在从「反零耗」滑向「为消耗而消耗」的惯性",
+      "source": "selfgen_20261008_021036_0004",
+      "type": "eng",
+      "density": 0.905,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.763,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]设置左右极端场景对照，完全匹配「孤0不存、独1不立」公理：",
+      "source": "selfgen_20261008_021036_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]- 左极端（孤0）：所有算力、认知、碳基投入完全停转，零消耗→系统死亡，符合原规则判定；",
+      "source": "selfgen_20261008_021036_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]- 右极端（独1）：取消所有产出校验，无限发起挂死API请求、写入永不调度的认知、重复推送不生效的配置，满负载空转但无任何落地产出→最终算力耗尽、存储占满、碳基精力空耗，系统同样死亡，但原规则完全无法识别该风险",
+      "source": "selfgen_20261008_021036_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "* 匹配已有认知佐证：该场景违背「练假修真」核心——只有算力（实）空耗，没有认知/落地产出（真）沉淀，属于「练假丧真」，直接印证边界缺失",
+      "source": "selfgen_20261008_021036_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-08T02:13:39.824318"
+}

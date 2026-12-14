@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_221351_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程API调用（A模型600s/B模型300s） -> 串行后处理”的链路核心矛盾，本方案设计**不依赖外部守护进程的引擎崩溃自动恢复机制**",
+      "source": "selfgen_20260820_221351_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_191524_149235_4_0021.json"
+    },
+    {
+      "text": "本机制将生物稳态调控逻辑深度内嵌：将**预写式日志（WAL）**视为细胞的ATP能量状态记录，将**内部心跳**视为神经元突触电位检测，将**崩溃恢复**视为生物体受损后的自愈与稳态重构",
+      "source": "selfgen_20260820_221351_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下是完整的代码架构方案与避坑设计：",
+      "source": "selfgen_20260820_221351_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不依赖外部守护进程的核心在于：**引擎在每次启动时，优先执行“自体诊断与稳态重构”**，通过原子化的状态持久化机制，确保无论何时崩溃，都能从最近的稳态点断点续跑",
+      "source": "selfgen_20260820_221351_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "使用SQLite作为持久化载体（自带ACID原子性），将任务状态流转分为三个原子阶段：",
+      "source": "selfgen_20260820_221351_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:15:26.653648"
+}

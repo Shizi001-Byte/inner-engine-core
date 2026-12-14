@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260908_180711_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对`TASK_TIMEOUT_MAP`与`TASK_CONFIG`不一致导致重度任务提前终止的问题，我提出以下修复方案与验证步骤",
+      "source": "selfgen_20260908_180711_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "该方案以「同一配置源、动态超时计算、运行期校验」为核心，确保重度任务获得充分执行时间，同时避免误杀",
+      "source": "selfgen_20260908_180711_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**问题根源**：`TASK_CONFIG`定义任务属性（如`heavy: true`），`TASK_TIMEOUT_MAP`独立维护超时阈值，两者易发生脱节（例如新增`heavy`任务但未更新超时映射，或某任务被误标为`heavy`但超时未同步放宽）",
+      "source": "selfgen_20260908_180711_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 在`TASK_CONFIG`中直接增加`timeout`字段，作为唯一权威超时值",
+      "source": "selfgen_20260908_180711_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 删除`TASK_TIMEOUT_MAP`，或在加载时将其合并到`TASK_CONFIG`中，并强制取两者较大值（防御错误）",
+      "source": "selfgen_20260908_180711_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T18:07:39.029531"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261102_030713_0009",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "**当前引擎最大的未被利用能力，不是某个单点 API，而是\"错误码、配额、耗时、连接状态\"这些副产物本身就是观测信号**",
+      "source": "selfgen_20261102_030713_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T03:07:32.828146"
+}

@@ -1,0 +1,18 @@
+{
+  "level": "L2",
+  "time": "2026-12-06T13:50:34.017920",
+  "title": "AI项目分析（8个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **Infisical/infisical** [TypeScript]\n   Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\n2. **jundot/omlx** [Python]\n   LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\n\n3. **unslothai/unsloth** [Python]\n   Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\n\n4. **mattpocock/skills** [Shell]\n   Skills for Real Engineers. Straight from my .agents directory.\n\n5. **Niko1221/Strata** [C]\n   Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple\n\n6. **ggml-org/llama.cpp** [C]\n   LLM inference in C/C++\n\n7. **ChromeDevTools/chrome-devtools-mcp** [TypeScript]\n   Chrome DevTools for coding agents\n\n8. **VoltAgent/awesome-design-md**\n   A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.\n\nAI项目占比: 8/14 = 57.1%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "Infisical/infisical",
+    "jundot/omlx",
+    "unslothai/unsloth",
+    "mattpocock/skills",
+    "Niko1221/Strata",
+    "ggml-org/llama.cpp",
+    "ChromeDevTools/chrome-devtools-mcp",
+    "VoltAgent/awesome-design-md"
+  ]
+}

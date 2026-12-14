@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260929_101103_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格遵循给定锚定规则与历史避坑经验，以「生命自衡而非机器硬稳定」为核心设计目标，所有修改点可直接落地、验证可执行",
+      "source": "selfgen_20260929_101103_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **配置层根源**：双数据源人工异构维护，TASK_CONFIG（任务元数据主配置）与TASK_TIMEOUT_MAP（超时映射表）无强绑定，新增/修改重度任务时人工漏改是直接诱因",
+      "source": "selfgen_20260929_101103_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **读取层放大**：超时取值优先级倒置，优先读MAP且无分级兜底，MAP缺失/错误时直接用全局短超时，直接导致重度任务提前终止",
+      "source": "selfgen_20260929_101103_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **校验层缺失**：无上线前卡点、无运行时自愈，故障只能等重度任务跑炸才暴露",
+      "source": "selfgen_20260929_101103_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **观测层空白**：超时终止无上下文记录，排查定位成本极高",
+      "source": "selfgen_20260929_101103_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T10:15:31.334248"
+}

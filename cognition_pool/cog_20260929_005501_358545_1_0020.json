@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260929_005021_0020",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **配置源阴阳失衡**：超时配置同时在`TASK_CONFIG`（全量任务元数据）和`TASK_TIMEOUT_MAP`（独立超时映射）中手工维护，无强制同步机制，新增/修改任务时极易漏改，属于「双源无绑定」的独1不立状态",
+      "source": "selfgen_20260929_005021_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **读取逻辑无兜底**：解析层无统一入口、无异常捕获，直接读旁路MAP配置，错配、漏配直接生效，无格式校验、无降级逻辑",
+      "source": "selfgen_20260929_005021_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **生效验证缺失**：配置修改后无启动/热更校验门禁，问题延迟到重度任务运行数小时后才触发，排查成本极高",
+      "source": "selfgen_20260929_005021_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **终止逻辑刚性**：超时后直接硬杀任务，无运行状态二次校验，错配直接导致算力损失",
+      "source": "selfgen_20260929_005021_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T00:55:01.374437"
+}

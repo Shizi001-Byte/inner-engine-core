@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261119_122501_0034",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "> 说明：以下严格限定在**官方文档化 API、账号权限内连接器、官方技能库/插件市场、沙盒与公开配置项**内探索",
+      "source": "selfgen_20261119_122501_0034",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 对“隐藏 API”采取**不发现、不探测、不利用、不绕过鉴权/限流/计费**的边界；将其转化为“官方已公开但少用的能力组合”",
+      "source": "selfgen_20261119_122501_0034",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前技术边界下，真正未被充分利用的通常不是“隐藏接口”，而是：",
+      "source": "selfgen_20261119_122501_0034",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **官方技能库中的结构化输出、函数调用、批处理、异步任务、文件引用、usage 审计、幂等键**；",
+      "source": "selfgen_20261119_122501_0034",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-19T12:25:36.386385"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260907_132651_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]方案不强行消灭双源（不追求机器式硬一致），而是通过优先级明确、多层兜底、自校验巡检实现配置体系的自平衡，完全契合练假修真、虚实循环、寂灭为底色的已有认知",
+      "source": "selfgen_20260907_132651_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **读取逻辑阴阳颠倒**：原有读取逻辑要么优先取全局map覆盖定制配置，要么无兜底直接抛异常后降级到硬编码短超时，导致重度任务长超时配置不生效",
+      "source": "selfgen_20260907_132651_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **读取点分散**：超时逻辑散落在多个调度模块中，配置规则修改后易遗漏读取点，导致配置不生效（对应历史坑2）",
+      "source": "selfgen_20260907_132651_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **无自衡机制**：无启动校验、发布卡点、运行时告警，配置错误直到重度任务提前终止才暴露，属于机器式“坏了再修”而非生命式“自衡自愈”",
+      "source": "selfgen_20260907_132651_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**定位**：明确阴阳边界，统一配置格式，从源头减少拼写、格式错误，对应历史坑1的格式要求",
+      "source": "selfgen_20260907_132651_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T13:33:07.623713"
+}

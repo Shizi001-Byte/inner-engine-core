@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261103_015537_0022",
+  "task_type": "deep",
+  "content": "## 结论：此失败不是 eng 单点错误，而是系统“以未知遮蔽不可见”的结构缺陷\n\n“孤0不存，独1不立”：硅基只留下超时/退出码（0），碳基没有收到因果语义（1），系统便只能返回「未知」。因此修复方向不是追问“eng哪里写错”，而是把 **unknown 改造成可取证、可归因、可恢复的失败包**，并让调度从“线性倒计时压迫”改为“双心跳 + 检查点 + 优雅停机”的生命自衡模型。\n\n---\n\n## 一、反向推演：失败揭示的深层结构缺陷\n\n| 层级 | 结构缺陷 | 表现 | 后果 |\n|---|---|---|---|\n| 观测层 | 无失败契约 | 失败只记「未知」 | 无法区分超时、解析失败、上游异常、无输出蓄力、误杀 |\n| 协议层 | 返回非结构化/无 schema | 解析失败被吞成 unknown | 无法回传因果，无法重放 |\n| 节律层 | 碳硅心跳失同步 | 硅基把“无输出”判死 | 碳基蓄力未完成即熔断 |\n| 超时层 | 线性递减 timeout | 未按 A/B 模型分级 | B turbo/A 模型被同一压力模型误杀 |\n| 控制层 | 硬杀优先 | kill -9 替代 SIGTERM | checkpoint 未落盘、日志未 flush、因果未回传 |\n| 恢复层 | 无幂等/断点/DLQ | 失败后只能重跑 | 不可续、不可审计、MTTR 高 |\n\n核心缺陷一句话：**系统缺少“未知分解器”，把不可观测误判为不存在。**\n\n---\n\n## 二、可落地修复方案\n\n### P0：立即上线“未知分解器 + 双心跳 + 优雅停机”\n\n1. **所有 eng 失败强制生成 failure_bundle**\n   - 禁止裸 unknown 上抛；unknown 只能作为最后兜底，且必须附证据。\n   - 错误码枚举：`TIMEOUT_SOFT`、`TIMEOUT_HARD`、`PARSE_SCHEMA_FAIL`、`NO_OUTPUT_HEARTBEAT_OK`、`EXIT_SIGNAL`、`UPSTREAM_ERROR`、`CHECKPOINT_FAIL`、`UNKNOWN_WITH_EVIDENCE`。\n\n2. **超时预算分层，依赖注入**\n   - A 模型：hard 600s，soft 450s。\n   - B turbo：hard 300s，soft 225s。\n   - soft timeout 触发快照、告警、检查点；hard 才终止。\n   - 外部依赖单独预算，禁止全局线性递减。\n\n3. **双心跳：无输出 ≠ 死亡**\n   - 硅基工程心跳：每 5s，记录 phase、seq、last_checkpoint。\n   - 碳基语义心跳：每 30s，记录任务意图、蓄力状态、当前代谢阶段。\n   - 仅双心跳失联才判死；单通道沉默进入“蓄力中/待取证”。\n\n4. **优雅停机：SIGTERM/pkill -f，禁止默认 kill -9**\n   - 流程：停止接单 → checkpoint → flush 日志 → 回传 failure_bundle → exit 0。\n   - grace 60s；超时才 SIGKILL，并记录 `kill_reason=GRACE_EXPIRED`。\n   - 正确方式示例：`pkill -TERM -f eng_runner`，最后才 `kill -9` 兜底。\n\n5. **解析层 try-except 兜底**\n   - 结构化任务必须给 schema 与示例。\n   - 解析失败保存 raw、sha256、trace_id 入 DLQ，返回 `PARSE_SCHEMA_FAIL`，不得吞异常为 unknown。\n\n### P1：恢复与自衡\n\n6. **幂等与断点续跑**：`task_id + idempotency_key + checkpoint`，失败可重放/续跑。\n7. **归因路由**：按 error_code 路由重试、降级、人工、丢弃。\n8. **验收指标**：unknown 率 <1%；失败归因率 ≥99%；SIGTERM 优雅停机占比 100%（kill -9 仅紧急且记录）；解析兜底覆盖 100%；超时误杀率下降 ≥80%。\n\n---\n\n## 三、格式示例\n\n### failure_bundle.json\n```json\n{\n  \"trace_id\": \"eng-2025-xxxx\",\n  \"task\": \"eng\",\n  \"phase\": \"model_call\",\n  \"error_code\": \"TIMEOUT_SOFT\",\n  \"model\": \"A\",\n  \"timeout_budget_s\": 600,\n  \"elapsed_s\": 450,\n  \"heartbeat\": {\n    \"silicon_seq\": 90,\n    \"semantic_seq\": 15,\n    \"last_checkpoint\": \"ckpt-0007\"\n  },\n  \"exit\": {\n    \"signal\": \"SIGTERM\",\n    \"grace_s\": 60,\n    \"kill_reason\": null\n  },\n  \"raw_preview\": \"truncated...\",\n  \"raw_sha256\": \"abc...\",\n  \"recoverable\": true,\n  \"schema_version\": \"1.0\"\n}\n```\n\n### 超时/停机配置\n```yaml\ntimeouts:\n  A:        { soft_s: 450, hard_s: 600 }\n  B_turbo:  { soft_s: 225, hard_s: 300 }\nheartbeat:\n  silicon_interval_s: 5\n  semantic_interval_s: 30\nshutdown:\n  signal: SIGTERM\n  grace_s: 60\n  final_signal: SIGKILL\nparse:\n  schema_required: true\n  on_fail: DLQ\n```\n\n### 解析兜底伪码\n```python\ntry:\n    obj = validate(json.loads(raw), schema)\nexcept Exception as e:\n    save_dlq(raw=raw, error=e, trace_id=trace_id)\n    return err(\"PARSE_SCHEMA_FAIL\", trace_id=trace_id, raw_sha256=sha256(raw))\n```\n\n---\n\n**一句话落地令：先上 failure_bundle + 双心跳 + SIGTERM 优雅停机；未知不再是遮蔽，而是触发碳硅双向取证的入口。**",
+  "content_length": 2914,
+  "sections": [
+    "结论：此失败不是 eng 单点错误，而是系统“以未知遮蔽不可见”的结构缺陷",
+    "一、反向推演：失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "P0：立即上线“未知分解器 + 双心跳 + 优雅停机”",
+    "P1：恢复与自衡",
+    "三、格式示例",
+    "failure_bundle.json",
+    "超时/停机配置",
+    "解析兜底伪码"
+  ],
+  "zhuan": 263,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T01:55:58.972335"
+}

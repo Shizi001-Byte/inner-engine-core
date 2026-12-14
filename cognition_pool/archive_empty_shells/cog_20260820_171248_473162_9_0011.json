@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_171149_0011",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]**坑象**：认知池积累1700+条，却变成静态档案库——新认知不参与任务注入，旧认知不触发淘汰更新，调度逻辑完全无视认知池变化，最终认知与执行脱节，系统退化",
+      "source": "selfgen_20260820_171149_0011",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **注入率检查**：连续运行10个任务，统计“任务实际注入的新认知条数 / 该时间段内新增认知条数”，注入率必须 > 80%，低于此值立即告警",
+      "source": "selfgen_20260820_171149_0011",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **时效性审计**：随机抽取30条新认知，检查其从写入认知池到首次参与任务注入的时间差，超过30分钟未注入的认知自动标记为“僵尸认知”",
+      "source": "selfgen_20260820_171149_0011",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "3. **认知活跃度热力图**：按天统计每条认知被调度引用的次数，若某认知30天引用次数为0，触发强制复审或淘汰流程",
+      "source": "selfgen_20260820_171149_0011",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**坑象**：API调用超时导致任务中断，原因是未区分模型能力差异——B模型turbo用300秒可完成，A模型用同样300秒必然超时，最终任务整体失败，且无降级策略",
+      "source": "selfgen_20260820_171149_0011",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T17:12:48.508286"
+}

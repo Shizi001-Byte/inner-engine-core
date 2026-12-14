@@ -1,0 +1,41 @@
+{
+  "task_id": "selfgen_20260821_050618_0007",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]外卖骑手自建AI引擎的核心不是“会调API”，而是每天有800万token的真实消耗——这意味着他必须面对并发控制、成本压缩、延迟优化、容错降级等所有课本上抽象的问题，但这些问题在他这里全部变成了“今天不优化就少赚钱”的具体损失",
+      "source": "selfgen_20260821_050618_0007",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]- 强制给自己设定一个“每天必须真实使用”的指标（比如每天调用500次以上），用量倒逼你解决健壮性、效率和成本问题",
+      "source": "selfgen_20260821_050618_0007",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T05:07:09.209468"
+}

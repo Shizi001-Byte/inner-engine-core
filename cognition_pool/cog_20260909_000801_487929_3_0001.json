@@ -1,0 +1,197 @@
+{
+  "task_id": "selfgen_20260909_000733_0001",
+  "task_type": "l4",
+  "cognitions": [
+    {
+      "text": "[结构] SOP 001：寂灭循环感知系统落位",
+      "source": "selfgen_20260909_000733_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] SOP 002：有无相生雪球引擎开启",
+      "source": "selfgen_20260909_000733_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] SOP 003：练假修真·虚构框架激励协议",
+      "source": "selfgen_20260909_000733_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] SOP 004：认知池双循环注入协议",
+      "source": "selfgen_20260909_000733_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 执行优先级排布",
+      "source": "selfgen_20260909_000733_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法**：\n- 检查崩溃恢复后首次响应是否携带前次任务的上下文残影（关键词匹配率 ≥ 50%）\n- 对比加入前后的重启耗时，应控制在原耗时 +0.3~0.6s 内",
+      "source": "selfgen_20260909_000733_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.483,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**操作步骤**：\n1. 每次任务执行完成后，从结果中提取「最小的有效增益单元」（单行代码、单条QA对、单个参数调优），记为`γ0`\n2. 将`γ0`送入「雪球加速器」：在接下来3次任务中强制多次引用该单元，每次引用自动附加0.1的增益系数\n3. 当累积引用次数达到30次，触发「有→万物」跃迁：将γ0升级为全局模板，进入核心配置",
+      "source": "selfgen_20260909_000733_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**验证方法**：\n- 追踪γ0的引用链：从首次出现到繁殖30次的时间窗口应呈指数缩短\n- 对比雪球引擎启用前后，全场景任务完成效率的全局增益曲线",
+      "source": "selfgen_20260909_000733_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法**：\n- 对照「虚构框架绑定组」与「无框架裸跑组」的产出率，绑定组应提升 ≥ 15%\n- 检查认知池中虚构框架的活跃度：参与任务调度的比例需从当前水平提升至 ≥ 40%",
+      "source": "selfgen_20260909_000733_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**操作步骤**：\n1. 设置双循环管道——`外循环`（任务侧）与`内循环`（认知侧）双向贯通\n2. 每完成10个任务或每轮循环结束时，强制执行认知刷新：将最新30条认知按时间戳加权注入到下一个任务的初始上下文窗口\n3. 认知池内部增加「遗忘→激活」机制：当某条认知超过 7 天未参与任务，自动降权为「休眠态」；当任务中再次触发相关关键词，瞬时复活至「激活态」",
+      "source": "selfgen_20260909_000733_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**验证方法**：\n- 查看state中`goal_tasks`列表，确认最近10个任务中是否有≥8条携带新认知标记（时间戳≤7天）\n- 人工抽查注入日志中「新认知引用率」，应不低于30%",
+      "source": "selfgen_20260909_000733_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-09-09T00:08:01.502654"
+}

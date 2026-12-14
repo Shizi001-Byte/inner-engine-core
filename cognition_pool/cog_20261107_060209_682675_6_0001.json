@@ -1,0 +1,146 @@
+{
+  "task_id": "selfgen_20261107_060146_0001",
+  "task_type": "l4",
+  "cognitions": [
+    {
+      "text": "[结构] 一、SOP总流程",
+      "source": "selfgen_20261107_060146_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 二、10条高密度认知 → 引擎优化SOP",
+      "source": "selfgen_20261107_060146_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[结构] 三、可直接执行的验证脚本口径",
+      "source": "selfgen_20261107_060146_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 伪代码：每转结束运行",
+      "source": "selfgen_20261107_060146_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、预期效果",
+      "source": "selfgen_20261107_060146_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下按“当前可见的10个高密度信息单元”作为 C1-C10 输入。若你的 `state` 中有独立“最近10条认知”，只需用其 `id/timestamp/density_score/content` 替换第一列，SOP 字段不变。核心口径：**先冻结快照，再蒸馏为动作，再注入调度，再审计闭环，最后做阴阳减法**。",
+      "source": "selfgen_20261107_060146_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**S0 取数冻结 → S1 蒸馏为SOP卡 → S2 刷新缓存并注入goal_tasks → S3 调度执行与超时/格式兜底 → S4 转结束验证 → S5 每10任务做减法归档 → S6 回写认知池**",
+      "source": "selfgen_20261107_060146_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**关键阈值：**\n- 新认知30分钟注入率：100%\n- 高密度认知注入率：≥90%\n- 解析失败率：<1%\n- 超时率：<2%\n- 认知静态率：<10%\n- Top10认知进入`goal_tasks`并执行的匹配率：100%\n- 每10任务低密度认知归档/合并：≥10%",
+      "source": "selfgen_20261107_060146_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.694,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.125,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-07T06:02:09.731557"
+}

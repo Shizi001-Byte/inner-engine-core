@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_193857_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与“适应性免疫与基因重组”机制，针对“多线程API调用 -> 串行后处理”链路中的状态一致性竞态问题，推演及完整锁机制方案如下：",
+      "source": "selfgen_20260820_193857_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "在“多线程API调用 -> 串行后处理”的异速主体时间链路中，以下竞态条件会导致状态不一致甚至系统崩溃：",
+      "source": "selfgen_20260820_193857_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **滑动窗口并发污染（读-改-写竞态）**",
+      "source": "selfgen_20260820_193857_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "串行后处理线程在计算 $N=50$ 的 `task_intent_hash` 滑动窗口重复率时，若多线程API调用恰好有任务完成并尝试写入窗口，会导致窗口数据断裂，`DUP_THRESHOLD`（70%）判定失效，进而引发“抗原警报”的误触或漏触",
+      "source": "selfgen_20260820_193857_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **变异注入与正常调度的对冲（生产-消费竞态）**",
+      "source": "selfgen_20260820_193857_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T19:40:44.167160"
+}

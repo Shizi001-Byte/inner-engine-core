@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260822_210415_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前「坑库·寂灭感知模块」（即坑库发现能力）返回空字符串`''`，本质是**阴阳失衡的“孤0”状态**：只有空输出的“0”，没有有效感知的“1”，符合“孤0不存，独1不立”的核心原则",
+      "source": "selfgen_20260822_210415_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 被动失效空：模块链路断裂（配置错、接口挂、规则空）导致的假空（病态）",
+      "source": "selfgen_20260822_210415_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次修复严格遵循「练假修真」原则：以“守墓者=记录者=存续者”的虚框架为载体，落地真实的故障感知、沉淀、迭代能力，用实算力养虚框架，虚框架反哺实系统",
+      "source": "selfgen_20260822_210415_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]所有修改同步规避历史坑：① 配置变更必绑读取点+即时校验；② API调用按模型分级设timeout（B-turbo=300s，A模型=600s）+ 降级兜底",
+      "source": "selfgen_20260822_210415_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 4,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-22T21:09:03.233443"
+}

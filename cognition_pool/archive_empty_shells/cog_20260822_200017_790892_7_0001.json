@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260822_195417_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【锚定校验·引擎一致性审查报告】",
+      "source": "selfgen_20260822_195417_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "校验锚点：九维计数统一规则、认知池动态运行规则、核心认知锚定、避坑红线",
+      "source": "selfgen_20260822_195417_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "校验范围：九维计数自洽性、任务完成数匹配度、认知池流转有效性",
+      "source": "selfgen_20260822_195417_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "注：因未获取全量状态文件明细，本次校验基于坑库披露的当前异常体征（前四维count=666、真实任务完成数79、认知池存量1700+且未注入任务）推演，若需精准定位需补充各维度计数拆分、认知时间戳、缓存刷新日志、任务流水等数据",
+      "source": "selfgen_20260822_195417_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 体征：九维前四维总count=666，而已完成真实任务数仅79，偏差达7.4倍，触发5-8倍失真预警线",
+      "source": "selfgen_20260822_195417_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-22T20:00:17.816658"
+}

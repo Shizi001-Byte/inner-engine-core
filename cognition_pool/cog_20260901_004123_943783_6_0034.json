@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260901_004036_0034",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对「8月8-18日对话缺失」问题，修复方案如下",
+      "source": "selfgen_20260901_004036_0034",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "风险等级确认为 low，核心思路：**以备份为源，按时间窗口定向恢复，不做全量回滚，不触碰线上其他数据**",
+      "source": "selfgen_20260901_004036_0034",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T00:41:23.964514"
+}

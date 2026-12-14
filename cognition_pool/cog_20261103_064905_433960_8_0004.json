@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261103_064848_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "> 定位：这不是\"让 AI 更稳定\"的方案，而是**让引擎通过观测自身的失衡来维持生命的自衡**",
+      "source": "selfgen_20261103_064848_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 技能 | 常规用法（已验证） | 未被利用的用法 |",
+      "source": "selfgen_20261103_064848_0004",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 代码执行 | 跑脚本、算数 | **让引擎执行\"观测脚本\"**：读自己的日志、算自己的 token 增长速率、把失败次数写回状态文件 |",
+      "source": "selfgen_20261103_064848_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T06:49:05.452917"
+}

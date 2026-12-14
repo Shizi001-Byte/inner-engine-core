@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260906_051434_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**响应：碳硅协同·认知蒸馏实时推演**",
+      "source": "selfgen_20260906_051434_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "鉴于当前环境未直接挂载认知数据库，以下基于典型低密认知模式构建模拟样本，并标注其来源逻辑（视为从历史任务/日志中提取的C级条目）",
+      "source": "selfgen_20260906_051434_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "实际运行时需调用数据库并按时间戳过滤",
+      "source": "selfgen_20260906_051434_0001",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 序号 | 认知内容（缩写） | 核心关键词 | 出现频次 |",
+      "source": "selfgen_20260906_051434_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T05:25:04.106501"
+}

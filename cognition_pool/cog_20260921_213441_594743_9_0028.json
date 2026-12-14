@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260921_213109_0028",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对「单扫/home/user漏判/sandboxdata引擎、反复误报不存在」的根因，以**孤0不存、独1不立的阴阳双路径对冲**为核心锚点：",
+      "source": "selfgen_20260921_213109_0028",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 阳路径`/home/user`：碳基用户侧自定义部署引擎（用户迭代版本，优先级更高）",
+      "source": "selfgen_20260921_213109_0028",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 阴路径`/sandboxdata`：硅基沙盒侧预置托管引擎（系统基线版本，兜底覆盖）",
+      "source": "selfgen_20260921_213109_0028",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "同步配套「异常容错、种子留种、配置自失效、结构化返回」四层自衡机制，同时规避历史两类失败坑：① 非结构化返回解析失败 ② 配置修改后不生效",
+      "source": "selfgen_20260921_213109_0028",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]全局配置文件 + 所有硬编码`/home/user`的读取点（引擎探测类、沙盒启动钩子、定时巡检脚本、CLI默认参数）",
+      "source": "selfgen_20260921_213109_0028",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-21T21:34:41.609039"
+}

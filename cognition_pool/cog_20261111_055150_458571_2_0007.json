@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261111_055122_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向正确，但当前文本存在“工程级缺陷”：**契约不完整、解析兜底未闭环、未联动超时/代理/配置生效、未覆盖 Responses API content 为空、未定义可观测验收与认知注入**",
+      "source": "selfgen_20261111_055122_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-11T05:51:50.471686"
+}

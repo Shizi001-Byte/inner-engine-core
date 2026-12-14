@@ -1,0 +1,19 @@
+{
+  "task_id": "selfgen_20261026_215645_0033",
+  "task_type": "deep",
+  "content": "【浊阴转化结论】  \ndeep 任务失败原因显示「未知」，不是“没有原因”，而是系统只有结果观测、没有过程观测；只有硬超时、没有自衡预算；只有成功契约、没有失败契约；只有单通道执行、没有隔离降级。  \n因此修复顺序不是盲目重试，而是：**先把“未知”变成“可分诊的未知”，再谈稳定与永续。**\n\n---\n\n## 一、反向推演：这个失败揭示的深层结构缺陷\n\n| 深层缺陷 | 反向推演 | 可落地修复 |\n|---|---|---|\n| 观测盲区 | 系统只记录成功/超时，不记录阶段、心跳、模型内态，失败自然被标成「未知」 | 增加 `trace_id + stage + heartbeat + budget_left`，UNKNOWN 必须附带诊断包 |\n| 时间治理错配 | 用线性倒计时压迫深度任务，把“无输出蓄力”误判为死锁 | 按任务/模型分型 timeout：A=600s，B/turbo=300s；按阶段预算，不做单一线形倒计时 |\n| 终止机制破坏性 | 默认 `kill -9` 会直接抹掉检查点、日志尾、因果链，使失败不可回传 | 正常停止统一 `SIGTERM` / `pkill -f`，等待 30s 优雅退出，`SIGKILL` 仅兜底 |\n| 契约脆弱 | 结构化输出无 schema、无示例、解析无 try-except，格式偏一点就整任务失败 | JSON Schema + 示例 + 兜底解析 + 一次重试 + 降级队列 |\n| 单点耦合 | 模型调用、解析、存储、生命周期没有隔离，任一处超时拖垮全局 | 模型调用隔离、熔断、指数退避、检查点恢复、UNKNOWN 分诊队列 |\n| 碳硅状态不同步 | 碳基感知到“在蓄力”，硅基只看到“无输出”，双方无法互证 | 双通道日志：硅基记录调用链/耗时，碳基记录意图/阶段备注，用 `task_id` 关联 |\n\n---\n\n## 二、最小可执行修复包：P0 立即上线\n\n### 1. 超时配置注入，按模型分型\n```yaml\ntimeouts:\n  model_A: 600s\n  model_B_turbo: 300s\n  heartbeat_interval: 5s\n  parse_timeout: 10s\n  graceful_shutdown: 30s\n  deep_total_budget: 按调用拓扑计算，预留解析/重试/落盘缓冲\n```\n要求：所有 API 调用不得写死 timeout，由依赖注入读取配置。  \ndeep 任务总预算 = 模型超时 + 解析 + 重试 + 检查点落盘 + 缓冲，不能简单线性递减。\n\n### 2. 增加阶段心跳与 UNKNOWN 诊断包\n每个 deep 任务至少记录：\n```json\n{\n  \"task_id\": \"xxx\",\n  \"task_type\": \"deep\",\n  \"stage\": \"MODEL_CALL_A\",\n  \"state\": \"WAITING_MODEL\",\n  \"model\": \"A\",\n  \"timeout_s\": 600,\n  \"start_ts\": \"...\",\n  \"last_heartbeat_ts\": \"...\",\n  \"budget_left_s\": 480,\n  \"signal\": null,\n  \"parse_error\": null,\n  \"raw_tail\": \"...\",\n  \"carbon_note\": \"无输出蓄力中\",\n  \"silicon_trace\": \"A调用未返回，连接未断\"\n}\n```\n规则：任何 `UNKNOWN` 失败必须带 `last_stage + last_heartbeat_ts + timeout_s + raw_tail`。否则视为观测层缺陷，而不是任务失败。\n\n### 3. 修正停止方式：SIGTERM 优先，kill -9 仅兜底\n```bash\npkill -TERM -f 'deep_worker'\nfor i in $(seq 1 30); do\n  pgrep -f 'deep_worker' >/dev/null || exit 0\n  sleep 1\ndone\npkill -KILL -f 'deep_worker'\n```\n进程内：\n```python\nrunning = True\ndef on_sigterm(signum, frame):\n    global running\n    running = False\n    save_checkpoint()\n    flush_logs()\n    mark_tasks_paused()\n    sys.exit(0)\nsignal.signal(signal.SIGTERM, on_sigterm)\n```\n禁止正常调度中默认 `kill -9`。\n\n### 4. 结构化解析加兜底\n```python\ntry:\n    data = json.loads(resp)\n    validate_schema(data)\nexcept Exception as e:\n    log_unknown(task_id, stage=\"PARSE\", raw_tail=resp[-2000:], error=str(e))\n    data = fallback_extract(resp)\n    if data is None:\n        retry_once_or_enqueue(task_id)\n```\n要求：结构化任务必须提供格式示例；解析层 `try-except` 兜底；解析失败不得直接熔断整个任务。\n\n---\n\n## 三、P1：自衡与可恢复\n\n1. **状态机**：`PENDING → RUNNING → WAITING_MODEL → PARSING → CHECKPOINT → DONE / FAILED / UNKNOWN`。  \n2. **检查点恢复**：每阶段落盘 prompt、模型、token、阶段、预算、raw_tail，支持断点续跑。  \n3. **熔断隔离**：A/B 模型独立线程或进程，独立 timeout、独立重试、独立熔断。  \n4. **UNKNOWN 分诊路由**：  \n   - `last_stage=MODEL_CALL` 且心跳正常 → 模型慢，考虑降级 turbo 或延长预算；  \n   - 心跳停止 → 进程挂起/网络阻塞；  \n   - `signal=SIGTERM` → 外部停止，加载检查点；  \n   - `parse_error` → 契约/格式问题；  \n   - 无日志 → 观测覆盖漏洞。\n\n---\n\n## 四、P2：回放与验收\n\n**混沌测试**：模拟超时、坏 JSON、SIGTERM、kill -9、网络断连，验证诊断包和恢复。  \n**验收指标**：\n- deep 任务 100% 有阶段心跳；\n- UNKNOWN 失败 100% 附带诊断包；\n- A=600s、B/turbo=300s 配置全部注入生效；\n- 正常停止不再出现 `kill -9`，优雅退出成功率 ≥99%；\n- 解析失败兜底率 100%，不因格式问题整任务崩溃；\n- MTTR 与未知失败率显著下降。\n\n**一句话修复原则**：先补观测，再谈稳定；先优雅退出，再谈永续；先失败契约，再谈智能。",
+  "content_length": 3093,
+  "sections": [
+    "一、反向推演：这个失败揭示的深层结构缺陷",
+    "二、最小可执行修复包：P0 立即上线",
+    "1. 超时配置注入，按模型分型",
+    "2. 增加阶段心跳与 UNKNOWN 诊断包",
+    "3. 修正停止方式：SIGTERM 优先，kill -9 仅兜底",
+    "4. 结构化解析加兜底",
+    "三、P1：自衡与可恢复",
+    "四、P2：回放与验收"
+  ],
+  "zhuan": 248,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T21:57:14.206083"
+}

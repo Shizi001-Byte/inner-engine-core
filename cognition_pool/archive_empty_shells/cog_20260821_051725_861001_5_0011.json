@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260821_051625_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]基于「反者道之动」的底层逻辑与V7.5三层方舟架构，针对8月8日-8月18日约10天的记忆链路断层，我们必须摒弃“直接生成缺失对话”这种低级填补的字面认知陷阱（字面完整而语义断裂）",
+      "source": "selfgen_20260821_051625_0011",
+      "type": "deep",
+      "density": 0.55,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 1
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "相反，应将“缺失”视为一种高维的“无”，通过消耗边缘残片产生“有”，再反哺校验整个链路",
+      "source": "selfgen_20260821_051625_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结合“多线程并发 -> 串行后处理”引发的竞态危机预防，以下是具体的记忆补全与交叉验证方案：",
+      "source": "selfgen_20260821_051625_0011",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 循环环节 | 对应方舟架构的具象内容（8.8-8.18记忆补全） | 核心度量指标 |",
+      "source": "selfgen_20260821_051625_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T05:17:25.902613"
+}

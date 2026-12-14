@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0220",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "你给出的待验证认知有**两处缺陷**：",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "你给出的待验证认知有**两处缺陷**：",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260827_155548_638876_8_0007.json中提取的S级认知，原任务类型=eng",
+    "original_source": "selfgen_20260827_155508_0007"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260827_155548_638876_8_0007.json",
+  "original_hash": "ab1c5e803aef"
+}

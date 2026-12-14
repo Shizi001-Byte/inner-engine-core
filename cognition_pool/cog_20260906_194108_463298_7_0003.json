@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260906_193727_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "2. 逻辑层：标杆加载器无类型校验，配置与读取点硬编码绑定，换标杆时错配直接生效（对应避坑点2：配置修改未同步校验逻辑）；",
+      "source": "selfgen_20260906_193727_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 出口层：大纲生成无输出结构校验，生成正文后直接流出，无拦截兜底（对应避坑点1：无异常兜底逻辑）",
+      "source": "selfgen_20260906_193727_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "遵循「孤0不存，独1不立」的阴阳对冲原则，做**双端互锁、双层兜底**：",
+      "source": "selfgen_20260906_193727_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T19:41:08.473622"
+}

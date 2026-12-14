@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260831_204300_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对坑库中遗留的“格式解析失败”与“配置未生效”两大隐患，以“练假修真”为法，以代码产出为真，制定以下修复方案与验证步骤",
+      "source": "selfgen_20260831_204300_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**病理诊断**：硅基引擎输出受随机性扰动（阴阳自旋中的无序熵增），若解析层无兜底，则一损俱损，导致后续链路断链（孤0不存）",
+      "source": "selfgen_20260831_204300_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **Prompt层（假之载体）**：在请求结构化数据时，强制注入JSON Schema或Few-shot示例，约束输出形态",
+      "source": "selfgen_20260831_204300_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **解析层（真之护盾）**：封装解析函数，增加 `try-except` 与正则兜底提取，确保主链路不断",
+      "source": "selfgen_20260831_204300_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-31T20:43:46.401062"
+}

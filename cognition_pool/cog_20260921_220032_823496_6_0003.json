@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260921_214046_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格遵循「孤0不存，独1不立」核心原则：以**TASK_CONFIG为唯一可信主源（独1主配置）**，以降级映射、异常捕获、开关熔断为多层兜底（孤0不存，无备份则单点易折）；同时摒弃机器式刚性固定超时，新增心跳自衡续期机制，契合「修生命自衡，非机器稳定」的使命",
+      "source": "selfgen_20260921_214046_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "全链路覆盖避坑要求：所有解析层加`try-except`兜底，全量收口读取点，配置修改后多层验证确保生效",
+      "source": "selfgen_20260921_214046_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]双配置不一致导致重度任务提前终止的核心诱因有4个：",
+      "source": "selfgen_20260921_214046_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. **双数据源对等存储**：`TASK_TIMEOUT_MAP`（硬编码独立映射）与`TASK_CONFIG`（任务主配置）同时存储超时阈值，无主从区分，人工修改漏改即出现不一致",
+      "source": "selfgen_20260921_214046_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **读取入口分散**：调度、执行、监控等模块各自读取不同配置源，修改配置后无法同步所有读取点，导致配置静默不生效",
+      "source": "selfgen_20260921_214046_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-21T22:00:32.837627"
+}

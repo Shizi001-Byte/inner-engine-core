@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260903_160023_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知为**真缺陷**，且属于工程级配置缺失问题",
+      "source": "selfgen_20260903_160023_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "需通过“静态检查 + 动态追踪 + 复现验证”三明治法确认，并按“超时强制注入 → 重试策略收敛 → 熔断监控兜底”三步修复，同时避免坑库中“配置修改后未生效”的教训",
+      "source": "selfgen_20260903_160023_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 是否依赖 HTTP 客户端默认超时（例如 Go 默认无超时、Python requests 默认 `None`）；",
+      "source": "selfgen_20260903_160023_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-03T16:01:02.236221"
+}

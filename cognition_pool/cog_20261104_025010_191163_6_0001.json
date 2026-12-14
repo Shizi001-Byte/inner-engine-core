@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261104_024946_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "当前会话未挂载真实“认知池”文件/数据库，无法直接读取并列出最近 20 条 C 级低密认知",
+      "source": "selfgen_20261104_024946_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "为避免编造，我先给出**可直接执行的筛选口径、去重分析模板、合并/清理规则与脚本**",
+      "source": "selfgen_20261104_024946_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "你把认知池导出为 JSONL/CSV 后，我可按此在 30 分钟内产出真实 20 条清单与处理动作",
+      "source": "selfgen_20261104_024946_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 本次做减法是“阳转阴”，不是机器式清库存：**先归档、后合并、最后删除；删除必须可审计、可回滚**",
+      "source": "selfgen_20261104_024946_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T02:50:10.208035"
+}

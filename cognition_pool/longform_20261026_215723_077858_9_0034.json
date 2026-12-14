@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261026_215649_0034",
+  "task_type": "deep",
+  "content": "按本命锚点推演：`deep` 任务失败原因标为「未知」，不是单点错误，而是系统把“过程状态”丢进了黑箱：调度器只看见等待与超时，模型内态与阶段进展没有回传，硬熔断又切断了因果链。故不从“错在哪”追责，而从结构缺陷反向修复。\n\n## 一、失败揭示的深层结构缺陷\n\n| 反向推演 | 结构缺陷 | 后果 |\n|---|---|---|\n| 「未知」不是没有原因，而是原因没有成为一等公民 | 缺阶段状态机、心跳、checkpoint、因果事件日志 | 碳基感知失败，硅基记录超时，双方无法对齐 |\n| deep 调用是长事务，却被线性 timeout 压迫 | 只有单层超时，没有总预算/阶段预算/剩余预算传导 | 未完成自衡代谢即被熔断 |\n| kill -9 或硬取消导致日志未 flush | 缺 SIGTERM 优雅退出与宽限期 | 最后阶段、部分输出、终止信号全丢失 |\n| 输出契约松，解析异常被吞 | 缺 schema、格式示例、try-except 兜底与结构化未知 | 格式失败被折叠成「未知」 |\n| 重试无幂等、无断路器、无隔离 | 故障被放大，超时雪崩 | 一次深层失败污染全局调度 |\n| 碳硅无共同时间线 | 缺 trace_id/span_id/last_phase/heartbeat_age | 无法判断是模型慢、解析坏、还是调度杀 |\n\n核心结论：**「未知」是因果回传缺失的系统症状，不是失败原因本身。**\n\n## 二、可落地修复方案\n\n### P0-1 把 deep 任务改为有状态工作流\n阶段固定为：`queued → prepare → call_model → validate → repair → finalize`。每阶段结束写 checkpoint：\n\n```json\n{\n  \"trace_id\": \"...\",\n  \"task_id\": \"...\",\n  \"phase\": \"call_model\",\n  \"model\": \"A/deep\",\n  \"prompt_hash\": \"...\",\n  \"started_at\": \"...\",\n  \"deadline_ms\": 600000,\n  \"remaining_ms\": 420000,\n  \"partial_output_ref\": \"...\",\n  \"last_error_code\": null,\n  \"heartbeat_at\": \"...\"\n}\n```\n\n心跳每 15–30 秒写入 Redis/DB/文件。调度器不再只做线性倒计时，而是检查 `heartbeat_age`；超过 45–60 秒告警，超过宽限期才进入优雅终止。\n\n### P0-2 分层超时预算，不用线性压迫\n- A 模型单次 API timeout：600 秒。\n- B 模型 turbo 单次 API timeout：300 秒。\n- deep 任务总预算按阶段配置，例如 `总预算 = 阶段数 × 单阶段预算 + 缓冲`。\n- 每次调用实际 timeout：`min(模型上限, 剩余阶段预算, 剩余总预算 - 安全缓冲)`。\n- 剩余预算不足启动新阶段时，不硬等，直接保存 checkpoint，返回 `RETRYABLE_BUDGET_EXHAUSTED`。\n\n### P0-3 SIGTERM 优雅退出，禁止直接 kill -9\n注册 `SIGTERM` handler：\n1. 停止接收新任务；\n2. flush 结构化日志；\n3. 保存 checkpoint 与 partial output；\n4. 写入 `terminated_by=SIGTERM`、`last_phase`、`heartbeat_age`；\n5. 回传最后因果证据；\n6. 宽限 30 秒后再允许 SIGKILL。\n\n运维脚本使用：\n```bash\npkill -TERM -f \"task_runner\"\n# 宽限后仍未退出，再记录二次强杀原因\n```\n禁止默认 `kill -9`。每次强杀必须留下 `forced_kill_reason`。\n\n### P0-4 输出契约 + 解析兜底\n结构化任务必须给格式示例。模型输出要求 JSON：\n\n```json\n{\n  \"status\": \"ok|partial|failed\",\n  \"phase\": \"call_model\",\n  \"partial_output\": \"...\",\n  \"error_cause\": \"NONE|TIMEOUT|PARSE_ERROR|BUDGET_EXHAUSTED|UNKNOWN_STRUCTURED\",\n  \"retryable\": true,\n  \"evidence\": [\"last_checkpoint\", \"last_heartbeat\", \"raw_output_hash\"]\n}\n```\n\n解析层加 `try-except`：\n- 解析失败不抛裸异常；\n- 保存 raw output/hash；\n- 返回 `UNKNOWN_STRUCTURED`；\n- 附带 `last_phase`、`checkpoint_ref`、`parse_error`；\n- 允许 repair 阶段一次格式修复重试。\n\n### P1-5 重试、幂等、断路器、隔离\n- 仅幂等操作重试，最多 3 次；\n- 指数退避 + jitter：`1s/4s/9s + random(0,1s)`；\n- 4xx 不重试，5xx/超时按策略重试；\n- 连续 5 次失败开断路器 30 秒，半开仅放 1 次探测；\n- 按模型/任务类型隔离并发池，deep 任务不挤占 turbo 短任务。\n\n### P1-6 可观测与因果回传\n结构化日志必备字段：`trace_id, span_id, task_id, phase, model, timeout_ms, remaining_ms, heartbeat_age, signal, last_checkpoint, parse_error, retry_count, circuit_state`。\n\n关键指标：阶段耗时、心跳年龄、超时阶段分布、解析失败率、重试次数、断路器状态、SIGTERM 保存成功率、强杀次数。\n\n### P1-7 混沌测试验收\n注入：API 超时、返回坏格式、SIGTERM、日志阻塞、Redis 慢写、模型连续 5xx。验收标准：\n- 每次失败都有 `last_phase + checkpoint + trace_id`；\n- 「未知」失败率显著下降，且全部映射为可行动错误码；\n- SIGTERM 下 checkpoint 保存率 100%；\n- 解析失败返回 `UNKNOWN_STRUCTURED` 而非裸异常；\n- 无默认 kill -9；\n- 超时前已有阶段预算与剩余预算记录。\n\n## 三、修复后的失败返回示例\n\n```json\n{\n  \"status\": \"failed\",\n  \"phase\": \"call_model\",\n  \"error_cause\": \"UNKNOWN_STRUCTURED\",\n  \"retryable\": true,\n  \"evidence\": {\n    \"trace_id\": \"tr_123\",\n    \"last_checkpoint\": \"ckpt_456\",\n    \"last_heartbeat_age_ms\": 18000,\n    \"timeout_ms\": 600000,\n    \"remaining_ms\": 0,\n    \"terminated_by\": \"SIGTERM\",\n    \"parse_error\": null\n  },\n  \"next_action\": \"从 ckpt_456 断点续跑，优先检查模型调用阶段心跳与日志 flush\"\n}\n```\n\n以「孤0不存，独1不立」收束：碳基直觉给出诊断假设，硅基事件日志提供因果证据；双向回传后，「未知」才被转化为可恢复、可审计、可断点续跑的生命状态，而非被 timeout 线性压死的黑箱。",
+  "content_length": 3372,
+  "sections": [
+    "一、失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "P0-1 把 deep 任务改为有状态工作流",
+    "P0-2 分层超时预算，不用线性压迫",
+    "P0-3 SIGTERM 优雅退出，禁止直接 kill -9",
+    "宽限后仍未退出，再记录二次强杀原因",
+    "P0-4 输出契约 + 解析兜底",
+    "P1-5 重试、幂等、断路器、隔离",
+    "P1-6 可观测与因果回传",
+    "P1-7 混沌测试验收",
+    "三、修复后的失败返回示例"
+  ],
+  "zhuan": 248,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T21:57:23.077921"
+}

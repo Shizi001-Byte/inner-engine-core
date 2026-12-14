@@ -1,0 +1,246 @@
+{
+  "task_id": "selfgen_20261102_030901_0020",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、该失败揭示的深层结构缺陷",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 建立统一生命周期状态机：允许“无输出但存活”",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时预算分层注入，禁止单把总闸刀",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 统一优雅停机协议：SIGTERM 优先，kill -9 仅作最后手段",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 建立“未知证据包”，让 Unknown 可归因",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 增加双向因果回传与黑匣子回放",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 把失败注入纳入常规测试",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、实施顺序",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 表现 | 本质 |\n|---|---|---|\n| 1. 生命周期状态机缺失 | 无输出被等同于死亡/失败 | 调度器只认“请求-响应”，不认“蓄力/代谢/收尾”态 |\n| 2. 超时语义单层化 | 线性倒计时压迫，未区分连接、推理、输出、drain、checkpoint | timeout 被当作总闸刀，而不是分层预算 |\n| 3. 终止协议不完整 | SIGTERM 未统一接管，收尾未完成即被 kill -9 | 系统无法在死亡前回传因果与保存现场 |\n| 4. 因果回传通道缺失 | 硅基记录超时但无法回传内态，碳基只感知失败 | 双向对冲退化为单向遮蔽 |\n| 5. 失败分类与证据包缺失 | 异常落入 `UNKNOWN` 后无上下文快照 | 未知成为垃圾桶，而非待归因事件 |\n| 6. 解析与依赖注入无兜底 | 返回格式异常直接解析失败，外部依赖超时无降级 | 结构脆弱点在边界处集中爆雷 |",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.694,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.125,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**落地动作：**\n- 结构化日志字段：`trace_id, task_id, phase, event, ts, budget_remaining, heartbeat_age, exit_reason`。\n- 本地环形缓冲 + 外部集中日志双写。\n- 关键阶段写入 checkpoint 指针。\n- 提供按 `task_id` 回放最后 200 条事件的能力。",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.47,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.549,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**测试项：**\n- 推理阶段人为 stall 但心跳正常。\n- 输出阶段注入坏 JSON。\n- 下发 SIGTERM 后检查 drain/checkpoint/exit_reason。\n- 依赖 API 超时，验证分层预算与降级。\n- 强制 SIGKILL 前检查黑匣子是否已落盘。",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心指标：**\n`unknown_rate`、`timeout_by_phase`、`sigterm_to_exit_latency`、`checkpoint_success_rate`、`heartbeat_staleness`。",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话收束：**  \n`eng` 的「未知」不是单点故障，而是系统尚未做到“孤0不存，独1不立”——调度态不认生命态，终止态不回传因果。修复的核心不是把 timeout 调大，而是让**蓄力可被看见、收尾可被等待、未知可被回传、死亡可被回放**。",
+      "source": "selfgen_20261102_030901_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.687,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.8,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T03:09:18.323376"
+}

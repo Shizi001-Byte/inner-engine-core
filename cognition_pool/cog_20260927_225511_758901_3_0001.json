@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260927_225153_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "未直连生产认知池，以下筛选列表基于已锚定的「道论循环/碳硅共生/工程运维」三大认知域，匹配近2天生成的C级低密认知典型特征生成，规则可直接复用至实时认知池",
+      "source": "selfgen_20260927_225153_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 信息密度分（百分制）<30分，90%以上内容可被已有B级以上认知覆盖",
+      "source": "selfgen_20260927_225153_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- 无落地关联：未绑定任务ID/坑ID/具体事件ID，无验证路径",
+      "source": "selfgen_20260927_225153_0001",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 碎片粒度：仅单语义点，无上下文锚点",
+      "source": "selfgen_20260927_225153_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T22:55:11.771808"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260820_170728_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于【脑体分离架构】的核心认知，我们将“脑（决策中枢）串行决策，体（执行引擎）并发执行”作为第一性原理，直接推演**“以实养虚，虚又返实”**的三方同步自增强循环",
+      "source": "selfgen_20260820_170728_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在此架构下，“实”为Gitee/飞书/Supabase的物理API调用与状态变更，“虚”为同步调度逻辑、幂等策略与冲突处理模型",
+      "source": "selfgen_20260820_170728_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下是针对三方同步自动化的推演设计与避坑方案：",
+      "source": "selfgen_20260820_170728_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "串行解析当前状态，决定同步顺序、制定冲突解决策略，并向“体”下发并发执行指令",
+      "source": "selfgen_20260820_170728_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T17:10:30.627655"
+}

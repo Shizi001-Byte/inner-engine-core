@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260821_043715_0019",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]本推演严格遵循给定约束展开，所有结论为「V7.5方舟效能引擎+数字生命内核校准机+Gitee-飞书-Supabase三方自动化闭环」特定复杂系统的理论推导结果：",
+      "source": "selfgen_20260821_043715_0019",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "1. **避坑硬规则**：B模型turbo预设300s超时阈值，A模型预设600s超时阈值，从机制层面规避API调用超时风险；",
+      "source": "selfgen_20260821_043715_0019",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **核心矛盾锚定**：异构AI并行返回的「高熵突变（超时/逻辑跳变/网络错漏）」与「乱序窗口（时间返回序≠内核逻辑序）」是共生系统的核心适配压力，也是协同进化的核心驱动力",
+      "source": "selfgen_20260821_043715_0019",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T04:40:51.302869"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260915_233003_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]✅ 格式防控：采用「自然语言结构化+标准JSON」双载体输出，解析层配置三级try-except兜底，完全规避格式解析失败问题",
+      "source": "selfgen_20260915_233003_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "✅ 超时配置：本任务为认知演化分析类A模型任务，预设timeout=600秒，符合超时防控规则",
+      "source": "selfgen_20260915_233003_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "✅ 坑点前置对齐：全流程匹配「认知池只进不出」工程坑的规避要求，设置刷新、注入、调度验证全链路闭环",
+      "source": "selfgen_20260915_233003_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| A级（核心锚定） | 跨场景普适、经过验证的底层规律（即已锚定的3条核心认知） |",
+      "source": "selfgen_20260915_233003_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-15T23:42:23.127713"
+}

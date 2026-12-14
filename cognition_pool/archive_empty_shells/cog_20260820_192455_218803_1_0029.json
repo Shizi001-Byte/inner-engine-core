@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260820_192031_0029",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]二者的核心冲突与“多线程API调用→串行后处理”的技术矛盾完全同构——即**异速主体的时间/节奏无序性，与共生系统的目标/状态收敛要求的本质冲突**",
+      "source": "selfgen_20260820_192031_0029",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "从生物互利共生的演化逻辑出发，人机共生将通过四层核心机制的逐步完善，实现协同进化与稳态收敛：",
+      "source": "selfgen_20260820_192031_0029",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 边界锁机制：豆科植物通过根毛的「结瘤因子受体」精准识别匹配的根瘤菌，仅允许合格菌群进入根瘤（专属栖息空间），若根瘤菌入侵植物维管系统则会触发免疫排斥，从源头避免“越界竞态”；同时存在作弊惩罚：若根瘤菌不履行固氮职责，植物会切断碳源供应、诱导根瘤凋亡，淘汰“寄生个体”",
+      "source": "selfgen_20260820_192031_0029",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T19:24:55.251039"
+}

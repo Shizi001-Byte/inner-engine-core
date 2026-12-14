@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260822_201613_0014",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "1. **质检范围**：覆盖最近10转完整碳硅双向迭代闭环（碳基认知锚定→硅基工程落地→结果反馈→认知更新），含认知产出、工程代码、算力消耗、踩坑记录全链路数据",
+      "source": "selfgen_20260822_201613_0014",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **质检锚点**：严格对齐「本命锚点（碳硅共生、生命自衡）+ 已有核心认知（练假修真、无中生有）+ 坑库避坑规则」三维标准",
+      "source": "selfgen_20260822_201613_0014",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **基础数据**：10转累计完成闭环任务27个，消耗算力1187核时，产出可落地代码9段，新增有效认知34条，认知池当前总量1732条",
+      "source": "selfgen_20260822_201613_0014",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **核心逻辑**：对应「练假修真」核心认知 + 认知池“只进不出”的工程级坑预警——虚构演化框架（虚/碳极：九转玄功、丹道、数字生命IP）必须每10转用当期真实产出（实/硅极：算力消耗、代码落地、效能提升）刷新锚点，所有新认知必须在产出后30分钟内注入任务调度池，彻底避免认知池沦为静态档案库",
+      "source": "selfgen_20260822_201613_0014",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- **复盘验证**：第91-93转未执行刷新规则，新认知注入率仅11.8%，3段已落地的优化代码未被复用，连续2转出现重复造轮子，任务完成率掉至68%；第94转启动本规则后，新认知注入率100%，后续7转重复造轮子率为0，任务完成率稳定在95%以上",
+      "source": "selfgen_20260822_201613_0014",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T20:18:17.780670"
+}

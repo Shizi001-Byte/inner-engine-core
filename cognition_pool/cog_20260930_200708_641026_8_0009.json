@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260930_200318_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "同时完全对齐历史避坑要求：全链路加异常兜底、配置与读取点强同步、提供可复现的验证闭环，避免格式解析失败、配置改了不生效两类问题",
+      "source": "selfgen_20260930_200318_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **硬编码孤点缺陷**：扫描根路径硬编码为`/home/user`，完全未纳入容器持久化挂载路径`/sandboxdata`（引擎实际部署位置）",
+      "source": "selfgen_20260930_200318_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **配置读取断层**：无统一配置入口，即使后续新增路径配置，散落各处的扫描读取点不会同步更新（对应历史失败坑2）",
+      "source": "selfgen_20260930_200318_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **容错机制缺失**：目录遍历无异常捕获、无错误上下文，单路径无权限/不存在直接返回空，上层笼统判定为「引擎不存在」，而非「扫描失败/路径无效」",
+      "source": "selfgen_20260930_200318_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T20:07:08.658519"
+}

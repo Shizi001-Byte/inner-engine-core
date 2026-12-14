@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260908_225258_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "核心问题定位：`生成脚本token上限不足导致输出字数不均匀`，这是一个**工程链路缺陷**，而非模型行为异常",
+      "source": "selfgen_20260908_225258_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "表象误判的根源在于：生成脚本未对`max_tokens`做动态预算规划，且缺乏截断检测与续写机制，导致长输出任务被硬性截断或被迫压缩生成，产生“忽长忽短”的假性漂移",
+      "source": "selfgen_20260908_225258_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "为修复此坑，以下给出**自衡引擎**视角的工程方案——核心原则是**先算后写，断则续之，不损其意**",
+      "source": "selfgen_20260908_225258_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "严格执行下述修改点及验证矩阵后，可消除该表象，并使输出长度**均匀且完整**",
+      "source": "selfgen_20260908_225258_0004",
+      "type": "eng",
+      "density": 0.5,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "**修改点①  生成前：Token预算规划器（动态max_tokens）**",
+      "source": "selfgen_20260908_225258_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T22:53:39.641525"
+}

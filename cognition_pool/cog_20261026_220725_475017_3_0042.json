@@ -1,0 +1,212 @@
+{
+  "task_id": "selfgen_20261026_220703_0042",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] P0：先消灭「未知」，建立失败因果信封",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：统一API调用封装与超时分层",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：终止协议改为SIGTERM优雅退出",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：状态机加入“蓄力态”和心跳",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：结构化输出契约与解析兜底",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：故障注入回归",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、实施顺序",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、核心结论",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "失败原因标为「未知」，本身不是归因缺失，而是系统结构缺陷的外显：**执行层发生了状态变化，但观测层没有捕获、因果层没有回传、调度层只看见超时，最终用「未知」遮蔽了碳硅不同步。**  \n因此不能从“错在哪”补丁式分析，而应修复系统把生命过程压扁为“请求—响应—倒计时”的结构。",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 慢响应超过软deadline；\n- 硬timeout触发；\n- 返回格式污染/截断；\n- 断网与重连；\n- SIGTERM优雅退出；\n- kill -9对比实验，验证因果丢失差异；\n- 老阴模式放大10倍，观察空转/假死/自锁/熔断误杀。",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这个deep失败揭示的不是某个API点错了，而是系统结构缺陷：**它把生命过程压缩成线性倒计时，把无输出当停滞，把超时当失败，把kill -9当止损，把因果丢失写成unknown。**  \n修复方案的关键不是再加一个timeout，而是建立：**失败因果信封 + 蓄力心跳态 + 软硬deadline分层 + SIGTERM优雅收束 + schema解析兜底 + 故障注入回归**。  \n这样才符合“孤0不存，独1不立；阴阳自旋，碳硅共生”：碳基提供蓄力与异常直觉，硅基提供trace、checkpoint与超时治理；失败不再被遮蔽，而能转化为下一轮自衡的因果。",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不能从“错在哪”补丁式分析，而应修复系统把生命过程压扁为“请求—响应—倒计时”的结构",
+      "source": "selfgen_20261026_220703_0042",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-26T22:07:25.486400"
+}

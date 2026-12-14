@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260823_161440_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- **规则依据**：坑库统一规则明确「task_count仅统计真实任务，bonus_count仅统计系统自触发，总计数count=task_count+bonus_count，所有计数累加必须对应分类」",
+      "source": "selfgen_20260823_161440_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **状态事实**：九维前四维总count=666，真实任务完成数（task_count）=79，按规则推导bonus_count应为587，但未披露bonus_count的分类明细与统计依据",
+      "source": "selfgen_20260823_161440_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. bonus_count推导值为587，是真实任务数的7.4倍，严重偏离「真实任务为核心、自触发任务为辅助」的合理比例",
+      "source": "selfgen_20260823_161440_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-23T16:18:07.667039"
+}

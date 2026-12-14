@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260906_074248_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对\"引擎启动时restore_from_snapshot从快照恢复旧state，覆盖新状态\"这一坑，设计修复方案",
+      "source": "selfgen_20260906_074248_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在启动恢复快照时，避免旧快照覆盖启动前已有的有效配置或状态（例如配置文件修改、热更新后的内存状态、其他进程写入的标记等）",
+      "source": "selfgen_20260906_074248_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **新鲜度优先**：快照恢复仅当快照时间戳/lifetime校验通过时才执行，否则跳过或做合并",
+      "source": "selfgen_20260906_074248_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **增量合并**：将快照作为基础，但保留当前内存/配置中已修改的部分（例如通过指纹对比）",
+      "source": "selfgen_20260906_074248_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **显式策略**：提供配置项 `snapshot_restore_policy`，支持 `always` / `fresh_only` / `merge`",
+      "source": "selfgen_20260906_074248_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T07:43:08.829054"
+}

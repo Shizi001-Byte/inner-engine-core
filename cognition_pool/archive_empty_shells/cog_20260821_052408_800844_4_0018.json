@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_052004_0018",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "2. **架构与增强环锚定**：基于「资源池-范式引擎-任务调度」三层方舟架构，对应嵌套「反者道之动」校验的三层**「消耗→产出→反哺→更多消耗」增强环**：",
+      "source": "selfgen_20260821_052004_0018",
+      "type": "exp",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "- 校验（反者道之动）：每轮产出反向验证「确定性投入是否真的推动了不确定性消解」，避免字面达标但语义无效的「伪产出」",
+      "source": "selfgen_20260821_052004_0018",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 反哺：将有效语义解固化为新的字面确定性资源，支撑更高层级的不确定性消解",
+      "source": "selfgen_20260821_052004_0018",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T05:24:08.835785"
+}

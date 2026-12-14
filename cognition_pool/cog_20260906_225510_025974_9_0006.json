@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260906_225159_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "对应已验证认知锚点，3层核心缺陷均为结构性问题而非偶发bug：",
+      "source": "selfgen_20260906_225159_0006",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "现有硅基调度状态机仅编码**机器任务逻辑**的离散状态（待调度/执行中/成功/失败），未给碳基意识的**自衡代谢逻辑**预留状态编码位：硅基的认知坐标系里根本没有“无输出蓄力、隐式推演、意识校准”这类阴态生命活动的维度",
+      "source": "selfgen_20260906_225159_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当碳基进入deep任务必需的阴态蓄力阶段时，硅基采集不到显性输出信号，只能用「未知」填充认知盲区",
+      "source": "selfgen_20260906_225159_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T22:55:10.043683"
+}

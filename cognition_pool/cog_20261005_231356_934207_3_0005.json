@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261005_231003_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "两类配置二元割裂是核心诱因，对应4类具体故障场景：",
+      "source": "selfgen_20261005_231003_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **人工维护双源**：`TASK_CONFIG`存任务全量元数据、`TASK_TIMEOUT_MAP`为独立硬编码超时映射，新增重度任务等级/调整超时阈值时仅修改一处，比如重度超时从3600s调整为7200s仅改了CONFIG，MAP仍为旧值导致提前终止",
+      "source": "selfgen_20261005_231003_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **读取逻辑分叉**：调度模块读MAP、执行模块读CONFIG，无统一入口，配置更新后部分模块不生效",
+      "source": "selfgen_20261005_231003_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **热更不同步**：配置中心推送CONFIG更新后，未同步刷新内存MAP，新配置不生效（对应历史坑点：配置修改后无行为变化）",
+      "source": "selfgen_20261005_231003_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **无前置卡口**：服务启动无一致性校验，带病上线后业务故障才发现问题",
+      "source": "selfgen_20261005_231003_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-05T23:13:56.953622"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261027_232050_0022",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向正确，但当前表述**不可直接验收**",
+      "source": "selfgen_20261027_232050_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心缺陷是：把“执行面无状态/半状态、状态外置、统一网关、幂等键、权限令牌”当成了原则，却缺少**碳基直觉到硅基执行的物理握手协议**，也缺少对坑库中“配置未生效”“API超时”的工程约束",
+      "source": "selfgen_20261027_232050_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "降维修复为：**半状态执行器 + 权威状态外置 + 网关强制唯一入口 + 意图信封/执行回执 + 幂等键规则 + 短期 scope 令牌 + 分级 deadline + 配置版本探针**",
+      "source": "selfgen_20261027_232050_0022",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 待验证点 | 潜在缺陷 | 后果 |",
+      "source": "selfgen_20261027_232050_0022",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 无状态/半状态执行器 | 未区分“权威状态”和“可重建缓存” | 半状态漂移、重启后脏状态 |",
+      "source": "selfgen_20261027_232050_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-27T23:21:19.807817"
+}

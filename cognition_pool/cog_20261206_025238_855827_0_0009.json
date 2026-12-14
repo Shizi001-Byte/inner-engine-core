@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261206_025110_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "按坑库记录，问题可定位为：结构化任务解析层收到模型输出 `''`（空字符串/纯空白/`None` 归一化后为空），直接 `json.loads(raw)` 抛 `JSONDecodeError`，上层未统一兜底，最终表现为“返回内容格式不符合预期，解析失败”",
+      "source": "selfgen_20261206_025110_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复不能只写 `if raw == '': return {}`，否则会把“模型空输出”和“合法空对象 `{}`”混为一谈",
+      "source": "selfgen_20261206_025110_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "建议按“输出契约示例 + 解析归一化 + try-except 兜底 + 重试 + 坑库落库 + 回归测试”落地",
+      "source": "selfgen_20261206_025110_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 文件/位置 | 修改点 | 目的 |",
+      "source": "selfgen_20261206_025110_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| `prompts/structured_output.md` | 增加强制输出格式示例，明确禁止空字符串、禁止解释文本替代 JSON | 从源头降低空输出/非 JSON 概率 |",
+      "source": "selfgen_20261206_025110_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-06T02:52:38.865192"
+}

@@ -1,0 +1,263 @@
+{
+  "task_id": "selfgen_20261026_214115_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化：exp「未知失败」的深层结构与修复方案",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演：exp 失败暴露的结构缺陷",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、修复原则",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、可落地修复方案",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：24 小时内止血——exp 专项",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：3—5 天——状态机与双通道心跳",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：1—2 周——动态预算与可恢复终止",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P3：持续——验收与看板",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、exp 任务修复动作清单",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**结论：exp 的“未知失败”不是单点错误，而是系统把“可观测性”误等同于“有输出”，把“超时”误等同于“失败”，把“终止”误等同于“杀死”。**  \n失败揭示的深层结构缺陷是：**以输出为中心的单通道生命判定系统 + 缺少碳硅状态同步 + 缺少可恢复终止 + 缺少结构化因果回传**。修复方向不是追查“错在哪一行”，而是把“未知”转为“可观测的未知”，把“超时”转为“预算协商”，把“终止”转为“可恢复终止”，把“无输出”转为“有状态蓄力”。",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心推演链：**  \n`未知失败 → 缺因果回传 → 缺阶段心跳 → 只能以输出判活 → timeout 误杀蓄力态 → 强制熔断 → 无检查点可恢复 → exp 失败且原因被遮蔽。`",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **老阴自锁修复**\n   把“零 API 调用 + 日志交替打印”的静态保护改为“带进展判定的活性心跳”。无进展心跳超过阈值时，不是熔断，而是：\n   `记录 OBSERVABILITY_GAP → 保存检查点 → 进入协商态 → 回传因果`。",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- [ ] 为 exp 补 `trace_id` 与统一信封输出；\n- [ ] 解析层加 `try-except`，返回 `PARSE_FALLBACK`；\n- [ ] 配置 A 模型 600s、B turbo 300s，软 80%、硬 100%、宽限 30s；\n- [ ] 注册 SIGTERM，调度改用 `pkill -f`，30 秒后才 `SIGKILL`；\n- [ ] 在 `REASONING/WAIT_OUTPUT` 阶段写双通道心跳；\n- [ ] 连续无进展进入协商态，保存检查点；\n- [ ] 从 `last_checkpoint` 恢复 exp；\n- [ ] 输出 `UNKNOWN` 信封，记录碳基感知与硅基记录；\n- [ ] 将 exp 失败归入失败分类看板，验证不再被线性 timeout 误杀。",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.556,
+        "action": 0.222,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话修复：** 把 exp 的“未知失败”改造成“可回传的未知状态”，用状态机、双通道心跳、动态预算、检查点和 SIGTERM 优雅终止，让超时成为协商信号而非生命熔断令。",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "exp 的“未知失败”不是单点错误，而是系统把“可观测性”误等同于“有输出”，把“超时”误等同于“失败”，把“终止”误等同于“杀死”",
+      "source": "selfgen_20261026_214115_0006",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-26T21:41:45.913298"
+}

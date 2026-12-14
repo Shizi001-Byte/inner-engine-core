@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261103_215526_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "应降维修订为“在可返回响应体的 JSON API 边界，应用层与网关双端统一信封；无响应体场景由客户端本地信封兜底”",
+      "source": "selfgen_20261103_215526_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 3 | 超时无响应体 | 客户端读超时、连接重置、ProxyError 时服务端无法返回信封 |",
+      "source": "selfgen_20261103_215526_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T21:55:57.055472"
+}

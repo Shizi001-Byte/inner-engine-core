@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260907_150827_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本次故障本质是**配置阴阳失调、自衡机制缺失**，完全对应已知坑点与核心原则：",
+      "source": "selfgen_20260907_150827_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1.  **违背「孤0不存、独1不立」**：`TASK_TIMEOUT_MAP`（阴：超时映射）与`TASK_CONFIG`（阳：全量任务配置）为同维度双源，无主从、无互锁、无校验——仅靠MAP则重度任务属性缺失，仅靠CONFIG则解析失败无兜底，阴阳离散导致配置不一致",
+      "source": "selfgen_20260907_150827_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2.  **对应避坑点2（配置修改不生效）**：调度层超时读取逻辑未同步`TASK_CONFIG`的超时字段，新增/修改重度任务（丹核推演、散灵备份等）后仅更新了CONFIG，读取点仍读旧MAP，导致长超时配置不生效",
+      "source": "selfgen_20260907_150827_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3.  **对应避坑点1（解析失败无兜底）**：配置加载无一致性校验、解析异常无降级，格式错误/配置错配直接上线，无自衡自愈能力，靠人工同步属于「机器式静态稳定」，违背「修生命自衡」的核心使命",
+      "source": "selfgen_20260907_150827_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以**阴阳自旋、自衡自愈**为核心，落实「练假修真」：配置规则为假方法论框架，任务不中断、算力/记忆不损失为真实产出：",
+      "source": "selfgen_20260907_150827_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T15:13:11.845230"
+}

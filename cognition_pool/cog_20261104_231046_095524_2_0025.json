@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261104_231012_0025",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证缺陷**成立**，且属于“碳基直觉—硅基算力”缺少物理握手协议的 P0 工程缺口",
+      "source": "selfgen_20261104_231012_0025",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- P0：可观测/可降级/可升级未协议化；水印、TTL、trace 无强制校验；输出 schema 不完整",
+      "source": "selfgen_20261104_231012_0025",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- P1：`tra` 字段静默截断；0.5B 小模型能力约束下输出不稳定",
+      "source": "selfgen_20261104_231012_0025",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "修复内核应“舍形存神”：字段可换、载体可换，但**强制校验、可回链、可降级、可回滚**的本性不能丢",
+      "source": "selfgen_20261104_231012_0025",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T23:10:46.114262"
+}

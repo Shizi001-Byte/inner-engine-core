@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260911_113809_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "2. **输出侧无兜底**：触发模型总上下文窗口时直接返回截断内容，无续跑逻辑，导致输出长度随机波动",
+      "source": "selfgen_20260911_113809_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **监控侧归因错**：仅通过输出长度方差判定模型模式切换，未采集截断原因字段，把token截断导致的长度波动误判为pro/turbo模式切换",
+      "source": "selfgen_20260911_113809_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **配置侧无联动**：模型型号、窗口参数硬编码，既容易出现pro/turbo混用的历史坑，也会出现配置改了不生效的问题",
+      "source": "selfgen_20260911_113809_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-11T11:43:11.061764"
+}

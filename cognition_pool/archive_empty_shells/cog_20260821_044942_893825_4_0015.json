@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_044824_0015",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "`count` 混入了“已接收”“重试次数”“事件触发次数”等多重语义，而 `tasks_completed` 仅指“业务成功终态”",
+      "source": "selfgen_20260821_044824_0015",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "它恰好落在历史失真“5–8 倍”区间上沿，说明本轮状态文件的计数污染已接近历史最严重水位",
+      "source": "selfgen_20260821_044824_0015",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 认知池（存储经验、规律、SOP）只写入、不失效、不衰减、不合并",
+      "source": "selfgen_20260821_044824_0015",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T04:49:42.927638"
+}

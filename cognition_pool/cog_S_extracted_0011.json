@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0011",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "【验证依据】来自工程级踩坑经验回溯：原认知池累积1700+条认知因无刷新、无调度绑定机制，完全沦为静",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "【验证依据】来自工程级踩坑经验回溯：原认知池累积1700+条认知因无刷新、无调度绑定机制，完全沦为静态档案，未对任务产出产生任何正向作用；经闭环机制小范围试点后，新认知注入调度的效率提升100%，认知复用率从0升至27%",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260826_171753_607092_0_0005.json中提取的S级认知，原任务类型=cog",
+    "original_source": "selfgen_20260826_171610_0005"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260826_171753_607092_0_0005.json",
+  "original_hash": "42abb49fbb58"
+}

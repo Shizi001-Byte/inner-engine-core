@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260824_020234_0006",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "基于你的锚点，我推演出的核心判断是：",
+      "source": "selfgen_20260824_020234_0006",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**当前技术边界下，AI引擎最大的未利用能力，不是某个隐藏端点，而是“让执行环把契约当作唯一真实来源”",
+      "source": "selfgen_20260824_020234_0006",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "官方技能库、连接器、隐藏API，分别对应契约的三个生命周期：**定义、执行、观测**",
+      "source": "selfgen_20260824_020234_0006",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "把它们绑进同一个结构化对象，承诺就不再是提示词里的文字，而是代码里可校验的字段",
+      "source": "selfgen_20260824_020234_0006",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T02:03:49.754206"
+}

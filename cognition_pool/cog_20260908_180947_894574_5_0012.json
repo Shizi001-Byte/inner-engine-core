@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260908_180925_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对坑库中“重度任务长输出存而不入导致系统性数据丢失”的问题，设计如下修复方案与验证步骤",
+      "source": "selfgen_20260908_180925_0012",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心思路是：**将输出从“易失性内存-单次写入”改为“持久化增量-原子落盘”模式**，确保任意时刻中断/崩溃都不丢失已产生的数据",
+      "source": "selfgen_20260908_180925_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **位置**：所有负责写出最终结果或中间结果的核心函数中",
+      "source": "selfgen_20260908_180925_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- **改动**：在每次`write()`后显式调用`flush()`，并在关键节点（如任务阶段完成）调用`os.fsync()`，确保数据从操作系统缓存写入物理磁盘",
+      "source": "selfgen_20260908_180925_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T18:09:47.907840"
+}

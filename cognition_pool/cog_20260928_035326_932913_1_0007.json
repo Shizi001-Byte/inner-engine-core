@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260928_035041_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "严格遵循坑库验证规则：所有验证任务必须注入`state.goal_tasks`调度池，执行日志可查、结果写入认知池，禁止无调度的假验证",
+      "source": "selfgen_20260928_035041_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]① 配置全局扫描规则：检索所有业务逻辑目录下的路径特征字符串（绝对路径前缀`/`、相对路径前缀`./`、存储类后缀`.db/.json/.model/.log`等），排除「全局默认常量区、统一配置定义层」白名单代码；",
+      "source": "selfgen_20260928_035041_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "② 生成配置引用图谱：拉取所有已注册的路径配置Key，全局检索每个Key的引用点位，统计未走配置读取接口、直接写死在业务逻辑中的路径数量",
+      "source": "selfgen_20260928_035041_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 非白名单区域出现≥1处路径硬编码 = 初步验证「配置散落」特征成立；",
+      "source": "selfgen_20260928_035041_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 单个配置Key的实际读取点与业务调用点数量偏差≥1 = 初步验证「配置不同步」特征成立",
+      "source": "selfgen_20260928_035041_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T03:53:26.954946"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261103_233309_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对待验证认知“所有内部跨接口边界”未排除：SSE/WebSocket、文件下载、204/304、重定向、非 JSON、外部第三方 API、不可控网关原生错误页",
+      "source": "selfgen_20261103_233309_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "该认知存在明显缺陷——上述场景属于典型的“非结构化/非预期”边界，若未显式排除或处理，极易引发解析失败、线程阻塞、超时雪崩、配置未生效等问题",
+      "source": "selfgen_20261103_233309_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下给出验证方法与修复方案，并结合坑库历史教训（配置未生效、API超时、代理错误、Responses API content 为空）做工程级加固",
+      "source": "selfgen_20261103_233309_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "采用“构造边界 + 断言行为 + 检查配置生效”的三步验证法，覆盖每种边界类型",
+      "source": "selfgen_20261103_233309_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在测试环境启动一个可控的 Mock HTTP 服务，针对每个边界返回对应响应，断言客户端/代理层的行为：",
+      "source": "selfgen_20261103_233309_0014",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T23:33:29.918377"
+}

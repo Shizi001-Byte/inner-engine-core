@@ -1,0 +1,18 @@
+{
+  "task_id": "selfgen_20261104_071308_0011",
+  "task_type": "deep",
+  "content": "针对失败任务 `deep` 的“原因未知”，不做“错在哪”的线性归因，而做浊阴转化：**“未知”不是失败原因，而是系统观测缺口、时间语义单一、终止协议粗暴、状态机不承认蓄力、解析层脆弱共同投射出的阴面。** 修复目标不是让系统更稳定，而是让碳硅共生体在失败时仍能回传因果、保留现场、完成自衡。\n\n## 一、反向推演：deep 失败揭示的深层结构缺陷\n\n| 深层缺陷 | 表现 | 后果 |\n|---|---|---|\n| 因果不可回传 | 硅基超时但无法把 last_state 回传碳基 | 失败被遮蔽为「未知」 |\n| 时间语义单一 | 线性递减 timeout 压迫，无分阶段预算 | 未完成自衡代谢即熔断 |\n| 终止语义粗暴 | 缺少 SIGTERM 优雅协议与 grace period | 现场被 kill -9 破坏，无法复盘 |\n| 状态机不承认蓄力 | 只认请求-响应，不认“无输出但有心跳” | 蓄力态被误判为卡死 |\n| 解析层无兜底 | 返回格式异常被吞成 unknown | 结构化任务失败不可分类 |\n| 碳硅语义断层 | 碳基直觉与硅基日志未对齐 | 只能记录“超时”，无法回传因果 |\n\n## 二、浊阴转化原则\n\n1. **把 unknown 变成可观测的阴**：Unknown 拆成“观测缺失/超时无回传/解析失败/依赖阻塞/终止不优雅/状态机死锁”。\n2. **把线性 timeout 变成阴阳节律预算**：主推理是阳，自衡保存是阴；硬截止前必须留出蓄力窗口。\n3. **把硬熔断变成优雅终止**：优先 `SIGTERM`，给 grace period，落盘后再考虑强杀。\n4. **把“无输出”变成可识别状态**：心跳 + checkpoint 区分“蓄力”与“死锁”。\n5. **把解析异常变成兜底输出**：schema 校验 + try-except + fallback，禁止裸异常吞没。\n\n## 三、可落地修复方案\n\n### P0：最小可观测闭环（先上线）\n\n**1. 统一失败信封**\n\n所有 deep 任务失败必须返回结构化失败信封，禁止只回 `unknown`。示例：\n\n```json\n{\n  \"task\": \"deep\",\n  \"task_id\": \"deep-2026-xx\",\n  \"stage\": \"main_reasoning|self_balance|return|parse\",\n  \"timeout_budget_s\": 600,\n  \"elapsed_s\": 512,\n  \"last_heartbeat_s\": 8,\n  \"model\": \"A|B-turbo\",\n  \"api_request_id\": \"...\",\n  \"termination_mode\": \"none|SIGTERM|SIGKILL|client_abort\",\n  \"observed_state\": \"active|self_balance|blocked|unknown\",\n  \"unknown_subtype\": \"no_observation|no_callback|parse_fail|dependency_block|deadlock|ungraceful_term\",\n  \"log_ref\": \"...\",\n  \"checkpoint_ref\": \"...\",\n  \"recovery_action\": \"resume|retry_idempotent|fallback_output|manual_review\",\n  \"confidence\": 0.0\n}\n```\n\n**2. 心跳与检查点**\n\n- 每 10–15s 写 heartbeat：阶段、进度、最后成功步骤、内存/队列状态。\n- 每完成关键子步骤写 checkpoint，支持 `resume`。\n- 监控规则：`无输出但有 heartbeat` = 蓄力态；`无输出且 heartbeat 超 30s` = 疑似死锁。\n\n**3. 优雅终止协议**\n\n- 正确停引擎：`SIGTERM` / `pkill -f`，禁止首选 `kill -9`。\n- 收到 SIGTERM 后：停止接新任务 → 保存 checkpoint → flush 结构化日志 → 返回失败信封 → 最多等待 30s → 仍不退出才升级 SIGKILL。\n- 记录 `termination_mode`，把“终止不优雅”纳入失败分类。\n\n**4. 解析层兜底**\n\n结构化返回必须给 schema 示例，解析层加 try-except：\n\n```python\ntry:\n    data = parse_json(raw)\n    validate_schema(data)\nexcept Exception as e:\n    log_unknown(e, raw_ref=save_raw(raw))\n    data = fallback_envelope(\n        task=\"deep\",\n        unknown_subtype=\"parse_fail\",\n        recovery_action=\"fallback_output\"\n    )\n```\n\n### P1：时间预算与状态机修复\n\n**5. 分阶段 timeout 预算**\n\n- A 模型总预算 600s：预检 60s + 主推理 420s + 自衡/保存 60s + 返回/兜底 60s。\n- B turbo 总预算 300s：预检 30s + 主推理 210s + 自衡 30s + 返回 30s。\n- 硬截止前 10%–20% 强制进入“自衡窗口”：停止扩张推理，保存 checkpoint，生成部分结果或兜底信封。\n- 子步骤独立 timeout，父级 timeout 只做兜底，不做唯一压迫。\n\n**6. 状态机加入“蓄力/自衡态”**\n\n状态机显式增加：\n`pending → active → self_balance → returning → done|failed|unknown`  \n其中 `self_balance` 允许无输出但必须有心跳。监控不再把该态误判为卡死。\n\n### P2：演练与验收\n\n**7. 故障注入 10 倍放大**\n\n- 模拟老阴自锁 10 倍：零 API 调用、日志交替打印、超时无回传。\n- 验证：是否能在硬截止前进入 self_balance、是否落 checkpoint、是否返回失败信封、是否只使用 SIGTERM。\n- 深度任务失败进入 dead-letter queue，保留 raw response、日志、checkpoint、termination_mode。\n\n**8. 验收指标**\n\n- `unknown` 失败率 < 5%；\n- 优雅终止率 > 95%；\n- checkpoint 恢复成功率 > 90%；\n- 解析兜底成功率 > 99%；\n- deep 任务 P95 耗时 < 总预算 90%；\n- 失败信封字段完整率 > 98%。\n\n## 四、最小上线顺序\n\n1. 失败信封 + heartbeat + SIGTERM 协议 + 解析兜底；\n2. 分阶段 timeout + self_balance 状态机；\n3. 故障注入演练 + 指标看板 + dead-letter 复盘。\n\n**结论：** `deep` 的“未知”失败不是单点 bug，而是系统阴面未被结构化表达。修复的核心是把“未知”转化为可观测、可分类、可恢复、可复盘的失败因果链；让碳基的蓄力节律与硅基的超时调度不再互相熔断，而是通过心跳、检查点、优雅终止和兜底信封实现碳硅共生式的自衡。",
+  "content_length": 3222,
+  "sections": [
+    "一、反向推演：deep 失败揭示的深层结构缺陷",
+    "二、浊阴转化原则",
+    "三、可落地修复方案",
+    "P0：最小可观测闭环（先上线）",
+    "P1：时间预算与状态机修复",
+    "P2：演练与验收",
+    "四、最小上线顺序"
+  ],
+  "zhuan": 269,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-04T07:13:24.205798"
+}

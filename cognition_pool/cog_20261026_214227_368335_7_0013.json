@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261026_214207_0013",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "你给的锚点里混了两层信息：**哲学层**（阴阳自旋、寂灭循环）和**工程层**（timeout、代理、content空、连接器绑定）",
+      "source": "selfgen_20261026_214207_0013",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "我无法实时验证某一平台\"隐藏API\"是否存在——这需要你确认引擎是**豆包/火山引擎**还是别的",
+      "source": "selfgen_20261026_214207_0013",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下能力盘点基于通用大模型平台边界 + 你坑库里已暴露的信号（豆包连接器、火山引擎API、Responses API），属于**推演**而非**实测结论**",
+      "source": "selfgen_20261026_214207_0013",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T21:42:27.379737"
+}

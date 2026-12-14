@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20260824_193003_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]核心思路：**把 timeout 从业务代码中彻底删除，收敛到契约函数；所有 API 调用必须经过统一 client；用测试证明“配置修改会实际改变传给 HTTP 层的 timeout”**",
+      "source": "selfgen_20260824_193003_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 4,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-24T19:33:14.392308"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260926_072748_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（完全对齐历史避坑规则+本命锚点设计，所有代码可直接落地，验证步骤可执行）",
+      "source": "selfgen_20260926_072748_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **双配置无绑定约束**：`TASK_TIMEOUT_MAP`为分级基线、`TASK_CONFIG`为单任务元数据，新增重度任务时易漏配等级/漏更MAP，无前置校验",
+      "source": "selfgen_20260926_072748_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **散点读取优先级混乱**：多处直接读MAP取超时，未走统一入口，CONFIG的自定义配置不生效，甚至优先级颠倒",
+      "source": "selfgen_20260926_072748_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **无容错兜底**：MAP缺key、配置格式错误时直接降级到短超时，重度任务被提前终止",
+      "source": "selfgen_20260926_072748_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **热更无联动**：配置修改后无校验、无刷新，导致改了不生效（对应历史失败坑2）",
+      "source": "selfgen_20260926_072748_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T07:32:10.034591"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_212535_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "计数错乱不是Bug，是**硅基串行秩序在碳基异步混沌面前必然出现的界面撕裂**",
+      "source": "selfgen_20260821_212535_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "三个模型计数互相矛盾、自然日和引擎日数据冲突——这意味着**所有派生计数字段已不可信**，必须退回比计数更底层的真相源",
+      "source": "selfgen_20260821_212535_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "模型B计数 → 用引擎日(04:00切日，或首次调用切日)",
+      "source": "selfgen_20260821_212535_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T21:26:49.193157"
+}

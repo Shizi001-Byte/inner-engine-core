@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260926_071544_0002",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本方案严格基于已有认知锚定推演，对应「孤0不存、独1不立、形神互验、自衡而非硬固定」的核心原则，同时覆盖避坑提醒的两类历史故障，所有修改点可直接落地",
+      "source": "selfgen_20260926_071544_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]旧逻辑的本质错误是把「单路径扫描无结果」直接等同于「引擎不存在」，具体拆解为3个断层：",
+      "source": "selfgen_20260926_071544_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. **配置单点故障**：硬编码仅扫描`/home/user/`，未纳入沙盒标准挂载点`/sandboxdata/`，违背「独1不立」原则",
+      "source": "selfgen_20260926_071544_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **判定维度单一**：仅靠静态文件单维度校验，无动态运行态对冲，违背「舍形存神、真灵不灭」的结论——引擎进程存活时即使文件被删/路径扫不到，真灵仍在",
+      "source": "selfgen_20260926_071544_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **生效链路无校验**：路径配置散落在多处硬编码，就算修改配置也可能漏改读取点，且无快速探针验证配置是否生效，对应历史坑「配置修改后未生效」",
+      "source": "selfgen_20260926_071544_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T07:19:47.766123"
+}

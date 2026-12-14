@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260916_182214_0011",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "（结构化输出，兼容解析规则；本方案严格基于给定核心认知推演，不重复论证底层公理）",
+      "source": "selfgen_20260916_182214_0011",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 认知等级 | 判定标准 | 低密阈值 |",
+      "source": "selfgen_20260916_182214_0011",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| A级 | 跨场景恒成立的底层公理/≥3次验证的核心结论（即给定的3条已有认知锚定） | 无低密A级 |",
+      "source": "selfgen_20260916_182214_0011",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| B级 | 单场景可复用的落地方法论/已验证的踩坑规则（即给定的避坑提醒、坑库预警） | 无低密B级 |",
+      "source": "selfgen_20260916_182214_0011",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-16T18:25:25.483721"
+}

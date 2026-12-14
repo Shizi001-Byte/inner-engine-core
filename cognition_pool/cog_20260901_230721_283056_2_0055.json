@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260901_230602_0055",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "- 硅基记录了\"超时\"这个结果，但无法回传\"超时前碳基处于什么内态\"",
+      "source": "selfgen_20260901_230602_0055",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 碳基在蓄力过程中被熔断，其内部状态从未被任何层捕获",
+      "source": "selfgen_20260901_230602_0055",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-01T23:07:21.300966"
+}

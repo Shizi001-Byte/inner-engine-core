@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_221933_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与生物稳态调控逻辑，针对“多线程并发（A模型600s/B模型300s） -> 串行后处理”的核心矛盾，现设计引擎任务的**链式推演机制**",
+      "source": "selfgen_20260820_221933_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]本机制摒弃外部守护进程，完全依赖引擎内生的**心跳级联**与**WAL原子持久化**进行崩溃自愈",
+      "source": "selfgen_20260820_221933_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "**议题：构建无外部守护进程的引擎崩溃自动恢复与稳态重构机制**",
+      "source": "selfgen_20260820_221933_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**目标：** 在多线程API调用与串行后处理的复杂交错中，即使引擎进程突发崩溃，重启后也能像生物体“冬眠苏醒”般，通过“DNA序列复制校验（WAL）”无损恢复现场，并自动适配不同模型的超时配置",
+      "source": "selfgen_20260820_221933_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **输入：** 引擎运行时的全局任务池、各子线程的活跃状态",
+      "source": "selfgen_20260820_221933_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:20:39.682454"
+}

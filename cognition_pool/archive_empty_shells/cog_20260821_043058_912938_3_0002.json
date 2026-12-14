@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260821_042633_0002",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**同步原子不是“文件”，而是“块（block）”",
+      "source": "selfgen_20260821_042633_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]必须设置熔断机制：冲突率 > 5% 或连续失败 N 次时，自动转人工",
+      "source": "selfgen_20260821_042633_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T04:30:58.949358"
+}

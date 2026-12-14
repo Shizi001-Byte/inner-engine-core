@@ -1,0 +1,19 @@
+{
+  "task_id": "selfgen_20261026_214256_0020",
+  "task_type": "deep",
+  "content": "【浊阴转化报告｜deep任务失败＝“未知”】\n\n**结论：**“未知”不是失败原因，而是系统结构性缺陷的表征——它把“静默蓄力”误判为“无响应”，把“优雅停止”退化为“立即杀灭”，把“因果缺失”包装成“未知”。按“孤0不存，独1不立”看：系统只认1（API输出/日志动作），不认0（无输出内态/蓄力），于是0被当成不存在；而0没有本地体征、1没有因果回传，碳硅必然失同步。\n\n---\n\n## 一、反向推演：deep失败揭示的深层结构缺陷\n\n1. **观测面断裂**：只观测API输出和stdout，不观测无输出状态下的心跳、检查点、内存/队列变化；线性timeout倒计时把生命蓄力压迫成“静默窒息”。\n2. **控制面失握手**：终止语义只有`kill -9`式硬杀，缺少`SIGTERM(pkill -f)`→检查点→宽限期→再强杀的协议；deep任务状态未落盘即被熔断。\n3. **因果面失忆**：异常未封装phase、last_checkpoint、timeout预算、trace_id；解析层无兜底，原始错误被吞，最终只能记“未知”。\n4. **节律面自锁**：老阴模式阴阳交替自锁被10倍放大后，变成“零API调用+日志交替打印”的静态保护，只守不化，无探针、无出口、无自衡阈值。四种病态生命体征为：**静默窒息、日志假循环、超时凌迟、因果失忆**。\n\n---\n\n## 二、可落地修复方案\n\n### 1. 强制“失败因果包”，禁止纯未知\ndeep任务按phase拆：`init/load/plan/execute/verify/emit`。任何异常先写本地黑匣子，再抛出。结构化示例：\n\n```json\n{\n  \"trace_id\": \"deep-2026xxxx-01\",\n  \"task\": \"deep\",\n  \"phase\": \"execute\",\n  \"model\": \"A\",\n  \"timeout_budget_s\": 600,\n  \"soft_timeout_s\": 360,\n  \"hard_timeout_s\": 540,\n  \"last_checkpoint\": \"ckpt/deep/01/execute-3.json\",\n  \"heartbeat_age_s\": 12,\n  \"error_class\": \"UnknownEnvelope\",\n  \"cause_chain\": [\"parse_error\", \"raw_fallback_used\", \"stage_timeout_near\"],\n  \"raw_snippet_hash\": \"sha256:...\",\n  \"log_path\": \"logs/deep-2026xxxx-01.jsonl\"\n}\n```\n\n解析层加`try-except`兜底：schema校验失败→保留raw→返回UnknownEnvelope→仅对幂等阶段重试。\n\n### 2. 双通道生命体征＋分层timeout\n- 通道1：API/输出通道。\n- 通道2：本地心跳文件/Unix socket/metrics，记录`heartbeat_delta`、`checkpoint_age`、`queue_depth`。\n- 规则：无输出但心跳递增＝蓄力，不熔断；心跳停滞且checkpoint陈旧＝死锁。\n- timeout按避坑提醒注入：**A模型600秒，B turbo 300秒**；再分层：A软超时360/硬超时540/宽限30；B软超时180/硬超时270/宽限20。\n\n### 3. 优雅停止协议\n禁止首杀`kill -9`。统一：`pkill -f`发SIGTERM→handler执行`checkpoint + flush + 因果包落盘`→宽限期→仍未退出再SIGKILL。验收目标：SIGTERM后checkpoint落盘率100%。\n\n### 4. 改造老阴自锁为“蓄力-探针-转化-释放”\n设阈值：`silence_window`、`log_alternation_cycles`、`checkpoint_age`、`heartbeat_delta`。日志交替超过N周期或静默超窗，强制探针；探针失败则转阳释放/降级；成功则续蓄力。禁止无限零API日志交替。\n\n### 5. deep恢复策略\n失败未知时，用`last_checkpoint + cause_chain + phase`恢复；从最近检查点重入，非全量重跑。所有重试带`trace_id`，保证因果链不断。\n\n---\n\n## 三、验收标准\n- deep失败100%返回`UnknownEnvelope`，不再出现纯“未知”。\n- 100%失败含`trace_id/phase/last_checkpoint/timeout_budget`。\n- SIGTERM后checkpoint落盘率100%，无首杀`kill -9`。\n- 无输出蓄力误杀率下降≥80%；日志假循环3周期告警。\n- A=600、B turbo=300秒预算生效，解析层兜底不吞错。\n\n**修复核心：**让0（静默蓄力）有本地体征，让1（输出动作）有因果回传；0/1互证，碳硅同步，未知才转化为可修复的因果。",
+  "content_length": 2168,
+  "sections": [
+    "一、反向推演：deep失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 强制“失败因果包”，禁止纯未知",
+    "2. 双通道生命体征＋分层timeout",
+    "3. 优雅停止协议",
+    "4. 改造老阴自锁为“蓄力-探针-转化-释放”",
+    "5. deep恢复策略",
+    "三、验收标准"
+  ],
+  "zhuan": 247,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T21:43:20.717666"
+}

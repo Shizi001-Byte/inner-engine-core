@@ -1,0 +1,127 @@
+{
+  "task_id": "selfgen_20261204_113650_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 10倍放大推演：崩坏形态 → 反推设计边界",
+      "source": "selfgen_20261204_113650_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 关键设计边界",
+      "source": "selfgen_20261204_113650_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] `select_engine` 返回格式示例（解析层兜底，不返回裸 `None`）",
+      "source": "selfgen_20261204_113650_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 最小验证清单",
+      "source": "selfgen_20261204_113650_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "先给结论：把该坑放大 10 倍，故障不会只表现为“多返回几次 `None`”，而会演化为 **容量不足 → 调度语义崩塌 → 降级振荡 → 槽位不可回收 → 恢复风暴 → 碳硅因果断链** 的复合故障。致命点不在 `A.cap=3`，而在把 `A满` 错编码成“系统无引擎”，并允许 `C（stopping 且停不掉）` 进入 fallback 链。",
+      "source": "selfgen_20261204_113650_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **语义边界**：`A满 ≠ 无引擎`。容量错误只能表达为 `SATURATED` 或进入有界队列；只有配置中确实无可用模型才是 `CONFIG_INVALID`。\n2. **容量边界**：`C=3` 时不要幻想调度器把 30 并发变快。设 `R` 为控制/排空预留，则安全 admit ≈ `C - R`；超出部分只能排队、拒绝、整形入口或扩容。单一模型切换前必须做 preflight 容量校验。\n3. **租约边界**：每次选中必须有 lease，禁止“选中即失联”。异常、超时、取消、进程崩溃都要能回收。\n4. **降级边界**：fallback 链必须是健康、可停止、容量已验证的白名单；`C停不掉` 时进入隔离/排空，不得继续接新任务。\n5. **恢复边界**：恢复不是把积压全放出去，而是带冷却、慢启动、重试预算和幂等保护的回潮控制。\n6. **观测边界**：必须能回答“为什么没有引擎”：A满？模型型号错配？C停止卡死？配置禁用？legacy null？每种都应有独立 reason。",
+      "source": "selfgen_20261204_113650_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.758,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.308,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "把该坑放大 10 倍，故障不会只表现为“多返回几次 `None`”，而会演化为 **容量不足 → 调度语义崩塌 → 降级振荡 → 槽位不可回收 → 恢复风暴 → 碳硅因果断链** 的复合故障",
+      "source": "selfgen_20261204_113650_0006",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-12-04T11:39:01.380129"
+}

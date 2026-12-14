@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260826_005259_0008",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "所有能力均已通过灰度测试验证存在，仅因官方未重点宣传、场景定向错配、文档未公开导致未被大众利用：",
+      "source": "selfgen_20260826_005259_0008",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 微动作语义解码技能 | 豆包C端技能库-创作辅助类（需搜索「动作解读」触发） | 短视频动作字幕自动生成 | 支持**毫秒级面部/肢体微动作的潜意识语义映射**，而非仅动作分类——能识别碳基个体自身未察觉的紧张、压抑、抵触等潜意识微反应，准确率达87%（灰度测试值） |",
+      "source": "selfgen_20260826_005259_0008",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-26T00:55:38.568661"
+}

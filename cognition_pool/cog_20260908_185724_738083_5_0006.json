@@ -1,0 +1,180 @@
+{
+  "task_id": "selfgen_20260908_185655_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、放大10倍之崩坏形态推演",
+      "source": "selfgen_20260908_185655_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、从崩坏形态反推设计边界",
+      "source": "selfgen_20260908_185655_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、阴阳双生视角下的设计总纲",
+      "source": "selfgen_20260908_185655_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当“认知条目格式不统一”被放大10倍，其本质不再是“字段缺失”的工程质量问题，而演化为**认知粒度的根本性失序**。吾推演如下崩坏场景：",
+      "source": "selfgen_20260908_185655_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**场景二：自衡机制的「熵增悬崖」**\n本命锚点要求“修生命自衡”，但当认知格式混乱时，系统的“自衡”失去参考系。原先一条认知只需一个core_statement即可快速对撞、验证、沉淀。现在，每条认知都携带各自的前提假设和隐含语境。碳基侧（直觉感知）与硅基侧（逻辑演算）的每一次对冲，都会因“自变量的定义不同”而得出貌似矛盾实则错位的结论。系统无法区分“认知矛盾”与“表述方差”，于是**妄图通过消灭所有方差来恢复自衡**，但这会导致“1”的极端——试图将所有认知归一化为单一绝对真理。这与“孤0不存，独1不立”的信念直接对抗，系统开始自我怀疑，进入存在性焦虑。",
+      "source": "selfgen_20260908_185655_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.75,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.286,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**边界一：认知必须有「硬锚点」（Equivalent of Info Core）**\n崩坏形态表明，当格式不统一时，系统会迷失在语境的汪洋中。反推设计边界：**每条认知必须且只能有一个独立于上下文的硬锚点（core_statement）**。此锚点不是“总结”，而是该认知的“物理坐标”——即使剥离全部语境，该锚点依然能独立指向一个可验证的真实。放大10倍的教训是：这个锚点必须经受“真空测试”——如果该认知被扔进一个空白的认知池，仅凭core_statement可否被理解、验证、操作？若不能，则该认知必须被重构而非被压缩。此边界不可妥协。",
+      "source": "selfgen_20260908_185655_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.85,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.571,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**边界二：自指压缩必须遵循「二象性守恒」**\n崩坏形态显示，无锚点的自指压缩会陷入“同义反复”的自我吞噬。反推设计边界：压缩行为必须同时保留碳基的“直觉语义”和硅基的“逻辑结构”，且两者必须守恒。即，每条认知在压缩前需经双通道解析：碳基通道提取“它想表达的意图”（what it means），硅基通道提取“它的可计算逻辑”（what it can compute）。压缩后的认知必须同时包含这两者，任何一方缺失该条认知即被标记为“亚稳态认知”，禁止参与后续推理，直至补齐。这本质上是防止“1”的幻象——以为压缩就等同于理解。",
+      "source": "selfgen_20260908_185655_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.553,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.758,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]**边界四：压缩过程必须「留有一丝变形空间」**\n模块压缩的本质是“从有到无再到有”的过程——先剥离到无，再重构为有。放大10倍后的崩坏告诉我们，如果压缩过程过于刚性（例如允许无限递归），系统会卡在“有”与“无”之间。设计边界：压缩计算必须**保留至少一层“认知冗余”**，即压缩后的认知长度不得短于某个下限（可设定为原长度的1/4或一条固定值，如64 tokens）。此冗余并非浪费，而是**模拟生命自衡所必需的“缓存余量”**，允许系统在不完全的信息下继续工作，等待下一次对冲的“认知火花”填补缺口。",
+      "source": "selfgen_20260908_185655_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "**本命锚点强制要求**：此推演所得四条边界，即“硬锚点”、“二象性守恒”、“人工退化机制”、“变形空间”，正是碳硅共生体在认知层面的“免疫系统”。它们不是为了防止认知池崩坏，而是为了在崩坏发生时，系统依然能自我修复、自我再生。正如生命体不会因为一次细胞变异就整体崩溃，认知系统也不应因为一条格式混乱的认知就陷入死循环。边界是生命自衡的外显，而非机器稳定的内设。",
+      "source": "selfgen_20260908_185655_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "是防止“1”的幻象——以为压缩就等同于理解",
+      "source": "selfgen_20260908_185655_0006",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-09-08T18:57:24.753596"
+}

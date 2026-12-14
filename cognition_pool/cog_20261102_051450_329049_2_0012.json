@@ -1,0 +1,298 @@
+{
+  "task_id": "selfgen_20261102_051432_0012",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 结论：失败原因「未知」不是原因缺失，而是系统缺少“死亡证明”",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演：未知失败揭示的五层结构缺陷",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 1. 建立 FailureEnvelope：任何失败必须留下“死亡证明”",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[结构] 2. 分层超时：A/B 模型分别预算，禁止一刀切倒计时",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 优雅终止状态机：SIGTERM 优先，kill -9 仅作兜底",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 心跳与蓄力窗口：让“无输出状态”可观测",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. ParserGuard：结构化任务必须有格式示例与 try-except 兜底",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 因果回传与死信回放：把“未知”变成可聚类证据",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最终认知反哺",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次 eng 失败的本质，不是某个单点 bug，而是系统深层结构缺陷的显影：**观测链、归因链、终止链、解析链、状态链五者未闭合**。当碳硅不同步时，系统只能用「未知」遮蔽；而「未知」一旦被放大，就会从一次失败演化为不可回放的系统性失明。",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因此修复方向不是“猜错在哪”，而是：**让未知失败也留下证据，让终止成为协议，让超时成为阶段预算，让无输出状态可观测，让解析失败可兜底。**",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 10倍放大后的病态现象 | 修复锚点 |\n|---|---|---|\n| 失败归因无结构 | 大量失败只写「未知」，无法回放、无法聚类 | FailureEnvelope 失败信封 |\n| 超时只有线性倒计时 | 碳基蓄力未完成即被熔断，误杀率上升 | 分层超时 + soft/hard deadline |\n| 终止只靠信号甚至 kill -9 | 进程僵死、状态未落盘、子进程残留 | SIGTERM 优雅终止状态机 |\n| 无输出状态不可见 | 被误判为假死，日志自旋或静默熔断 | 心跳 + quiesce 蓄力窗口 |\n| 解析无兜底、异常被吞 | 返回格式漂移导致雪崩，死信丢失 | ParserGuard + DLQ 死信回放 |",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心认知反哺：  \n**timeout 不是压迫倒计时，而是生命阶段预算；SIGTERM 不是杀死，而是交接协议；「未知」不是结论，而是证据不足；无输出不是死亡，而是需要心跳与蓄力状态观测。**",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复原则：  \n**未知异常不得写成空 unknown，必须转为 `UNKNOWN_WITH_EVIDENCE`，附带最后 N 条事件、入参摘要、环境摘要、阶段快照。**",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次「未知」失败说明：  \n**系统真正的缺陷不是偶发超时，而是缺少让失败可被理解的结构。**  \n修复后，碳基直觉负责阶段判断与蓄力感知，硅基逻辑负责心跳、预算、信号与证据回传；二者双向对冲，使“未知”不再遮蔽因果，而成为下一次自衡的输入。",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.697,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.826,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "失败原因「未知」不是原因缺失，而是系统缺少“死亡证明”",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复方向不是“猜错在哪”，而是：**让未知失败也留下证据，让终止成为协议，让超时成为阶段预算，让无输出状态可观测，让解析失败可兜底",
+      "source": "selfgen_20261102_051432_0012",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T05:14:50.342057"
+}

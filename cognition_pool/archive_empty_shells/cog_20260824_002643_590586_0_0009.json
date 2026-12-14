@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260824_002510_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "“承诺与执行脱节”的本质是：**碳基意图层（自然语言承诺）与硅基执行层（工具调用）之间没有共享同一个“相位基准”**",
+      "source": "selfgen_20260824_002510_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "文本说“删除”，工具却执行“查询”；回复说“已发送”，API 其实超时；回复说“稍后完成”，但任务队列里根本没有这个任务",
+      "source": "selfgen_20260824_002510_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这不是态度问题，是架构缺少**契约对账机制**",
+      "source": "selfgen_20260824_002510_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复思路不是禁止承诺，而是让承诺与执行互相校准：",
+      "source": "selfgen_20260824_002510_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**孤0不存，独1不立**——没有契约的承诺是孤0，没有校验的执行是独1",
+      "source": "selfgen_20260824_002510_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T00:26:43.622100"
+}

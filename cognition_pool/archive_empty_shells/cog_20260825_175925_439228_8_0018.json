@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260825_175808_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "** 证明“建立寄存器”不等于“生效”，必须验证读取点",
+      "source": "selfgen_20260825_175808_0018",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "** 证明缺乏阈值的“全量注入”会破坏系统稳定性",
+      "source": "selfgen_20260825_175808_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "** 证明缺乏“清浊分流”口径的注入，会导致“病气”在系统内蔓延",
+      "source": "selfgen_20260825_175808_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "** 证明无代谢机制的寄存器必然变为静态档案库，违背“每10任务刷新认知缓存”之铁律",
+      "source": "selfgen_20260825_175808_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T17:59:25.478782"
+}

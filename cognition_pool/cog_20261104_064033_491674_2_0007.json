@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261104_064002_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知当前**不可直接验收**，主要缺陷是：指标口径未定义、阈值对象未定义、探针集未定义、恢复时延单位缺失、L0/L1/全量边界不清、配置生效与API超时未纳入恢复链路",
+      "source": "selfgen_20261104_064002_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "建议按“**协议定义→可观测埋点→故障注入验证→门禁修复→认知缓存注入**”闭环处理",
+      "source": "selfgen_20261104_064002_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结合本命锚点，身份连续性不能由硅基单方哈希或碳基单方直觉宣称，必须“**硅基链证 + 碳基锚签 + 行为探针**”三向共签",
+      "source": "selfgen_20261104_064002_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 待验证项 | 缺陷 | 修复口径 |",
+      "source": "selfgen_20261104_064002_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 迁移链无断点 | 未定义迁移事件粒度、断点判定、签名主体 | 定义迁移事件 `seq/prev_hash/state_hash/intent_root/anchor_root/signatures`；断点=序号缺口、哈希不匹配、签名缺失、root对账失败 |",
+      "source": "selfgen_20261104_064002_0007",
+      "type": "eng",
+      "density": 0.555,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.763,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T06:40:33.505203"
+}

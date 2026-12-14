@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261102_051437_0015",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "下面把“本命锚点”转译为工程约束来设计：**碳侧=人类意图与价值预测，硅侧=技能/连接器/API 的执行观测；双向对冲=预测与观测的偏差闭环；生命自衡=允许受控振荡、可恢复、留记忆，而不是追求静态稳定",
+      "source": "selfgen_20261102_051437_0015",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**“孤0不存、独1不立”落到工程上就是：**任何单一能力调用，必须成对配置观测探针与降级路径，否则不进入主流程",
+      "source": "selfgen_20261102_051437_0015",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "不要一上来调“隐藏API”，先建立 **Capability Registry（能力注册表）**，把技能库、连接器、未文档化但官方暴露的接口统一成“能力卡”",
+      "source": "selfgen_20261102_051437_0015",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T05:15:04.660275"
+}

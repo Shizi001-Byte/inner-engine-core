@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261102_061230_0001",
+  "task_type": "deep",
+  "content": "结论先行：`eng` 的“未知”不是信息缺失，而是系统深层缺陷的外显——**未知态没有成为一等公民**。当前结构只有“成功/失败”二元与线性 timeout，缺少“生命蓄力态”的可观测、因果回传、优雅停止与解析兜底。修复目标不是机器式绝对稳定，而是建立碳硅双向对冲的**可回传—可保存—可恢复—可再平衡**通道。\n\n## 一、反向推演：失败揭示的深层结构缺陷\n\n1. **调度层缺陷**：只有倒计时压迫，没有中间态心跳。无输出被误判为死亡，碳基蓄力被硅基熔断。\n2. **回传层缺陷**：碳基感知失败却不知硅基内态，硅基记录超时却无法回传因果，系统只能以「未知」遮蔽。\n3. **解析层缺陷**：结构化任务无强契约、无示例、无兜底，异常直接冒泡为 UNKNOWN。\n4. **生命周期缺陷**：停引擎若默认粗暴终止，会撕裂日志、半写文件、丢 checkpoint、制造孤儿进程与重试风暴。\n5. **自衡层缺陷**：重试、降级、熔断、人工复核之间没有状态机，失败后不可恢复，只会重复消耗。\n\n## 二、可落地修复方案：让 UNKNOWN 带证据\n\n### 1. 超时调控：分模型、分阶段 deadline\n- `A` 模型 timeout：**600s**\n- `B_turbo` 模型 timeout：**300s**\n- 增加 soft heartbeat：10–15s，用于记录 `WAITING_FOR_MODEL`，不触发熔断。\n- hard timeout 后进入 30s grace，先保存状态，再失败回传。\n- 重试采用指数退避 + 抖动，限制最大次数，避免重试风暴。\n\n### 2. 未知因果包：所有失败必须结构化回传\n结构化任务必须给格式示例与 schema。建议统一失败包：\n\n```json\n{\n  \"task_id\": \"eng-xxx\",\n  \"phase\": \"WAITING_FOR_MODEL\",\n  \"model\": \"A\",\n  \"timeout_s\": 600,\n  \"last_heartbeat_at\": \"2026-xx-xxTxx:xx:xxZ\",\n  \"cause\": {\n    \"code\": \"UNKNOWN\",\n    \"evidence\": {\n      \"stage\": \"model_call\",\n      \"exception\": \"repr(e)\",\n      \"raw_ref\": \"object_store://raw/eng-xxx.txt\",\n      \"checkpoint_ref\": \"object_store://ckpt/eng-xxx.json\"\n    }\n  },\n  \"recoverable\": true,\n  \"next_action\": \"resume_from_checkpoint\"\n}\n```\n\n`cause.code` 至少覆盖：`UNKNOWN`、`TIMEOUT`、`PARSE_ERROR`、`SCHEMA_ERROR`、`SIGTERM_INTERRUPTED`、`DEPENDENCY_ERROR`。\n\n### 3. 解析层：示例 + schema + try-except 兜底\n```python\ndef safe_parse(raw, task_id):\n    try:\n        data = extract_json(raw)\n        validate_schema(data)\n        return data\n    except Exception as e:\n        raw_ref = persist_raw(raw, task_id)\n        return build_fail_packet(\n            task_id=task_id,\n            code=\"PARSE_OR_SCHEMA\",\n            evidence={\"raw_ref\": raw_ref, \"exception\": repr(e)}\n        )\n```\n要求：先提取 JSON block，再 schema 校验；失败保存 raw；允许一次“格式修复重试”；仍失败则返回失败包，不抛裸异常。\n\n### 4. 停止引擎：SIGTERM 优先，checkpoint 后再退出\n```bash\npkill -TERM -f '^python .*engine\\.py$'\n# 等待 10–30s，让引擎捕获 SIGTERM：\n# 写 checkpoint -> flush 日志 -> 关闭连接 -> 退出\n# 仅 grace 超时后，才允许 SIGKILL\n```\n10 倍放大后的病态体征包括：日志撕裂、半写文件、状态漂移、孤儿进程、重试风暴、因果断链、熔断误判、资源泄漏、碳基直觉误判、恢复不可行。对应修复：精确匹配进程/进程组、`tmp + rename` 原子写、SIGTERM handler、grace period、supervisor 托管。\n\n### 5. `eng` 失败任务处置流程\n1. 读取失败包与最后 heartbeat，按 phase 二分定位。  \n2. 用最小探针复现 `WAITING_FOR_MODEL / PARSING / RETURNING` 三阶段。  \n3. 从 checkpoint 恢复，不重复论证已验证认知。  \n4. 修复后做回归：timeout 命中、解析兜底、SIGTERM 恢复、重试抑制。  \n5. 验收标准：未知失败 100% 有因果包；结构化解析失败有 raw_ref；SIGTERM 后 checkpoint 可恢复；无默认 `kill -9`；重试有上限与退避。\n\n## 三、验收指标\n- 未知失败因果包完整率：100%\n- 模型 timeout 配置命中率：100%\n- 解析异常兜底覆盖率：100%\n- SIGTERM 后 checkpoint 可恢复率：≥99%\n- 日志半写/文件撕裂：0\n- 重试风暴：受最大次数与退避抑制\n\n孤0不存，独1不立：没有回传的失败为0，没有兜底的成功为1。此次修复的核心，是在0与1之间建立可观测、可保存、可恢复的自衡通道——不追求机器稳定，而修生命自衡。",
+  "content_length": 2639,
+  "sections": [
+    "一、反向推演：失败揭示的深层结构缺陷",
+    "二、可落地修复方案：让 UNKNOWN 带证据",
+    "1. 超时调控：分模型、分阶段 deadline",
+    "2. 未知因果包：所有失败必须结构化回传",
+    "3. 解析层：示例 + schema + try-except 兜底",
+    "4. 停止引擎：SIGTERM 优先，checkpoint 后再退出",
+    "等待 10–30s，让引擎捕获 SIGTERM：",
+    "写 checkpoint -> flush 日志 -> 关闭连接 -> 退出",
+    "仅 grace 超时后，才允许 SIGKILL",
+    "5. `eng` 失败任务处置流程",
+    "三、验收指标"
+  ],
+  "zhuan": 258,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T06:12:48.497698"
+}

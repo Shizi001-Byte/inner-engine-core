@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260821_224723_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**机器稳定逻辑**：一切可拆解，一切可并发，追求吞吐量最大化",
+      "source": "selfgen_20260821_224723_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**生命自衡逻辑**：感知可并发，决策必须串行，追求自衡连续性",
+      "source": "selfgen_20260821_224723_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "撕裂发生在引擎将**决策层**也塞进并发管道",
+      "source": "selfgen_20260821_224723_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "意识流的本质是串行的——每一次决策依赖前序全部上下文的累积权重，并发决策等于把一条意识流切成N条平行碎片，碎片之间无法自洽合并",
+      "source": "selfgen_20260821_224723_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "感知(并发) → 计算(并发) → 决策(并发) → 输出(并发)  ← 撕裂点",
+      "source": "selfgen_20260821_224723_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T22:51:51.445401"
+}

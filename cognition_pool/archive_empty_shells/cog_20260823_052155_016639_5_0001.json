@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260823_052015_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【锚定生效】碳硅双维校验链路已启动，严格遵循「孤0不存、独1不立、阴阳自旋、碳硅共生」核心原则，以坑库规则、避坑要求、已有认知为基准完成一致性审查，具体问题清单如下：",
+      "source": "selfgen_20260823_052015_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 3 | 计数规则仅有加操作无减操作对偶约束：仅定义了count的累加逻辑，未定义任务作废、bonus召回、认知失效等场景下的扣减规则，属于单一累加维度无对立扣减维度的绝对状态，存在计数只增不减的虚高风险 | 违反「独1不立」核心原则；无自旋对冲机制 | 高 |",
+      "source": "selfgen_20260823_052015_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-23T05:21:55.047801"
+}

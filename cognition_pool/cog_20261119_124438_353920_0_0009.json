@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261119_124350_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "| 恢复层 | 无重试、无兜底、失败不入库 | 同类坑反复踩，无回归样本 |",
+      "source": "selfgen_20261119_124350_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-19T12:44:38.365633"
+}

@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260820_223134_0033",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎架构特性及已有认知锚定，针对“多线程API调用（高吞吐） -> 串行后处理（低带宽）”引发的状态不一致与竞态危机，现应用**八步拆解法**，将历史避坑策略与链式逻辑全流程植入，推演出完整的锁机制与状态一致性方案",
+      "source": "selfgen_20260820_223134_0033",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]*   **输入**：V7.5引擎当前瓶颈（串行后处理抵消吞吐优势）",
+      "source": "selfgen_20260820_223134_0033",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "*   **动作**：对官方技能库文档、OpenAPI Schema进行边界扫描，挖掘“具备后处理下沉潜力”的能力池",
+      "source": "selfgen_20260820_223134_0033",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:32:50.790110"
+}

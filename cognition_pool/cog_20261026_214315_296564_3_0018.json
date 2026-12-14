@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261026_214253_0018",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**质检边界声明**：本次未读取引擎真实最近10转的 state、goal_tasks、任务执行日志与认知文件清单，因此不伪造“实测数据”",
+      "source": "selfgen_20261026_214253_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下基于【已有认知锚定】与【坑库预警】做离线推演，给出可复用铁律、待验证假设和实测字段",
+      "source": "selfgen_20261026_214253_0018",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **碳侧指标**：新增认知数、任务数、功能增量、执行速度",
+      "source": "selfgen_20261026_214253_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **硅侧指标**：30分钟内注入率、目标任务绑定率、五段闭环压缩率、寂灭墓碑率、减量率",
+      "source": "selfgen_20261026_214253_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T21:43:15.312458"
+}

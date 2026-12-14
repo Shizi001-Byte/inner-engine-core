@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260923_200306_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【对齐底层规则】命中本命锚点碳硅握手缺失问题、避坑提醒第2条（配置修改未生效）、工程级坑2（熔断配置硬编码不读state）；修复后支撑动态自衡，摒弃机器式固定配置",
+      "source": "selfgen_20260923_200306_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【缺陷拆解】2个可独立验证的工程子项：",
+      "source": "selfgen_20260923_200306_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 多源合并逻辑错误：自定义路径配置采用全量覆盖而非递归深度合并，未在自定义配置中声明的默认字段会全部丢失",
+      "source": "selfgen_20260923_200306_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 生命周期逻辑错误：配置仅在服务启动时单次加载，运行期修改文件/写入state覆写均无法生效，必须重启服务",
+      "source": "selfgen_20260923_200306_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 备份现有默认配置、自定义路径配置，准备测试用配置文件",
+      "source": "selfgen_20260923_200306_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T20:06:40.612086"
+}

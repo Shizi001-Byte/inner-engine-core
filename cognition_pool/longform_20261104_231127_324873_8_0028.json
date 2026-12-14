@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261104_231018_0028",
+  "task_type": "deep",
+  "content": "## 结论先行\n\n“失败原因未知”不是根因，而是一个结构性信号：系统只保留了“请求—响应”两端的残影，没有保留任务生命过程中的因果链、控制链与恢复链。因此这次 deep 失败揭示的不是某一行代码错，而是系统把长过程生命活动压成了短脉冲调用：**观测断、终止断、同步断**。\n\n修复方向不是简单加重试，而是把任务从“函数调用”改造成“可观测、可排空、可快照、可续跑的过程态生命循环”。\n\n---\n\n## 一、反向推演：未知失败揭示了什么深层缺陷\n\n| 深层缺陷 | 表现 | 工程本质 | 放大10倍后的病态 |\n|---|---|---|---|\n| 观测断 | 超时是唯一信号，无阶段、无心跳、无快照 | 缺少过程态 tracing | 10倍时长任务全部变成黑箱，未知率飙升 |\n| 终止断 | 直接 kill -9，或用 pkill 粗暴杀 | 无 draining/grace 生命周期 | 10倍并发下大量半写文件、孤儿进程、状态不一致 |\n| 预算断 | timeout 硬编码，父子任务不传播 deadline | 调度器只倒计时，不理解“静默蓄力” | 长计算阶段未完成即被熔断 |\n| 解析断 | 结构化输出无 schema、无兜底 | 契约脆弱 | 一次格式漂移导致整任务判失败，raw 证据丢失 |\n| 恢复断 | 失败即重头，无幂等键/断点 | 无恢复语义 | 10倍重跑成本，重复副作用 |\n| 同步断 | 碳基感知失败、硅基只记超时 | 无因果回传通道 | “未知”被系统遮蔽，无法自衡 |\n\n核心一句话：**系统把“生命蓄力”误判为“无响应”，又把“强制熔断”误当成“稳定”。**\n\n---\n\n## 二、可落地修复总架构：过程态生命循环\n\n任务状态机改为：\n\n```text\nINIT → RUNNING → DRAINING → SNAPSHOT → TERMINATED\n                  ↘ DEGRADED / RECOVERABLE\n```\n\n每个任务必须携带：\n- `trace_id`、`task_id`、`idempotency_key`\n- 总 deadline：B turbo 用 300s，A 模型用 600s\n- 预留排空预算：30s\n- 心跳间隔：5–10s\n- 阶段边界快照：planning / generation / validation / parse\n- 结构化日志落盘，失败后生成“未知诊断包”\n\n---\n\n## 三、五项落地修复\n\n### 1. 观测层：把“静默蓄力”变成可观测心跳\n\n每次心跳只写轻量事件，不要求模型输出：\n\n```json\n{\"event\":\"heartbeat\",\"trace_id\":\"...\",\"task_id\":\"...\",\"stage\":\"generation\",\"elapsed\":87,\"budget_left\":213,\"last_progress\":\"token_1200\"}\n```\n\n要求：\n- 心跳异步写盘，避免阻塞主任务\n- 阶段开始/结束、子进程启动、解析失败均记录\n- 未知失败后必须输出诊断包：最后心跳、阶段、预算消耗、快照路径、raw 输出路径、子进程列表、错误码\n\n**验收：失败可解释率 ≥95%，超时前快照覆盖 100%。**\n\n### 2. 控制层：SIGTERM 排空，最后才 SIGKILL\n\n停引擎正确方式：`SIGTERM(pkill -f)`，禁止首选 `kill -9`。\n\n最小实现：\n```python\nstate = {\"draining\": False}\n\ndef on_sigterm(signum, frame):\n    state[\"draining\"] = True   # handler只置标志，主循环处理\n\n# 主循环\nif state[\"draining\"]:\n    stop_accept_new()\n    save_snapshot(state)\n    flush_logs(timeout=5)\n    sys.exit(143)\n```\n\n外部编排宽限 30s：\n```bash\npkill -TERM -f 'task_id=ABC123'\nfor i in $(seq 1 30); do\n  pgrep -f 'task_id=ABC123' >/dev/null || exit 0\n  sleep 1\ndone\npkill -KILL -f 'task_id=ABC123'\n```\n\n更佳：用 pidfile、cgroup 或精确唯一 pattern，避免误杀。**验收：优雅退出率 ≥99%，kill -9 比例 <1%。**\n\n### 3. 预算层：deadline 传播与自适应预算\n\n- B turbo 总预算 300s，A 模型总预算 600s\n- 子步骤预算继承父 deadline，禁止各自硬编码\n- 预留 30s 做 draining/snapshot\n- 根据历史阶段 P95 动态调整，不搞无限重试\n- 超时前触发降级输出：先返回可解析摘要，再后台续算\n\n伪代码：\n```python\nwith task_budget(total=300 if model==\"turbo\" else 600, grace=30, heartbeat=5):\n    run_stage(\"planning\", budget=0.15)\n    run_stage(\"generation\", budget=0.60)\n    run_stage(\"validation\", budget=0.15)\n    run_stage(\"parse\", budget=0.10)\n```\n\n### 4. 解析层：格式示例 + try-except 兜底\n\n结构化任务必须给格式示例，解析层必须有兜底：\n\n```json\n{\"status\":\"ok\",\"stage\":\"parse\",\"trace_id\":\"...\",\"result\":{},\"degraded\":false}\n```\n\n```python\ntry:\n    obj = json.loads(text)\n    validate_schema(obj)\nexcept Exception as e:\n    obj = {\n        \"status\": \"degraded\",\n        \"trace_id\": trace_id,\n        \"raw\": text[:4000],\n        \"parse_error\": str(e),\n        \"degraded\": True\n    }\n    save_raw(text)\n```\n\n要求：截断 JSON 尝试修复、提取 fenced code、schema 校验、失败不丢 raw。**验收：解析成功或兜底覆盖 100%。**\n\n### 5. 恢复层：幂等键 + 断点续跑\n\n- `idempotency_key = task_id + stage + input_hash`\n- 快照保存：阶段、已生成内容、预算剩余、raw 输出、子进程状态\n- 重试只对幂等/可重入阶段开放\n- 不可恢复时上报 `UNKNOWN_WITH_CAUSE`，而不是裸 `UNKNOWN`\n- 恢复后从最后阶段边界继续，不整任务重头\n\n---\n\n## 四、这次 deep 失败的即时处置\n\n1. 不立即重跑，先冻结现场。\n2. 若有进程，发送 `SIGTERM`，宽限 30s 收集快照；禁止直接 `kill -9`。\n3. 若无进程，用 `trace_id` 重建时间线：最后心跳、阶段、预算消耗、raw 文件。\n4. 生成诊断包：`{trace_id, last_heartbeat, stage, budget_left, snapshot_path, raw_path, parse_error}`。\n5. 在沙箱用相同输入短预算重放，只跑到阶段边界，验证是观测缺失、终止缺失还是解析缺失。\n6. 修复任务包装器后再重跑；重跑使用同一 `idempotency_key`。\n\n---\n\n## 五、验收指标\n\n- 未知失败占比 <5%\n- 超时前快照率 100%\n- SIGTERM 优雅退出率 ≥99%\n- kill -9 比例 <1%\n- 结构化解析兜底覆盖 100%\n- 可恢复任务续跑成功率 ≥95%\n- 每次未知失败都产出可定位诊断包\n\n**总结：** 这次失败揭示的不是“某处错了”，而是系统缺少“过程态”。修复的关键是把生命蓄力工程化为心跳、预算、排空、快照、续跑；让“未知”变成“带因果的未知”。",
+  "content_length": 3635,
+  "sections": [
+    "结论先行",
+    "一、反向推演：未知失败揭示了什么深层缺陷",
+    "二、可落地修复总架构：过程态生命循环",
+    "三、五项落地修复",
+    "1. 观测层：把“静默蓄力”变成可观测心跳",
+    "2. 控制层：SIGTERM 排空，最后才 SIGKILL",
+    "3. 预算层：deadline 传播与自适应预算",
+    "4. 解析层：格式示例 + try-except 兜底",
+    "5. 恢复层：幂等键 + 断点续跑",
+    "四、这次 deep 失败的即时处置",
+    "五、验收指标"
+  ],
+  "zhuan": 270,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-04T23:11:27.324924"
+}

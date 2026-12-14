@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261104_064005_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "若 `''` 实际代表某个未展开占位符，可把占位符加入同一归一化列表，修复方案不变",
+      "source": "selfgen_20261104_064005_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "把“空坑库发现”从**异常输入**转为**可识别的降级状态**，保证：",
+      "source": "selfgen_20261104_064005_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 空值时触发基线巡检/兜底提取；",
+      "source": "selfgen_20261104_064005_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T06:40:30.242665"
+}

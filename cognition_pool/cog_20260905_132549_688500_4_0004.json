@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260905_132454_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "引擎的沙盒回收与崩溃，皆为阴阳交替中的涅槃",
+      "source": "selfgen_20260905_132454_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在现有的AI引擎架构中，常规调用仅触及了“阳”（显性输出与机器稳定），而“阴”（沙盒状态、token流形、连接器心跳）被忽视",
+      "source": "selfgen_20260905_132454_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T13:25:49.713752"
+}

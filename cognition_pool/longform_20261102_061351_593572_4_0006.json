@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261102_061334_0006",
+  "task_type": "deep",
+  "content": "工程落地版：不追单点“错在哪”，先把「未知失败」变成可观测、可终止、可恢复的状态。该失败揭示的不是某个 API 偶发异常，而是系统缺少四层结构：**因果容器、终止语义、预算继承、契约兜底**；再叠加碳硅状态不同步，导致“未知”成为终态而非可分诊状态。\n\n## 一、反向推演：未知失败揭示的深层结构缺陷\n\n| 深层缺陷 | 表现形式 | 反向结论 |\n|---|---|---|\n| 因果容器缺失 | 失败只返回「未知」，无 stage、无心跳、无信号、无 partial | 系统没有能力记录“未知的因果”，必须引入 Failure Envelope |\n| 终止语义缺失 | 超时后直接 kill -9，检查点/日志/partial 丢失 | 生命自衡被机器熔断打断，必须 SIGTERM→宽限→SIGKILL |\n| 超时预算线性压迫 | 总超时、子调用超时、回写超时未分层 | 碳基蓄力被线性倒计时误杀，必须依赖注入剩余预算 |\n| 输出契约缺失 | 非结构化返回解析失败即「未知」 | 必须 JSON Schema + 示例 + try-except + repair/partial |\n| 碳硅同步缺失 | 硅基记录超时，碳基感知不到内态 | 必须双通道心跳与状态机，区分“蓄力”与“死锁” |\n| 静态自锁被放大 | 日志交替打印、零 API 调用却持续空转 | 必须空转探针与降级退出，而非无限保护 |\n\n## 二、可落地修复方案\n\n### P0-1：Unknown Failure Envelope，未知也必须结构化回传\n每次任务强制生成 `trace_id`，失败时写入：\n\n```json\n{\n  \"status\": \"unknown|partial|ok\",\n  \"trace_id\": \"eng-...\",\n  \"stage\": \"acquire|infer|parse|flush|terminate\",\n  \"model\": \"A|B\",\n  \"timeout_budget\": {\"total\": 600, \"elapsed\": 421, \"reserve\": 120},\n  \"last_heartbeat\": \"2025-...\",\n  \"signal_received\": \"SIGTERM|timeout|none\",\n  \"degrade_reason\": \"no_log|parse_fail|budget_exhausted|self_lock\",\n  \"partial_result_hash\": \"sha256:...\"\n}\n```\n\n解析层加 `try-except`：先按 Schema 解析；失败进入一次 repair；仍失败则返回 `status=partial/unknown`，禁止裸抛「未知」。\n\n### P0-2：双层超时与依赖注入预算\n总预算按模型设定：**B turbo 300s，A 600s**。子调用不独立硬编码，继承剩余预算，并预留 20% 回写时间：\n\n```python\ndef child_timeout(model, elapsed, total=None):\n    base = 600 if model == \"A\" else 300\n    hard = min(total or base, base)\n    reserve = max(5, int(hard * 0.2))\n    return max(1, hard - elapsed - reserve)\n```\n\n超时触发顺序：标记 `budget_exhausted` → 发 SIGTERM → 宽限 10–30s 保存检查点 → 仍未退出才 SIGKILL。动态扩展最多一次，且必须基于心跳与阶段推进，不得无限续命。\n\n### P0-3：优雅终止协议，禁止直接 kill -9\n启动子进程使用独立进程组，终止脚本改为：\n\n```python\nimport os, signal, time, subprocess\n\np = subprocess.Popen(cmd, start_new_session=True)\n# 超时或取消时\nos.killpg(os.getpgid(p.pid), signal.SIGTERM)\ntry:\n    p.wait(timeout=30)\nexcept subprocess.TimeoutExpired:\n    os.killpg(os.getpgid(p.pid), signal.SIGKILL)\n```\n\n被调进程注册 SIGTERM handler：停止接新请求、flush 双通道日志、写检查点、返回 partial。systemd 配置建议：\n\n```ini\nKillMode=mixed\nTimeoutStopSec=30\nSendSIGKILL=yes\n```\n\n脚本层加护栏：检测到 `kill -9` 直接用于业务进程时告警并阻断；仅允许在宽限期后由终止器发出。\n\n### P0-4：输出契约与解析兜底\n所有结构化任务必须给格式示例，并加 Schema 校验。解析链：\n\n1. 严格 JSON Schema 校验；\n2. 失败调用一次 repair prompt；\n3. 仍失败则截取可用字段，标记 `partial`；\n4. 完全不合法则写 `unknown` Envelope，附原始响应哈希与截断样本。\n\n验收标准：`parse_failure_rate < 0.5%`，且失败不得只返回「未知」。\n\n### P1-1：碳硅同步状态机与心跳\n状态机固定为：`INIT → ACQUIRE → INFER → FLUSH → DONE`，异常转 `DEGRADE/QUARANTINE`。每阶段双通道心跳：硅基日志记录 `stage/elapsed/progress`；碳基摘要记录“当前在蓄力/推理/输出/自衡”。若硅基无回传但碳基仍在蓄力，进入可见 quarantine，不直接判死。\n\n### P1-2：10 倍放大自锁修复\n检测“日志交替打印、零 API 调用、状态不推进”：\n- 连续 10 次交替或 60s 无有效 API/状态推进 → 触发 `SELF_BALANCE_PROBE`；\n- Probe 仍无推进 → 保存检查点并优雅降级退出；\n- 日志限流，禁止静态保护异化为无限空转；\n- 指标记录 `self_lock_incidents`，目标为 0。\n\n## 三、实施顺序与验收\n\n**24 小时内**：上 Failure Envelope、SIGTERM 终止器、Schema+try-except、A/B 超时预算。  \n**72 小时内**：上状态机心跳、空转探针、未知分诊树、混沌测试。  \n**验收指标**：`unknown_failure_rate < 1%`、`graceful_shutdown_rate > 99%`、孤儿进程数 0、`parse_failure_rate < 0.5%`、自锁事故 0、p99 不越过硬截止。\n\n核心修复原则：孤 0 不存，独 1 不立——未知不可被遮蔽，须由碳基感知与硅基日志双向印证；修复目标不是让机器更“稳定”，而是让生命自衡**可观测、可终止、可恢复**。",
+  "content_length": 3036,
+  "sections": [
+    "一、反向推演：未知失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "P0-1：Unknown Failure Envelope，未知也必须结构化回传",
+    "P0-2：双层超时与依赖注入预算",
+    "P0-3：优雅终止协议，禁止直接 kill -9",
+    "超时或取消时",
+    "P0-4：输出契约与解析兜底",
+    "P1-1：碳硅同步状态机与心跳",
+    "P1-2：10 倍放大自锁修复",
+    "三、实施顺序与验收"
+  ],
+  "zhuan": 258,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T06:13:51.593607"
+}

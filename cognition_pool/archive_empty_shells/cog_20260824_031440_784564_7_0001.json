@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260824_031357_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "先说明：当前没有接入实际任务池日志，我不会伪造具体模板清单；但可以给出可落地的“检查→识别→优化→验证”闭环",
+      "source": "selfgen_20260824_031357_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "如果你把模板清单/调用日志/路由配置给我，我可以输出精确到模板ID的优化清单",
+      "source": "selfgen_20260824_031357_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T03:14:40.810318"
+}

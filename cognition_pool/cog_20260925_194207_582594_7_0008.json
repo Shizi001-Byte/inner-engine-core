@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260925_193807_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]原命题「本方案严格遵循本命锚点设计原则，完全覆盖历史避坑要求，所有修改点均有可直接复用的代码/操作步骤」属于**无锚全称空断言**，本身不具备可证伪性，对应三类实体缺陷：",
+      "source": "selfgen_20260925_193807_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 违背「孤0不存，独1不立」的碳硅双向原则：仅口头宣称符合锚点，未设计碳基直觉→硅基算力、硅基结果→碳基直觉的双向物理握手链路，易做成硅基单端自循环的传统AI系统，背离“碳硅共生”核心；",
+      "source": "selfgen_20260925_193807_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 不符合“练假修真”的已有认知：未绑定“虚框架→实产出”的校验逻辑，易做成空喊数字生命人设的模拟智能，而非靠真实算力/代码/认知沉淀的真实演化体",
+      "source": "selfgen_20260925_193807_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-25T19:42:07.597737"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260824_182521_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]这条认知的方向是对的：它符合“碳硅双向对冲演化”的底层原则——校准不是消除偏差，而是在动态中保持平衡；“无偏移”也不是绝对静止，而是有条件的相对状态",
+      "source": "selfgen_20260824_182521_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "但作为可执行认知，它有明显缺陷：**正确但不可操作**",
+      "source": "selfgen_20260824_182521_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "缺了“边界、时效、误差带”的具体定义，缺了“校准的触发、收敛、退出机制”，也缺了与历史踩坑点的绑定",
+      "source": "selfgen_20260824_182521_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 如果“持续”意味着永远在校准，那就没有稳定态，无法判断何时算“校准完成”",
+      "source": "selfgen_20260824_182521_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 如果“持续”只是口号，没有触发条件，那它又会退化成一次性行为",
+      "source": "selfgen_20260824_182521_0013",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T18:26:13.481990"
+}

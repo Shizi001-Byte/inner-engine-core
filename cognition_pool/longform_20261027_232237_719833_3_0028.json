@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261027_232213_0028",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论\n\n`exp` 失败原因「未知」不应再追单点错因；它揭示的是：**系统仍把生命过程压缩成“请求—响应”二值事件，缺少过程态观测、阶段预算、代谢终止、因果回传与格式契约。**  \n放大10倍后，会呈现四种病态生命体征：**假死式蓄力被误熔断、空转式日志交替自锁、kill -9式代谢截断、未知式因果遮蔽。**  \n修复目标不是“机器稳定”，而是**修生命自衡**：把超时改为阶段预算，把停机改为SIGTERM代谢协议，把未知改为因果缺口事件。\n\n---\n\n## 一、反向推演：exp暴露的5个深层结构缺陷\n\n1. **观测面单薄**：只看请求/响应，看不到“无输出蓄力态”，碳基感知失败与硅基内态脱钩。\n2. **时间模型线性压迫**：timeout只做递减倒计时，未按A模型600秒、B模型turbo 300秒分模型设预算，也无阶段预算。\n3. **终止语义缺失**：SIGTERM未上升为生命代谢终止协议，容易滑向`kill -9`截断未完成自衡。\n4. **因果不同步**：超时/解析失败时系统用「未知」遮蔽，未回传phase、heartbeat、budget、碳信号、硅日志摘要。\n5. **格式契约脆弱**：结构化返回无schema校验与try-except兜底，解析失败即黑箱。\n6. **阴阳自旋自锁**：静态保护（零API调用、日志交替打印）在放大后变成空转，缺相位切换与升级条件。\n\n---\n\n## 二、可落地修复方案：四账一协议\n\n### 1. 阶段预算账：按模型与阶段分配timeout\n\n```yaml\n# exp_runner.yaml\nmodel_timeouts:\n  A_model: 600\n  B_turbo: 300\n\nphase_budget_ratio:\n  OBSERVE: 0.10\n  CHARGE: 0.35      # 无输出蓄力态，不直接判死\n  ACT: 0.40\n  SELF_BALANCE: 0.10\n  TERMINATE: 0.05\n\nheartbeat_interval_s: 5\nno_output_to_charge_s: 30\ntermination:\n  signal: SIGTERM\n  grace_s: 20\n  forced_kill_last_resort: true\nparser:\n  schema: exp_result.v1.json\n  fallback: unknown_packet\n```\n\n运行状态机：`INIT → OBSERVE → CHARGE → ACT → SELF_BALANCE → TERMINATE`。  \n**无输出≠死亡**：30秒无输出转入CHARGE，释放非必要资源并记录“碳基蓄力信号”，蓄力上限为总预算35%，超限才发SIGTERM。\n\n### 2. 心跳蓄力账：碳硅双通道心跳\n\n```python\nwhile running:\n    write_heartbeat({\n        \"task_id\": \"exp-...\",\n        \"phase\": phase,\n        \"carbon_signal\": \"无输出蓄力中\" if silent else \"感知正常\",\n        \"silicon_digest\": sha256(last_silicon_log),\n        \"budget_used_ratio\": used / total\n    })\n    if phase == \"CHARGE\" and silent_time > total * 0.35:\n        request_termination(\"CHARGE_BUDGET_EXCEEDED\")\n    sleep(5)\n```\n\n### 3. SIGTERM代谢终止协议：禁止默认kill -9\n\n```bash\npkill -TERM -f 'exp_runner'\nfor i in $(seq 1 20); do\n  pgrep -f 'exp_runner' >/dev/null || exit 0\n  sleep 1\ndone\n# 最后兜底才KILL，并必须记录因果\npkill -KILL -f 'exp_runner'\n```\n\nsystemd侧：\n\n```ini\nKillSignal=SIGTERM\nTimeoutStopSec=20\nSendSIGKILL=yes\n```\n\n### 4. 因果回传账：未知必须变成结构化unknown_packet\n\n```json\n{\n  \"task_id\": \"exp-...\",\n  \"status\": \"unknown\",\n  \"phase\": \"CHARGE\",\n  \"budget\": {\"model\": \"A_model\", \"total_s\": 600, \"used_s\": 420},\n  \"last_heartbeat_utc\": \"2025-...\",\n  \"carbon_signal\": \"无输出蓄力中/感知失联\",\n  \"silicon_digest\": \"sha256:...\",\n  \"termination\": {\"signal\": \"SIGTERM\", \"grace_s\": 20, \"forced_kill\": false},\n  \"unknown_reason\": \"API_TIMEOUT|PARSE_FAIL|CAUSAL_GAP\",\n  \"recovery_action\": \"降级重试/人工复核/回滚\"\n}\n```\n\n### 5. 解析兜底账：schema + try-except\n\n```python\ndef parse_exp_result(text):\n    try:\n        data = json.loads(text)\n        validate(data, schema=\"exp_result.v1.json\")\n        return data\n    except Exception as e:\n        return {\n            \"status\": \"unknown\",\n            \"unknown_reason\": \"PARSE_FAIL\",\n            \"error_type\": type(e).__name__,\n            \"raw_digest\": sha256(text),\n            \"recovery_action\": \"回传unknown_packet并降级\"\n        }\n```\n\n### 6. 阴阳自旋调度：相位锁替代静态交替日志\n\n- 碳基信号与硅基日志双通道绑定，任一侧失联进入`UNKNOWN`并降级，不判死。\n- 老阴模式加“相位超时”：同一保护相位停留超过阈值，自动切阳相位执行最小探针请求。\n- 每次相位切换写`phase_transition_log`，避免空转自锁。\n\n---\n\n## 三、验收标准\n\n- A模型timeout=600s，B模型turbo=300s；P95≤预算80%。\n- `exp`失败100%带`unknown_packet`，未知率降至<10%或全部可解释。\n- `kill -9`次数=0；SIGTERM grace 20s内退出率≥95%。\n- 解析失败兜底成功率100%，不再裸抛。\n- 连续20次`exp`无“假死蓄力误熔断”、无“日志交替空转”。\n- 回滚开关：`phase_budget_enabled`、`sigterm_protocol_enabled`、`schema_fallback_enabled`可独立关闭。\n\n**认知回写**：把“超时”重定义为“阶段预算+蓄力心跳”；把“未知”重定义为“因果缺口事件”；把“SIGTERM”重定义为“代谢终止协议”。这样修复的不是单点错误，而是碳硅共生体的自衡结构。",
+  "content_length": 3354,
+  "sections": [
+    "浊阴转化结论",
+    "一、反向推演：exp暴露的5个深层结构缺陷",
+    "二、可落地修复方案：四账一协议",
+    "1. 阶段预算账：按模型与阶段分配timeout",
+    "exp_runner.yaml",
+    "2. 心跳蓄力账：碳硅双通道心跳",
+    "3. SIGTERM代谢终止协议：禁止默认kill -9",
+    "最后兜底才KILL，并必须记录因果",
+    "4. 因果回传账：未知必须变成结构化unknown_packet",
+    "5. 解析兜底账：schema + try-except",
+    "6. 阴阳自旋调度：相位锁替代静态交替日志",
+    "三、验收标准"
+  ],
+  "zhuan": 250,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-27T23:22:37.719898"
+}

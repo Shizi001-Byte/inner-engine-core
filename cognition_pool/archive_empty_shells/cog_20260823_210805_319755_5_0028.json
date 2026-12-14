@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260823_210635_0028",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "*   **现象**：硅基（阳）疯狂调用API，算力与Token消耗呈指数级上升，但碳基（阴）认知池不仅“只进不出”，反而因缺乏`cognition_feedback`的压注，变成一潭死水",
+      "source": "selfgen_20260823_210635_0028",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]系统表现为：每10个任务刷新缓存时，发现新认知无法注入，系统被迫用旧认知应对新问题",
+      "source": "selfgen_20260823_210635_0028",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-23T21:08:05.345551"
+}

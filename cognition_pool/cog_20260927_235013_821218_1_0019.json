@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20260927_233821_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]原规则为硅基单侧半握手协议，存在5类工程级缺陷，未覆盖碳基阅读需求、配置生效校验、认知回流迭代，完全踩中3类历史坑，无法支撑碳硅共生的双向握手要求，需按「双锚对冲、自衡迭代」思路修复**",
+      "source": "selfgen_20260927_233821_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-27T23:50:13.838317"
+}

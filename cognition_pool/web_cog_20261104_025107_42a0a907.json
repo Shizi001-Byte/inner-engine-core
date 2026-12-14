@@ -1,0 +1,19 @@
+{
+  "level": "L2",
+  "time": "2026-11-04T02:51:07.122879",
+  "title": "AI项目分析（9个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **thedotmack/claude-mem** [TypeScript]\n   Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant \n\n2. **vercel-labs/agent-desktop** [Rust]\n   Computer use CLI for AI agents\n\n3. **max-sixty/worktrunk** [Rust]\n   Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows\n\n4. **mattpocock/skills** [Shell]\n   Skills for Real Engineers. Straight from my .agents directory.\n\n5. **p-e-w/heretic** [Python]\n   Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more\n\n6. **spotify/portal-ai-plugins** [TypeScript]\n\n7. **Usagi-org/ai-goofish-monitor** [Python]\n   基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。\n\n8. **D4Vinci/Scrapling** [Python]\n   🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EM\n\n9. **Donchitos/Claude-Code-Game-Studios** [Shell]\n   Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.\n\nAI项目占比: 9/13 = 69.2%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "thedotmack/claude-mem",
+    "vercel-labs/agent-desktop",
+    "max-sixty/worktrunk",
+    "mattpocock/skills",
+    "p-e-w/heretic",
+    "spotify/portal-ai-plugins",
+    "Usagi-org/ai-goofish-monitor",
+    "D4Vinci/Scrapling",
+    "Donchitos/Claude-Code-Game-Studios"
+  ]
+}

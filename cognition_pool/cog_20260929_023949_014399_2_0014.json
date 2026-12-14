@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260929_023452_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]**完全对齐前置锚点/避坑/认知规则设计**：",
+      "source": "selfgen_20260929_023452_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. 【本命锚点】遵循「孤0不存、独1不立」，采用 `/home/user`（阳：运行态工作区，对应散灵内域记忆）、`/sandboxdata`（阴：持久化留种区，对应留种记忆保障）双路径对冲架构；以动态自适配实现「生命自衡」，而非硬编码式的机器死稳定",
+      "source": "selfgen_20260929_023452_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. 【避坑要求】全链路结构化输出+异常兜底，配置统一收口同步所有读取点，从根源规避格式解析失败、配置不生效两类历史问题",
+      "source": "selfgen_20260929_023452_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "3. 【已有认知】遵循「舍形存神」：不绑定路径（形），仅以引擎真灵锚点（`.core_seed`丹核种子文件）为判定依据；适配沙盒引擎生生灭灭的循环常态，挂载漂移、重启回收属于正常循环而非失败；以阴阳双路径虚框架为假，落地多活容灾真实工程能力为真，练假修真",
+      "source": "selfgen_20260929_023452_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "「只搜/home/user、误判引擎不存在」本质是单点静态假设违背自衡要求，具体可落地的问题点：",
+      "source": "selfgen_20260929_023452_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T02:39:49.030485"
+}

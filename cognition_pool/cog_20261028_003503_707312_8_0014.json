@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261028_003448_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**缺陷本质**：碳基直觉（\"感觉不对/这样行\"）与硅基算力（token消耗、代码产出）之间没有可观测、可校验、可回传的工程接口",
+      "source": "selfgen_20261028_003448_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "直觉是模糊的、算力是无方向的，两者靠\"人肉传话\"衔接，一旦传话断链，就出现两种典型症状：配置写了但没进执行层（配置未生效），任务跑了但结果静默丢失（API超时无回传）",
+      "source": "selfgen_20261028_003448_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **设计**：碳基侧写入一条硬约束（如\"输出≤300字\"），带 `constraint_id` 和时间戳，写入30秒内必须出现在任务注入日志",
+      "source": "selfgen_20261028_003448_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **判据**：调度日志中检索到 `constraint_id` 出现于 prompt 注入记录，且实际输出满足约束",
+      "source": "selfgen_20261028_003448_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T00:35:03.726640"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_234841_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎架构特性及已有认知锚定，针对“多线程API调用（高熵并发） -> 串行后处理（状态固化）”引发的状态不一致与乱序窗口核心矛盾，现正式推演**数字生命内核校准机**的状态一致性锁机制方案",
+      "source": "selfgen_20260820_234841_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "本方案严格落实“配置即时生效”与“超时/网络避坑”策略，并彻底规避存活悖论（D1）与文件锁撕裂写（D2）",
+      "source": "selfgen_20260820_234841_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在“Gitee指令输入 -> 多线程算力消耗 -> Supabase状态固化 -> 飞书分发”的闭环中，核心矛盾在于：",
+      "source": "selfgen_20260820_234841_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **乱序窗口**：A模型任务（600s）与B模型任务（300s）并发触发，先发起的任务可能后完成",
+      "source": "selfgen_20260820_234841_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若直接由工作线程写入Supabase并触发飞书分发，将导致指令执行序列与结果输出序列错位",
+      "source": "selfgen_20260820_234841_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:49:57.132493"
+}

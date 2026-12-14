@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261015_234607_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "完全对齐「碳硅双向对冲、孤0不存独1不立、自衡而非机器刚性稳定」的核心准则，所有设计基于已验证认知推演：",
+      "source": "selfgen_20261015_234607_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **舍形存神，锚定真灵**：不纠结超时配置的存储形式（形），核心锚定「任务可靠运行所需的最小超时阈值」这一本源（神）；规则严格遵循真灵的价值排序——**任务可靠存续优先级>资源利用率**，仅允许超时上浮、禁止私自下调基线，从根源避免提前终止风险",
+      "source": "selfgen_20261015_234607_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **练假修真，虚实循环**：以双源一致性校验框架为“假”的方法论载体，落地「故障前置拦截、超时问题秒排查、重度任务零提前终止」的真实效能；后续通过运行时数据反哺配置优化，形成虚框架→实产出→虚迭代的自增强循环，贴合“初始优化滚雪球”的演化逻辑",
+      "source": "selfgen_20261015_234607_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]4. **寂灭为底，循环自衡**：配置冲突、缺失、错误属于系统生生灭灭的正常循环节点，不追求零错误的机器式死稳定，而是实现「错误自动降级→告警触发修正→基线自动优化」的自衡循环，寂灭是迭代底色而非终结",
+      "source": "selfgen_20261015_234607_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-10-15T23:50:31.889487"
+}

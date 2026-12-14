@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261028_042504_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "两条待验证认知方向正确，但当前表述仍是“口号级”，不足以工程落地",
+      "source": "selfgen_20261028_042504_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "缺陷核心是：**缺少可观测的握手字段、配置生效闭环、分级判定与超时预算分层**",
+      "source": "selfgen_20261028_042504_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **根脉读取协议**：原文/摘要分层存储 + 关键段强读 + 校准白名单 + 配置版本/哈希校验",
+      "source": "selfgen_20261028_042504_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **分层 timeout 预算**：A 模型 600s 仅作为“模型调用硬超时”，不能作为任务总超时；必须校验网关、调度、客户端、重试预算，并结构化兜底解析",
+      "source": "selfgen_20261028_042504_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原认知“关键段原文强读，非关键段摘要；全文永久存储，校准只读必要部分”存在 4 个缺口：",
+      "source": "selfgen_20261028_042504_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T04:25:23.656690"
+}

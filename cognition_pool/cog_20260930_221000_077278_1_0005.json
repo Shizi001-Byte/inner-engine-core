@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260930_220511_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "共4层防护，从根源到兜底全覆盖，兼容存量代码，改造成本极低",
+      "source": "selfgen_20260930_220511_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**位置**：任务配置公共模块（如`task_config.py`/`TaskConfig.java`）",
+      "source": "selfgen_20260930_220511_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 废弃人工独立维护的`TASK_TIMEOUT_MAP`，超时作为任务固有属性内嵌到`TASK_CONFIG`；",
+      "source": "selfgen_20260930_220511_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. `TASK_TIMEOUT_MAP`从`TASK_CONFIG`自动派生，设为只读禁止人工修改，天然兼容存量代码直接引用",
+      "source": "selfgen_20260930_220511_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T22:10:00.087528"
+}

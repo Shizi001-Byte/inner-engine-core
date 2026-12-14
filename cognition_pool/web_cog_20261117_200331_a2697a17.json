@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-17T20:03:31.801135",
+  "title": "GitHub Trending概览（15项目，11个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-17T20:03:30.561421\n- 提取项目数: 15\n- AI相关项目: 11\n- 技术趋势关键词: go(6), typescript(5), python(4), docker(1)\n\n热门项目TOP10：\n1. elementalsouls/Claude-BugHunter [Python]: A Claude Code skill bundle for bug hunting and external red-team work - 82 skill\n2. mvanhorn/last30days-skill [Python]: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark\n3. alibaba/open-code-review [Go]: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c\n4. Tencent/LoopForge [Go]: Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an\n5. dream-num/univer [TypeScript]: Build your own AI office with Univer Office SDK. Bring editing, calculation, col\n6. getarcaneapp/arcane [Go]: Modern Docker Management, Designed for Everyone\n7. google-labs-code/stitch-skills [TypeScript]: A library of Agent Skills designed to work with the Stitch MCP server. Each skil\n8. cursor/plugins [TypeScript]: Cursor plugin specification and official plugins\n9. obra/superpowers [Shell]: An agentic skills framework & software development methodology that works.\n10. ag-ui-protocol/ag-ui [TypeScript]: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applicati\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 15,
+  "ai_project_count": 11
+}

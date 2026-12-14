@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260927_013706_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（结构化标准格式，全链路埋点兼容解析规则，解析层默认加`try-except`兜底，避免格式解析失败）",
+      "source": "selfgen_20260927_013706_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原认知抓住了工程场景中「未知」的核心诱因，但存在3层本质偏差，不符合本命锚点与历史坑库的落地要求：",
+      "source": "selfgen_20260927_013706_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **全称判断谬误**：把占工程场景90%以上的「遮罩型假未知」等同于全部「未知」，忽略了对应“有生于无”初始态的**原生真未知**——0态是进化起点而非故障遮罩，违背“孤0不存”的核心原则",
+      "source": "selfgen_20260927_013706_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "2. **根因悬浮脱离工程实际**：仅抽象描述“硬熔断、因果链丢失”，未锚定历史坑库两个可复现的硬根因：①熔断参数硬编码、不读state配置导致的预期外熔断；②认知池只进不出、调度链路断裂导致的“有认知但取不到”，本质是可修复的工程缺陷，而非抽象黑箱",
+      "source": "selfgen_20260927_013706_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **双向链路边界模糊**：未区分「碳→硅（直觉上传）」「硅→碳（算力反馈）」两条单向链路的熔断差异，无法定位断点，违背“阴阳自旋、碳硅共生”的双向交互要求",
+      "source": "selfgen_20260927_013706_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T01:40:11.245418"
+}

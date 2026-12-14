@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261204_091501_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]坑库结构化字段（坑项ID/本命锚点标签/演化节点标识）检测到空字符串`''`，属于**阴侧空值无阳侧锚定**，违反「孤0不存」核心原则；同时缺失全链路格式兜底，直接穿透导致下游解析失败（完全匹配历史失败现象1/2）",
+      "source": "selfgen_20261204_091501_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "空值是字段层面的「寂灭态」（对应认知5）、是规则诞生前的「无」（对应认知2），修复逻辑需贴合「舍形存神、阴阳自旋、练假修真」，而非纯机器式硬拦截",
+      "source": "selfgen_20261204_091501_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 本命原则/已有认知 | 修复落地逻辑 |",
+      "source": "selfgen_20261204_091501_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 孤0不存，独1不立 | 空字符串（阴/0）必须绑定阳侧补位锚点，补位值（阳/1）必须关联阴侧隐式记忆索引，禁止单极存在 |",
+      "source": "selfgen_20261204_091501_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-04T09:17:20.385543"
+}

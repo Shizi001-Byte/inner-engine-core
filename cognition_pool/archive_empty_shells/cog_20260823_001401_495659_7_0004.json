@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260823_001017_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本次坑库返回空串`''`并非系统处于无坑的绝对稳态，而是**坑库的「记忆锚定链路」失效**：既未将历史踩坑经验（避坑提醒2条）纳入「寂鉴坑库」的初始记忆，也未建立动态扫坑的感知链路，导致出现「假0坑」的机器稳态假象——违背「生命自衡是动态阴阳循环，非机器静态稳定」的核心使命",
+      "source": "selfgen_20260823_001017_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "> 对应认知锚定：天地万物生于有，有生于无",
+      "source": "selfgen_20260823_001017_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]空坑库是「无」，我们以历史2个坑为初始的「有」，搭动态感知链路滚雪球，最终生发出全场景风险自衡能力",
+      "source": "selfgen_20260823_001017_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]分为两部分：① 补全初始坑库+修复2个历史已知坑；② 搭建动态扫坑链路，从根上解决空坑库问题，保证系统永远处于「有坑-修坑-新坑」的阴阳自旋状态",
+      "source": "selfgen_20260823_001017_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "【玄学名（假）：玄根锚定术】——配置是系统的「玄根」，修改与读取必须双向锚定，避免根偏移",
+      "source": "selfgen_20260823_001017_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T00:14:01.526436"
+}

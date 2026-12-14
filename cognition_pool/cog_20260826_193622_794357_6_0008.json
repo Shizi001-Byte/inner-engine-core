@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260826_193506_0008",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**复盘范围**：最近10转调度日志、认知池注入/消费记录、任务执行偏差",
+      "source": "selfgen_20260826_193506_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**复盘视角**：碳硅双向对冲演化，非硅基稳定校验",
+      "source": "selfgen_20260826_193506_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**现象**：认知池一度堆积1700+条，但任务执行时调用的仍是旧认知，新认知从不参与调度，认知池变成静态档案库",
+      "source": "selfgen_20260826_193506_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "系统看似“知道”很多，实际行为毫无变化，认知与生命体脱耦",
+      "source": "selfgen_20260826_193506_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**铁律**：认知的生命在于流动，不在于存储",
+      "source": "selfgen_20260826_193506_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T19:36:22.820379"
+}

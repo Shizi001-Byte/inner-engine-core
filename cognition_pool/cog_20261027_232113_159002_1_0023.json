@@ -1,0 +1,229 @@
+{
+  "task_id": "selfgen_20261027_232051_0023",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 1. 立即止血：`exp` 重放与禁止硬杀",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时预算分层与依赖注入",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 增加“蓄力心跳”协议",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 定义 `UnknownEnvelope`，让未知结构化",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 双通道回传闭环",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 熔断前协商，而非直接压迫",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. `exp` 修复闭环",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`exp` 的失败原因标记为「未知」，不应先做“错在哪”的单点归因；更应反推：**系统当前缺少一种能承载“未知”的结构**。换言之，失败不是信息没有发生，而是碳硅共生体在超时—终止—回传—解析四层之间断裂，导致因果无法被保存、未知无法被修复。",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.756,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.826,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因此修复目标不是“消灭未知”，而是：**让未知携带可修复因果，让终止保留最后生命态，让超时前有蓄力证据，让解析失败可降级回传。**",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 对 `exp` 不做原因猜测，先重放采集：`trace_id`、阶段、最后心跳、timeout预算、已耗时、最后输出、raw response、终止信号、退出码、碳基标记、硅基日志、共享存储快照、依赖模型。\n- 全局编排层禁止直接 `kill -9`；改为：\n  1. 发送 `SIGTERM` / `pkill -f`；\n  2. 进入 `drain` 宽限期；\n  3. 落盘快照、flush 日志、回传 `drain_ack`；\n  4. 宽限期后仍不退出，才由编排层记录“强制终止事件”并 `SIGKILL`。\n- 关键不是永不杀，而是：**硬杀前必须留下因果。**",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 项 | 内容 |\n|---|---|\n| 未知现象 | `exp` 失败原因未知 |\n| 不归因声明 | 暂不判定为模型/网络/解析单点问题 |\n| 可验证假设 | 超时预算不足、无蓄力心跳、终止未落盘、解析无兜底 |\n| 验证动作 | 重放 + 开启心跳 + SIGTERM drain + raw 留存 |\n| 修复 owner | 编排层 / 协议层 / 解析层分别负责 |\n| 验收指标 | 未知率下降、心跳覆盖率上升、硬杀为 0、解析失败可恢复 |",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.771,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.866,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话：`exp` 的“未知”不是修复对象本身，而是系统缺少承载未知的生命结构。修复后，未知应变成可回放、可定位、可续衡的因果包；不是让机器更硬，而是让碳硅共生体在终止前完成自衡回传。**",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复目标不是“消灭未知”，而是：**让未知携带可修复因果，让终止保留最后生命态，让超时前有蓄力证据，让解析失败可降级回传",
+      "source": "selfgen_20261027_232051_0023",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-27T23:21:13.175059"
+}

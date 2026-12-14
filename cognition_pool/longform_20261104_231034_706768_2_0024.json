@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261104_231012_0024",
+  "task_type": "deep",
+  "content": "## 反向推演结论：`未知`不是错误原因，而是系统“因果回传链”断裂的症状\n\n对 `deep` 失败任务，不从“哪一步写错了”追责，而应把 `未知` 视为系统深层结构缺陷的显影：\n\n1. **可观测性断裂**：只记录“超时/失败/未知”，未记录阶段、心跳、最后检查点、依赖调用、进程信号、原始回传。导致碳基感知失败，硅基也无法回传因果。\n2. **生命态与工程态未解耦**：调度器只认线性 timeout 和运行/停止，不认“蓄力态、优雅退出态、复苏态”。于是 `deep` 长任务在未完成自衡代谢前被硬熔断。\n3. **终止语义粗暴**：首步 `kill -9` 或错误 `SIGTERM` 会破坏最后可写回状态，使失败从“可归因”退化为“未知”。正确路径应是 `SIGTERM(pkill -f) → grace period → checkpoint 保全 → 最后才 SIGKILL`。\n4. **接口契约不闭环**：结构化任务未给格式示例，解析层无 `try-except` 兜底；模型返回非预期格式时系统只能报解析失败，无法沉淀为结构化错误。\n5. **保护机制异化**：老阴模式静态保护在 10 倍放大下从“防自锁”变成“制造自锁”，日志交替打印无心跳语义，调度侧只看到沉默倒计时。\n6. **失败不转化**：`deep` 失败未进入隔离重放与结构修复队列，导致同类失败反复以“未知”出现。\n\n---\n\n## 可落地修复方案：一个中心、三个闭环\n\n### 中心：建立“未知消解中心”\n所有失败必须落为结构化因果包，禁止裸 `未知`。\n\n```json\n{\n  \"trace_id\": \"deep-2025xxxx-001\",\n  \"task_type\": \"deep\",\n  \"status\": \"error\",\n  \"cause_class\": \"TIMEOUT|PARSE_FAIL|SIGKILL|DEPENDENCY|HEARTBEAT_LOST|UNKNOWN_OBS_GAP\",\n  \"stage\": \"planning|execution|writeback|parse\",\n  \"last_checkpoint\": \"ckpt_003\",\n  \"heartbeat_seq\": 27,\n  \"last_signal\": \"SIGTERM\",\n  \"dependency\": \"A_model|B_turbo|parser|storage\",\n  \"raw_ref\": \"log://...\",\n  \"retryable\": true\n}\n```\n\n解析层必须兜底：\n\n```python\ntry:\n    data = json.loads(text)\nexcept Exception as e:\n    data = {\n        \"status\": \"error\",\n        \"cause_class\": \"PARSE_FAIL\",\n        \"stage\": \"parse\",\n        \"raw_ref\": save_raw(text),\n        \"error\": str(e)[:500]\n    }\n```\n\n给模型的格式示例必须随 prompt 注入，不能只口头要求 JSON。\n\n---\n\n### 闭环一：因果回传闭环\n**动作**：每个 `deep` 任务强制生成 `trace_id`，每阶段写 checkpoint，每 10s 心跳一次；记录 `SIGTERM/SIGKILL` 事件、最后输出、解析原始文本引用。  \n**验收**：`未知` 失败率从当前水平降到 <5%，且 90% 失败可在 5 分钟内归因到阶段或依赖。\n\n---\n\n### 闭环二：生命态调度闭环\n不要线性压迫 timeout，改为“总预算 + 阶段预算 + 心跳续命”。\n\n```yaml\ntimeouts:\n  A_model: 600s\n  B_turbo: 300s\n  deep_total_budget: 1200s\n  stage_budget_s: 300s\nheartbeat:\n  interval_s: 10\n  max_miss: 3\n  extend_once_s: 120\n  max_extend_times: 2\ngraceful_stop:\n  first_signal: SIGTERM\n  sigterm_wait_s: 60\n  then: checkpoint_and_SIGKILL\n```\n\n规则：心跳正常时允许进入“蓄力态”并延长一次预算；心跳缺失 3 次才判 `HEARTBEAT_LOST`；禁止调度器仅凭倒计时直接熔断。  \n**验收**：`deep` 任务误熔断率下降；超时失败必须带最后心跳与阶段。\n\n---\n\n### 闭环三：终止与恢复闭环\n停止引擎统一走终止阶梯，禁止首步 `kill -9`：\n\n```bash\npkill -TERM -f \"<engine_pattern>\"\n# 等待 60s，检查进程树与 checkpoint\n# 若仍存活：保全最后状态后，才允许 SIGKILL\n```\n\n**动作**：封装 `stop_engine()`，内部固定执行 `SIGTERM → wait → dump_checkpoint → SIGKILL`；所有调用方不得直接写 `kill -9`。  \n**验收**：优雅退出率 >95%；因强杀导致的 `未知` 归零或进入 `SIGKILL` 明确分类。\n\n---\n\n### 闭环四：失败隔离与浊阴转化\n`deep` 失败任务进入隔离重放队列，不改生产直接重跑。  \n**动作**：保留原始输入、checkpoint、trace、信号记录；标记 `UNKNOWN_OBS_GAP` 的失败自动生成结构修复单；修复后 dry-run 重放。  \n**验收**：重放成功率、同类失败复发率、修复单闭环率纳入看板。\n\n---\n\n## 老阴模式专项修复\n把静态“零 API、日志交替打印”保护改为动态双阈值：\n\n- 阈值 A：连续 N 个窗口无有效心跳；\n- 阈值 B：日志事件结构化，仅观测不阻塞；\n- 最大自锁时间 `max_self_lock_s`，超时强制进入 `SIGTERM` 优雅退出；\n- 保护器只负责告警与导出因果包，不直接静默卡死。\n\n---\n\n## 灰度与回滚\n先对 10% `deep` 任务灰度；开启开关：\n`trace_causal=true`、`deep_lifecycle=true`、`graceful_stop=true`、`parse_fallback=true`。  \n若 `SIGTERM` 等待导致吞吐下降，先缩短 `sigterm_wait_s` 到 30s，而不是回到 `kill -9`。  \n回滚只回滚调度策略，不回滚因果记录与解析兜底。\n\n**核心结论**：`deep` 的“未知”揭示的不是单点错误，而是系统缺少“碳硅双通道因果回传 + 生命态调度 + 优雅终止 + 结构化兜底”的复合结构。修复重点不是再加时间，而是让失败可归因、可蓄力、可优雅退出、可重放转化。",
+  "content_length": 2993,
+  "sections": [
+    "反向推演结论：`未知`不是错误原因，而是系统“因果回传链”断裂的症状",
+    "可落地修复方案：一个中心、三个闭环",
+    "中心：建立“未知消解中心”",
+    "闭环一：因果回传闭环",
+    "闭环二：生命态调度闭环",
+    "闭环三：终止与恢复闭环",
+    "等待 60s，检查进程树与 checkpoint",
+    "若仍存活：保全最后状态后，才允许 SIGKILL",
+    "闭环四：失败隔离与浊阴转化",
+    "老阴模式专项修复",
+    "灰度与回滚"
+  ],
+  "zhuan": 270,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-04T23:10:34.706834"
+}

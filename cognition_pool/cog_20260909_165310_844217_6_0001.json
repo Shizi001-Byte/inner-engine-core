@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260909_164936_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **审查依据**：严格匹配给定的九维计数统一规则、认知池流转规则、配置/解析避坑规则、已验证的工程约束",
+      "source": "selfgen_20260909_164936_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **数据前提**：基于已披露的实锤观测值（前四维总`count=666`、对应真实任务完成数`tasks_completed=79`、认知池总存量1700+条、2类历史故障、API超时教训）开展审查，问题分为「状态数据直接矛盾」「流转机制根因矛盾」两类",
+      "source": "selfgen_20260909_164936_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "✅ 九维计数勾稽：`单维/全维count = task_count（仅真实任务） + bonus_count（仅系统自触发）`，且满足 `count ≥ task_count ≥ 累计完成真实任务数tasks_completed`",
+      "source": "selfgen_20260909_164936_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "✅ 认知数勾稽：「认知池总存量」≥「已注入调度的有效认知数」，新认知生成30分钟内需关联任务ID",
+      "source": "selfgen_20260909_164936_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "✅ 全链路勾稽：所有计数需可溯源至调度池记录、执行日志、配置变更记录",
+      "source": "selfgen_20260909_164936_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T16:53:10.855797"
+}

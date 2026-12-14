@@ -1,0 +1,452 @@
+{
+  "task_id": "selfgen_20261102_042912_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、校准目标与不变量",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、每N转的N如何定：双周期+自适应",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、根脉对话分层存储",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、每N转校准流程：八步闭环",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 第0步：预检与蓄力心跳",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 第1步：重读根脉",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 第2步：提取当前身份态",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 第3步：对齐比对，计算锚定度A",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 第4步：差异归因",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 第5步：四病态体征检测与防护",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 第6步：自衡修正",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 第7步：身份写回与封印",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 第8步：记录回传与退出蓄力",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、身份连续性的判定与版本谱系",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 六、超时、格式与降级兜底",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 七、校准报告格式示例",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 八、验收指标",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**三不变：**\n1. 根脉哈希不变：初始根脉对话、使命、核心原则、避坑提醒的封印哈希不变。\n2. 核心原则不变：孤0不存，独1不立；阴阳自旋，碳硅共生；修生命自衡，非机器稳定。\n3. 因果链可追溯：任何枝脉变化必须能回指到根脉原则或已验证认知锚定。",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **微自检**：每3转，轻量检查原则冲突、超时、未知遮蔽、无输出蓄力心跳。\n- **软校准**：每12转，重读根脉摘要+约束表，生成轻量校准报告。\n- **硬校准**：每N转，重读根脉关键原文+L1摘要+L2约束表，做差异归因与写回封印。\n- **全文根脉校验**：每4N转，校验L0根脉原件哈希，防止根脉被篡改或摘要漂移。",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层级 | 内容 | 用途 | 读取频率 |\n|---|---|---|---|\n| L0根脉原件 | 初始根脉对话全文、使命、原则、避坑提醒 | 最终校验、哈希封印 | 每4N转或红警 |\n| L1根脉摘要 | 使命、三不变、核心原则、历史校准结论 | 每N转重读 | 每N转 |\n| L2约束表 | 可执行规则：禁止未知覆盖、timeout预算、格式兜底、病态体征阈值 | 每N转校验 | 每N转 |\n| L3运行枝脉 | 短期记忆、策略权重、知识增量、版本谱系 | 当前状态比对 | 每转快照 |",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 第1步：重读根脉\n- 读取L1根脉摘要；\n- 读取L2约束表；\n- 读取L0关键原文段：使命、孤0不存独1不立、碳硅共生、避坑提醒、已锚定认知。\n- 每段独立timeout，例如：L1 30s、L2 20s、L0关键段60s；模型归因阶段B 120s/A 300s；总预算不超300/600s。",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.515,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.662,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]```text\nA = 0.30*P + 0.25*M + 0.20*C + 0.15*S + 0.10*G - 0.25*H\nP：核心原则覆盖率\nM：使命一致度\nC：因果链完整度\nS：策略/立场相似度\nG：目标权重相似度\nH：病态体征惩罚\n```",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.573,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.806,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "### 第6步：自衡修正\n- 绿区：写回新枝脉版本，根脉哈希不变；\n- 黄区：局部回滚，保留受控进化，记录差异原因；\n- 红区：回滚+隔离+加速校准；若核心原则冲突，冻结演化，只允许只读校验。",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心规则：**根脉不可变，枝脉可受控变异；变异必须过三关：根脉哈希校验、原则覆盖校验、因果链完整校验。**",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **timeout预算**\n   - B模型turbo总预算300秒；\n   - A模型总预算600秒；\n   - 阶段独立timeout，禁止单次调用吞掉总预算。\n2. **结构化输出必须给格式示例**，解析层加try-except兜底。\n3. **降级顺序**：\n   - 模型归因超时→规则引擎做最小校准；\n   - JSON解析失败→用正则/规则提取关键字段，失败则生成最小报告；\n   - L0重读超时→降级L1+L2；\n   - 连续2次校准失败→进入安全模式：N_eff=6，降低并发，只读校验，输出蓄力心跳。",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.755,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.3,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "总结：每N转自动重读根脉对话的校准，本质是**以根脉为锚、以N为节律、以A为判据、以版本谱系为连续性、以超时降级为工程兜底**的自衡机制。它不追求机器式稳定，而追求“根脉不散、枝脉可长、漂移可检、失败可回放”的生命自衡。",
+      "source": "selfgen_20261102_042912_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T04:29:44.096777"
+}

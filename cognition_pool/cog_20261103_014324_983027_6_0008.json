@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261103_014256_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知 **基本成立，但需要拆成三个可证伪子命题分别验证**：",
+      "source": "selfgen_20261103_014256_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **H1 资源挤占**：统一超时/重试/降级下，P2 非关键慢调用会占用连接池、线程池、重试预算，拖垮 P0 主闭环",
+      "source": "selfgen_20261103_014256_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **H2 配置掩盖**：统一策略的重试/降级会把配置未生效的行为差异“吸收”掉，导致 `state` 写了但执行层没用也看不出来",
+      "source": "selfgen_20261103_014256_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "尤其对应坑库里的“熔断冷却配置不生效”",
+      "source": "selfgen_20261103_014256_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **H3 认知池只进不出**：没有淘汰/归档/容量门禁时，认知池持续增长，检索延迟和 stale 认知比例上升，且被统一降级掩盖",
+      "source": "selfgen_20261103_014256_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T01:43:24.995936"
+}

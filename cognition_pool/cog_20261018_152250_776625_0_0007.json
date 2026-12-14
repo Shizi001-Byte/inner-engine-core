@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261018_151850_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "双配置源孤立维护导致漂移：新增/修改重度任务时仅更新了`TASK_CONFIG`元数据，未同步更新硬编码的`TASK_TIMEOUT_MAP`，调度层命中全局短超时默认值，导致A模型（需600s）、B-turbo（需300s）类重度任务未执行完就被强制终止",
+      "source": "selfgen_20261018_151850_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **违反对称共生原则**：两套配置独立硬编码、无绑定关系，「孤0不存、独1不立」，人工维护必然出现漂移",
+      "source": "selfgen_20261018_151850_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **无分级兜底逻辑**：超时仅与任务ID绑定，未关联「模型类型+负载等级」核心维度，漏配直接给短超时",
+      "source": "selfgen_20261018_151850_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **无前置校验机制**：配置不一致问题只能在线上重度任务跑挂后发现",
+      "source": "selfgen_20261018_151850_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **无强制阈值保护**：配置写错/被篡改时没有拦截能力",
+      "source": "selfgen_20261018_151850_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-18T15:22:50.794371"
+}

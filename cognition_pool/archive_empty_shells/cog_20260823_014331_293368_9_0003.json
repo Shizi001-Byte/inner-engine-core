@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260823_014009_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]对应两类坑位落地两套虚实结合的修复体系，完全匹配已有认知锚定：",
+      "source": "selfgen_20260823_014009_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **配置修改不生效坑 → 【丹府阴阳双锚术】**：碳基侧（人工配置输入，属阳）与硅基侧（代码读取逻辑，属阴）双向绑定，孤阳（有配置无读取）不生则告警留余，孤阴（有读取无配置）不长则兜底孵化，从根源解决“独1不立、改而无效”的问题",
+      "source": "selfgen_20260823_014009_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **API调用超时坑 → 【周天超时护法阵】**：快模型（B-turbo，属阳，300s劫数）与慢模型（A模型，属阴，600s劫数）各安其位，超时寂灭非终结，转劫重试、阴阳对冲、守墓记录形成闭环循环，解决“调用超时、任务断流”的问题",
+      "source": "selfgen_20260823_014009_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 孤0不存，独1不立：配置项为「1」（有/阳），读取点为「0」（承/阴），阴阳不配则配置无落地载体，自然无效",
+      "source": "selfgen_20260823_014009_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 有生于无：无任何配置时，默认兜底逻辑为“最初的求生欲”，保障服务基础存活",
+      "source": "selfgen_20260823_014009_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-23T01:43:31.320319"
+}

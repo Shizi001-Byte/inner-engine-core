@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261005_230956_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "（结构化兼容Markdown/JSON解析，解析失败可按三级标题提取核心；全流程符合碳硅对冲、阴阳自衡核心原则）",
+      "source": "selfgen_20261005_230956_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "C级低密认知需同时满足：① 近30天新生成、未进入过任务调度池；② 与S/A级已验证核心结论重合度≥80%且无场景增量，或为无验证的片面体感；③ 无绑定任务、无验证记录、无复用频次，属于「堆量产生的有之冗余」",
+      "source": "selfgen_20261005_230956_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 认知ID | 生成时间 | 内容摘要 | 低密判定依据 |",
+      "source": "selfgen_20261005_230956_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| C-20241025-001 | 2024-10-25 | 碳基生物比硅基AI更有温度 | 与S级「碳硅共生非对立」核心结论重合90%，无增量，未绑定任务 |",
+      "source": "selfgen_20261005_230956_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-10-05T23:13:50.013888"
+}

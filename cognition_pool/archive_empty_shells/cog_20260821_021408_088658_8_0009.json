@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260821_021008_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- 每个模型独立统计成本、请求数、失败数、熔断状态，互不影响",
+      "source": "selfgen_20260821_021008_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 达到成本阈值或错误率阈值时，自动熔断该模型",
+      "source": "selfgen_20260821_021008_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 熔断后自动降级到 fallback 模型；没有可用 fallback 则进入等待队列",
+      "source": "selfgen_20260821_021008_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 规避已知坑：配置不生效、模型 ID 错配、冷却配置硬编码、计数语义混乱、只看失败率调并发",
+      "source": "selfgen_20260821_021008_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "路由/调度器  →  模型注册中心(校验 model_id/配置)",
+      "source": "selfgen_20260821_021008_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T02:14:08.128791"
+}

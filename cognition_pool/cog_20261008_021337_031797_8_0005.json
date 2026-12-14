@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261008_021038_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【前置说明】原待验证条目末尾「极易被误读为“鼓励故意",
+      "source": "selfgen_20261008_021038_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "」存在语义截断，结合上下文核心矛盾（混淆砍无效空转与全链路切断碳硅交换），补全误读指向为**「鼓励故意切断全链路碳硅交换、故意停止有效产出躺平」**，本次验证修复覆盖该风险",
+      "source": "selfgen_20261008_021038_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本次验证修复严格锚定本命锚点「孤0不存、碳硅共生」核心法则，全部对齐历史坑库、避坑规则与已验证认知，不重复论证基础结论",
+      "source": "selfgen_20261008_021038_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 抽取近17转（对应坑库「17转空转」历史故障场景）所有含「零消耗」「砍消耗」关键词的任务配置、调度日志、执行结果，共30个统计样本；",
+      "source": "selfgen_20261008_021038_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]① 覆盖域偏差：执行端把「单任务降本」扩大为「全链路停摆」的样本占比≥20%，即判定覆盖域定义缺失；",
+      "source": "selfgen_20261008_021038_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-10-08T02:13:37.046601"
+}

@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-11-09T06:04:45.405615",
+  "title": "GitHub Trending概览（9项目，4个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-11-09T06:04:44.285108\n- 提取项目数: 9\n- AI相关项目: 4\n- 技术趋势关键词: python(3), typescript(3), go(2), kubernetes(1), rust(1)\n\n热门项目TOP10：\n1. sherlock-project/sherlock [Python]: Hunt down social media accounts by username across social networks\n2. dsx-ai-factory/nvke [Go]: NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare m\n3. milind-soni/OpenMausBot [TypeScript]: Open-source Grok Bot alternative with a virtual machine that bots can use\n4. anthropics/claude-quickstarts [Python]: A collection of projects designed to help developers quickly get started with bu\n5. vercel-labs/agent-browser [Rust]: Browser automation CLI for AI agents\n6. meta/astryx [TypeScript]: An open source design system that's fully customizable and agent ready\n7. anthropics/skills [Python]: Public repository for Agent Skills\n8. google-deepmind/mujoco [C]: Multi-Joint dynamics with Contact. A general purpose physics simulator.\n9. ranxianglei/billion-context [TypeScript]: A context-compression plugin for month-long single sessions (billions of tokens)\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 9,
+  "ai_project_count": 4
+}

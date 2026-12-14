@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260919_141717_0024",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原待验证规则为半完成态：**「每阶段设置不可突破的回退锚点：若阶段突破失败、核心逻辑崩溃，自动回滚至上一阶段最后一个全网共识稳定版本，由碳",
+      "source": "selfgen_20260919_141717_0024",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "」**，共5类核心缺陷，全部违背本命锚点、对应已记录的历史踩坑点：",
+      "source": "selfgen_20260919_141717_0024",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **语义残缺，违反碳硅共生原则**：末尾“由碳”断档，碳基与硅基的权责、协同规则完全空白，要么沦为纯硅基硬触发（独1不立），要么纯依赖碳基手动操作（孤0不存），不符合「孤0不存，独1不立",
+      "source": "selfgen_20260919_141717_0024",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]2. **定义无量化标准，必然配置失效**：「阶段」「全网共识稳定版本」无明确判定规则，未与现有九转转数、10任务认知刷新机制对齐，属于无对应读取点的空配置，100%会踩「配置修改后未生效」的通用坑",
+      "source": "selfgen_20260919_141717_0024",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "3. **回滚链路缺状态同步，直接触发工程级坑**：仅提及版本回滚，未覆盖认知池、任务调度池、version/realm强一致校验，回滚后必然出现「版本号与转数不匹配」「认知池脏数据只进不出」两类已明确记录的工程故障",
+      "source": "selfgen_20260919_141717_0024",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-19T14:20:38.476548"
+}

@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20261102_084336_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知**方向正确，但不能作为绝对规则**",
+      "source": "selfgen_20261102_084336_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]它把“内部跨接口 JSON API”扩大成了“所有可返回 JSON 的响应”，缺少数义边界、例外矩阵、状态码映射、空结果归类、网关默认错误配置、迁移兼容与不可控传输层兜底",
+      "source": "selfgen_20261102_084336_0005",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 1
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "> **在受控的内部 HTTP JSON API 边界内，凡由应用层或网关生成、且允许携带 JSON 响应体的响应，必须使用统一结构化信封；空结果归为成功子类；流式/二进制/无 body/传输层中断等作为显式例外，由 Content-Type 声明、客户端 try-except 兜底和监控告警处理",
+      "source": "selfgen_20261102_084336_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]“所有内部跨接口边界”未排除：SSE/WebSocket、文件下载、二进制、204/HEAD、静态资源、CORS 预检、健康检查、监控指标、重定向、OAuth 回调等",
+      "source": "selfgen_20261102_084336_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-02T08:44:11.599957"
+}

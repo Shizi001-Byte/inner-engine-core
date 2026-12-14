@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261114_051616_0004",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "> **数据边界声明**：当前上下文未提供最近10转原始日志与认知条目明细，以下报告不伪造调用统计，基于已有认知锚定、历史坑库与避坑提醒形成“可复用质检结论+待验证假设”",
+      "source": "selfgen_20261114_051616_0004",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "日志到位后按文末最小字段回填校准即可",
+      "source": "selfgen_20261114_051616_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **质检口径**：不以“机器稳定/产出数量”为唯一标准，而以“认知是否进入调度闭环、是否可追踪、是否完成加与减的自衡”为核心",
+      "source": "selfgen_20261114_051616_0004",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 铁律 | 规则内容 | 触发条件 | 执行动作 | 验证指标 |",
+      "source": "selfgen_20261114_051616_0004",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-14T05:16:46.982163"
+}

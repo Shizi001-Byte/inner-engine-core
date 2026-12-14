@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260928_002914_0020",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知属于**阳（碳基灵活/1）**侧的握手规则：碳基直觉决策通过动态配置通道直接触达硅基执行层，无需代码变更即可调整探测边界，核心解决「碳基直觉与硅基算力无物理握手协议」的失联缺陷",
+      "source": "selfgen_20260928_002914_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]原生认知仅强调阳的生发属性，缺失阴（硅基稳定/0）的对冲设计，违背「孤0不存、独1不立」核心原则，落地必然触发历史踩坑，原生缺陷共3项：",
+      "source": "selfgen_20260928_002914_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]1. **边界模糊缺陷**：未明确「所有路径/探测范围」的具体覆盖域，存在硬编码漏配路径，必然重蹈「熔断配置不生效」的坑",
+      "source": "selfgen_20260928_002914_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **无兜底缺陷**：仅要求动态灵活，未配置非法/异常场景的回退逻辑，配置错误会直接中断系统，违背「修生命自衡，非机器稳定」的使命",
+      "source": "selfgen_20260928_002914_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **联动缺失缺陷**：未绑定模型路由、认知注入的约束规则，调整探测范围时会触发「模型错配超时」「认知池只进不出」的历史坑",
+      "source": "selfgen_20260928_002914_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T00:34:15.747602"
+}

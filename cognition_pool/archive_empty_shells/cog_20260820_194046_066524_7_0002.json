@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260820_193857_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]必须存在一个比状态机更底层的、在所有失效场景下都能存活的\"种子\"",
+      "source": "selfgen_20260820_193857_0002",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "不受 300/600 秒超时问题约束",
+      "source": "selfgen_20260820_193857_0002",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "即使进程在\"警报触发后、变异生成前\"被杀，重启后警报不丢失，变异生成会重新执行",
+      "source": "selfgen_20260820_193857_0002",
+      "type": "deep",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T19:40:46.096261"
+}

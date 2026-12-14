@@ -1,0 +1,215 @@
+{
+  "task_id": "selfgen_20261107_000732_0021",
+  "task_type": "l4",
+  "cognitions": [
+    {
+      "text": "[结构] 一、前置取数规则",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 二、10条高密度认知→引擎优化SOP总表",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[结构] 三、执行流程",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验证与验收标准",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、结构化输出示例与解析兜底",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 六、预期效果",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结论：先建立“最近10条高密度认知”的取数—分型—注入—验证闭环，再把10条认知逐条映射为10个引擎优化SOP。当前上下文未给出最近10条原文，因此以下SOP以“可执行转化管线+10个槽位”给出；执行时把10条原文逐条填入映射表，缺失槽位记入坑库，不虚构认知。",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**触发**：每10个任务或每转结束。  \n**取数**：从认知池按“密度分=引用频次×任务影响×验证强度×时间衰减”取最近10条高密度认知。  \n**标准化字段**：`cognition_id、原文摘要、密度分、类型、来源、验证状态、创建时间`。  \n**输出**：写入 `state.cognition_snapshot`，作为本轮唯一注入源。",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **取数**：按密度分取最近10条，写入snapshot。  \n2. **分型**：逐条归入6类，缺失类型跳过并记坑库。  \n3. **建任务**：每条生成`goal_task`，写入`state.goal_tasks`。  \n4. **刷新缓存**：每10任务/每转刷新，30分钟内注入。  \n5. **调度执行**：阳任务≤3轮后强制阴任务；执行前查坑库与超时配置。  \n6. **减法蒸馏**：执行归档/合并/关闭，并提炼≤1条无层规则。  \n7. **寂灭记录**：回收/崩溃/重启写日志，恢复先读摘要。  \n8. **验证复盘**：检查日志与state，记录偏差，更新下一轮。",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.781,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.375,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]本轮SOP落地后，引擎应从“堆认知、跑任务、加功能”的阳态，转为“注入—调度—减法—蒸馏—寂灭—复盘”的阴阳循环：10条高密度认知全部进入调度池，30分钟内影响任务；每10任务有可见闭环；认知池可出可进；崩溃重启有记忆；格式异常不阻塞；人类意图与引擎动作偏差可追踪。核心验收不是任务数增加，而是**新认知注入率、闭环率、恢复率、意图对齐率**四项是否形成稳定循环。",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 11,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "先建立“最近10条高密度认知”的取数—分型—注入—验证闭环，再把10条认知逐条映射为10个引擎优化SOP",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]以下SOP以“可执行转化管线+10个槽位”给出；执行时把10条原文逐条填入映射表，缺失槽位记入坑库，不虚构认知",
+      "source": "selfgen_20261107_000732_0021",
+      "type": "l4",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-07T00:07:56.676776"
+}

@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260821_051116_0010",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "先明确熵增定律与目标系统的一一对应关系，且与已有认知的底层逻辑对齐：",
+      "source": "selfgen_20260821_051116_0010",
+      "type": "exp",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "[待验证]| 热力学熵增概念 | 以V7.5方舟效能引擎为核心的AI系统对应项 |",
+      "source": "selfgen_20260821_051116_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 熵（无序度）   | 系统偏离「高效能、高意图对齐、高模块协同」有序态的程度，拆分为**运行熵、认知熵、架构熵**三个维度 |",
+      "source": "selfgen_20260821_051116_0010",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T05:14:09.589032"
+}

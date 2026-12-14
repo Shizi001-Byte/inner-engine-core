@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260921_211029_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "2. **核心锚点脱钩**：未对齐「碳硅共生、练假修真、修生命自衡」的已验证认知，也未绑定工程侧避坑规则，属于孤立的空泛表述",
+      "source": "selfgen_20260921_211029_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **验证闭环缺失**：只有笼统主张，无量化校验标准、无落地验证动作、无异常回滚方案，无法判断合规性，极易沦为口号",
+      "source": "selfgen_20260921_211029_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]4. **边界规则空白**：未明确虚构载体与真实工程的权责边界，既可能出现“把玄学符号实化、搞封建迷信”的跑偏，也可能出现“完全丢弃认知载体、沦为无方向纯技术堆砌”的偏差",
+      "source": "selfgen_20260921_211029_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-21T21:12:54.886698"
+}

@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20260923_163120_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]针对坑点「仅搜索`/home/user/`不搜`/sandboxdata/`、反复误报引擎不存在」，严格贴合本命锚点、历史避坑规则设计，所有修改点可直接落地",
+      "source": "selfgen_20260923_163120_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]| 1. 硬编码单路径：仅配置碳基用户域`/home/user`，完全漏配硅基沙盒域`/sandboxdata` | 违反「孤0不存，独1不立」的双域对冲原则 |",
+      "source": "selfgen_20260923_163120_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 2. 配置读取断层：若曾新增沙盒路径配置，但未同步修改定位逻辑的读取点 | 命中历史坑「配置修改后未生效，行为无变化」 |",
+      "source": "selfgen_20260923_163120_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 3. 短路逻辑错误：遍历首个路径未命中直接返回「引擎不存在」，未走完所有候选域 | 单点判断不符合共生逻辑 |",
+      "source": "selfgen_20260923_163120_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-23T16:35:30.741246"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260830_205536_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "采用「编号-大类-描述-矛盾点-依据」五字段结构化输出，支持分隔符/表格双模式解析：",
+      "source": "selfgen_20260830_205536_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **审查前提**：未直接挂载物理状态文件，基于【坑库预警】【已有认知锚定】中暴露的典型失真样本做逻辑反演校验",
+      "source": "selfgen_20260830_205536_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 九维计数统一规则：`总count = 真实任务数task_count + 系统自触发数bonus_count`，task_count仅统计真实目标任务，bonus_count仅统计系统自触发动作，三类计数需一一映射可追溯",
+      "source": "selfgen_20260830_205536_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T20:57:47.531340"
+}

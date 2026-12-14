@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261104_025213_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> **碳基直觉与硅基算力之间必须存在可执行、可审计、可阻断的“物理握手协议”：碳基保留意图定义与终裁确认，硅基承担草稿、验证、推演与回执；0.5B草稿模型只能在 `DRAFT` 域活动，不能获得最终裁决权",
+      "source": "selfgen_20261104_025213_0013",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前缺陷不是理念不足，而是**协议未物化 + 权责未分层 + 异常路径可旁路**",
+      "source": "selfgen_20261104_025213_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 只有“握手”口号，无 IDL、状态机、签名、回执 | 退化成静态口号 |",
+      "source": "selfgen_20261104_025213_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| API 超时后静默 fallback 到低权模型/缓存 | 越权事故 |",
+      "source": "selfgen_20261104_025213_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T02:52:37.485131"
+}

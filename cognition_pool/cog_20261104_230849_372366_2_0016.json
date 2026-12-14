@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261104_230822_0016",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该“关键工程”认知方向成立，但当前表述仍是**组件名词清单**，不是可验证工程认知",
+      "source": "selfgen_20261104_230822_0016",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心缺陷是：边界缺失、失败模型缺失、一致性与安全契约缺失、可观测/验收缺失，以及与认知调度闭环脱节",
+      "source": "selfgen_20261104_230822_0016",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复原则应体现“孤0不存，独1不立”：每个组件必须配对冲机制与故障验证；不追求机器稳定，而追求**可降级、可恢复、可审计、可再注入**的生命自衡",
+      "source": "selfgen_20261104_230822_0016",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 编号 | 待验证点 | 主要缺陷 | 后果 | 修复方向 |",
+      "source": "selfgen_20261104_230822_0016",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T23:08:49.385475"
+}

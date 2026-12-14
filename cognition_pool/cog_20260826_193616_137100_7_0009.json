@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260826_193507_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "无法从空库筛出新条目；以下按避坑提醒中已有的两个已知坑，给出可落地的修复方案",
+      "source": "selfgen_20260826_193507_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T19:36:16.164527"
+}

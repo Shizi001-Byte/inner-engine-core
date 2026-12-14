@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260905_132604_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "判定：这句话描述的是一种“活死状态”——显性校验是阳，因果留痕是阴",
+      "source": "selfgen_20260905_132604_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这条认知不是要删除的bug，而是要抓住的预警：**当前系统允许“假活”通过验收**",
+      "source": "selfgen_20260905_132604_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]目标不是直接改代码，而是先确认“通过了所有显性校验，却在因果层没有留下任何痕迹”是否真实存在",
+      "source": "selfgen_20260905_132604_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]取最近 N 个任务中所有“显性校验通过”的认知ID，逐一追踪：",
+      "source": "selfgen_20260905_132604_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-05T13:27:13.985777"
+}

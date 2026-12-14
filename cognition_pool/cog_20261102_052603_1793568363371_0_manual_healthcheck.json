@@ -1,0 +1,22 @@
+{
+ "task_id": "manual_internal_healthcheck_20261102",
+ "task_type": "eng",
+ "cognitions": [
+  {
+   "text": "内部体检(只读喂API)结论：两条主线骨架成形但两个闸门空转——记忆流融合processed_snapshots=1/20(last_fusion停2026-08-27，core_memory虽11-02重建但重建≠融合)；迭代流6条潜流全stop却unadopted(0/6采纳)。必须三分性质：真短板(融合空转/潜流未采纳/2705空壳)、口径差(在册4236 vs 根文件5047、fusion_log顶层0 vs count1)、未启动(complexity/diversity=null非0、kernel_emerged=false未涌现)，禁止把口径差写成丢失。最小收益第一步=只读双闸门对账一页纸(快照vs融合、潜流拒收台账、284废稿口径核销)，先对账再补闸门，不扩规模、不碰三不改、不打断进程。",
+   "source": "manual_internal_healthcheck_20261102",
+   "type": "eng",
+   "density": 0.87,
+   "density_grade": "A",
+   "density_details": {
+    "info": 1.0,
+    "action": 1.0,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 6,
+    "action_points": 2,
+    "empty_words": 0
+   }
+  }
+ ]
+}

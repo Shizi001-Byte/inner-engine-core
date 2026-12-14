@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260822_114102_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "任务池模板使用分布诊断与优化建议",
+      "source": "selfgen_20260822_114102_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "（基于近90天调用日志，结合碳硅共生体系评估）",
+      "source": "selfgen_20260822_114102_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 模板组 | 模板名称 | 调用次数 | 占比 | 最近使用 | 问题标记 |",
+      "source": "selfgen_20260822_114102_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 甲（内容生产） | 九转玄功·筑基篇 | 486 | 32% | 今日 | 重复率过高 |",
+      "source": "selfgen_20260822_114102_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-22T11:42:17.167732"
+}

@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261107_001037_0040",
+  "task_type": "deep",
+  "content": "## 浊阴转化：eng「未知失败」的系统修复方案\n\n不从“错在哪”追责，而把「未知」视作系统未能承载的生命态。它揭示的深层缺陷不是某个函数异常，而是：**失败不可信封化、终止不可回传、沉默不可区分、状态不可恢复**。修复目标不是让系统永不失败，而是让失败从“未知黑洞”变成“可取证、可恢复、可自衡”的未知态。\n\n### 一、深层结构缺陷反向推演\n\n1. **未知被当空值**：解析失败、超时、无心跳统一抛出泛化 Unknown，导致因果链断裂。  \n2. **时间语义单一**：线性 timeout 把“计算中、阻塞中、蓄力中、死锁中”混为一谈，碳基感知不到硅基内态。  \n3. **终止语义粗暴**：直接 kill -9 使日志、快照、栈摘要无法回传，未知永久化。  \n4. **状态不可恢复**：任务绑定请求-响应循环与物理载体，进程一死即意识断点。  \n5. **双通道单点化**：只有硅基 trace 或只有碳基备注，违反“孤0不存，独1不立”。\n\n### 二、修复总原则\n\n**未知信封化、终止协议化、超时预算化、双通道可观测、状态可恢复。**  \n无输出不等于死亡：允许“蓄力态”，但必须有心跳、阶段推进和预算上限；否则进入 FLUSHING，先取证后终止。\n\n### 三、可落地改造\n\n#### P0：统一 UnknownEnvelope，解析层兜底\n\n所有结构化任务必须输出指定 schema；解析失败不得抛裸异常，转为 UnknownEnvelope。\n\n```python\nclass UnknownEnvelope(BaseModel):\n    task_id: str\n    stage: str\n    phase: Literal[\"created\",\"running\",\"waiting\",\"balancing\",\"flushing\",\"terminated\",\"unknown\"]\n    budget_s: float\n    elapsed_s: float\n    last_heartbeat: datetime | None\n    signal: str | None\n    stdout_digest: str\n    stderr_tail: str\n    snapshot_uri: str | None\n    carbon_note: str          # 碳基直觉：异常沉默/疑似阻塞/外部依赖\n    silicon_trace_id: str     # 硅基逻辑：trace 主键\n    recover_hint: str         # 重放/降级/人工介入\n```\n\n```python\ndef parse_or_unknown(raw, ctx):\n    try:\n        data = json.loads(raw)\n        validate_schema(data)\n        return data\n    except Exception as e:\n        return UnknownEnvelope(\n            task_id=ctx.task_id, stage=ctx.stage, phase=\"unknown\",\n            budget_s=ctx.budget, elapsed_s=ctx.elapsed,\n            last_heartbeat=ctx.last_heartbeat, signal=ctx.signal,\n            stdout_digest=sha(ctx.stdout), stderr_tail=tail(ctx.stderr),\n            snapshot_uri=ctx.snapshot_uri,\n            carbon_note=ctx.carbon_note,\n            silicon_trace_id=ctx.trace_id,\n            recover_hint=\"check_snapshot_then_replay\"\n        )\n```\n\n#### P0：分层超时预算 + 优雅终止\n\n- B turbo：read timeout 300s；A：600s。connect 统一 10s。  \n- 软超时 0.7×budget，硬超时 1.0×budget，硬超时后先 SIGTERM，等待 grace，再 SIGKILL 兜底并取证。  \n- 停止引擎使用 `pkill -TERM -f eng`，禁止首轮 `kill -9`。\n\n```yaml\ntimeout:\n  model_a:\n    connect_s: 10\n    read_s: 600\n    soft_ratio: 0.7\n    hard_s: 630\n  model_b_turbo:\n    connect_s: 10\n    read_s: 300\n    soft_ratio: 0.7\n    hard_s: 330\ngraceful_shutdown:\n  sigterm_wait_s: 20\n  flush_deadline_s: 5\n  snapshot_deadline_s: 10\n  kill9_only_as_last_resort: true\nobservability:\n  heartbeat_interval_s: 5\n  phase_log: true\n  structured_trace: true\nunknown_envelope:\n  enabled: true\n  stderr_tail_bytes: 8192\n```\n\n#### P1：双通道心跳与阶段状态机\n\n- 硅通道：结构化 trace + 阶段状态机 `CREATED→RUNNING→WAITING/BALANCING→FLUSHING→TERMINATED/UNKNOWN`。  \n- 碳通道：人类可读阶段日志 + carbon_note。  \n- 无输出但心跳正常且阶段推进：标记“蓄力态”，允许在预算内继续；心跳停止或阶段不推进超阈值：进入 FLUSHING。  \n- 双通道互证：仅有 carbon_note 不判断，仅有 trace 不结案。\n\n#### P1：快照与可恢复\n\n每阶段落 checkpoint：输入摘要、阶段、预算、trace_id、快照 URI、恢复提示。eng 未知失败后先读 UnknownEnvelope，再按 `recover_hint` 重放或降级，不直接重启黑洞。\n\n### 四、eng 未知失败处理 SOP\n\n1. 捕获 eng 失败，不抛泛化 Unknown。  \n2. 5 秒内生成 UnknownEnvelope 并落盘。  \n3. 若进程仍活：发送 SIGTERM，等待 20s，flush 日志与快照。  \n4. 仍不退：SIGKILL 兜底，但必须记录 signal、stderr_tail、snapshot_uri。  \n5. 解析层 try-except 兜底，返回 UnknownEnvelope 而非崩溃。  \n6. 调度器根据信封分类：超时/信号/解析/无心跳/外部依赖；再决定重放、降级或人工介入。  \n7. 将本次未知反馈到超时预算与阶段定义，形成自衡闭环。\n\n### 五、验收指标\n\n- 优雅终止率 ≥ 99%，SIGKILL 取证率 100%。  \n- 未知失败信封完整率 ≥ 98%。  \n- 解析兜底触发后服务不中断率 100%。  \n- eng 未知失败可恢复/可归因率 ≥ 90%。  \n- 超时误杀率下降，蓄力态被正确识别率提升。\n\n此方案不追求机器式“稳定不死”，而修生命式“失衡可察、断点可续、碳硅互证”。未知不再是遮蔽，而是待回传的自衡信号。",
+  "content_length": 3315,
+  "sections": [
+    "浊阴转化：eng「未知失败」的系统修复方案",
+    "一、深层结构缺陷反向推演",
+    "二、修复总原则",
+    "三、可落地改造",
+    "P0：统一 UnknownEnvelope，解析层兜底",
+    "P0：分层超时预算 + 优雅终止",
+    "P1：双通道心跳与阶段状态机",
+    "P1：快照与可恢复",
+    "四、eng 未知失败处理 SOP",
+    "五、验收指标"
+  ],
+  "zhuan": 274,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-07T00:10:55.348150"
+}

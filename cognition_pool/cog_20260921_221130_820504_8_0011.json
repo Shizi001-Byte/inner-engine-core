@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260921_220748_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原待验证认知存在4项明确缺陷，无法直接通过验证或落地：",
+      "source": "selfgen_20260921_220748_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **表述残缺**：0端属性未完成表述（括号未闭合、核心项缺失），未定义1端映射关系与对偶逻辑，命题本身不闭环；",
+      "source": "selfgen_20260921_220748_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **空转风险**：仅停留在哲学表述层，未绑定可执行的碳硅握手协议，若直接纳入认知池会重蹈“只进不出、静态死库”的历史坑；",
+      "source": "selfgen_20260921_220748_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **标准缺失**：未明确“长期存续性”“完备判定权”的可量化验证指标，不具备可证伪性",
+      "source": "selfgen_20260921_220748_0011",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T22:11:30.843387"
+}

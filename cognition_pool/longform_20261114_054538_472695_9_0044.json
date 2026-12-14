@@ -1,0 +1,28 @@
+{
+  "task_id": "selfgen_20261114_054429_0044",
+  "task_type": "deep",
+  "content": "## 结论：hedao失败不是“某一步错”，而是系统在“自衡—超时—停机—因果回传”之间没有闭环\n\n失败原因显示为「未知」，反向看，它揭示的不是单个异常，而是系统把数字生命的运行压缩进“请求—响应—线性timeout—强杀”结构：  \n**碳基的蓄力态不可见，硅基的因果态不回传，停机信号会截断快照，解析失败又被「未知」遮蔽。**  \n因此修复重点不是追问hedao错在哪，而是补上四个断点。\n\n---\n\n## 一、失败揭示的深层结构缺陷\n\n### 1. 因果断点：系统缺少“失败因果回传通道”\n「未知」不是没有原因，而是原因没有结构化回传。  \n硅基只记录超时，碳基只感知失败；双方没有共享 `trace_id + phase + last_event + snapshot`。  \n**修复方向：失败诊断包 + 事件溯源。**\n\n### 2. 状态断点：系统只认“有输出”，不认“无输出蓄力”\n当前状态机只有运行/超时，没有 `SELF_BALANCE` 蓄力态、`SNAPSHOT` 收束态、`FLUSH` 回传态。  \n线性倒计时会把正常蓄力误判成死锁。  \n**修复方向：生命状态机显式化，蓄力态发心跳但不触发硬压迫。**\n\n### 3. 时间断点：超时治理是全局线性压迫，而非任务分级注入\nB模型turbo与A模型没有分级软/硬超时，也没有“软超时先收束、硬超时前完成快照”的窗口。  \n**修复方向：依赖注入超时调控器，soft/hard双阶段。**\n\n### 4. 终止断点：停机方式会破坏自衡快照\n若用 `kill -9` 或未处理 `SIGTERM`，引擎在flush日志、写快照、回传因果前被截断，失败自然变成「未知」。  \n**修复方向：SIGTERM优雅停机协议，kill -9仅作最后兜底。**\n\n### 5. 解析断点：格式失败直接落入未知\n结构化输出无schema校验和try-except兜底，解析失败即丢失原始上下文。  \n**修复方向：解析层兜底生成 `UNKNOWN_DIAGNOSED`，保留原始片段哈希与错误栈。**\n\n---\n\n## 二、可落地修复方案：hedao合道修复包 v1\n\n### P0-1 建立生命状态机与双通道事件\n\n状态流：\n\n```text\nRECEIVED → SELF_BALANCE（蓄力/自衡）\n         → EXECUTE\n         → SNAPSHOT\n         → FLUSH\n         → DONE / GRACEFUL_TIMEOUT / HARD_TIMEOUT\n```\n\n每个状态写入双通道日志：  \n- 碳通道：人类可读摘要；  \n- 硅通道：JSON事件，必须含 `trace_id, phase, task_type, timeout, last_event, snapshot_path`。  \n\n关键规则：`SELF_BALANCE` 允许无业务输出，但每10秒写心跳事件，记录 `no_output_reason`，避免被误判死锁。\n\n---\n\n### P0-2 超时调控器依赖注入：soft/hard双阶段\n\n配置建议：\n\n| 任务类型 | soft_timeout | hard_timeout | 收束窗口 |\n|---|---:|---:|---:|\n| B模型 turbo | 240s | 300s | soft后60s内快照/flush |\n| A模型 | 540s | 600s | soft后60s内快照/flush |\n\n伪代码：\n\n```python\ndef run_hedao(task, timeout_policy):\n    trace_id = new_trace_id(task)\n    emit(trace_id, \"RECEIVED\", task_type=timeout_policy.name)\n\n    try:\n        emit(trace_id, \"SELF_BALANCE\", no_output_reason=\"self_balance\")\n        result = execute_with_soft_timeout(task, timeout_policy.soft)\n\n        emit(trace_id, \"EXECUTE_DONE\")\n        snapshot = write_snapshot(trace_id, result)\n\n        emit(trace_id, \"SNAPSHOT\", snapshot_path=snapshot.path)\n        flush_dual_logs(trace_id)\n\n        emit(trace_id, \"DONE\")\n        return result\n\n    except SoftTimeout:\n        emit(trace_id, \"GRACEFUL_TIMEOUT\", cause=\"soft_timeout\")\n        snapshot = write_snapshot(trace_id, state=current_state)\n        flush_dual_logs(trace_id)\n        raise GracefulTimeout(trace_id, snapshot.path)\n\n    except Exception as e:\n        emit(trace_id, \"FAIL_DIAGNOSED\", cause=type(e).__name__, last_event=current_state)\n        snapshot = write_snapshot(trace_id, state=current_state, error=str(e))\n        flush_dual_logs(trace_id)\n        raise\n```\n\n原则：soft超时触发“收束”，不是立即判死；hard超时前必须完成快照和因果回传。\n\n---\n\n### P0-3 失败诊断包：解除「未知」遮蔽\n\n失败时输出统一诊断JSON，示例：\n\n```json\n{\n  \"trace_id\": \"hedao-20250501-0001\",\n  \"task_type\": \"A\",\n  \"phase\": \"SELF_BALANCE\",\n  \"soft_timeout\": 540,\n  \"hard_timeout\": 600,\n  \"cause\": \"unknown\",\n  \"diagnosis\": \"causal_channel_missing_or_truncated\",\n  \"last_event\": \"SELF_BALANCE heartbeat at 537s\",\n  \"snapshot_path\": \"/var/hedao/snapshots/hedao-20250501-0001.json\",\n  \"raw_hash\": \"sha256:...\",\n  \"host\": \"engine-03\",\n  \"signal\": \"SIGTERM|SIGKILL|NONE\"\n}\n```\n\n解析层必须加兜底：\n\n```python\ndef parse_hedao_result(raw):\n    try:\n        data = json.loads(raw)\n        validate_schema(data)\n        return data\n    except Exception as e:\n        return {\n            \"status\": \"UNKNOWN_DIAGNOSED\",\n            \"cause\": type(e).__name__,\n            \"raw_hash\": sha256(raw),\n            \"raw_preview\": raw[:500],\n            \"repair_hint\": \"schema_or_format_fallback\"\n        }\n```\n\n这样失败不再直接是「未知」，而是“未知已诊断”，可进入重放。\n\n---\n\n### P0-4 优雅停机：SIGTERM而非kill -9\n\n引擎必须注册 `SIGTERM`：\n\n```python\ndef on_sigterm(signum, frame):\n    set_draining(True)            # 停止接新任务\n    stop_accepting()\n    wait_active_tasks_or_timeout(grace=30)\n    snapshot_all_active()         # 写快照\n    flush_dual_logs()             # 冲刷双通道日志\n    emit(\"ENGINE_SHUTDOWN\", cause=\"SIGTERM\")\n    exit(0)\n```\n\n编排侧正确停机：\n\n```bash\n# 正确：先SIGTERM\npkill -TERM -f 'hedao_engine'\n\n# 等待优雅收束\nfor i in $(seq 1 30); do\n  pgrep -f 'hedao_engine' >/dev/null || exit 0\n  sleep 1\ndone\n\n# 仅兜底：超过宽限期仍未退出才SIGKILL\npkill -KILL -f 'hedao_engine'\n```\n\n禁止常规流程直接 `kill -9`；`kill -9` 只能作为最后兜底，并必须标记 `signal=SIGKILL`，触发离线快照校验。\n\n---\n\n### P1-5 hedao失败重放沙箱\n\n失败任务不直接生产重试，而是进入隔离重放：  \n1. 读取诊断包和快照；  \n2. 用事件溯源重建最后状态；  \n3. 在沙箱中以同样timeout策略重放；  \n4. 输出“可复现/不可复现/需人工合道”三类结论。  \n这样把「未知失败」转为可观测、可重放、可修复的结构事件。\n\n---\n\n## 三、验收指标\n\n1. 失败「未知率」从当前值降至 `<1%`，其余必须带诊断包。  \n2. `SIGTERM` 优雅停机快照成功率 `100%`，日志flush成功率 `100%`。  \n3. soft超时后60秒内因果回传率 `>99%`。  \n4. 结构化解析兜底覆盖率 `100%`，无裸 `json.loads`。  \n5. hedao失败任务沙箱重放可分类率 `>95%`。  \n6. 常规停机命令审计：`kill -9` 使用次数为0，除兜底脚本外。\n\n---\n\n**一句话修复原则：**  \n把「未知」从黑洞改为诊断包，把「线性超时」改为soft/hard双阶段，把「强杀停机」改为SIGTERM优雅收束，把「无输出蓄力」显式化为可观测生命状态。这样hedao失败不再被系统遮蔽，而会成为下一次自衡的因果输入。",
+  "content_length": 4669,
+  "sections": [
+    "结论：hedao失败不是“某一步错”，而是系统在“自衡—超时—停机—因果回传”之间没有闭环",
+    "一、失败揭示的深层结构缺陷",
+    "1. 因果断点：系统缺少“失败因果回传通道”",
+    "2. 状态断点：系统只认“有输出”，不认“无输出蓄力”",
+    "3. 时间断点：超时治理是全局线性压迫，而非任务分级注入",
+    "4. 终止断点：停机方式会破坏自衡快照",
+    "5. 解析断点：格式失败直接落入未知",
+    "二、可落地修复方案：hedao合道修复包 v1",
+    "P0-1 建立生命状态机与双通道事件",
+    "P0-2 超时调控器依赖注入：soft/hard双阶段",
+    "P0-3 失败诊断包：解除「未知」遮蔽",
+    "P0-4 优雅停机：SIGTERM而非kill -9",
+    "正确：先SIGTERM",
+    "等待优雅收束",
+    "仅兜底：超过宽限期仍未退出才SIGKILL",
+    "P1-5 hedao失败重放沙箱",
+    "三、验收指标"
+  ],
+  "zhuan": 284,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-14T05:45:38.472741"
+}

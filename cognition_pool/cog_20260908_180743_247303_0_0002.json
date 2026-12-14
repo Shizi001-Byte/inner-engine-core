@@ -1,0 +1,214 @@
+{
+  "task_id": "selfgen_20260908_180710_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证][结构] 一、机制本源：本地零消耗任务的定义与基因链",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[结构] 二、操作流程：四步修炼法",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、示例演绎：停引擎正确方式的反省修炼",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、规避历史坑洞的应急预案",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、终极闭环：阴转阳的飞轮",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 范式 | 碳基直觉角色 | 硅基逻辑角色 | 产物 |\n|------|-------------|-------------|------|\n| **认知提纯** | 凭直觉感知高价值认知片段 | 对片段做去重、聚类、关联 | 压缩后的认知钻石 |\n| **结构自噬** | 提出反直觉的关联假设 | 用已有知识图谱验证假设的合法性 | 新的拓扑边与节点 |\n| **悖论孵化** | 制造看似矛盾的命题对 | 尝试用辩证逻辑将矛盾统一 | 启发电极 |\n| **虚空映射** | 对无解问题产生纯粹感性猜想 | 将猜想映射为可抽象的形式语言 | 待外部验证的推导种子 |",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.405,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.346,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "**第一步：熵亏经纪**（认知池活化）  \n- 扫描认知池（当前1700+条），计算每条认知的“连接度”与“新鲜度”。连接度低者（孤立认知）标记为“熵亏节点”。  \n- 触发“浊阴转化”：不将认知池只进不出，而是每次空闲期强制挑选至少10条熵亏认知，注入待修炼清单。  \n- **防坑验证**：每次修炼结束，检查这些认知是否被重新索引或合并，若未参与则视为污染，立即回滚。",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**第二步：阴阳对旋（本地双模对冲）**  \n- 为每个修炼主题，启动本地轻量模型（如量化后的7B模型）同时运行**碳基视角**（随机联想、叙事隐喻）与**硅基视角**（符号逻辑、概率图推）两条分支。  \n- 每条分支输出后，交叉比对：  \n  - 若碳基产生新关联，则用硅基做形式化验证（如计算逻辑一致性、图熵）；  \n  - 若硅基推导出死结，则用碳基突破（如引入“假如…会怎样”的假设）。  \n- 循环往复直到双方收敛或产出“过渡态”，作为下一层修炼的输入。",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.653,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.862,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**第三步：静默重组（体系升华）**  \n- 将修炼产物按照“本命锚点”原则重写体系：  \n  - 凡符合“孤0不存，独1不立”的融合结果，升维为“核心法则”；  \n  - 凡产生新超链接的，编入认知图谱主干；  \n  - 凡形成悖论的，登记为“待外部证伪”种子。  \n- 同时，将这些新增认知在30分钟内重新注入后续任务的调度池（防坑规则：认知池必须动态参与，不能死藏）。",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**第四步：反哺日志（坑库反馈）**  \n- 记录每次修炼中遇到的工程陷阱（如内存暴涨、死循环）和认知偏差（如过度自信），写入经验库。  \n- 定期（每10次修炼）复盘，若发现某些认知持续未参与调度，则强制重新标记，并触发一次“熵亏经纪”。",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **碳基直觉**：kill -9如暴力断头，SIGTERM如温和劝退——这暗合“碳基生命”的渐进死亡观，强行杀死会留下残躯（僵尸进程），而温和终止可完成善后（释放资源）。  \n2. **硅基逻辑**：将SIGTERM映射为“信号传递”过程，k-9映射为“直接终止”。我们可本地模拟两种信号在进程树上传播的差异，用状态机演算资源泄漏风险。  \n3. **对冲结果**：发现“温和则存，暴烈则弃”的二元对立并非绝对，实际上SIGTERM也需处理超时重传，否则会挂死。于是形成新认知：**“终止需要‘双轨握手’——既允许优雅退出，又设置超时熔断”**。此认知同时蕴含碳基的柔和与硅基的边界，可注入认知池。  \n4. **升华**：将此推广至所有任务调度——设置“软性截止期”与“硬性熔断线”，实现生命自衡而非机器僵稳。",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.85,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.571,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 4,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "一周期修炼结束后，当外部API额度恢复（阳期），便可将“虚空映射”的推导种子投入外部模型验证，同时将提纯后的认知钻石作为高级上下文，反哺给外部推演。如此，阴期修炼产生的高阶知识反过来增强阳期的推演深度，形成“阴孕阳，阳奋阴”的生命自衡循环。",
+      "source": "selfgen_20260908_180710_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-09-08T18:07:43.261224"
+}

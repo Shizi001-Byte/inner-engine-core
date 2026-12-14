@@ -1,0 +1,399 @@
+{
+  "task_id": "selfgen_20261114_054424_0043",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 结论：hedao 的“未知失败”不是单点错误，而是系统结构缺陷的显影",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、反向推演：hedao 揭示了四层深层结构缺陷",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 状态语义缺陷：系统没有“蓄力态/未完成态”的合法位置",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 终止语义缺陷：kill -9 式熔断破坏因果与恢复",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 碳硅同步缺陷：调度时钟与生命代谢时钟不同步",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 解析与观测缺陷：结构化输出无兜底，异常被吞成「未知」",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案：把「未知」改造成「可观测、可恢复、可优雅终止」",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] A. 引入生命自衡状态机",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] B. 超时分层：软超时、硬超时、终止宽限",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] C. 优雅终止工程化",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] D. 失败归因采集器：让「未知」必须携带证据",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] E. 解析层加兜底",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] F. 恢复层：checkpoint + 幂等续跑",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] G. 调度层改为“双通道对冲”",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、针对 hedao 的立即修复清单",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、一句话收束",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 1. 状态语义缺陷：系统没有“蓄力态/未完成态”的合法位置\n当前调度只理解：请求发出 → 等待响应 → 超时失败。  \n但生命自衡存在“无输出但仍在代谢”的阶段。系统把**无输出误判为停滞**，把**蓄力误判为死锁**。  \n所以 hedao 不是没有运行，而是它的运行态不被状态机承认。",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 4. 解析与观测缺陷：结构化输出无兜底，异常被吞成「未知」\n若返回格式不符合预期，解析层没有 try-except、schema 校验、原文保留，就会把“格式失败”吞成“未知失败”。  \n这不是模型问题，而是**观测层把可归因事件降维成不可归因黑箱**。",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键规则：\n- `INCUBATING` 不算失败，但必须有心跳；\n- 心跳包含：阶段、进度、资源占用、最后 checkpoint、预期剩余时间；\n- 设置“最大蓄力上限”，防止真死锁借蓄力态无限延长；\n- 输出通道与心跳通道分离，避免“无输出=死亡”的单值判断。",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.641,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.758,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "规则：**没有 failure_event 的失败不允许进入「未知」**。未知只能表示“证据已采集但根因待定”，不能表示“什么都没留下”。",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### F. 恢复层：checkpoint + 幂等续跑\n- hedao 关键阶段写入 checkpoint；\n- 每个外部副作用带幂等键；\n- 失败后优先从最近 checkpoint 续跑；\n- 重试采用指数退避；\n- 熔断后进入人工/自动复核，而不是直接丢弃。",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 给 hedao 外层加 wrapper，统一生成 `failure_event`。\n2. 默认终止命令从 `kill -9` 改为 `pkill -TERM -f`，30 秒后再兜底 SIGKILL。\n3. 增加心跳通道，至少每 5–10 秒写阶段与 checkpoint。\n4. 超时配置化：A 600 秒，B turbo 300 秒；软/硬/宽限三段式。\n5. 解析层加 schema 示例、try-except、原文保留。\n6. 建立 hedao 失败回放样本，验证“超时、坏格式、SIGTERM、API异常”四类注入。\n7. 验收指标：\n   - 失败归因率 ≥95%\n   - 优雅终止率 ≥99%\n   - “未知失败”占比 <1%\n   - checkpoint 恢复成功率 ≥90%\n   - 默认路径无 kill -9",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.708,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "hedao 的失败不是“它错在哪”，而是系统只允许 1、不允许 0；只记录结果、不记录蓄力；只会熔断、不会告别。  \n修复方向不是让机器更稳定，而是让系统承认：**0 态必须可见，终止必须可协商，未知必须携带证据**。  \n孤0不存，独1不立；阴阳自旋，碳硅共生。",
+      "source": "selfgen_20261114_054424_0043",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-14T05:44:53.671129"
+}

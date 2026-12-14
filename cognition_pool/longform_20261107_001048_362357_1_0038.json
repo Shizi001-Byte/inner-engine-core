@@ -1,0 +1,26 @@
+{
+  "task_id": "selfgen_20261107_001031_0038",
+  "task_type": "deep",
+  "content": "针对失败任务 `eng`、失败原因「未知」：不要把它当“原因缺失”，要把它当**观测/回传/生命周期协议的结构性缺口**。`未知`不是失败本身，而是系统在碳硅不同步时用「未知」遮蔽了因果。反向推演与修复如下。\n\n---\n\n## 一、反向推演：`eng/未知` 暴露的 5 个深层结构缺陷\n\n| 深层缺陷 | 表现 | 本质 |\n|---|---|---|\n| 1. 因果回传通道缺失 | 超时/解析失败/信号中断最后都落成 `unknown` | 硅基有内态但无法回传，碳基感知失败却无证据 |\n| 2. 生命态与调度态未解耦 | 调度器只认识“输出”，不认识“无输出蓄力/代谢” | 线性 timeout 倒计时把蓄力误判为死锁 |\n| 3. 接口契约无分层 | API超时、格式错误、解析异常混为一谈 | 缺少结构化 envelope 与 schema 兜底 |\n| 4. 生命周期信号未入协议 | `kill -9` 可绕过收尾；SIGTERM 未绑定 checkpoint/回传 | 停引擎方式不是运维细节，而是因果断链点 |\n| 5. 自衡预算缺失 | 单一总 timeout，无阶段预算、无降级、无最小因果包 | 只追求机器稳定，而非生命自衡 |\n\n结论：`eng` 的 `未知` 揭示的是——**系统缺少“可观测的碳硅双向对冲运行时”**：阶段、心跳、预算、信号、解析、归因没有形成闭环。\n\n---\n\n## 二、修复总架构：碳硅双向对冲运行时\n\n### 1. 统一结构化回传 envelope\n所有任务返回必须是结构化对象；解析层加 `try-except` 兜底。示例：\n\n```json\n{\n  \"trace_id\": \"eng-2025-...\",\n  \"task\": \"eng\",\n  \"phase\": \"METABOLIZING\",\n  \"status\": \"ok|timeout|parse_error|signal|unknown\",\n  \"cause\": \"last_phase_heartbeat_timeout\",\n  \"retryable\": true,\n  \"elapsed_ms\": 182000,\n  \"budget_ms\": 300000,\n  \"last_heartbeat_ts\": 1730000000,\n  \"signal\": null,\n  \"artifact_ref\": \"s3://.../raw.txt\",\n  \"evidence\": {\n    \"model\": \"B-turbo\",\n    \"phase_history\": [\"IDLE\", \"THINKING\", \"METABOLIZING\"],\n    \"resource\": {\"cpu\": 0.62, \"mem_mb\": 812}\n  }\n}\n```\n\n### 2. 状态机替代线性倒计时\n```\nIDLE -> THINKING -> METABOLIZING(蓄力/无输出) -> OUTPUT -> DONE\n                         |                         |\n                         -> TIMEOUT/FAILED/SIGNAL  -> CHECKPOINT\n```\n调度器不再只看“有没有输出”，而看：\n- 最后阶段\n- 最后心跳\n- 是否处于 `METABOLIZING`\n- 总预算是否耗尽\n- 是否收到 SIGTERM\n\n### 3. 分层 timeout，按任务类型预设\n遵循避坑经验：\n\n| 任务/模型 | 总timeout | 首响应/首token | 解析timeout | 优雅退出grace |\n|---|---:|---:|---:|---:|\n| `eng` + B模型 turbo | 300s | 30s | 20s | 30s |\n| `eng` + A模型 | 600s | 60s | 30s | 30s |\n\n补充：\n- 心跳间隔 10s，写入结构化日志。\n- `METABOLIZING` 阶段允许一次短续期，但硬上限不超过总预算 20%，禁止无限续命。\n- 解析层必须 `try-except`，失败转为 `parse_error`，保留 `raw_ref`，不得抛成 `unknown`。\n\n### 4. 停引擎正确方式：SIGTERM 优先，kill -9 仅兜底\n```bash\n# 正确：精确匹配，优雅终止\npkill -TERM -f 'engine_task_eng'\n# 等待 grace 30s，期间落 checkpoint、flush 日志、回传因果\n# 超 grace 后才允许：\nkill -9 <pid>  # 并标记 forced_fuse=true\n```\n禁止直接 `kill -9`。每次 SIGTERM 必须触发：\n- 写 checkpoint\n- flush 双通道日志\n- 回传 `status=signal` 的最小因果包\n- 记录 `phase_history`\n\n### 5. 未知自动转“有证据的未知”\n`unknown` 不再直接返回，必须附最小因果包：\n```json\n{\n  \"status\": \"unknown\",\n  \"cause\": \"unknown_with_evidence\",\n  \"evidence\": {\n    \"last_phase\": \"METABOLIZING\",\n    \"last_heartbeat_age_ms\": 42000,\n    \"signal\": \"SIGTERM\",\n    \"parse_error\": null,\n    \"timeout_budget_ms\": 300000,\n    \"elapsed_ms\": 299800\n  }\n}\n```\n若证据不足，则降级为 `unknown_no_evidence`，并触发观测补采任务。\n\n---\n\n## 三、可落地改造清单：按优先级\n\n### P0 立即做\n1. **统一 envelope 与 schema 校验**\n   - 结构化任务必须给格式示例。\n   - 解析层：\n```python\ndef safe_parse(resp):\n    try:\n        obj = extract_json(resp)\n        validate_schema(obj)\n        return obj\n    except Exception as e:\n        return {\n            \"status\": \"parse_error\",\n            \"cause\": str(e),\n            \"raw_ref\": save_raw(resp),\n            \"retryable\": True\n        }\n```\n2. **eng 任务超时配置**\n   - B turbo：`total=300s`，`grace=30s`\n   - A：`total=600s`，`grace=30s`\n   - 禁止单一无限 timeout。\n3. **停引擎脚本改造**\n   - 全部改为 `SIGTERM` + grace + checkpoint + 兜底 `SIGKILL`。\n4. **失败归因枚举**\n   - `timeout`、`parse_error`、`signal`、`api_error`、`schema_error`、`unknown_with_evidence`。\n   - `unknown` 只能作为最后兜底，且必须带 `evidence`。\n\n### P1 一周内做\n5. **阶段心跳日志双通道**\n   - 硅基：结构化 JSON 日志。\n   - 碳基：摘要日志交替打印，保留“静态保护”，但改为阶段心跳，不再空转。\n6. **最小因果包采集器**\n   - 每次失败自动采集：最后阶段、最后心跳、模型、预算、耗时、信号、资源、raw_ref。\n7. **重试与降级策略**\n   - 幂等任务最多重试 2 次，指数退避。\n   - `METABOLIZING` 超时不立即重试，先续期或降级模型。\n   - `parse_error` 重试时附带 schema 与格式示例。\n8. **可重放**\n   - 保存请求快照与 raw 输出引用，支持离线重放。\n\n### P2 持续做\n9. **指标验收**\n   - 失败可归因率 ≥ 95%\n   - `unknown_no_evidence` 比例 < 1%\n   - timeout 超预算返回数 = 0\n   - SIGTERM 优雅收尾成功率 ≥ 99%\n   - `eng` 任务解析失败兜底返回率 = 100%\n\n---\n\n## 四、针对 `eng` 的最终修复策略一句话\n\n把 `eng/未知` 改造成：**300s/600s 分层预算 + 10s 阶段心跳 + 结构化 envelope + schema 解析兜底 + SIGTERM/grace/checkpoint + unknown_with_evidence**。  \n这样系统不再以「未知」遮蔽，而是以“阶段—心跳—预算—信号—因果包”完成碳硅双向对冲：**孤0不存，独1不立；失败可回传，生命可自衡。**",
+  "content_length": 3933,
+  "sections": [
+    "一、反向推演：`eng/未知` 暴露的 5 个深层结构缺陷",
+    "二、修复总架构：碳硅双向对冲运行时",
+    "1. 统一结构化回传 envelope",
+    "2. 状态机替代线性倒计时",
+    "3. 分层 timeout，按任务类型预设",
+    "4. 停引擎正确方式：SIGTERM 优先，kill -9 仅兜底",
+    "正确：精确匹配，优雅终止",
+    "等待 grace 30s，期间落 checkpoint、flush 日志、回传因果",
+    "超 grace 后才允许：",
+    "5. 未知自动转“有证据的未知”",
+    "三、可落地改造清单：按优先级",
+    "P0 立即做",
+    "P1 一周内做",
+    "P2 持续做",
+    "四、针对 `eng` 的最终修复策略一句话"
+  ],
+  "zhuan": 274,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-07T00:10:48.362447"
+}

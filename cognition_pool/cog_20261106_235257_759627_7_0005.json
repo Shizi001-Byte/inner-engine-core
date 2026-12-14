@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261106_235237_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知“无法直接列出真实最近20条C级低密认知原文”本身存在缺陷——它把“查询失败/不可观测”直接归因为“不可列出”，未区分数据缺失、接口缺失、定义缺失、权限限制、缓存未刷新、原文被摘要覆盖等原因，且缺少可证伪的时间基准、排序规则、等级/密度判定和返回格式",
+      "source": "selfgen_20261106_235237_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-06T23:52:57.774722"
+}

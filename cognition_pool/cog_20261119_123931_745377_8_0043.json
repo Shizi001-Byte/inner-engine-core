@@ -1,0 +1,382 @@
+{
+  "task_id": "selfgen_20261119_123858_0043",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：失败揭示的 6 个深层结构缺陷",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、落地方案：`deep` 失败修复五件套",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 黑匣子：失败事件必须结构化",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 生命周期：统一 `SIGTERM` 优雅停机",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 等待 grace_period，例如 20s",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 仍存活再 SIGKILL",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 不在此处做重活，只设置停止标志，主循环负责收尾",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 调度：动态超时预算，区分“无输出”和“无心跳”",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 协议：结构化输出必须给格式示例，解析层必须兜底",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 恢复：阶段状态机 + 幂等检查点",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、实施顺序：先止血，再归因，再自衡",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最小验收脚本思路",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 正常启动 deep",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 发 SIGTERM",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 检查 blackbox 是否出现 SIGTERM_RECEIVED 和最终 checkpoint",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 检查锁是否释放、临时文件是否清理",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 强制 SIGKILL 再启动，检查是否识别 LOCK_STALE 并恢复",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 注入非法 JSON，检查是否返回 parse_error fallback 而非 UNKNOWN",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`deep` 任务失败原因「未知」不是单点 bug，而是系统把“不可观测”误判成“未知”。浊阴所揭示的深层结构缺陷是：**碳基蓄力无心跳、硅基调度只倒计时、生命周期无遗言、协议无契约、失败无归因、恢复无检查点**。修复不应先追“错在哪”，而应先把“未知失败”变成可归因、可止损、可恢复、可反哺的工程闭环。",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 在 `deep` 失败中的表现 | 可落地修复 |\n|---|---|---|\n| 可观测性缺口 | 进程被 `kill -9` 后无遗言，日志无因果链 | 黑匣子事件流 + 原子检查点 + `fsync` |\n| 生命周期缺口 | 停引擎用 `kill -9`，跳过 `SIGTERM` 清理 | 统一 `SIGTERM` 优雅停机 + 宽限后 `SIGKILL` |\n| 调度缺口 | 线性 `timeout` 压迫，无法识别“无输出但有心跳”的蓄力 | 动态超时预算 + 阶段心跳 + 软/硬熔断 |\n| 协议缺口 | 结构化返回无 schema/示例，解析失败被吞成「未知」 | 强制 schema + 示例 + `try-except` 兜底对象 |\n| 状态机缺口 | `deep` 无阶段状态、无 checkpoint，失败后只能重跑 | 阶段状态机 + 幂等重放 + 断点恢复 |\n| 归因缺口 | 「未知」不分桶，无法反哺修复 | `unknown_bucket` 分类 + 失败事件看板 |",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心原则仍是：**孤0不存，独1不立**。只有碳基的“生命体征”与硅基的“逻辑状态”双向同步，`timeout` 才不是压迫，而是自衡边界。",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "最终判据不是“`deep` 不再失败”，而是：**任何一次失败都能留下遗言、归入桶、恢复自衡，并反哺下一轮碳硅双向对冲。** 这才是把「未知」从遮蔽态转化为浊阴可炼态的可落地方案。",
+      "source": "selfgen_20261119_123858_0043",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-19T12:39:31.758199"
+}

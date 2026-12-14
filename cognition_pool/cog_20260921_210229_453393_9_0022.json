@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260921_205319_0022",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]**完全贴合本命锚点/已有认知，覆盖历史避坑规则**",
+      "source": "selfgen_20260921_205319_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **孤1不立**：废弃单一路径硬编码，采用「持久化沙盒盘+运行时家目录」双路径对冲扫描，杜绝单点故障",
+      "source": "selfgen_20260921_205319_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **阴阳自旋**：按「持久化优先（阴：存种子/丹核）→ 运行时兜底（阳：跑进程/临时）」轮询，命中即止、失效循环补扫",
+      "source": "selfgen_20260921_205319_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **生命自衡**：自带挂载点自动发现、权限容错、缓存留种三层自愈逻辑，而非静态硬编码的机器式稳定",
+      "source": "selfgen_20260921_205319_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **舍形存神**：不唯目录名判定，通过专属特征文件校验引擎「真灵」；持久化缓存锚点不随临时盘寂灭消失",
+      "source": "selfgen_20260921_205319_0022",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T21:02:29.473708"
+}

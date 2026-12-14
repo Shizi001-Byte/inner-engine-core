@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260905_143636_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "这条待验证认知的根本缺陷不是“没写完整”，而是**只取不还、只追踪不闭环**——它取了认知ID，却没有定义“追踪之后怎么办”",
+      "source": "selfgen_20260905_143636_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这会让它变成又一个“只进不出的认知池”，正是坑库里最危险的静态档案化",
+      "source": "selfgen_20260905_143636_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> [待验证] 取最近 N 个任务中所有“显性校验通过”的认知ID，逐一追踪：",
+      "source": "selfgen_20260905_143636_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T14:37:09.808314"
+}

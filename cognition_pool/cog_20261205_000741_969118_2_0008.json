@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261205_000532_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该认知项 **BLOCKED 的根因不是“方向错”，而是“结构不可执行”**：只有 10 条标题式原则，缺少输入/输出/判定阈值/失败兜底/调度注入/回写闭环，导致解析层无法把它编译成任务，认知池“只进不出”",
+      "source": "selfgen_20261205_000532_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**修复目标**：把 10 条 SOP 改造成“可解析、可调度、可验证、可淘汰”的任务卡协议；修复后状态由 `BLOCKED → PROVISIONAL`，跑完 V1–V6 验证后升 `ACTIVE`",
+      "source": "selfgen_20261205_000532_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心抓手**：碳基直觉侧输出“意图+验收口径”，硅基算力侧输出“结构化任务卡+执行日志回写”，中间用 JSON Schema + 配置探针 + 超时兜底完成物理握手",
+      "source": "selfgen_20261205_000532_0008",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 1
+      }
+    },
+    {
+      "text": "| 编号 | 验证项 | 方法 | 通过阈值 | 失败动作 |",
+      "source": "selfgen_20261205_000532_0008",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-05T00:07:41.978120"
+}

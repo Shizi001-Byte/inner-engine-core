@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260820_221353_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程并发 -> 串行后处理”的链路核心矛盾，结合生物稳态调控逻辑，现推演出**Round 3 & Round 4：引擎崩溃自动恢复机制**",
+      "source": "selfgen_20260820_221353_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "本机制不依赖外部守护进程（如Supervisor/Systemd），而是将“冬眠苏醒”与“DNA序列复制校验”的生物学逻辑内化为引擎的**心跳级联与预写式日志（WAL）原子持久化**",
+      "source": "selfgen_20260820_221353_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下是完整的推演与代码架构方案：",
+      "source": "selfgen_20260820_221353_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:15:39.389087"
+}

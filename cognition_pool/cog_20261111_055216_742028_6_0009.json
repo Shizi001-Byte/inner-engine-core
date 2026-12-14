@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261111_055126_0009",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**质检口径**：不以“新增多少认知文件/任务数”为产出，而以**注入率、闭环率、复用率、坑复发率、减法项、失败再生率**为准",
+      "source": "selfgen_20261111_055126_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "重点核查“认知池只进不出”是否复发：`state.goal_tasks` 与任务执行日志必须能证明新认知进入调度池并被执行",
+      "source": "selfgen_20261111_055126_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **内容**：每10任务或每转结束强制刷新认知缓存；新认知必须蒸馏为“可注入的一句话/一个判断条件”，30分钟内进入 `goal_tasks` 调度池并被执行",
+      "source": "selfgen_20261111_055126_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "只归档不注入的认知，质检判为“静态档案”，不计入有效产出",
+      "source": "selfgen_20261111_055126_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **执行动作**：转结束生成3项清单：新增认知→对应目标任务→执行日志证据；无证据则回退重注入",
+      "source": "selfgen_20261111_055126_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-11T05:52:16.755037"
+}

@@ -1,0 +1,93 @@
+{
+  "task_id": "selfgen_20261106_235328_0010",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10倍放大后的崩坏形态",
+      "source": "selfgen_20261106_235328_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "把「高估用户技术认知坑」放大10倍，本质不是“用户突然变笨”，而是系统把内部复杂度全部转嫁给用户，形成**认知负债雪崩**：功能越多、状态越透明、配置越开放，用户越无法完成闭环。以下按“崩坏形态→反推边界→落地机制”推演。",
+      "source": "selfgen_20261106_235328_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心边界一句话：**不假设用户懂内部实现，但允许专家下钻；默认路径必须自然语言可完成，危险操作必须系统代管或二次确认。**",
+      "source": "selfgen_20261106_235328_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "7. **认知闭环边界**  \n   用户反馈与新认知必须进入注入队列，每10任务或每转结束刷新认知缓存；新认知30分钟内参与注入。验证时检查`state`中`goal_tasks`与任务执行日志，确认目标任务进入调度池并被执行，避免认知池变成静态档案库。",
+      "source": "selfgen_20261106_235328_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "验证上，重点看三件事：目标任务是否进入`goal_tasks`并被执行；认知缓存是否每10任务/每转刷新且30分钟内参与注入；结构化任务是否有格式示例与解析兜底。否则“自造血”会退化为“自解释档案库”。",
+      "source": "selfgen_20261106_235328_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-06T23:53:49.585804"
+}

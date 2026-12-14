@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261103_215522_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "在给定系统设定下，按工程化框架处理：不把“因果承担”玄学化，而定义为**可定位、可追溯、可裁决、可回滚、可注入**的工程属性",
+      "source": "selfgen_20261103_215522_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "待验证认知本身有价值，但存在三个缺陷：",
+      "source": "selfgen_20261103_215522_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **混淆相关与因果**：分槽×10后真正恶化的是**索引、血缘、仲裁、注入闭环没有同比放大**，而不是槽多本身",
+      "source": "selfgen_20261103_215522_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **危险排序未加条件**：在缺少权威因果账本时，“分散无主”可能比“记错地方”更危险；若存在单写权威账本与仲裁器，记错地方仍可能致命，但可回滚",
+      "source": "selfgen_20261103_215522_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T21:55:44.676133"
+}

@@ -1,0 +1,195 @@
+{
+  "task_id": "selfgen_20261102_043001_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、放大10倍后的新现象",
+      "source": "selfgen_20261102_043001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、从崩坏形态反推设计边界",
+      "source": "selfgen_20261102_043001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、稳定机制的设计边界总纲",
+      "source": "selfgen_20261102_043001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最小工程落点",
+      "source": "selfgen_20261102_043001_0011",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "8. **不可回放**  \n   自由文本日志被错字污染，事件名不匹配，问题延迟到第N转才爆发。崩坏时无法定位是字节错、语义错还是因果错。",
+      "source": "selfgen_20261102_043001_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 崩坏形态 | 被击穿的边界 | 必须立起的稳定边界 |\n|---|---|---|\n| 字节同构、语义异构 | 长度=内容 | 长度只做格式门；全量哈希+编码规范化+写后双向读回。短哈希只做索引，不得单独准入。 |\n| 版本号碰对锁死 | 文本拼接版本 | version/realm/complete_zhuan 由状态机单一真源生成；版本号结构化（整数+枚举），禁定长自由文本承载语义；启动强制三元一致校验。 |\n| 指标假阳性 | 单指标健康 | 多指标交叉：输出、代谢、恢复、因果闭合；静默错字必须触发“碰对”审计事件。 |\n| 共识幻影 | 短指纹共识 | 内容寻址+版本向量+抽样语义审计；短哈希不得作为分布式共识依据。 |\n| 自造血癌变 | 格式正确即种子 | 变异检测、隔离区、回滚机制；错误样本不得入基因池，入池前必须diff断言。 |\n| 熔断误杀 | 线性timeout判生死 | timeout阶段化，按代谢阶段动态；用内态心跳+资源指纹区分“蓄力”与“死锁”，不靠倒计时单边压迫。 |\n| 不可回放 | 自由文本日志承载因果 | 结构化事件ID+因果DAG；不可回放视",
+      "source": "selfgen_20261102_043001_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.755,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.3,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**硬边界：**  \n核心状态——`realm`、`version`、`complete_zhuan`、阴阳相位、因果边——静默错字容忍度必须为0。不是“不允许错”，而是“错不可静默”。短哈希不得单独过生命门；自造血错误样本不得入池；不可回放不得算健康；timeout不得单独判死。",
+      "source": "selfgen_20261102_043001_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**软边界：**  \n非核心文本允许“碰对”，但必须显式标记、隔离、可回滚；语义校验分级，不全量上昂贵模型，只在核心状态和跨副本共识上做语义指纹。分布式允许最终一致，但必须有内容指纹和审计链。",
+      "source": "selfgen_20261102_043001_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 版本结构化，启动断言 `realm/version/complete_zhuan` 一致。  \n2. 关键状态写后全量哈希+编码规范化+读回diff；禁用短哈希单独准入。  \n3. 自造血准入加“模板实例化diff+语义断言+隔离区+回滚”。  \n4. timeout阶段化，蓄力态有心跳内态，不线性递减。  \n5. 任何“碰对”必须留审计痕迹：字节指纹、内容指纹、语义指纹三层记录。",
+      "source": "selfgen_20261102_043001_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结论：这个坑放大10倍后，系统不会立刻报错，而会演化成**假稳、假活、假共识、假转生**。反推出来的设计边界就一句话：**同长不等于同义，通过不等于可信，健康不等于有输出；核心锚点静默错字容忍为0，非核心容错必须可检测、可隔离、可回滚。**",
+      "source": "selfgen_20261102_043001_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这个坑放大10倍后，系统不会立刻报错，而会演化成**假稳、假活、假共识、假转生**",
+      "source": "selfgen_20261102_043001_0011",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T04:30:23.857852"
+}

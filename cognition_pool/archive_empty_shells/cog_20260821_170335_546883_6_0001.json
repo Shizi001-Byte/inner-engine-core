@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260821_170226_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "未直接读取到状态文件原文，以下先按你给出的已知锚点做一致性审查",
+      "source": "selfgen_20260821_170226_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若状态文件字段与这些推断不符，需要贴出原文做字段级复核",
+      "source": "selfgen_20260821_170226_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T17:03:35.575114"
+}

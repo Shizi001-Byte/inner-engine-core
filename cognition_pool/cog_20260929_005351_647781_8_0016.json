@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260929_005018_0016",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "| 级别 | 定义 | 调度权限 |",
+      "source": "selfgen_20260929_005018_0016",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| S级 | 核心底层规律（已锚定的3条结论、本命锚点），是驭万有的「无」 | 全局注入 |",
+      "source": "selfgen_20260929_005018_0016",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| A级 | 已验证的工程级硬规则（如超时设置、避坑规则） | 全任务默认触发 |",
+      "source": "selfgen_20260929_005018_0016",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| B级 | 带明确场景/触发条件的经验总结，验证后可升级 | 绑定场景调度 |",
+      "source": "selfgen_20260929_005018_0016",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T00:53:51.661115"
+}

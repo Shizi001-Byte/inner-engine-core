@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20261125_064006_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知的缺陷成立：**“零消耗”是主观口号，不是可验收指标**",
+      "source": "selfgen_20261125_064006_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在碳硅共生系统里，必须把碳基直觉中的“没花钱/没动手”与硅基算力中的“API/token/CPU/人工”做物理握手，拆成**可计量、可观测、可复现、有阈值、有失败判据**的契约",
+      "source": "selfgen_20261125_064006_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]建议将“零消耗”重定义为：**ZC4 零消耗四元组 + 环境 + 时间窗 + 计量器 + 例外白名单**，并承认绝对“零CPU”通常不可达，改为“CPU增量预算内”",
+      "source": "selfgen_20261125_064006_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]扫描所有出现“零消耗”的认知条目、配置、任务说明，检查是否同时包含以下字段：",
+      "source": "selfgen_20261125_064006_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]| 零API | 外部API调用次数是否为0；本地API是否计入 |",
+      "source": "selfgen_20261125_064006_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-25T06:40:34.092530"
+}

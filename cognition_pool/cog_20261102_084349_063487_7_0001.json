@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261102_084327_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "要产出“真实分布结论”，需要你提供任务池导出或接口数据；在不具备数据时，我先给出一套可落地的检查口径、识别规则和优化方案",
+      "source": "selfgen_20261102_084327_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心原则：**先看“神”的重复，再看“形”的重复**——即优先比较模板承载的任务意图、输出契约、成功标准、守护优先级，而不是只比 prompt 文本或字段名，避免误杀低频高价值模板",
+      "source": "selfgen_20261102_084327_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "请导出以下字段，CSV/JSON 均可：",
+      "source": "selfgen_20261102_084327_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T08:43:49.078306"
+}

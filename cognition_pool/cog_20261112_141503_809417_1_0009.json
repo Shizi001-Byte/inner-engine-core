@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261112_141431_0009",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "> 证据边界：本报告以已有认知锚定、坑库预警、避坑提醒为证据源；未回读原始10转任务日志，故不虚构条目级数字",
+      "source": "selfgen_20261112_141431_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结论聚焦可复用模式、闭环缺口与验证设计",
+      "source": "selfgen_20261112_141431_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "最近10转的认知产出有原则沉淀价值，但工程闭环证据不足，存在“认知池只进不出、原则多而注入少、失败记录未充分结晶”的风险",
+      "source": "selfgen_20261112_141431_0009",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "认知产出不能以“写了多少条”计，而应以“是否注入调度、是否改变执行、是否形成可验证闭环”计",
+      "source": "selfgen_20261112_141431_0009",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-12T14:15:03.821589"
+}

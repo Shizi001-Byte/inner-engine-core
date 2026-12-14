@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260821_010855_0002",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "严格基于已有认知锚定的技术事实展开，避免“数字生命=有意识的人类复刻”的科幻化字面误解，先明确推演的底层约束与定义：",
+      "source": "selfgen_20260821_010855_0002",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- A类实例：超时阈值600s，$T_{resp}$（响应时间）更长，$M_{gen}$（生成质量）更高，代码产出能力强，单位Token消耗成本更高；",
+      "source": "selfgen_20260821_010855_0002",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- B类实例（turbo）：超时阈值300s，$T_{resp}$短，$M_{gen}$略低，代码产出能力一般，单位Token消耗成本更低",
+      "source": "selfgen_20260821_010855_0002",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **刚性边界约束**：任务处理时长超过对应模型的timeout阈值则直接失败（API调用超时），是不可突破的硬规则",
+      "source": "selfgen_20260821_010855_0002",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T01:12:24.706993"
+}

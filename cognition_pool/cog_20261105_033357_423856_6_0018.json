@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20261105_033336_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- **P1a**：`tra` 字段存在链路级静默截断——无报错、无 truncation 标志，但尾部/长度丢失",
+      "source": "selfgen_20261105_033336_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **P1b**：0.5B 小模型在能力约束下输出不稳定——表现为 JSON 不合规、字段漏失、重复、长度漂移、`finish_reason=length` 或超时",
+      "source": "selfgen_20261105_033336_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]初步判断：**P1a 高风险，P1b 在 0.5B 上高概率成立**，但必须用 `finish_reason/usage/全链路采样` 区分“模型侧截断”和“链路侧截断”",
+      "source": "selfgen_20261105_033336_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-11-05T03:33:57.439906"
+}

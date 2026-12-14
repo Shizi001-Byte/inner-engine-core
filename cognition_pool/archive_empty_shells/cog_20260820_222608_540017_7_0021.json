@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260820_222427_0021",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "基于八步拆解法，将\"生物稳态调控逻辑（冬眠苏醒/DNA复制校验）固化为引擎标准决策模块\"的推演如下：",
+      "source": "selfgen_20260820_222427_0021",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**将生物稳态调控从\"类比概念\"固化为\"可执行引擎模块\"**",
+      "source": "selfgen_20260820_222427_0021",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 输入：多线程API并发返回的异构数据流",
+      "source": "selfgen_20260820_222427_0021",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 输出：经DNA校验的、状态一致的单调递增WAL序列",
+      "source": "selfgen_20260820_222427_0021",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 约束：无外部守护进程，纯引擎内部状态机自治",
+      "source": "selfgen_20260820_222427_0021",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:26:08.573324"
+}

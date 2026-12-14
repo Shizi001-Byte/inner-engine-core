@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261102_210447_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知**方向成立，但作为“可直接执行并验收”的承诺不成立**",
+      "source": "selfgen_20261102_210447_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "它目前是“方法论口号”，缺少输入契约、判定阈值、证据链、超时/解析兜底、合并回滚和认知注入验证",
+      "source": "selfgen_20261102_210447_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **输入未契约化**：认知池导出/接口字段、分页、快照ID、权限、数据版本未定义；没有快照就无法产出20条真实结论，强行产出即编造",
+      "source": "selfgen_20261102_210447_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T21:05:23.640978"
+}

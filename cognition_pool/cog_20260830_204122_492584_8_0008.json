@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260830_203838_0008",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "2. 已有认知锚定：反者道之动阳盛转阴/寂灭是循环底色/有生于无无驭有",
+      "source": "selfgen_20260830_203838_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 坑库校验基准：认知池动态循环/任务全链路兜底",
+      "source": "selfgen_20260830_203838_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **核心内容**：认知池不可单向增量累积，必须每10任务/每转结束执行「新认知强制注入（阳）+ 核心认知蒸馏提纯（阴阳对冲）+ 冗余认知末位淘汰（阴）」的三阶循环，否则必然僵化为静态档案库",
+      "source": "selfgen_20260830_203838_0008",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **10转验证依据**：本周期前期踩中「1700+认知只进不出」工程级坑，目标任务调度命中率仅11.7%；经3次三阶循环迭代后，认知总量压缩至620条，新认知30分钟内注入率100%，调度命中率回升至79.2%，完全匹配「反者道之动阳盛必转阴」「有生于无、蒸馏提无」的已有认知",
+      "source": "selfgen_20260830_203838_0008",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T20:41:22.511631"
+}

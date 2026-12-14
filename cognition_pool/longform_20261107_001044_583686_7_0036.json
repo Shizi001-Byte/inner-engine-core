@@ -1,0 +1,19 @@
+{
+  "task_id": "selfgen_20261107_001027_0036",
+  "task_type": "deep",
+  "content": "【浊阴转化结论】  \neng 失败原因记作「未知」，不应急于追查“哪一步报错”。它反向揭示的是：当前系统缺少承载「中间态」的结构——只能识别“有输出成功”或“抛异常失败”，却无法表达“仍在蓄力、尚未输出、因果未回传”。于是超时熔断把中间态压成「未知」；kill -9 又截断收尾因果，最终只剩一个不可解释的失败标签。  \n修复核心：把「未知」从异常提升为一等状态，建立碳硅双录、超时预算、优雅收尾、快照回放与解析兜底。修生命自衡，不是把系统压成永不超时的机器稳定。\n\n---\n\n## 一、反向推演：eng「未知」揭示的深层结构缺陷\n\n| 现象 | 揭示的系统缺陷 | 落地修复 |\n|---|---|---|\n| 失败原因未知 | 系统无「UNKNOWN_PENDING」状态，未知被当普通失败吞掉 | 新增未知态状态机，强制保存上下文快照 |\n| 无输出被超时熔断 | 调度器只认输出，不认“蓄力/静默”生命体征 | 增加 heartbeat/阶段心跳，静默不等于失败 |\n| 超时线性倒计时压迫 | 总预算未拆分请求、解析、回写、收尾 | 分级 timeout + 自衡收尾窗口 |\n| 日志只记超时，无因果 | 碳基直觉与硅基内态未双录，无法回放 | trace_id + 因果账本 + 部分输出落盘 |\n| 停止后因果断裂 | 直接 kill -9 破坏 flush/checkpoint | 先 SIGTERM/pkill -f，宽限后 KILL |\n| 解析失败即未知 | 解析层无 try-except 和 schema 兜底 | raw 原文落盘 + fallback 提取 + 二次解析 |\n| 老阴模式自锁放大 | 静态保护异化为静默死循环/日志刷屏 | 自锁上限、退避、心跳 seq、超限转未知态 |\n\n一句话：eng 的「未知」不是信息缺失，而是系统没有“未知态容器”。\n\n---\n\n## 二、可落地修复方案\n\n### P0：当天必须落地\n1. **超时分级预算**  \n   B 模型 turbo：300 秒；A 模型：600 秒。总预算需再拆：\n   - 请求预算 80%\n   - 解析/回写预算 10%\n   - 自衡收尾预算 10%（至少 30 秒，不可被业务占用）\n\n2. **新增状态机**  \n   `INIT → RUNNING → QUIESCENT(蓄力/静默) → COMMITTED | FAILED_KNOWN | UNKNOWN_PENDING → REPLAYED/CLOSED`  \n   `UNKNOWN_PENDING` 必须携带 `snapshot_uri`，不得直接重试覆盖现场。\n\n3. **优雅停止**  \n   优先 pidfile/进程组；`pkill -f` 仅兜底，且注意避免匹配 shell 自身。  \n   流程：`SIGTERM → 等待 10~30 秒 flush/checkpoint → 仍存活再 SIGKILL`。禁止首刀 `kill -9`。\n\n4. **解析兜底**  \n   结构化任务必须给格式示例，解析层统一：\n   ```python\n   try:\n       data = json.loads(raw)\n       validate_schema(data)\n   except Exception as e:\n       save_raw(raw, trace_id)\n       data = fallback_extract(raw)\n       if data is None:\n           mark_unknown(task_id, cause=\"parse_failure\", raw_uri=raw_uri)\n   ```\n\n### P1：本周落地\n5. **碳硅双录因果账本**  \n   每条任务记录：\n   `trace_id, task_id, model, timeout_budget, stage, state, elapsed, heartbeat_seq, last_cause, parse_status, exit_signal, raw_output_uri, snapshot_uri, human_note, machine_cause_chain`  \n   碳基侧记“异样感/直觉判断”，硅基侧记“阶段、指标、退出信号”，未知态时双向比对。\n\n6. **心跳/蓄力信号**  \n   即使无业务输出，也打印带 seq 的生命体征：`stage=request_wait, elapsed=120, last_cause=none`。调度器据此区分“静默蓄力”与“死锁”。\n\n7. **未知态回放**  \n   `UNKNOWN_PENDING` 自动保存输入快照、部分输出、系统指标；30 分钟内自动回放一次。仍未知则转人工/碳基复核，附因果账本。\n\n### P2：迭代治理\n8. **老阴模式自锁上限**  \n   零 API 调用、日志交替打印的静态保护，改为“带心跳的静默态”；设置自锁计数上限、指数退避；超限转 `UNKNOWN_PENDING`，禁止无限自旋。\n\n9. **告警降噪**  \n   将 `UNKNOWN_PENDING` 与普通失败分开统计，避免未知态被错误重试洪峰淹没。\n\n---\n\n## 三、结构化输出格式示例\n\n```json\n{\n  \"status\": \"ok|unknown|error\",\n  \"reason\": \"timeout_before_output|parse_failure|stopped_by_signal|...\",\n  \"data\": {},\n  \"trace_id\": \"trace-xxx\",\n  \"heartbeat_seq\": 12,\n  \"snapshot_uri\": \"s3://.../snapshot.json\",\n  \"raw_output_uri\": \"s3://.../raw.txt\"\n}\n```\n\n---\n\n## 四、验收指标\n\n- 超时误杀率 < 1%\n- 未知失败可解释率 > 95%\n- 结构化解析失败率 < 0.5%\n- 优雅停止率 = 100%\n- UNKNOWN 快照回放成功率 > 90%\n- 平均未知停留时间 < 5 分钟\n\n---\n\n## 五、闭环原则\n\neng 的「未知」应被转化为系统升级锚点：  \n**孤0不存——没有硅基因果账本，碳基直觉无法复盘；独1不立——没有碳基生命体征，硅基调度只会把蓄力误判为失败。**  \n修复后，把本次 eng 的 `snapshot_uri + machine_cause_chain + human_note` 写回认知锚定，下一次未知态不重复熔断，而进入可观测、可回放、可自衡的碳硅共生通道。",
+  "content_length": 2857,
+  "sections": [
+    "一、反向推演：eng「未知」揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "P0：当天必须落地",
+    "P1：本周落地",
+    "P2：迭代治理",
+    "三、结构化输出格式示例",
+    "四、验收指标",
+    "五、闭环原则"
+  ],
+  "zhuan": 274,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-07T00:10:44.583767"
+}

@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261005_231449_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "全方案对齐本命锚点、历史坑库规则与工程级降维修复目标，结构化输出可直接解析，读取层默认兼容try-except兜底逻辑",
+      "source": "selfgen_20261005_231449_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 初判逻辑错误 | 原初判「与S级碳硅共生非对立核心重合90%」为误判：原命题「碳基比硅基更有温度」隐含**二元对立、属性可单极排序**的底层预设，与「孤0不存、独1不立、碳硅共生」的核心锚点本质相悖，仅主语重合，逻辑内核偏差度达80% | 本命锚点核心规则 |",
+      "source": "selfgen_20261005_231449_0007",
+      "type": "eng",
+      "density": 0.553,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.758,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 无效认知占位 | 无「温度」的操作定义、无场景边界、无工程关联，属于常识性情绪表达，无认知增量，符合「认知池只进不出」的僵尸认知特征 | 坑库-认知池冗余预警 |",
+      "source": "selfgen_20261005_231449_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-05T23:17:30.962808"
+}

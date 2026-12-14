@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260821_205219_0035",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "三模型计数互相矛盾、自然日与引擎日数据冲突，不是“数据坏了”，而是**阳面（事件流）与阴面（串行汇总）脱钩**",
+      "source": "selfgen_20260821_205219_0035",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复目标不是把数字改成某个“好看的值”，而是重建：",
+      "source": "selfgen_20260821_205219_0035",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **事件 → 汇总 → 校验 → 回旋** 的生命回路",
+      "source": "selfgen_20260821_205219_0035",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "没有事件的计数是孤0；没有校验的计数是独1",
+      "source": "selfgen_20260821_205219_0035",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T20:53:25.027768"
+}

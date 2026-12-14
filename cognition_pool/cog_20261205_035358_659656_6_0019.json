@@ -1,0 +1,212 @@
+{
+  "task_id": "selfgen_20261205_035206_0019",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：失败揭示的结构缺陷",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-1 把“未知”升级为“有证据的未知”",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-2 停机协议：`SIGTERM → drain → checkpoint → ACK → 最终隔离`",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 先核对目标，避免 pkill -f 误杀",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 或按精确进程组：",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-3 超时改为“阶段预算 + 可续租 lease”",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-4 双轨状态字典：碳基可读 + 硅基机器码",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0-5 结构化输出加 schema 与解析兜底",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、验收标准",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、反哺已有认知",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【浊阴转化·结论】  \n`eng` 的“未知”不是缺少一条错误文案，而是系统缺少“因果回传、静默辨识、优雅离场、可逆恢复”这组生命自衡协议。把该失败放大10倍，会显出四种病征：**静默=死亡、超时=裁决、未知=遮蔽、停机=硬杀**。其深层结构缺陷不是某个算法算错，而是控制面只会用线性 timeout 和 `kill -9` 处理生命过程；一旦碳基进入“无输出蓄力”，硅基便把“无输出”误判成“无生命”，最终既保不住状态，也留不下原因。",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.704,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.917,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`T_quiet` 由碳基主动申报，需 heartbeat 与 intent journal 配对。  \n关键判定：**无输出但有心跳+蓄力意图 = 健康静默；无输出且心跳停止+无检查点 = 疑似挂死。**  \n超时策略与时钟均应依赖注入，便于用 fake clock 做边界测试。",
+      "source": "selfgen_20261205_035206_0019",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-12-05T03:53:58.664789"
+}

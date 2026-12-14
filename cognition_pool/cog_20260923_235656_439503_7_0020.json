@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260923_235227_0020",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "\"task_target\": \"验证并修复「无配置读写校验链路，100%复现配置修改不生效」缺陷\",",
+      "source": "selfgen_20260923_235227_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]\"conclusion_note\": \"在无统一读写校验链路、仅修改配置存储不人工改读取代码的常规迭代场景下，配置不生效问题复现概率100%，与3起历史工程踩坑根因完全对齐\",",
+      "source": "selfgen_20260923_235227_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]\"root_cause\": \"配置写入、读取、校验环节完全断裂，无强制规则保证碳基配置意图传递到硅基执行层，无闭环对账机制，本质是碳基直觉与硅基算力缺少标准化物理握手协议\"",
+      "source": "selfgen_20260923_235227_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-23T23:56:56.452360"
+}

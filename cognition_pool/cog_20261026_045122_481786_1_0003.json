@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261026_045101_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **API 调用超时**：A 模型 600s，B turbo 300s，并设置任务级 deadline、重试与超时兜底",
+      "source": "selfgen_20261026_045101_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **返回格式不符合预期**：结构化任务给 JSON Schema + 示例，解析层加 try-except、容错提取、结构化错误返回",
+      "source": "selfgen_20261026_045101_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T04:51:22.493316"
+}

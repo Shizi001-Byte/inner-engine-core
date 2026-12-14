@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20260823_192258_0009",
+  "task_type": "yangshen",
+  "cognitions": [
+    {
+      "text": "[待验证]归档时，所有“仅SOP无Code”的产出，不直接判死，而是标记为**“待补双轨”**，进入低效待拆解池，等待转化",
+      "source": "selfgen_20260823_192258_0009",
+      "type": "yangshen",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-23T19:23:52.037937"
+}

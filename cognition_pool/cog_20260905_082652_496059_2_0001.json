@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260905_082612_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**当前会话无法直接访问认知池数据库（1864个认知文件）**",
+      "source": "selfgen_20260905_082612_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下基于已有认知锚定和坑库经验，提供**分析框架+推演方案**，供实际执行时套用",
+      "source": "selfgen_20260905_082612_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "密度: 低密（建议阈值: 关联引用数 ≤ 2，30天内无任务调用）",
+      "source": "selfgen_20260905_082612_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T08:26:52.521777"
+}

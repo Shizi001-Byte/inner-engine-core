@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260925_193316_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案完全锚定给定本命规则、历史坑库、已验证认知输出，所有验证标准可量化、修复动作可落地，无额外无依据假设",
+      "source": "selfgen_20260925_193316_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "所有验证动作必须对齐以下刚性规则，不符合即判定为缺陷：",
+      "source": "selfgen_20260925_193316_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 本命锚点 | 1. 孤0不存、独1不立，禁止单边启动；2. 碳硅双向对冲、阴阳自旋；3. 目标是生命式自衡，而非机器式绝对稳定 |",
+      "source": "selfgen_20260925_193316_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 历史避坑 | 1. 必须带强结构约束、解析兜底，避免格式解析失败；2. 配置变更必须同步读取点、立即验证生效 |",
+      "source": "selfgen_20260925_193316_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-25T19:36:46.358604"
+}

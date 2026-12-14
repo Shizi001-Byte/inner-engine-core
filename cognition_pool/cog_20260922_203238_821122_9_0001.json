@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260922_202909_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "移入冷归档 | 10条合并为3条临时待验证记录：<br>①2024-05-12沙盒卡顿3秒（疑似缓存/后台备份/误触，待验证）<br>②2024-05-12任务超时1秒（疑似网络/模型选型，待验证）<br>③2024-05-13引擎启动慢2秒（疑似认知池过载，待验证）<br>原7条冗余内容移入冷归档 |",
+      "source": "selfgen_20260922_202909_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 7,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "「20条C级合并为3条待验证、17条冷归档，每周固定清理，所有认知必须关联调度」",
+      "source": "selfgen_20260922_202909_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T20:32:38.834656"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260925_024343_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "因未提供当前引擎状态文件全量字段值，本清单基于给定的本命锚点规则、已验证认知、历史踩坑坑库输出，分为「已实锤存量问题」「全量核查逻辑矛盾点」两类，所有判定规则均来自给定约束，无额外扩展，可直接对照状态文件逐项核验",
+      "source": "selfgen_20260925_024343_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 【九维计数规则】九维单维度总计数`count = 真实任务计数task_count + 系统自触发计数bonus_count`；`task_count`仅统计目标/用户下发的真实业务任务，`bonus_count`仅统计系统自发巡检/奖励类任务，所有计数加操作必须绑定来源标识、校验类型边界",
+      "source": "selfgen_20260925_024343_0001",
+      "type": "eng",
+      "density": 0.87,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.676,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. 【认知池规则】① 有效认知总数=已入库认知数-已淘汰/归档认知数；② 每完成10个真实任务/每轮调度结束必须刷新认知缓存；③ 生成时间≤30分钟的新认知必须至少注入1次任务调度；④ 认知出入库必须绑定触发任务ID、留操作流水",
+      "source": "selfgen_20260925_024343_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "4. 【配置生效规则】计数、认知注入、握手协议类配置修改后，必须同步所有读取节点，状态文件记录的配置版本必须与所有运行节点版本一致",
+      "source": "selfgen_20260925_024343_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-25T02:46:39.875966"
+}

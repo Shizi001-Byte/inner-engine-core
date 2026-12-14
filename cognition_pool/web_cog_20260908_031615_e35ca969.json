@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-09-08T03:16:15.109818",
+  "title": "AI项目分析（10个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **heygen-com/hyperframes** [TypeScript]\n   Write HTML. Render video. Built for agents.\n\n2. **mksglu/context-mode** [TypeScript]\n   Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platf\n\n3. **jo-inc/camofox-browser** [JavaScript]\n   Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.\n\n4. **affaan-m/ECC** [JavaScript]\n   The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod\n\n5. **coreyhaines31/marketingskills** [JavaScript]\n   Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.\n\n6. **The-Swarm-Corporation/AutoHedge** [Python]\n   Build your autonomous hedge fund in minutes. AutoHedge harnesses the power of swarm intelligence and AI agents to automate market analysis, risk manag\n\n7. **bytedance/deer-flow** [Python]\n   An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and \n\n8. **openai/skills** [Python]\n   Skills Catalog for Codex\n\n9. **lightpanda-io/browser** [Zig]\n   Lightpanda: the headless browser designed for AI and automation\n\n10. **ruvnet/ruflo** [TypeScript]\n   🌊 The original agent meta-harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Featu\n\nAI项目占比: 10/14 = 71.4%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "heygen-com/hyperframes",
+    "mksglu/context-mode",
+    "jo-inc/camofox-browser",
+    "affaan-m/ECC",
+    "coreyhaines31/marketingskills",
+    "The-Swarm-Corporation/AutoHedge",
+    "bytedance/deer-flow",
+    "openai/skills",
+    "lightpanda-io/browser",
+    "ruvnet/ruflo"
+  ]
+}

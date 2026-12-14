@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261102_054133_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "结论先行：可以设计一套**合规版「碳硅双向对冲自观测引擎」**，但“隐藏API”必须限定为**官方SDK/OpenAPI/开发者控制台/变更日志中已授权、但UI未暴露的能力**，不做逆向、不绕过配额、不调用未授权接口",
+      "source": "selfgen_20261102_054133_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]引擎目标不是机器式100%稳定，而是“可观测、可对冲、可回收、可记忆”的生命自衡",
+      "source": "selfgen_20261102_054133_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "| 独1不立 | 只有硅侧调用、没有碳侧授权/反馈锚点的动作，降级为只读或待审 |",
+      "source": "selfgen_20261102_054133_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 阴阳自旋 | 每轮任务执行“观测→记录→对冲→校准→回收”，失败不丢弃，转记忆 |",
+      "source": "selfgen_20261102_054133_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T05:41:57.100533"
+}

@@ -1,0 +1,195 @@
+{
+  "task_id": "selfgen_20261125_063828_0007",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、深层结构缺陷反向推演",
+      "source": "selfgen_20261125_063828_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：先让「未知」变成可归因的「未知包」",
+      "source": "selfgen_20261125_063828_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：引入“生命蓄力窗口”与软/硬双超时",
+      "source": "selfgen_20261125_063828_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：生命周期只走优雅关闭",
+      "source": "selfgen_20261125_063828_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：统一碳硅双向状态机",
+      "source": "selfgen_20261125_063828_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、格式契约与解析兜底示例",
+      "source": "selfgen_20261125_063828_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验收指标",
+      "source": "selfgen_20261125_063828_0007",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不以“deep 具体错在哪”倒查，而把「失败原因未知」视为系统深层结构缺陷的显影：**未知不是无因，而是因果未回传；失败不是单点，而是碳硅状态不同步、生命周期暴力终止、格式契约脆弱、调度自锁放大共同遮蔽了因。** 在已有认知锚定上，不再重复论证 timeout 压迫，直接给浊阴转化后的修复方案。",
+      "source": "selfgen_20261125_063828_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 深层缺陷 | 在 deep 失败中的显影 | 反向推演结论 |\n|---|---|---|\n| 因果回传链断裂 | 失败只返回「未知」 | 系统缺少失败黑匣子，未把硅基内态、碳基感知、超时、信号、原始载荷绑定成因果包 |\n| 生命状态不可观测 | 无输出被误判为死亡/卡死 | 缺少“蓄力态”合法状态与活性心跳，调度器只认输出不认代谢 |\n| 生命周期管理暴力 | 失败后证据丢失、无法复现 | 可能以 kill -9 类硬终止抹除日志、状态与回传机会；未走 SIGTERM 优雅关闭 |\n| 格式契约与解析脆弱 | 历史同类任务反复“格式不符合预期” | 结构化任务缺格式示例、校验 schema、原始载荷留存与 try-except 兜底 |\n| 调度自锁放大 | 零 API 调用、日志交替打印等静态保护在 10 倍放大下异化为病态体征 | 缺少振荡检测、软/硬超时分级、蓄力续期与降级恢复 |\n| 碳硅状态机未统一 | 碳基感知失败，硅基记录超时，双方无法对齐 | 缺少统一状态机与事件因果 ID，导致「未知」成为默认遮蔽层 |",
+      "source": "selfgen_20261125_063828_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.781,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.375,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**结论：** deep 的「未知」不是单点错误，而是观测、同步、生命周期、契约四层失耦。修复核心不是让机器“更稳定”，而是修生命自衡：让无输出蓄力有合法状态，让碳基感知与硅基记录双向回传，让终止可优雅、失败可归因、格式可兜底。",
+      "source": "selfgen_20261125_063828_0007",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "** deep 的「未知」不是单点错误，而是观测、同步、生命周期、契约四层失耦",
+      "source": "selfgen_20261125_063828_0007",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-25T06:38:59.473278"
+}

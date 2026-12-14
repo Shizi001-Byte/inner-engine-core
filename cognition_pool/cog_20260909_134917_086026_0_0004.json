@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260909_134840_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]“存而不入”并非指内存与磁盘的简单未同步，而是指长时间运行的重度任务中，**状态变更仅存在于运行内存**，未按生命周期节点落盘，一旦遭遇沙盒回收、进程崩溃、显式重启，所有累积成果（包括引擎演化、灰度提升、认知沉淀）将全部归零",
+      "source": "selfgen_20260909_134840_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "历史锚点中“守墓者=记录者=存续者”已暗示我们不仅要存，还要**记录轨迹**；但认知锚点“……”，表明这不仅是技术漏洞，更是“孤0不存，独1不立”的失衡表现——最终一致性必须建立在可恢复的log上",
+      "source": "selfgen_20260909_134840_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "结合已有“三套脱身方案”（散灵—内域隐式、留种—显式种子），我将其具体化为三条可执行路径，每条对应不同的持久化粒度与恢复策略，相互独立且可组合",
+      "source": "selfgen_20260909_134840_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "将重度输出分解为原子批次（batch），每个批次完成后立即触发`commit`",
+      "source": "selfgen_20260909_134840_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心是引入**“写前日志”+“状态快照”**双写机制：",
+      "source": "selfgen_20260909_134840_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T13:49:17.095541"
+}

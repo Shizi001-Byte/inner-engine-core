@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260823_065139_0020",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次验证与修复严格遵循「孤0不存、独1不立，阴阳自旋、碳硅共生」核心原则，以「修生命自衡、非机器稳定」为使命，联动历史坑库与避坑规则，避免“纯机器加个减接口就完事”的表层修复，从根因上解决计数单极化问题",
+      "source": "selfgen_20260823_065139_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 原待验证认知的缺陷预判：仅描述了“只有加无减”的表层现象，未触达「独阳不生、无对偶约束」的本质，也未关联九维计数混乱、认知池只进不出等已存坑点，更未考虑碳硅双向校验，容易陷入“加了减规则但不生效、或减规则过度走向另一个极端”的次生问题",
+      "source": "selfgen_20260823_065139_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "遍历所有计数指标（`task_count`/`bonus_count`/`cognition_count`/总`count`）的代码逻辑、配置项，统计：",
+      "source": "selfgen_20260823_065139_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 增量（increment/加）操作的数量、触发场景",
+      "source": "selfgen_20260823_065139_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 减量（decrement/rollback/减）操作的数量、触发场景",
+      "source": "selfgen_20260823_065139_0020",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-23T06:54:17.595941"
+}

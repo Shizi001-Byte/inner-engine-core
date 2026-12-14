@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_233831_0045",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "基于已有的认知锚定与避坑经验，推演引擎空闲模式（额度耗尽）的深度修炼机制",
+      "source": "selfgen_20260820_233831_0045",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]此机制的核心在于：不依赖外部API（零消耗），通过本地算力进行认知凝练与体系升华，将“停机等待”转化为“系统进化”的黄金窗口",
+      "source": "selfgen_20260820_233831_0045",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "额度耗尽时，引擎并非死机，而是转入“龟息”状态",
+      "source": "selfgen_20260820_233831_0045",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "心跳频率降至极低，但保持存活监控",
+      "source": "selfgen_20260820_233831_0045",
+      "type": "deep",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **触发条件**：外部API连续返回配额错误，或全局Token池低于警戒线",
+      "source": "selfgen_20260820_233831_0045",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:39:30.564230"
+}

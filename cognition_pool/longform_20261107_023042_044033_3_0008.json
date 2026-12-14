@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261107_023023_0008",
+  "task_type": "deep",
+  "content": "将“失败原因未知”视为系统缺陷：**不是单点错误不可知，而是系统没能把失败转化为可解释因果**。按“碳硅双向对冲”工程化：硅基提供硬超时、隔离、优雅停止；碳基侧提供阶段心跳、语义诊断、原始证据留存；二者缺一即“孤0不存，独1不立”。\n\n## 一、反向推演：未知失败揭示的深层结构缺陷\n\n| 表层现象 | 深层结构缺陷 | 10倍放大后的病态体征 | 修复方向 |\n|---|---|---|---|\n| 任务超时/未返回 | 只有线性timeout倒计时，没有阶段化生命周期；把“无输出蓄力”误判为死锁 | 倒计时压迫→提前熔断；重试叠加→总时失控 | 状态机+阶段心跳+分层deadline |\n| 失败后无因果 | 停止默认kill -9，未走SIGTERM优雅退出；快照/日志未落盘 | 因果断链，raw response丢失 | 默认SIGTERM+grace drain+硬杀兜底 |\n| 返回解析失败 | 无结构化契约、无格式示例、无解析兜底 | 解析异常直接冒泡，任务标记UNKNOWN | schema+示例+try-except+raw留存 |\n| 日志交替打印/静态保护 | 保护机制无背压、无采样、无锁超时 | 日志风暴、锁竞争、假活、CPU/IO耗尽 | 令牌桶日志、单飞、锁超时、资源水位 |\n| 碳基知失败、硅基只记超时 | 无共享trace_id和last_stage，碳硅状态不同步 | 双方各自“未知” | 全链路trace+退出原因回传 |\n\n## 二、可落地修复方案\n\n### 1. 生命周期与停止：SIGTERM优先，kill -9仅兜底\n- 引擎停止统一入口：`stop_engine()`。\n- 流程：\n  1. 置 `draining=true`，停止接新任务；\n  2. 发送 `SIGTERM`；\n  3. grace窗口默认30s：落盘当前状态、raw响应、last_stage、trace_id；\n  4. grace超时后才 `SIGKILL`，并记录 `exit_reason=FORCED_KILL`。\n- 禁止脚本默认 `pkill -9 -f`；保留为人工应急。\n- 伪代码：\n```python\ndef stop_engine(pid, grace=30):\n    os.kill(pid, signal.SIGTERM)\n    if not wait_exit(pid, grace):\n        log.error(\"grace_timeout\", pid=pid)\n        os.kill(pid, signal.SIGKILL)\n        write_exit_cause(\"FORCED_KILL\")\n```\n\n### 2. 超时与重试：分层预算，不允许重试吃穿总deadline\n- 单次API：\n  - B模型turbo：`connect=10s, read=300s`\n  - A模型：`connect=10s, read=600s`\n- 任务级硬deadline：\n  - B：`300 + 60 = 360s`\n  - A：`600 + 60 = 660s`\n  - 60s用于解析、落盘、因果回传。\n- 重试最多1次，且必须满足：`剩余deadline > 重试read_timeout + 30s`，否则直接失败并落盘。\n- 对429/5xx做指数退避；对格式错误不盲重试，走“短修复请求”或降级解析。\n\n### 3. 结构化返回：示例+schema+解析兜底\n- prompt中必须给格式示例，例如：\n```json\n{\"ok\": true, \"data\": {}, \"error\": null, \"trace_id\": \"xxx\"}\n```\n- 解析层：\n```python\ndef parse_response(raw, trace_id):\n    try:\n        text = strip_code_fence(raw)\n        obj = json.loads(text)\n        validate_schema(obj)\n        return obj\n    except Exception as e:\n        save_raw(trace_id, raw)\n        return {\n            \"ok\": False,\n            \"error\": \"PARSE_ERROR\",\n            \"trace_id\": trace_id,\n            \"raw_ref\": f\"raw/{trace_id}.txt\",\n            \"detail\": str(e)[:200]\n        }\n```\n- 关键原则：**解析失败不崩主流程，不丢raw，不返回裸异常**。\n\n### 4. 可观测与因果回传\n每次任务必须落一个最小失败包：\n```json\n{\n  \"trace_id\": \"...\",\n  \"task\": \"eng\",\n  \"stage\": \"CALLING|WAITING|PARSING|DONE|FAILED\",\n  \"last_stage\": \"...\",\n  \"last_heartbeat\": \"...\",\n  \"exit_reason\": \"TIMEOUT|PARSE_ERROR|SIGTERM|FORCED_KILL|UNKNOWN\",\n  \"model\": \"A|B_turbo\",\n  \"timeout_cfg\": {\"connect\":10,\"read\":600},\n  \"raw_ref\": \"...\",\n  \"metrics\": {\"cpu\":0.0,\"mem\":0.0,\"log_rate\":0}\n}\n```\n验收要求：任何失败100%有 `trace_id + last_stage + exit_reason + raw_ref或空值说明`。\n\n### 5. 防“老阴自锁”10倍放大\n- 日志：令牌桶限流，按trace采样；禁止高频交替打印全量状态。\n- 锁：`lock_timeout=5s`，超时记录 `LOCK_TIMEOUT` 并释放；关键任务单飞。\n- 假活：健康判定用“资源水位+阶段进度”双阈值，不只看进程存活。\n- 背压：队列长度超阈值时拒绝新任务，返回标准 `OVERLOAD`，避免拖死。\n- 心跳：每10s写一次轻量心跳，不刷日志；WAITING阶段允许无业务输出，但必须有心跳和资源健康。\n\n## 三、未知失败处置SOP\n1. 按trace_id拉取失败包；\n2. 看 `last_stage`：CALLING→查API超时/网络；WAITING→查心跳与资源；PARSING→查raw与schema；\n3. 看 `exit_reason`：若为UNKNOWN，查是否SIGKILL/进程崩溃，补核心转储或退出码；\n4. 用raw_ref离线重放解析；\n5. 仍未知则标记 `UNKNOWN_WITH_SNAPSHOT`，不阻塞主流程，进入样本池。\n\n## 四、验收标准\n- 默认停止路径无 `kill -9`；SIGTERM grace内可回传因果。\n- B turbo超时配置300s、A配置600s；任务总deadline分别不超360s/660s。\n- 注入格式错误100次：0次进程崩溃，100%生成 `PARSE_ERROR` 失败包。\n- 日志放大10倍：CPU/IO可控，无锁等待雪崩，无日志风暴。\n- 任意失败均可回答：卡在哪个阶段、因何退出、raw在哪、最后心跳何时。\n\n**一句话修复原则：把“未知”从不可解释的黑洞，降级为带快照的标准失败对象；用SIGTERM蓄力窗口替代kill -9断头，用分层deadline替代线性压迫，用解析兜底替代裸异常冒泡。**",
+  "content_length": 3300,
+  "sections": [
+    "一、反向推演：未知失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 生命周期与停止：SIGTERM优先，kill -9仅兜底",
+    "2. 超时与重试：分层预算，不允许重试吃穿总deadline",
+    "3. 结构化返回：示例+schema+解析兜底",
+    "4. 可观测与因果回传",
+    "5. 防“老阴自锁”10倍放大",
+    "三、未知失败处置SOP",
+    "四、验收标准"
+  ],
+  "zhuan": 275,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-07T02:30:42.044095"
+}

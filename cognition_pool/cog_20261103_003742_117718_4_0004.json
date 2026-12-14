@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261103_003714_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以下按“坑库发现字段返回 `''`（空字符串/空白）属于合法空发现”来设计；同时把历史两个坑（API 超时、结构化返回解析失败）一并收口",
+      "source": "selfgen_20261103_003714_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "目标是：**空发现不阻断、超时可控、解析失败有兜底、全链路可验证**",
+      "source": "selfgen_20261103_003714_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 序号 | 修改点 | 文件/位置 | 具体改动 | 验收 |",
+      "source": "selfgen_20261103_003714_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 1 | 模型超时分级配置 | `config/model_timeouts.yaml` 或 settings | `A=600s`，`B_turbo=300s`，连接超时 `10s`，最大重试 `1` 次 | 调用日志中 timeout 与模型匹配 |",
+      "source": "selfgen_20261103_003714_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T00:37:42.134762"
+}

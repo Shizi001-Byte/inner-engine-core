@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-11-01T18:57:31.944643",
+  "title": "AI项目分析（10个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **thedotmack/claude-mem** [TypeScript]\n   Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant \n\n2. **lightpanda-io/browser** [Zig]\n   Lightpanda: the headless browser designed for AI and automation\n\n3. **cjpais/Handy** [Rust]\n   A free, open source, and extensible speech-to-text application that works completely offline.\n\n4. **Donchitos/Claude-Code-Game-Studios** [Shell]\n   Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.\n\n5. **kornia/kornia** [Python]\n   🐍 Geometric Computer Vision Library for Spatial AI\n\n6. **beenuar/AiSOC** [Python]\n   Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agen\n\n7. **Renhuai123/ziwei-doushu** [TypeScript]\n   紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据\n\n8. **CopilotKit/OpenBot** [TypeScript]\n   Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded a\n\n9. **togg53192-cmd/jailbreaks**\n   LIST OF ALL MY JAILBREAKS\n\n10. **patchy631/ai-engineering-hub** [Jupyter Notebook]\n   In-depth tutorials on LLMs, RAGs and real-world AI agent applications.\n\nAI项目占比: 10/17 = 58.8%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "thedotmack/claude-mem",
+    "lightpanda-io/browser",
+    "cjpais/Handy",
+    "Donchitos/Claude-Code-Game-Studios",
+    "kornia/kornia",
+    "beenuar/AiSOC",
+    "Renhuai123/ziwei-doushu",
+    "CopilotKit/OpenBot",
+    "togg53192-cmd/jailbreaks",
+    "patchy631/ai-engineering-hub"
+  ]
+}

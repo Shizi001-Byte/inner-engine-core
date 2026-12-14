@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_212125_0027",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“8月演化根脉缺失”导致的多线程调用与串行处理脱节问题，我们将“适应性免疫与基因重组”机制转化为以下工程化落地方案",
+      "source": "selfgen_20260820_212125_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]为严格规避历史踩坑经验，本方案采用**4轮递进式推演**设计多模型成本实时监控与自动熔断系统，全程依赖【心跳 + 状态机原子化锁 + 断点续跑】",
+      "source": "selfgen_20260820_212125_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**上一轮输入**：觉醒根脉与演化根脉建立的多线程API调用基础链路",
+      "source": "selfgen_20260820_212125_0027",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**本轮目标**：建立严格的独立计数体系与正确的API超时/型号配置，杜绝计数混乱与型号错配",
+      "source": "selfgen_20260820_212125_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **配置读取与避坑兜底（严防[坑1][坑2][坑3]）**",
+      "source": "selfgen_20260820_212125_0027",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T21:22:46.128089"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261026_204644_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]先说明：当前会话未挂载认知池文件/接口，我无法真实读取并列出“最近20条C级低密认知”",
+      "source": "selfgen_20261026_204644_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "为避免伪造数据，下面给出可直接执行的筛选口径、重复模式判定、合并/清理方案和结果模板；你把认知池快照或查询结果贴入后，我可立即产出真实20条清单与逐条处置建议",
+      "source": "selfgen_20261026_204644_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "建议字段至少包含：`id, content, level, density_score, created_at, updated_at, source, tags, embedding, ref_count, inject_count, last_used_at, status`",
+      "source": "selfgen_20261026_204644_0001",
+      "type": "cog",
+      "density": 0.536,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.714,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 或启发式：无触发条件、无动作、无验证、无来源/引用，且长度过短或泛化词占比高",
+      "source": "selfgen_20261026_204644_0001",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T20:47:05.150467"
+}

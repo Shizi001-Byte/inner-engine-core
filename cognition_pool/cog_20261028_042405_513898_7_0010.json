@@ -1,0 +1,229 @@
+{
+  "task_id": "selfgen_20261028_042337_0010",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：失败暴露的深层结构缺陷",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案：三线一闸",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 观测线：把未知改成证据包",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 时间线：分层 deadline",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 生命周期线：SIGTERM 优雅停机",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 只置位，复杂落盘交给主循环，避免信号处理中重入",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 输出闸：schema + 解析兜底",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、执行顺序与验收",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【浊阴转化报告】  \n定性：`deep` 任务失败原因写成「未知」，不是“没有原因”，而是系统在进程生命周期、超时预算、状态回传、输出契约之间发生了**因果断裂**。所以不从“错在哪”追，而从“为何系统只能给出未知”反向修结构。",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心结论：**「未知」是观测系统失败，不是任务失败本身。** 修复目标不是让机器永不失败，而是让失败有因果、可恢复、可自衡。",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 4. 输出闸：schema + 解析兜底\n必须给模型结构化格式示例，并在解析层兜底：\n```python\ndef parse_result(raw):\n    try:\n        obj = json.loads(raw)\n        validate_schema(obj)  # 必填字段、类型、枚举\n        return obj\n    except Exception as e:\n        return {\n            \"status\": \"partial\",\n            \"error_class\": \"parse_error\",\n            \"cause_chain\": [type(e).__name__, str(e)[:200]],\n            \"raw_excerpt\": raw[:1000] if isinstance(raw, str) else repr(raw)[:1000],\n            \"next_action\": \"repair_schema\"\n        }\n`",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.57,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.8,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**「未知」是观测系统失败，不是任务失败本身",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不从“错在哪”追，而从“为何系统只能给出未知”反向修结构",
+      "source": "selfgen_20261028_042337_0010",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-28T04:24:05.565911"
+}

@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260923_003106_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本方案严格遵循本命锚定规则、历史避坑要求，所有修改点可直接落地，全链路带兜底校验，无单点失效风险",
+      "source": "selfgen_20260923_003106_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 孤0不存，独1不立，阴阳自旋 | 设**1个唯一权威主数据源（阳）+1层临时覆写辅源（阴）**，全场景带兜底，不存在无配置真空，也不存在双主源冲突；一主一辅自动对账自旋 |",
+      "source": "selfgen_20260923_003106_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 修生命自衡，非机器稳定 | 不依赖人肉同步配置、不硬编码死值，把一致性校验内嵌到配置全生命周期，实现自校验、自拦截、自清理 |",
+      "source": "selfgen_20260923_003106_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T00:35:38.166092"
+}

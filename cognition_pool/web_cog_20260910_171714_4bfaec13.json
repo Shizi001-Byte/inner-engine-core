@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-09-10T17:17:14.593495",
+  "title": "GitHub Trending概览（13项目，12个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-09-10T17:17:13.644195\n- 提取项目数: 13\n- AI相关项目: 12\n- 技术趋势关键词: python(4), typescript(3), rust(1)\n\n热门项目TOP10：\n1. ayghri/i-have-adhd [Python]: A skill to stop your coding agent from burying the answer. ADHD-friendly output.\n2. Tencent/teamai-cli [TypeScript]: Make Every Team AI Native\n3. obra/superpowers [Shell]: An agentic skills framework & software development methodology that works.\n4. pascalorg/editor [TypeScript]: Open-source 3D architectural editor with a local CLI, MCP tools, and practical w\n5. earthtojake/text-to-cad [Python]: A library of agent skills for CAD, CAE and CAM\n6. cathrynlavery/diagram-design [HTML]: 38 editorial diagram types for Claude Code, Codex, and Pi. Self-contained HTML +\n7. TauricResearch/TradingAgents [Python]: TradingAgents: Multi-Agents LLM Financial Trading Framework\n8. liquidslr/system-design-notes: Notes of the book System Desgin Interview - An Insider's Guide\n9. openai/plugins [JavaScript]: OpenAI Plugins\n10. freestylefly/awesome-gpt-image-2 [JavaScript]: Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 13,
+  "ai_project_count": 12
+}

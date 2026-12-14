@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260927_205241_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]本方案严格基于给定认知锚定、坑库经验设计，所有能力均为当前豆包/火山引擎官方开放平台已存在、可申请开通但未被规模化利用的原生能力，未超出当前技术边界，结构化格式适配解析要求",
+      "source": "selfgen_20260927_205241_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| S1 | 技能沙盒全生命周期埋点：覆盖沙盒启动/资源抖动/异常中断/回收全节点的原生状态数据 | 业务仅提取技能正常输出结果，沙盒本身的状态数据完全闲置 | 技能创建默认开通，后台「埋点管理」可申请全量字段权限 |",
+      "source": "selfgen_20260927_205241_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-27T20:55:31.428556"
+}

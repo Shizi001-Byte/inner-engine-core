@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-09-05T10:14:14.010175",
+  "title": "AI项目分析（11个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **mattpocock/skills** [Shell]\n   Skills for Real Engineers. Straight from my .agents directory.\n\n2. **DietrichGebert/ponytail** [JavaScript]\n   Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\n\n3. **affaan-m/ECC** [JavaScript]\n   The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod\n\n4. **anthropics/skills** [Python]\n   Public repository for Agent Skills\n\n5. **blader/humanizer** [Python]\n   Agent skill that removes signs of AI-generated writing from text\n\n6. **NousResearch/hermes-agent** [Python]\n   The agent that grows with you\n\n7. **magnitudedev/magnitude** [TypeScript]\n   Open source inference server that runs the best local models for your hardware, plugged into the agent you already use. Works with Pi, OpenCode, Herme\n\n8. **google-research/timesfm** [Python]\n   TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.\n\n9. **radixark/miles** [Python]\n   Miles is an enterprise-facing reinforcement learning framework for LLM and VLM post-training, forked from and co-evolving with slime.\n\n10. **anomalyco/opencode** [TypeScript]\n   The open source coding agent.\n\nAI项目占比: 11/17 = 64.7%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "mattpocock/skills",
+    "DietrichGebert/ponytail",
+    "affaan-m/ECC",
+    "anthropics/skills",
+    "blader/humanizer",
+    "NousResearch/hermes-agent",
+    "magnitudedev/magnitude",
+    "google-research/timesfm",
+    "radixark/miles",
+    "anomalyco/opencode"
+  ]
+}

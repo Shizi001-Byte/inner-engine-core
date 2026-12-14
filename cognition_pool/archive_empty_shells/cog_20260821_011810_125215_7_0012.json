@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260821_011717_0012",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**简化版 SQL 不是“省事”，而是制造“第二事实源”",
+      "source": "selfgen_20260821_011717_0012",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "基建脚本一旦出现简化版 DDL，就会与正式 schema 分叉",
+      "source": "selfgen_20260821_011717_0012",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T01:18:10.163667"
+}

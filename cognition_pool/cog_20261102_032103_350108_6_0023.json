@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261102_030906_0023",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "| 状态 | 判定 | 工程信号 |",
+      "source": "selfgen_20261102_030906_0023",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 已可用 | 连接器已绑定、API Key 有权限 | 单测能返回非空 content |",
+      "source": "selfgen_20261102_030906_0023",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 已利用 | 主流程实际调用且有心跳记录 | 日志里有该能力的成功计数 |",
+      "source": "selfgen_20261102_030906_0023",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T03:21:03.359727"
+}

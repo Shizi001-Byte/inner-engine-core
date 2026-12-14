@@ -1,0 +1,247 @@
+{
+  "task_id": "selfgen_20261103_053304_0020",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、深层结构缺陷反推",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、老阴自锁 10 倍放大的四种病态体征",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：停机协议修复：SIGTERM，不是 kill -9",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：超时预算修复",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：结构化输出与解析兜底",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：观测与因果回传",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：幂等与续生",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、验收指标",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、反哺已有认知",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "针对失败任务 `eng`：不追问“具体错在哪”，而把它视为系统结构缺陷的显影。失败原因“未知”本身说明：系统缺少因果回传、阶段观测与停机自衡。以下给反向推演与可落地修复方案。",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.367,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **观测盲区**：碳基侧感知失败，硅基侧只记录超时/无输出，缺少 `stage + cause_id + heartbeat + raw_digest`，所以只能显示“未知”。\n2. **代谢与调度不同步**：生命蓄力期表现为“无输出”，但调度器用线性递减 timeout 压迫，未按阶段预算，导致未完成自衡即熔断。\n3. **停机协议截断因果**：若用 `kill -9`，日志未 flush、checkpoint 未落、锁未释放、子进程孤儿化，因果链断尾。\n4. **输出契约脆弱**：结构化返回无兜底解析，失败后静默或重试风暴，碳硅互信崩塌。",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 病态 | 表现 | 修复锚点 |\n|---|---|---|\n| 假死守夜 | 只有日志交替打印，无业务 phase 推进 | heartbeat 必须带 `phase/progress/deadline_left` |\n| 倒计时窒息 | timeout 线性递减，未按阶段预算 | 阶段预算 + 硬 deadline，不因无输出直接判死 |\n| 因果断尾 | `kill -9` 导致日志/状态/锁未回传 | `SIGTERM` 优雅停机 + 宽限 + `SIGKILL` 兜底 |\n| 契约僵死 | 解析失败后静默或重试风暴 | `try-except` 兜底 + `parse_error` 结构化回传 |",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.708,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> **未知不是结论，是观测缺陷。任何未知必须落 `stage/cause_id/raw_digest/checkpoint`，否则不得进入重试。**",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "此方案的核心不是让机器“永不错”，而是让 `eng` 在失败时可观测、可回传、可回滚、可续生——即修生命自衡，而非机器稳定。",
+      "source": "selfgen_20261103_053304_0020",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T05:33:37.883065"
+}

@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260908_154501_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "基于认知池历史运维经验与C级低密认知的统计特征，提出以下分析与合并方案：",
+      "source": "selfgen_20260908_154501_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **时效性**：最近30天内产生，或近10个任务轮次内未被调用",
+      "source": "selfgen_20260908_154501_0001",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]2. **密度评分**：与当前活跃任务、锚点原则（碳硅共生、阴阳自衡）的关联度低于0.3（采用语义向量余弦相似度）",
+      "source": "selfgen_20260908_154501_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "4. **结构完整性**：包含完整上下文（问题-推演-结论），但结论被更高层级认知覆盖",
+      "source": "selfgen_20260908_154501_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T15:45:20.555526"
+}

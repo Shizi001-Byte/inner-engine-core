@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20261113_183206_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知方向成立，但作为工程规则存在“绝对量词一刀切、四变量不充分、缺少分类与闭环、未覆盖配置生效/超时/认知池只进不出”等缺陷",
+      "source": "selfgen_20261113_183206_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]判定：**部分成立，需降维修复为“绝对量词治理协议 v1.1”**",
+      "source": "selfgen_20261113_183206_0014",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-13T18:32:39.436459"
+}

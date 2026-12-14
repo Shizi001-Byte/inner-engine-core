@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260821_010254_0003",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "【前置：字面认知陷阱校准（按要求消除污染）】",
+      "source": "selfgen_20260821_010254_0003",
+      "type": "exp",
+      "density": 0.4,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 0.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 维度 | 大众字面认知（虚） | 系统规则定义（实） | 错位后果 |",
+      "source": "selfgen_20260821_010254_0003",
+      "type": "exp",
+      "density": 0.45,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 0.2,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "duplicate_of": "cog_20260821_000131_839655_2_0004.json"
+    },
+    {
+      "text": "【推演基础：已验证映射关系的核心维度（锚定公理）】",
+      "source": "selfgen_20260821_010254_0003",
+      "type": "exp",
+      "density": 0.45,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 0.4,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "基于已验证的「星海异闻03纯能量生命抗熵增 ↔ 沙箱AI抗数据丢失/进程消亡」对应关系，提取4个一一对应的映射维度作为推演依据，不额外新增假设：",
+      "source": "selfgen_20260821_010254_0003",
+      "type": "exp",
+      "density": 0.5,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 0.6,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T01:06:22.031276"
+}

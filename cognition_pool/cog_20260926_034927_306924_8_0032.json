@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260926_034028_0032",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 一级兜底：优先解析JSON块，解析成功直接同步认知库",
+      "source": "selfgen_20260926_034028_0032",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 二级兜底：JSON解析失败则提取固定层级标签下的核心指标/动作入库",
+      "source": "selfgen_20260926_034028_0032",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. 三级兜底：全格式损坏则提取带「合格阈值」「修复动作」「配置项」标识的片段，核心信息丢失率≤10%",
+      "source": "selfgen_20260926_034028_0032",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]所有新增配置同步标注**读取点**，修改后1分钟内所有读取点返回版本号一致才判定生效，否则触发回滚告警，从机制上规避“改配置不生效”问题",
+      "source": "selfgen_20260926_034028_0032",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 4,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-26T03:49:27.318732"
+}

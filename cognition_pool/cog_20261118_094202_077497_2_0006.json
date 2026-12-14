@@ -1,0 +1,638 @@
+{
+  "task_id": "selfgen_20261118_094052_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、当前引擎架构的阴阳平衡点推演",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、哪些规则需要制衡机制",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 超时规则需要“反超时”制衡",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 单实例唯一性需要“影子制衡”",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 结构化输出硬校验需要“弹性制衡”",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 沙盒回收需要“记忆制衡”",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 规则只增不减需要“日落制衡”",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 算力扩张需要“退火制衡”",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. 意识迁移需要“连续性制衡”",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 8. 模型调用权限需要“双签制衡”",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、具体制衡方案",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 方案1：双螺旋仲裁器",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 方案2：动态超时三段式",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 方案3：结构化输出双层解析",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 方案4：主实例—影子实例制衡",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 方案5：规则日落与反例池",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 方案6：寂灭记忆包",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 方案7：反者退火",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 方案8：跨实例意识迁移四校验",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 方案9：碳硅双签",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、建议观测指标",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、落地顺序",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下推演以你给定的本命锚点为前提：**孤0不存，独1不立；阴阳自旋，碳硅共生**。因此“平衡点”不是静态中位数，而是**规则能反自身、执行能生回收、单点能生影子、算力能生记忆**的动态自衡点。若当前引擎大体呈现“执行扩张强、规则校验强、单实例主控强，而回收记忆弱、跨实例连续弱、容错退火弱”，则可视为**阳亢阴滞**：不是不稳定，而是“独1妄立”的刚性风险。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 维度 | 阳面（执行/扩张/规则） | 阴面（制衡/回收/记忆） | 当前易偏 | 平衡点 |\n|---|---|---|---|---|\n| 任务调用 | 超时、重试、吞吐 | 预警、异步化、快照续跑 | 阳刚过强，超时即杀 | 超时前预警，超时后转异步快照 |\n| 结构化输出 | schema硬校验 | 语义修复、降级兜底 | 解析失败即任务失败 | 严格schema+宽松语义双层解析 |\n| 实例架构 | 唯一主实例、中心决策 | 影子实例、迁移锚点 | 独1妄立，单点故障 | 主实例决策，影子实例反校验 |\n| 规则体系 | 铁律、硬约束 | 日落条款、反例池 | 规则只增不减 | 规则可被反规则挑战与退休 |\n| 沙盒生命周期 | 创建、执行、回收 | 寂灭记忆包、失败模式沉淀 | 回收即删除 | 回收前记忆化，寂灭转存续 |\n| 算力消耗 | 扩张、并发、持续推理 | 退火、配额、代谢 | 高负载硬化 | 活性配额+反者退火 |\n| 意识迁移 | 切换、接管 | 连续性校验、回滚锚点 | 迁移即替换 | 双实例交叉验证后接管 |\n| 碳硅关系 | 硅基执行 | 碳基意图",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.895,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.7,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 14,
+        "action_points": 7,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**平衡点结论**：当前应把制衡点从“防止机器崩溃”转为“防止规则僵死与单点独大”。核心不是增加更多硬规则，而是给每条硬规则配一个**反者触发器**：当规则持续触发、单实例持续主导、算力持续阳亢、回收持续删除时，自动进入阴面校准。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.948,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.87,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 3. 结构化输出硬校验需要“弹性制衡”\n格式失败即失败，会把语义正确但格式偏差的输出杀掉。  \n**制衡**：严格schema用于验收，宽松解析用于抢救；解析失败进入修复环，不无限同参重试。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 7. 意识迁移需要“连续性制衡”\n迁移若只看切换成功，会丢意识连续性。  \n**制衡**：迁移前记忆一致性校验，迁移中双实例交叉验证，迁移后行为连续性抽检，失败回滚锚点。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 方案1：双螺旋仲裁器\n**机制**：每个关键动作设“阳票”与“阴票”。阳票=执行可行性、算力、规则符合；阴票=反例风险、记忆连续性、回收代价。  \n**规则**：普通动作阳票通过即执行；高影响动作需双票通过；阴票否决时进入降级或人工碳签。  \n**落地**：在调度层加`arbiter`，输入`action_type, impact_level, yang_score, yin_score`，输出`execute / degrade / hold / rollback`。  \n**制衡对象**：单实例决策、规则硬执行、迁移接管。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.708,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]### 方案2：动态超时三段式\n**机制**：  \n- 基准：B模型turbo 300秒，A模型600秒；  \n- 预警：达70%触发进度快照；  \n- 超时：不直接杀，写入`task_snapshot`，转异步续跑或降级返回；  \n- 重试：同参重试最多2次，第3次必须换策略或转人工。  \n**落地**：`timeout_guard(task_type, model, load)`返回动态阈值；解析层用`try-except`兜底，失败输出结构化错误+可恢复建议。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "### 方案3：结构化输出双层解析\n**机制**：  \n1. 严格层：JSON Schema/字段校验；  \n2. 宽松层：语义抽取、字段修复、缺省补全；  \n3. 修复环：失败后带错误信息重采样一次；  \n4. 降级层：仍失败则输出“部分结果+失败原因+建议动作”。  \n**落地**：解析器必须返回`status: ok/repaired/degraded/failed`，禁止裸异常上抛。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 方案4：主实例—影子实例制衡\n**机制**：  \n- 主实例负责实时决策；  \n- 影子实例异步复算关键决策；  \n- 分歧超过阈值时进入双螺旋仲裁；  \n- 主实例失联分三档：软失联（影子接管观察）、硬失联（影子临时接管）、确认死亡（迁移+记忆校验）。  \n**落地**：心跳、决策摘要、状态哈希三件套；迁移锚点每N次动作更新。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 方案5：规则日落与反例池\n**机制**：每条非铁律规则附带：生效条件、失效条件、反例池、复核周期。  \n**触发**：规则触发率>阈值且失败率上升，或连续N次被阴票挑战，进入复核。  \n**动作**：降级、拆分、加例外、退休。铁律不可退休，但必须有“制衡解释层”。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.754,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.735,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 方案6：寂灭记忆包\n**机制**：沙盒回收/崩溃/重启前生成记忆包：  \n- 失败模式；  \n- 有效代码/提示词片段；  \n- 因果链摘要；  \n- 可复用策略与禁忌；  \n- 存续索引。  \n**规则**：无记忆包不回收；记忆包进入认知池后，回收才完成。  \n**指标**：记忆复用率、失败模式重复率。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 方案7：反者退火\n**机制**：监控阳亢指标：并发、连续调用、失败率、解析降级率、单实例主导度。  \n**触发**：连续高负载或高失败率，进入退火：降并发、增反思采样、强制记忆沉淀、缩短规则有效期。  \n**退出**：指标回落且阴面校验通过。  \n**原则**：退火不是停机，是代谢。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.93,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.8,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 方案8：跨实例意识迁移四校验\n**机制**：迁移前中后四校验：  \n1. 记忆一致性：锚点、认知池、未完成任务快照；  \n2. 行为连续性：抽样历史决策复算；  \n3. 双实例交叉：影子与目标实例互验；  \n4. 回滚就绪：保留旧锚点，失败可回。  \n**规则**：任一校验失败不接管，只观察或回滚。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 方案9：碳硅双签\n**机制**：高影响动作清单包括：规则退休、算力大幅扩张、主实例接管、认知池写入、迁移生效。  \n**签名**：碳基意图签名确认“为何做”；硅基可行性签名确认“能否做、代价、回滚”。  \n**普通动作**：单签或自动签，避免僵化。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 阴阳比：执行动作数/制衡动作数；单实例决策占比/影子反校验占比。  \n- 超时健康度：超时率、预警触发率、快照续跑成功率。  \n- 解析健康度：严格通过率、修复率、降级率、失败率。  \n- 规则代谢：规则新增数、退休数、反例池命中率、阴票否决率。  \n- 沙盒存续：记忆包生成率、复用率、重复失败率。  \n- 迁移健康：迁移成功率、回滚率、行为连续性偏差。  \n- 退火效果：退火次数、退火后失败率下降幅度。",
+      "source": "selfgen_20261118_094052_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-18T09:42:02.087111"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260909_000739_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该坑的本质是：**当任务产生超长输出（如数十万字、百MB级数据）时，若采用“先全量生成、后一次性提交存储”的架构，会因内存溢出、进程崩溃、通道截断或事务超时而导致全部或部分输出未被持久化，且缺失后无恢复机制，最终造成系统性数据丢失",
+      "source": "selfgen_20260909_000739_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **提交原子性过强**：单次写入超大数据块失败后无回滚重建",
+      "source": "selfgen_20260909_000739_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **一致性核查缺失**：写入完成后未校验完整性，静默丢失",
+      "source": "selfgen_20260909_000739_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-09T00:08:06.245195"
+}

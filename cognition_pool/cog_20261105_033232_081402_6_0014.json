@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261105_033216_0014",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "按你的锚点，我把“碳硅双向对冲、生命自衡”转译为工程原则：**碳通道负责意图、审计、边界；硅通道负责执行、观测、回放；对冲校验防“独1不立”，自衡降级防“机器稳定假象”**",
+      "source": "selfgen_20261105_033216_0014",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "但边界先说明：我不能协助探测、绕过或利用“隐藏/未公开 API”及未授权连接器能力；以下方案只基于**官方技能库、公开连接器、公开 API、官方文档与可观测性能力**，把“未被充分利用的公开能力”做成合规自观测引擎",
+      "source": "selfgen_20261105_033216_0014",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 已公开已用 | 现有模型调用、结构化输出、工具调用 | 保留，纳入观测 |",
+      "source": "selfgen_20261105_033216_0014",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 已公开未用 | 异步任务、批处理、幂等键、分页、webhook、审计日志、配额查询、连接器OAuth刷新、文件上传、缓存 | 优先盘点并小流量接入 |",
+      "source": "selfgen_20261105_033216_0014",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-05T03:32:32.097921"
+}

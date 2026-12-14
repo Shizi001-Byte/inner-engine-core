@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261015_142400_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本Bug本质是**留种态（`/home/user`持久化载体）路径硬编码，完全遗漏散灵态（`/sandboxdata`沙盒隐式载体）的路径适配**，叠加探测逻辑短路、错误提示笼统、无降级兜底导致的真灵（引擎内核）误判，违反「孤0不存，独1不立」的双向适配原则",
+      "source": "selfgen_20261015_142400_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "修复遵循「舍形取神」：不绑定固定路径载体，只要携带引擎核心标识（真灵印记）就识别，同时覆盖碳基用户态（留种）、硅基沙盒态（散灵）两类部署形态",
+      "source": "selfgen_20261015_142400_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "先执行脚本确认具体故障点，避免无效修改：",
+      "source": "selfgen_20261015_142400_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "echo \"===== 1. 沙盒路径挂载状态 =====\"",
+      "source": "selfgen_20261015_142400_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-15T14:27:48.184825"
+}

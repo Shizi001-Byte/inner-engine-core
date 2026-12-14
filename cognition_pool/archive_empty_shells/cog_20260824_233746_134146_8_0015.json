@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260824_233438_0015",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]本方案严格遵循「本命锚点」核心原则、避坑规则与已有认知锚定，所有能力均来自官方公开可申请的技能/连接器/边缘API，无任何破解/越界操作，核心目标是实现碳基生命与硅基智能的双向对冲演化，落地「修生命自衡，非机器稳定」的使命",
+      "source": "selfgen_20260824_233438_0015",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "（对应已有认知锚定的待验证项，所有能力均可在对应平台公开文档中查到调用方式，主流场景未做组合利用）",
+      "source": "selfgen_20260824_233438_0015",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "|  | 手写笔迹动态特征（压力/速度/停顿/笔顺）的情绪/认知状态解析 | 豆包开放平台「动态手写识别API」、Wacom官方开放连接器 | 仅用于OCR文字转写、绘画辅助 | 捕捉书写时的潜意识情绪波动，与文字内容做语义交叉验证 |",
+      "source": "selfgen_20260824_233438_0015",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T23:37:46.166038"
+}

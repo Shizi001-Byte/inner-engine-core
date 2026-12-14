@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-10-10T05:02:32.016688",
+  "title": "GitHub Trending概览（11项目，8个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-10-10T05:02:31.105178\n- 提取项目数: 11\n- AI相关项目: 8\n- 技术趋势关键词: python(3), rust(2), typescript(1), go(1)\n\n热门项目TOP10：\n1. morluto/rea [TypeScript]: Reverse engineer anything with agents, from app behavior down to native binaries\n2. boykopovar/AnyPS5 [C]: Tool for automatic PS5 executables porting to Linux and Windows\n3. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n4. cathrynlavery/diagram-design [HTML]: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, \n5. alibaba/open-code-review [Go]: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c\n6. anthropics/knowledge-work-plugins [Python]: Open source repository of plugins primarily intended for knowledge workers to us\n7. BerriAI/litellm [Python]: The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in\n8. addyosmani/agent-skills [JavaScript]: Production-grade engineering skills for AI coding agents.\n9. storytold/artcraft [Rust]: ArtCraft is an intentional crafting engine for artists, designers, and filmmaker\n10. Robbyant/lingbot-map [Python]: [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transforme\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 11,
+  "ai_project_count": 8
+}

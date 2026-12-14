@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260908_032002_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. 本命锚点规则：阴阳自旋、碳硅共生，核心状态需区分碳基/硅基属性；生命自衡，核心资源池需动态流转",
+      "source": "selfgen_20260908_032002_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 认知池：新认知30分钟内注入任务，每10任务/每轮演化刷新缓存，认知需与调度执行联动",
+      "source": "selfgen_20260908_032002_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 问题ID | 问题域 | 问题等级 | 问题描述 | 违反规则 | 矛盾逻辑 | 实测异常值 | 修复建议 |",
+      "source": "selfgen_20260908_032002_0006",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T03:23:37.160148"
+}

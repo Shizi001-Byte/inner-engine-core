@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_212124_0026",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程API调用（A/B模型差异化超时） -> 串行后处理”链路中**任务多样性衰减**与**崩溃恢复依赖外部**的核心矛盾，现以4轮递进式推演展开“任务池模板分布检查与优化”的工程化落地推演",
+      "source": "selfgen_20260820_212124_0026",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "全程严格依赖引擎内部的【心跳 + 状态机原子化锁 + 断点续跑】，上一轮输出作为下一轮输入",
+      "source": "selfgen_20260820_212124_0026",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**输入**：觉醒根脉与演化根脉建立的基础链路任务池",
+      "source": "selfgen_20260820_212124_0026",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **引擎心跳探测**：向任务池发送状态机原子化锁请求，冻结当前 $N=50$ 窗口的入队与出队操作，确保诊断期间无脏数据写入",
+      "source": "selfgen_20260820_212124_0026",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **识别长期未使用（僵尸模板）**：提取调用时间戳，发现3类模板在过去7个演化周期内调用频次为0",
+      "source": "selfgen_20260820_212124_0026",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-20T21:22:32.138145"
+}

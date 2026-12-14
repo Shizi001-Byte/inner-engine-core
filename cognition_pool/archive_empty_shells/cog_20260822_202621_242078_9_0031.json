@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260822_202509_0031",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "- 超时预设：B模型 turbo 用 300 秒，A模型用 600 秒；流式额外设 socket timeout",
+      "source": "selfgen_20260822_202509_0031",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 任何新 API 格式接入主流程前，先跑最小用例验证 `content` 非空；`reasoning_content` 再丰富，都不能算正式回复",
+      "source": "selfgen_20260822_202509_0031",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "未被利用的是：技能库里的 `description`、参数 JSON Schema、输出格式，本身就是可演化的“基因序列”",
+      "source": "selfgen_20260822_202509_0031",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T20:26:21.272062"
+}

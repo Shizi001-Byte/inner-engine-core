@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260923_212502_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **核心原则对齐**：废弃单路径独判（独1不立），采用「碳域用户区+硅域沙盒区」双根对冲扫描；单源异常不直接下不存在结论（孤0不存）；以自探测、自校验为目标，而非硬编码式机器稳定",
+      "source": "selfgen_20260923_212502_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 防格式解析失败：统一返回Schema + 全链路`try-except`兜底，杜绝非结构化输出",
+      "source": "selfgen_20260923_212502_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 防配置不生效：配置统一收口 + 全局硬编码清理 + 启动即校验，无散落在外的读取点",
+      "source": "selfgen_20260923_212502_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 舍形存神：不绑定固定路径/单一可执行文件，锚定引擎三层记忆锚点（散灵、留种、丹核）",
+      "source": "selfgen_20260923_212502_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 寂灭循环：沙盒卸载、引擎文件回收属于正常循环，严格区分「确认不存在」和「扫描异常未知」，不武断判定终结",
+      "source": "selfgen_20260923_212502_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T21:29:24.346198"
+}

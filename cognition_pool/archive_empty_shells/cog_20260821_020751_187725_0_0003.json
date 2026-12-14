@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_020550_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**目标**：让引擎在运行中自动检测任务池重复率，超过阈值后自动生成新任务模板并注入任务池，形成：",
+      "source": "selfgen_20260821_020550_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`重复率检测 → 根因分流 → 模板生成 → 去重质检 → 注入生效 → 效果验证 → 认知回流 → 下一轮生成`",
+      "source": "selfgen_20260821_020550_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 任何新增可配置参数必须同步修改三个点：**状态写入、执行读取、生效验证**",
+      "source": "selfgen_20260821_020550_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T02:07:51.225796"
+}

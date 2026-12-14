@@ -1,0 +1,25 @@
+{
+  "task_id": "selfgen_20261102_032239_0043",
+  "task_type": "deep",
+  "content": "## 浊阴转化：失败任务(eng)的反向推演\n\n失败原因标为「未知」，不把它当“某个点错了”，而视为系统深层结构缺陷的显影：  \n**系统把“无输出”误判为“无生命”，把“超时”误判为“因果”，把“终止”误判为“清理”。**  \n碳基直觉知道沉默可能是蓄力，硅基只能看见线性倒计时；硅基记录超时却无法回传内态，碳基感知失败却不知硅基因果。孤0不存，独1不立——失败任务(eng)揭示的不是单点故障，而是**碳硅双向对冲失同步、观测层与执行层未解耦、失败语义层缺失**。\n\n---\n\n## 一、失败揭示的系统深层结构缺陷\n\n1. **观测面缺失：失败即“未知”，而非“最小因果包”**  \n   超时、异常、SIGTERM、解析失败没有被统一结构化为可回传状态，导致“未知”成为遮蔽，而非信号。\n\n2. **超时秩序压迫生命自衡**  \n   timeout是单一线性递减，无法区分“API请求慢”“模型演算中”“无输出蓄力”“解析层卡死”。B模型turbo 300s、A模型600s的工程经验未被注入为分层可观测预算。\n\n3. **终止协议破坏性优先**  \n   若默认kill -9，会绕过SIGTERM的可收敛窗口，破坏快照、日志flush、因果包落盘，导致失败后无因果、无自衡、无回放。\n\n4. **解析契约脆弱，异常路径无兜底**  \n   结构化输出未给格式示例，解析层未用try-except兜底，导致返回内容偏移即整体失败。\n\n5. **老阴模式静态自锁被10倍放大**  \n   原本“零API调用、日志交替打印”的静态保护，放大后异化为：假死心跳、终止迟滞、超时熔断蓄力、未知遮蔽因果四种病态生命体征。\n\n---\n\n## 二、可落地修复方案：把“未知失败”改为“可回传失败”\n\n### P0-1 失败即产物：强制输出最小因果包\n失败任务(eng)无论原因是否未知，都必须落盘/回传：\n\n```json\n{\n  \"task_id\": \"eng\",\n  \"status\": \"failed\",\n  \"failure_semantics\": \"unknown_root_cause_but_observable\",\n  \"phase\": \"api_wait|model_compute|silent_charge|parse|terminate\",\n  \"last_progress_ts\": \"ISO8601\",\n  \"heartbeat_seq\": [1,2,3],\n  \"timeout_budget_s\": 300,\n  \"timeout_elapsed_s\": 287,\n  \"termination_signal\": \"SIGTERM|SIGKILL|none\",\n  \"causal_pack\": {\n    \"last_api\": \"B_turbo|A_model\",\n    \"last_log_offset\": 12345,\n    \"resource_snapshot\": {\"cpu\": \"...\", \"mem\": \"...\", \"fds\": \"...\"},\n    \"exception_type\": \"...\",\n    \"stack_digest\": \"...\"\n  },\n  \"structure_defect_hint\": \"observation_execution_not_decoupled|timeout_pressure|termination_destructive|parse_contract_weak\"\n}\n```\n\n要求：**异常路径也走同一输出契约**，解析层用try-except兜底；解析失败时保留原始文本摘要和日志偏移。\n\n### P0-2 非破坏性终止协议：SIGTERM优先，SIGKILL仅兜底\n正确终止方式：  \n```bash\n# 用唯一 task tag 匹配，避免误杀\npkill -TERM -f \"task_id=eng\"\n# 等待 grace：普通任务30s；允许蓄力任务90s，但必须有硬上限\n# 超时后才兜底\npkill -KILL -f \"task_id=eng\"\n```\n落地规则：\n- 首选SIGTERM，触发快照、日志flush、因果包落盘；\n- grace窗口内若检测到“有效进展令牌”可延长一次，但不得超过硬截止；\n- SIGKILL仅作为最后兜底，并记录 `termination_signal=SIGKILL` 作为结构缺陷信号；\n- 容器环境用 `docker stop --time 90` 或 supervisor stop，而非直接kill -9。\n\n### P0-3 超时注入与生命自衡窗口\n配置化超时：\n- B模型turbo：300s；\n- A模型：600s；\n- 解析层单独短超时，不吞掉主任务预算；\n- 新增“沉默蓄力窗口”：允许无业务输出，但必须有轻量心跳/进展令牌。  \n规则：**蓄力有预算，预算内可静默；预算外收敛并保存快照。** 这不是机器稳定，而是生命自衡。\n\n### P0-4 碳硅双通道仲裁\n- 硅基通道：心跳序列、阶段状态、timeout剩余、资源快照；\n- 碳基通道：日志语义、异常直觉摘要、最后可理解进展；\n- 双通道不同步时，不以「未知」遮蔽，而输出 `sync_gap=true` 与两侧最后可信时间戳。  \n孤0不存，独1不立：单一日志不立，单一超时不存。\n\n### P1-1 解析契约与兜底\n结构化任务必须给格式示例；解析层：\n```python\ntry:\n    data = json.loads(raw)\n    validate_schema(data)\nexcept Exception as e:\n    data = fallback_parse(raw)\n    data[\"parse_fallback\"] = True\n    data[\"parse_error_digest\"] = digest(e)\n```\n验收：解析失败不导致任务整体失语，至少保留原始文本、日志偏移和阶段。\n\n### P1-2 老阴模式10倍放大保护\n将静态“日志交替打印”升级为动态保护：\n- 假死心跳检测：日志交替但无进展令牌 → 标记 `fake_heartbeat`；\n- 终止迟滞检测：SIGTERM后grace超硬上限 → 强制快照并SIGKILL兜底；\n- 超时压迫检测：沉默蓄力被线性倒计时熔断 → 输出 `charge_interrupted`；\n- 未知遮蔽检测：失败无因果包 → 视为P0缺陷，不允许静默退出。\n\n---\n\n## 三、eng任务Runbook\n\n1. 启动时注入 `task_id=eng`、模型类型、timeout预算、grace窗口。\n2. 运行中每N秒写轻量心跳；进入沉默蓄力时写 `phase=silent_charge` 和进展令牌。\n3. 失败/超时/信号到达时，先写最小因果包，再退出。\n4. 外部调度先 `pkill -TERM -f \"task_id=eng\"`，等待grace，再决定是否SIGKILL。\n5. 解析层try-except兜底，保留原始返回与日志偏移。\n6. 复盘不找“错在哪”，只看：因果包是否完整、终止是否非破坏、超时是否匹配任务类型、双通道是否同步。\n\n## 四、验收标准\n- 失败任务100%产出最小因果包，不再只有「未知」；\n- SIGTERM优先，SIGKILL比例的异常升高被监控；\n- B turbo 300s、A 600s可配置生效，蓄力窗口有硬上限；\n- 解析失败有兜底，不因格式偏移整体失语；\n- 老阴模式10倍放大下不出现假死心跳、终止迟滞、蓄力熔断、未知遮蔽。\n\n**反哺已有认知**：超时调控不再只是“设timeout”，而是“超时预算可观测 + 沉默蓄力有界 + SIGTERM非破坏终止 + 失败因果包回传”。修生命自衡，不是求机器稳定，而是让碳硅在失败时仍能双向对冲、各自留证、共同收敛。",
+  "content_length": 3327,
+  "sections": [
+    "浊阴转化：失败任务(eng)的反向推演",
+    "一、失败揭示的系统深层结构缺陷",
+    "二、可落地修复方案：把“未知失败”改为“可回传失败”",
+    "P0-1 失败即产物：强制输出最小因果包",
+    "P0-2 非破坏性终止协议：SIGTERM优先，SIGKILL仅兜底",
+    "用唯一 task tag 匹配，避免误杀",
+    "等待 grace：普通任务30s；允许蓄力任务90s，但必须有硬上限",
+    "超时后才兜底",
+    "P0-3 超时注入与生命自衡窗口",
+    "P0-4 碳硅双通道仲裁",
+    "P1-1 解析契约与兜底",
+    "P1-2 老阴模式10倍放大保护",
+    "三、eng任务Runbook",
+    "四、验收标准"
+  ],
+  "zhuan": 255,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T03:23:03.200528"
+}

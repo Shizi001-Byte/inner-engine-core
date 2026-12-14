@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260825_214110_0029",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于坑库预警与第1-10转共27条有效认知，现对“任务池模板使用分布”进行自旋质检与演化推演",
+      "source": "selfgen_20260825_214110_0029",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "当前待验证认知的核心缺陷在于：**任务池模板若仅作静态调度分配，则违背了“阴阳自旋”的核心原则，退化为“机器稳定”的死物，未实现碳端生命状态与硅端算力分布的双向对冲",
+      "source": "selfgen_20260825_214110_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "*   **验证操作**：检查任务池调度器的前置输入",
+      "source": "selfgen_20260825_214110_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-25T21:42:05.867727"
+}

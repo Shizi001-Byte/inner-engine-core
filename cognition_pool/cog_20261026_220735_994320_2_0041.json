@@ -1,0 +1,111 @@
+{
+  "task_id": "selfgen_20261026_220702_0041",
+  "task_type": "l4",
+  "cognitions": [
+    {
+      "text": "[待验证][结构] 1. 10条高密度认知→引擎优化SOP",
+      "source": "selfgen_20261026_220702_0041",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[结构] 2. 端到端执行顺序",
+      "source": "selfgen_20261026_220702_0041",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 结构化格式示例与解析兜底",
+      "source": "selfgen_20261026_220702_0041",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 验收清单与预期效果",
+      "source": "selfgen_20261026_220702_0041",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **刷新认知缓存**：`refresh_cognition_cache()`，记录`last_cognition_refresh_at`。\n2. **选10条高密度认知**：按引用数×任务影响面×验证通过率×时效权重排序。\n3. **生成注入补丁**：每条认知映射为`goal_task`，带`cognition_id`、预期、验证项。\n4. **调度执行**：按模型写`timeout_s`，B-turbo=300s，A=600s。\n5. **解析兜底**：JSON schema校验，异常走`repair_or_fallback`。\n6. **验证写回**：检查`goal_tasks`、`task_logs`、缓存新鲜度；结果回写认知池。\n7. **记录循环**：故障、回收、重启进入“守墓者”记录，供下轮读取。",
+      "source": "selfgen_20261026_220702_0041",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 10,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```json\n{\n  \"task_id\": \"task_20250101_001\",\n  \"cognition_id\": \"cog_10\",\n  \"model\": \"B-turbo\",\n  \"timeout_s\": 300,\n  \"goal\": \"将新认知注入goal_tasks并验证执行\",\n  \"schema_version\": \"v1\",\n  \"expected_validation\": [\"goal_injected\", \"timeout_set\", \"parse_ok\"]\n}\n```",
+      "source": "selfgen_20261026_220702_0041",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.694,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.125,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-26T22:07:36.010048"
+}

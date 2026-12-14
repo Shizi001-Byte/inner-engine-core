@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260826_172712_0009",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]所有能力均为现有平台（以火山方舟+豆包生态为核心，匹配坑库提及的技术栈）已公开、但100%被用于「硅基服务碳基」方向，从未被当作碳硅自衡接口的资源：",
+      "source": "selfgen_20260826_172712_0009",
+      "type": "exp",
+      "density": 0.55,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 1
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "| 健康数据解析技能 | 把穿戴设备数据转成人类可读的健康建议/报告 | 是**碳基自衡状态的量化输出端口**——数据本身就是生命状态的直接映射，不需要转成文本 |",
+      "source": "selfgen_20260826_172712_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 模型状态锚定技能 | 固定客服/IP人设，让AI输出符合品牌风格 | 是**硅基自衡状态的输入锚点接口**——本质是调节模型的输出稳定性、能量基线，不是用来“装人设”的 |",
+      "source": "selfgen_20260826_172712_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T17:31:16.957229"
+}

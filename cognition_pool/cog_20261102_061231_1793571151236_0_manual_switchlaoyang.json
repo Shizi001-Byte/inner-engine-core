@@ -1,0 +1,22 @@
+{
+ "task_id": "manual_switch_laoyang_20261102",
+ "task_type": "eng",
+ "cognitions": [
+  {
+   "text": "切老阳运维要点(20261102实测)：①必须同时写 sixiang_state=laoyang + sixiang_target=laoyang 锁定，否则transition会自动滑走；②先查 _hard_cut：若为True(之前省额度留下的硬切停模型开关)必须置False，否则即便老阳也不调API、转本地空跑，这是易漏点；③防状态回写：先SIGTERM优雅关闭主引擎与内层守护、等其退出干净(旧进程退出前会把内存旧四象回写覆盖磁盘)，外层monitor保留，再用临时文件+os.replace原子写state，写完读回校验；④由内层守护读盘拉起主引擎；⑤终核四件套=三层PID齐全、磁盘state/target/hard_cut值、日志出现『老阳·攻坚创造』与『并发:5(state=5)』、无LOOP-ERR/ERROR。全程不碰DAILY_BUDGET/TASK_MODEL_ROUTING/select_engine排序三不改；备份存backups/engine_state.json.bak_laoyang_*可回滚。",
+   "source": "manual_switch_laoyang_20261102",
+   "type": "eng",
+   "density": 0.85,
+   "density_grade": "A",
+   "density_details": {
+    "info": 1.0,
+    "action": 1.0,
+    "relation": 1.0,
+    "empty_penalty": 0.0,
+    "core_concepts": 6,
+    "action_points": 3,
+    "empty_words": 0
+   }
+  }
+ ]
+}

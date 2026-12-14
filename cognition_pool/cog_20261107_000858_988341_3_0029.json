@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261107_000833_0029",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "将“坑库发现`''`”按“坑库发现结果为空/空字符串”处理：不能静默返回空，必须触发默认坑库兜底并打点告警",
+      "source": "selfgen_20261107_000833_0029",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "下面给可直接落地的修复方案与验证步骤",
+      "source": "selfgen_20261107_000833_0029",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T00:08:59.004069"
+}

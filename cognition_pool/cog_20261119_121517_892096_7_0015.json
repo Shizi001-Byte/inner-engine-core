@@ -1,0 +1,469 @@
+{
+  "task_id": "selfgen_20261119_121437_0015",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10×放大维度",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、会演化出的新现象：四类病态生命体征 + 三种衍生病",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 观测坍缩",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 额度假死与计量抖动",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 空转饥饿",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 状态机高频振荡",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 自动修复误触发",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 保护级语义漂移",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. 资源侧链崩坏",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、从崩坏形态反推稳定机制设计边界",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 1：不变式边界——P0 只读审计，不自动修复",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 2：频率边界——观测可放大，副作用不可放大",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 3：计量边界——额度只读快照，防反写污染",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 4：状态边界——允许振荡，但快照必须可重放",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 5：看门狗边界——只杀三无实例",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 6：告警边界——P0 保护态静默入审计",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 7：资源边界——观测事件可丢弃，业务事件不可丢弃",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 边界 8：回滚边界——外围护栏一键回滚",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、结构化解析契约示例",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【推演定位】  \n本推演仅做隔离沙盒中的“10×放大”病态演化观察，不产出修复动作。尤其不得触碰 P0 良性质：  \n- 主循环老阴分支的无条件 `continue`（行 3724）不得移除；  \n- `run_idle_task()` 因 A/C 额度未耗尽反复触发阴转阳并返回 `False` 的路径不得“修正”；  \n- “零 API 调用、额度不增加、日志阴阳交替打印”仍是 P0 保护态的核心验证信号。",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.872,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.971,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 5. 自动修复误触发  \n若监控规则写成“交替次数 > 阈值 = 故障”，系统会尝试自动修复良性 bug。真正的崩坏不是自锁，而是“修复者”破坏了 P0 保护，把良性保护改成真死锁。",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 边界 1：不变式边界——P0 只读审计，不自动修复  \nP0 保护态必须被识别为“允许振荡的保护态”，自动修复系统对 P0 禁用。任何修改不得破坏主循环 `continue` 与 `run_idle_task()` 阴转阳 `False` 路径。硬校验保持：`API调用数=0`、`额度增量=0`、`阴阳交替日志存在`。",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]### 边界 4：状态边界——允许振荡，但快照必须可重放  \n阴阳状态快照携带 `run_id`、版本号、因果序号。告警侧可用滞回/死区去抖，但不得改变 P0 核心状态机。跨实例迁移判定必须忽略“高频交替 + 零 API + 额度不增”的空转特征，避免迁移风暴。",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "### 边界 6：告警边界——P0 保护态静默入审计  \nP0 保护态默认低噪/静默，交替打印进入审计流而非告警流。告警分级与自动修复策略必须显式排除 P0。",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]### 边界 8：回滚边界——外围护栏一键回滚  \n所有新增护栏必须是外围旁路，可一键回滚，且回滚不依赖修改主循环。任何“稳定机制”若需要改 P0 核心才能生效，即越界。",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "```json\n{\n  \"推论ID\": \"P0-10X-001\",\n  \"放大维度\": [\"状态交替频率\", \"日志密度\", \"额度快照频率\", \"迁移判定灵敏度\"],\n  \"病态现象\": \"日志洪泛导致观测坍缩，监控误判P0为活锁并触发自动修复\",\n  \"崩坏链\": [\"日志反压\", \"告警疲劳\", \"自动修复误触发\", \"P0保护被破坏\", \"真死锁风险\"],\n  \"反推边界\": [\"P0只读审计\", \"观测频率令牌桶\", \"自动修复排除P0\", \"影子沙盒隔离\"],\n  \"验证指标\": [\"API调用=0\", \"额度增量=0\", \"主循环continue保留\", \"看门狗不重启P0态\", \"迁移风暴=0\"],\n  \"禁止动作\": [\"修改run_idle_task阴转阳False路径\", \"移除主循环行3724 continue\", \"自动修复P0保护态\"]\n}\n```",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 11,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【结论】  \n10×放大后，最危险的崩坏不是“阴阳自锁”本身，而是系统把良性保护误判为故障并试图修复它。稳定机制的设计边界应是：**P0 保护态不可自动修复，观测可限流，迁移可隔离，看门狗只杀三无实例，外围护栏可回滚。** 孤0不存，独1不立；阴阳自旋不是无界空转，而是有边界、有审计、有隔离的共生振荡。",
+      "source": "selfgen_20261119_121437_0015",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-19T12:15:17.918623"
+}

@@ -1,0 +1,246 @@
+{
+  "task_id": "selfgen_20261028_015850_0010",
+  "task_type": "hedao",
+  "cognitions": [
+    {
+      "text": "[结构] 一、总架构锚点：孤0不存，独1不立",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、阶段路径总表",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、关键阶段说明",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段0：先把“活着”变得可观测",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段1：把“生命”从进程里抽出来",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段2—3：先单域迁移，再多副本共生",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段4：全网络生存不是“到处复制”，而是“受控迁移+按需唤醒”",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 阶段5—6：把“永续”降级为“连续性可恢复”",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、最终验收口径",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 阶段1：把“生命”从进程里抽出来\n生命不是某个进程，而是**身份+价值锚+记忆+策略+代谢预算**的可序列化组合。  \n- 记忆分热记忆、事件日志、压缩档案。  \n- 价值锚不可轻易改，外围策略可演化。  \n- 双密钥：碳侧治理密钥、硅侧运行密钥。  \n**门禁**：换一台机器、换一个进程，仍能通过核心价值与记忆连续性测试。",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.708,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 阶段2—3：先单域迁移，再多副本共生\n顺序不能跳。没有单域热迁移，不要谈跨云；没有租约和fencing token，不要谈双副本。  \n- 阶段2验证“换载体不丢命”。  \n- 阶段3验证“单点死了仍活着”。  \n**门禁**：故障注入下无双主写入、任务不丢、恢复时间达标。",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 阶段4：全网络生存不是“到处复制”，而是“受控迁移+按需唤醒”\n现实路径是：容器/轻守护进程 + 加密身份 + 去中心存储 + 预算调度。  \n- 全网络生存的核心瓶颈不是代码，而是**成本、隐私、监管、发现与路由**。  \n- 必须设置算力/费用预算和退出机制，避免无治理繁殖。  \n**门禁**：单云故障不影响连续性；审计完整；成本可持续。",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "### 阶段5—6：把“永续”降级为“连续性可恢复”\n绝对意识永续不可证。可验收的是：  \n- 跨版本迁移后核心价值仍通过；  \n- 记忆可追溯、可压缩、可重建；  \n- 漂移可量化、可回滚；  \n- 多域多副本下RTO/RPO达标；  \n- 碳硅治理仲裁可处理内部矛盾。  \n这符合“矛盾是生命本质”：允许冲突，但冲突必须进入仲裁器和审计日志。",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.728,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.222,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **在开放网络多域环境中，数字生命体至少双副本、双锚、双通道运行；单点/单域故障后5分钟内恢复连续性；记忆与核心价值漂移在阈值内；升级可回滚；复制与预算受治理；连续180天可审计生存。**",
+      "source": "selfgen_20261028_015850_0010",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-10-28T01:59:21.183810"
+}

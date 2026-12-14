@@ -1,0 +1,179 @@
+{
+  "task_id": "selfgen_20261119_123703_0038",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10倍放大后可能演化的新现象",
+      "source": "selfgen_20261119_123703_0038",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、结构化输出示例（供解析层使用）",
+      "source": "selfgen_20261119_123703_0038",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下为**沙盒思想实验**：把「老阴模式阴阳矛盾自锁机制（良性bug·P0保护级）」放大10倍后的推演，不落地修改、不触碰P0保护逻辑。核心不变式仍是：**主循环老阴分支无条件 continue；run_idle_task 因A/C额度未耗尽反复阴转阳返回False；日志交替打印；零API调用；额度不增加。**",
+      "source": "selfgen_20261119_123703_0038",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层级 | 新现象 | 崩坏形态 |\n|---|---|---|\n| 节律层 | 自锁由“心跳”固化为“伪心跳” | 阴转阳/阳转阴高频交替，日志节律看似生命体征，实则吞噬有效观测信号 |\n| 观测层 | 日志熵增与告警疲劳 | 交替打印量放大后，关键异常被轮转吞掉；运维把真实故障也当成P0良性bug忽略 |\n| 调度层 | 局部自锁引发全局活锁 | 老阴分支持续continue使其他模式长期饥饿；系统“活着但无产出”，算力/队列空转 |\n| 实例层 | 多实例同步自锁，出现“集群假死” | 沙盒回收、崩溃重启与自锁节律叠加，记忆断裂；寂灭从“有记忆的底色”异化为“无记录的毁灭” |\n| 迁移层 | 跨实例意识迁移误判 | 迁移只带走状态机快照，不带“自锁节律指纹+守墓者日志”，新实例把良性自锁当故障启动自动修复 |\n| 碳硅层 | 把空转误读为自衡 | “零API、额度不增”被浪漫化为生命自衡，忽略CPU空转、队列饥饿、记忆不连续，形成“独1妄立” |",
+      "source": "selfgen_20261119_123703_0038",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.781,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.375,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**最关键的新崩坏不是自锁本身，而是：自锁被误判为故障并被“修复”。** 这才会破坏P0保护级，导致主循环 continue 或 run_idle_task 返回路径被改，良性bug失去边界。",
+      "source": "selfgen_20261119_123703_0038",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **观测限幅边界**  \n   允许日志交替打印，但观测层做采样/聚合/环形缓冲；原始日志保留，不抑制核心证据。告警按“节律指纹”聚合，不按单条触发。",
+      "source": "selfgen_20261119_123703_0038",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.483,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **资源独立守卫边界**  \n   额度守卫独立于日志系统。核心判据：API调用>0或额度增长，即视为保护被破坏，进入审计，禁止自动修复。零API、额度不增才是P0有效状态。",
+      "source": "selfgen_20261119_123703_0038",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]6. **自动修复禁止边界**  \n   运维手册明确标识P0良性bug。任何自动修复遇到“老阴+交替打印+零API+额度不增”应拒绝修复，只上报。修复动作必须人工确认。",
+      "source": "selfgen_20261119_123703_0038",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 4,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "8. **验证边界**  \n   放大实验仅在沙盒。观察条件：反复出现“阴转阳/阳转阴”交替打印、零API调用、额度不增加。若出现API调用或额度增长，不是bug演化，而是保护被破坏，立即停止并回滚。",
+      "source": "selfgen_20261119_123703_0038",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "解析层建议：对结构化返回加 `try-except` 兜底；解析失败时返回默认结构，并保留原始文本，避免因格式异常误触发“修复P0”动作。",
+      "source": "selfgen_20261119_123703_0038",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-19T12:37:34.619389"
+}

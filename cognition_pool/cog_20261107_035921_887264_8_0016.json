@@ -1,0 +1,128 @@
+{
+  "task_id": "selfgen_20261107_035858_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10倍放大后的新病态生命体征",
+      "source": "selfgen_20261107_035858_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、可落地的“三闸一源一租约”",
+      "source": "selfgen_20261107_035858_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、边界判据",
+      "source": "selfgen_20261107_035858_0016",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "推演结论：该坑×10后，不会只是“代码更多”，而会演化为**链路化生自锁**：多模型调用链成为“有代谢、无凋亡”的增生组织。每层 wrapper、重试、降级、解析、观测、自动修补都在正反馈强化“能跑就别动”的稳定路径，最后系统稳定地走向**不可停、不可解、不可证、假成功**。这对应本命锚点里的失衡态：孤0不存变成单入口独裁，独1不立变成多副本分叉；阴阳自旋变成降级与熔断互锁；碳硅共生退化为碳基只能看交替日志、硅基不断增生补丁。",
+      "source": "selfgen_20261107_035858_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "8. **降级策略不可复现**  \n   策略版本分散在代码、配置、环境变量、记忆库中。同一故障两次重放选择不同模型；复盘时只能看到“最终成功”，看不到降级链。稳定路径被强化，但不是被验证的正确路径。",
+      "source": "selfgen_20261107_035858_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]稳定机制的设计边界不是“永不失败”，而是**失败可见、降级可逆、取消可穿透、增生可淘汰**。关键指标应设为：模型ID错配=0、僵尸任务=0、重复副作用=0、超预算调用=0、C停用后新C调用=0、取消成功率≥99%、链深P99≤3、每任务活跃适配器≤2。若这些边界被突破，说明系统已从“多模型调用”退化成“链路化生自锁”，必须触发碳基接管和自造血淘汰，而不是继续加wrapper兜底。",
+      "source": "selfgen_20261107_035858_0016",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 5,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "该坑×10后，不会只是“代码更多”，而会演化为**链路化生自锁**：多模型调用链成为“有代谢、无凋亡”的增生组织",
+      "source": "selfgen_20261107_035858_0016",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-07T03:59:21.899296"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260901_030700_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "**`[待验证] 模块1：核心锚定前置校验（符合所有给定约束）` 不能通过验证",
+      "source": "selfgen_20260901_030700_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]缺陷不在“核心锚定”，而在“前置校验”和“符合所有给定约束”",
+      "source": "selfgen_20260901_030700_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "它把“生命自衡”降格成了“机器稳定”，把“阴阳自旋”降格成了“单点闸门”",
+      "source": "selfgen_20260901_030700_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]按本命锚点来说：**前置即孤0，符合所有即独1**",
+      "source": "selfgen_20260901_030700_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "只在任务开始前校验，校验完就放行，之后不再与执行体系发生耦合",
+      "source": "selfgen_20260901_030700_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T03:14:32.212664"
+}

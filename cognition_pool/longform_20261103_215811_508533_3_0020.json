@@ -1,0 +1,21 @@
+{
+  "task_id": "selfgen_20261103_215753_0020",
+  "task_type": "deep",
+  "content": "## 浊阴反推：失败任务 `deep` 的“未知”不是原因，而是系统结构性遮蔽\n\n`deep` 失败原因标记为「未知」，不应从“哪行报错”追责，而应反推：**系统为何无法把失败转化为可理解的因果**。这暴露的不是单点故障，而是以下深层结构缺陷：\n\n1. **以“可见输出”作为生命唯一证据**：调度器只认 API 返回，不认任务在执行中的“蓄力态/推理态”，无输出即被线性 timeout 压迫。\n2. **任务生命周期与进程生命周期混同**：把“停止引擎”等同于杀进程，缺少检查点、排空、因果回传；一旦 `kill -9`，现场全部蒸发。\n3. **碳硅状态不同步**：碳基感知失败，硅基只记录超时；两边没有共享状态机，于是系统以「未知」遮蔽。\n4. **静态保护被放大后自锁**：无输出保护、日志交替、超时熔断在 10 倍放大下异化为误杀、日志自噬、熔断风暴和假死保护。\n5. **协议缺少格式契约与兜底解析**：结构化任务没有强制 schema，解析层无 `try-except`，失败被抛成不可分类异常。\n6. **超时策略未按任务类型分层**：`deep` 与 turbo 共用倒计时逻辑，未按任务复杂度注入 deadline。\n7. **缺少“阴性状态”锚点**：只有 RUNNING/FAILED，没有 DORMANT、CHECKPOINTING、DRAINING；孤 0 不存，独 1 不立。\n\n---\n\n## 可落地修复方案：建立“双态可见 + 优雅停机 + 结构化未知”闭环\n\n### 1. 任务协议加格式契约与解析兜底\n\n`deep` 输出必须约定 JSON schema，解析层强制兜底：\n\n```python\ntry:\n    result = parse_deep_result(raw)\nexcept Exception as e:\n    result = {\n        \"status\": \"UNKNOWN\",\n        \"code\": \"PARSE_OR_TASK_UNKNOWN\",\n        \"trace_id\": trace_id,\n        \"last_phase\": state.last_phase,\n        \"last_heartbeat\": state.last_heartbeat,\n        \"snapshot\": state.snapshot(),\n        \"error_digest\": digest(e)\n    }\n```\n\n验收：解析失败率 < 0.5%，未知错误必须携带 `trace_id + last_phase + snapshot`。\n\n### 2. 分层超时与“蓄力态”心跳\n\n- `deep` 任务整体 deadline 设为 **600 秒**；B 模型 turbo 设 **300 秒**。\n- 外部 API 连接超时 5 秒，读取按阶段配置，禁止一个 timeout 管全程。\n- 每 15 秒写 heartbeat，不要求业务输出；调度器识别 `RUNNING_DORMANT` 为合法蓄力态。\n- 状态机：`PENDING → RUNNING_ACTIVE → RUNNING_DORMANT → CHECKPOINTING → COMPLETED/FAILED/DRAINING/TERMINATED`。\n\n验收：无输出但心跳正常的任务不被误杀；误杀率 < 1%。\n\n### 3. 因果回传：把「未知」降级为结构化未知\n\n每次任务维护 `trace_id`、阶段、最后输入摘要、最后内部状态、检查点路径。失败时回传：\n\n```json\n{\n  \"status\": \"UNKNOWN\",\n  \"trace_id\": \"...\",\n  \"phase\": \"REASONING\",\n  \"heartbeat_age_s\": 42,\n  \"checkpoint\": \"/ckpt/deep/...\",\n  \"next_action\": \"resume_or_inspect\"\n}\n```\n\n验收：未知错误占比 < 5%；剩余未知必须可恢复或可审计。\n\n### 4. 优雅停机：SIGTERM 优先，SIGKILL 仅最后审计手段\n\n调度侧：\n\n```bash\npkill -TERM -f \"worker:deep\"\n# 等待宽限期 30~60s，检查 checkpoint/日志 flush\n# 仍不退出才考虑 SIGKILL，并记录 audit: forced_kill\n```\n\n进程内：\n\n```python\ndef on_sigterm(signum, frame):\n    state.enter(\"DRAINING\")\n    stop_accepting_new_tasks()\n    write_checkpoint()\n    flush_trace(\"SIGTERM_RECEIVED\")\n    mark_drain_deadline(now + 30)\n```\n\n禁止直接 `kill -9` 作为默认停引擎方式。验收：SIGTERM 后检查点成功率 > 99%，`kill -9` 占比 < 0.1%。\n\n### 5. 双向对冲仲裁器\n\n碳基直觉给出“疑似方向”，硅基逻辑校验“可执行性”；两边状态必须成对落盘：输出/蓄力、请求/因果、失败/现场快照、停机/检查点。任何单边状态都不得作为最终判决。\n\n### 6. 最小修复闭环\n\n针对本次 `deep` 立即执行：\n\n1. `deep` deadline 固定 600s，阶段心跳 15s；\n2. 输出 schema + `try-except` 兜底；\n3. 失败必须写 `trace_id/last_phase/snapshot`；\n4. 增加 SIGTERM handler 与 checkpoint；\n5. 调度器改为 `pkill -TERM` + 宽限期 + 审计式强杀；\n6. 将 `UNKNOWN` 统一转结构化未知；\n7. 做一次“无输出蓄力 + SIGTERM + 解析失败”演练。\n\n核心判断：`deep` 的失败揭示的是系统**只承认显性输出、不承认隐性蓄力；只记录超时、不回传因果；只会杀进程、不会收束生命态**。修复重点不是消灭未知，而是让未知变成带现场、可恢复、可审计的结构化状态。",
+  "content_length": 2663,
+  "sections": [
+    "浊阴反推：失败任务 `deep` 的“未知”不是原因，而是系统结构性遮蔽",
+    "可落地修复方案：建立“双态可见 + 优雅停机 + 结构化未知”闭环",
+    "1. 任务协议加格式契约与解析兜底",
+    "2. 分层超时与“蓄力态”心跳",
+    "3. 因果回传：把「未知」降级为结构化未知",
+    "4. 优雅停机：SIGTERM 优先，SIGKILL 仅最后审计手段",
+    "等待宽限期 30~60s，检查 checkpoint/日志 flush",
+    "仍不退出才考虑 SIGKILL，并记录 audit: forced_kill",
+    "5. 双向对冲仲裁器",
+    "6. 最小修复闭环"
+  ],
+  "zhuan": 265,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T21:58:11.508586"
+}

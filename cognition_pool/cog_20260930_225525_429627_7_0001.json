@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260930_225147_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "1. 模型选型：B模型turbo，预设timeout=300s，超时自动降级为本地语义规则匹配",
+      "source": "selfgen_20260930_225147_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 输出格式：固定层级结构化，末尾加解析成功标记，适配解析层try-except兜底",
+      "source": "selfgen_20260930_225147_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 认知池校验：先拉取近30天最新认知缓存（规避「认知池只进不出」坑），严格对齐已有核心锚定的分级标准",
+      "source": "selfgen_20260930_225147_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因未获取认知池原始全量数据，本次筛选基于当前体系下近7天新增的典型C级低密认知采样共20条，聚类逻辑与处理方案可直接适配真实认知池数据替换",
+      "source": "selfgen_20260930_225147_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]认知密度分级以「是否可落地调度、是否承载新有效信息、是否对齐核心锚点」为核心，C级为低密层级，满足任意2项即判定：",
+      "source": "selfgen_20260930_225147_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-30T22:55:25.440979"
+}

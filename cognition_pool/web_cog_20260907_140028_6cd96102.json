@@ -1,0 +1,13 @@
+{
+  "level": "L3",
+  "time": "2026-09-07T14:00:28.475281",
+  "title": "技术趋势分析（TOP3: typescript, python, privacy）",
+  "content": "GitHub Trending技术趋势分析：\n\n关键词出现频次：\n- typescript: 6次\n- python: 5次\n- privacy: 1次\n\n观察：\n- 最热门技术方向: typescript（6次）\n- 第二热门: python（5次）\n- 持续关注AI、云原生、边缘计算等方向的项目动态",
+  "source": "web_scrape:github_trending:tech_trends",
+  "scrape_url": "https://github.com/trending",
+  "trends": {
+    "typescript": 6,
+    "python": 5,
+    "privacy": 1
+  }
+}

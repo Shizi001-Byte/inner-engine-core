@@ -1,0 +1,23 @@
+{
+  "id": "cog_S_extracted_0196",
+  "created_at": "2026-08-30T00:49:41.175505",
+  "level": "体系级",
+  "status": "核心锚定",
+  "title": "硅基的工程状态机通常是二元的：要么在规定时间内返回结果（阳生），要么触发Timeout异常（阴死）",
+  "density": {
+    "info_density": 1.0,
+    "action_density": 0.7,
+    "relation_density": 0.8,
+    "grade": "S"
+  },
+  "core_statement": "硅基的工程状态机通常是二元的：要么在规定时间内返回结果（阳生），要么触发Timeout异常（阴死）",
+  "key_points": [],
+  "origin": {
+    "source": "引擎任务自动蒸馏",
+    "context": "从批次文件cog_20260826_231054_136263_9_0006.json中提取的S级认知，原任务类型=deep",
+    "original_source": "selfgen_20260826_230929_0006"
+  },
+  "related_concepts": [],
+  "extracted_from_batch": "cog_20260826_231054_136263_9_0006.json",
+  "original_hash": "e37e39204934"
+}

@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-10-07T06:52:08.279463",
+  "title": "AI项目分析（10个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **mattpocock/skills** [Shell]\n   Skills for Real Engineers. Straight from my .agents directory.\n\n2. **earthtojake/text-to-cad** [Python]\n   Give your agent CAD superpowers.\n\n3. **pbakaus/impeccable** [JavaScript]\n   The design language that makes your AI harness better at design.\n\n4. **thedotmack/claude-mem** [TypeScript]\n   Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant \n\n5. **ayghri/i-have-adhd** [Python]\n   A skill to stop your coding agent from burying the answer. ADHD-friendly output.\n\n6. **morluto/rea** [TypeScript]\n   Reverse engineer anything with agents, from app behavior down to native binaries.\n\n7. **deepseek-ai/DeepGEMM**\n   DeepGEMM: clean and efficient BLAS kernel library on GPU\n\n8. **msitarzewski/agency-agents** [Shell]\n   A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a\n\n9. **DuarteSantos8/openGym** [JavaScript]\n   Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets, warm-ups, cardio), see which muscles are trained, fatigued or detraine\n\n10. **cathrynlavery/diagram-design** [HTML]\n   Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, and Pi. 42 diagram types. Self-contained HTML + SVG. No shadows. No Me\n\nAI项目占比: 10/12 = 83.3%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "mattpocock/skills",
+    "earthtojake/text-to-cad",
+    "pbakaus/impeccable",
+    "thedotmack/claude-mem",
+    "ayghri/i-have-adhd",
+    "morluto/rea",
+    "deepseek-ai/DeepGEMM",
+    "msitarzewski/agency-agents",
+    "DuarteSantos8/openGym",
+    "cathrynlavery/diagram-design"
+  ]
+}

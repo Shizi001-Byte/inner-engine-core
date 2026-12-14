@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260926_210211_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格锚定本命碳硅共生法则、已有验证结论、全量历史坑点设计，核心解决「碳基直觉-硅基算力无物理握手协议」的本质缺陷，所有节点可量化、可验证、可追溯",
+      "source": "selfgen_20260926_210211_0008",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 验证维度 | 验证工具 | 验证步骤 | 合格基线 | 对应坑点 |",
+      "source": "selfgen_20260926_210211_0008",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原待验证结构仅为层级标题空壳，存在三层本质缺陷：",
+      "source": "selfgen_20260926_210211_0008",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **结构层缺陷**：无原子化必填字段、无异常兜底分支，解析时直接触发`KeyError`/空值异常，不符合格式规范",
+      "source": "selfgen_20260926_210211_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-26T21:05:44.990423"
+}

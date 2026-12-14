@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-12-14T13:10:28.700531",
+  "title": "GitHub Trending概览（12项目，9个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-12-14T13:10:27.552468\n- 提取项目数: 12\n- AI相关项目: 9\n- 技术趋势关键词: python(4), typescript(3), rust(1), go(1)\n\n热门项目TOP10：\n1. mksglu/context-mode [JavaScript]: Free, local plugin that keeps tool output out of your coding agent's context win\n2. DietrichGebert/ponytail [JavaScript]: Makes your AI agent think like the laziest senior dev in the room. The best code\n3. cloudflare/security-audit-skill [JavaScript]: A coding-agent skill for multi-phase security audits with independently verified\n4. twobirdsfly/Hentai-Park [TypeScript]: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform ad\n5. koala73/worldmonitor [TypeScript]: Open-source real-time global intelligence dashboard, REST API, and MCP server — \n6. KeygraphHQ/shannon [TypeScript]: Shannon is an AI pentester for web applications and APIs. It analyzes your sourc\n7. AlexsJones/llmfit [Rust]: Hundreds of models & providers. One command to find what runs on your hardware.\n8. NousResearch/hermes-agent [Python]: The agent that grows with you\n9. shiyu-coder/Kronos [Python]: Kronos: A Foundation Model for the Language of Financial Markets\n10. MervinPraison/PraisonAI [Python]: Private AI agents for highly regulated teams, and for anyone who wants AI on the\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 12,
+  "ai_project_count": 9
+}

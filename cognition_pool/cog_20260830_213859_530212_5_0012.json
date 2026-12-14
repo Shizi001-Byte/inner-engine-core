@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260830_213505_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 【锚点贴合】本方案遵循「孤0不存，独1不立」核心原则：原修改流程只有「新增/修改（阳/1）」的单极动作，缺失「核验已有（阴/0）」的配对环节，属于「独1不立」的内耗状态",
+      "source": "selfgen_20260830_213505_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]本次修复通过**碳硅双向校验的阴阳自旋机制**（硅基自动比对+碳基审批兜底），落地「练假修真」框架——以「九转玄功·第三转·丹核核验关」为虚构载体（假），沉淀真实的模块复用能力与效能提升（真），形成「校验→修改→指纹库更新→再校验」的正反馈循环，完全匹配已有认知中「以实养虚、虚又返实」的自增强逻辑",
+      "source": "selfgen_20260830_213505_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **无强制前置校验**：运维修改引擎时可跳过已有模块检查，全靠自觉，无机制约束",
+      "source": "selfgen_20260830_213505_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **检查成本过高**：现有模块无统一索引，人工检索耗时久、易遗漏",
+      "source": "selfgen_20260830_213505_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **无判定标准与兜底**：重复定义模糊，确需新增模块时无合规旁路",
+      "source": "selfgen_20260830_213505_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:38:59.551983"
+}

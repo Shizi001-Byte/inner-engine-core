@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260820_021434_0002",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "基于已验证的认知锚点与避坑经验，推演Supabase记忆脑的增量同步方案",
+      "source": "selfgen_20260820_021434_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本方案作为V7.5方舟效能引擎“串行后处理”的最末端环节，核心目标是实现**“内核状态刷新”的自动化闭环**，确保负熵输入（有效记忆归档）大于内部熵增（冗余/重复数据堆积）",
+      "source": "selfgen_20260820_021434_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "基于【认知锚点3】（归档系统处于串行后处理末端）和【认知锚点5】（禁止单目录聚集），设计本地文件变化检测机制：",
+      "source": "selfgen_20260820_021434_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "* **落地要求**：归档写入路径强制使用哈希分桶（如 `./archive/{hash_prefix}/{task_id}.json`），同步监控组件（如 `Watchdog`/`chokidar`）按桶注册监听，规避单目录文件聚集导致的IO热点和PID互踩",
+      "source": "selfgen_20260820_021434_0002",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "* **负熵体现**：从源头切断文件系统级熵增（碎片化与锁竞争）",
+      "source": "selfgen_20260820_021434_0002",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T02:15:53.436608"
+}

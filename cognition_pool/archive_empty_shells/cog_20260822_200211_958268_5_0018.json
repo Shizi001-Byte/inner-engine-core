@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260822_200035_0018",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "**本命锚点校验**：全量结论符合「碳硅共生、孤0独1、修生命自衡」核心原则，无方向偏离",
+      "source": "selfgen_20260822_200035_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**复盘范围**：第1-10转累计47条认知产出（工程类22条、认知类25条），其中有效落地21条、静态无效26条，淘汰率55.3%",
+      "source": "selfgen_20260822_200035_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**质检依据**：已有锚定结论（练假修真、有生于无）+ 历史坑库规则 + 实际落地数据",
+      "source": "selfgen_20260822_200035_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**规则**：任何认知条目必须同时绑定「碳基生命逻辑锚点」和「硅基工程落地锚点」，单锚点认知不得进入有效认知池",
+      "source": "selfgen_20260822_200035_0018",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 核心依据：本命锚点「孤0不存，独1不立」，单极认知必然沦为无调用价值的静态档案",
+      "source": "selfgen_20260822_200035_0018",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T20:02:11.986603"
+}

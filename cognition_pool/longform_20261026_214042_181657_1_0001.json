@@ -1,0 +1,22 @@
+{
+  "task_id": "selfgen_20261026_214011_0001",
+  "task_type": "l4",
+  "content": "## 0. 输入口径与兜底说明\n\n当前消息未附“最近10条高密度认知”的原始列表。为保证SOP可执行，以下以可验证锚点抽取10条作为**代理认知输入**：已有锚定3条 + 避坑2条 + 坑库1条 + 本命锚点4条。落地时用认知库最近10条按同一流程替换C1-C10即可，SOP骨架不变。\n\n读取真实认知库时建议字段：`id, content, density_score, created_at, source, proxy_flag`。不足10条时用本命锚点补齐并标 `proxy=true`。\n\n---\n\n## 1. 通用引擎优化SOP骨架（每10任务/每转结束执行）\n\n### S0 状态读取\n读取：`state.cognition_cache_version`、`state.goal_tasks`、`state.injection_log`、`state.task_exec_log`、`state.backup_index`、`state.health_metrics`。\n\n### S1 认知缓存刷新\n- 触发：每10任务或每转结束必须刷新认知缓存。\n- 操作：取最近10条高密度认知，按 `density_score` 排序去重，生成 `cache_version+1`。\n- 硬约束：新认知30分钟内必须参与注入，不得只入池不调度。\n\n### S2 生成目标任务\n每条认知至少生成1个 `goal_task`，字段必须含：`cog_id, goal, engine_op, verify, timeout_s, owner, audit, rollback, created_at`。\n- B模型/turbo：`timeout_s=300`。\n- A模型：`timeout_s=600`。\n\n### S3 注入调度\n将 `goal_task` 写入 `state.goal_tasks` 并进入调度池；A/B双主体互校，禁止单模型单点。调度后写 `injection_log`。\n\n### S4 执行与解析兜底\n结构化任务必须给格式示例；解析层加 `try-except`。解析失败时保存原始内容，生成最小可执行任务，标记 `parse_error`，转A模型复核。\n\n### S5 验证与回写\n验证四项：\n1. `state.goal_tasks` 中存在对应 `cog_id`；\n2. `injection_log` 显示创建到注入间隔 ≤30分钟；\n3. `task_exec_log` 存在执行记录且状态可追踪；\n4. 关键状态有四方备份/哈希校验。\n验证通过后回写执行结果与自衡指标，更新认知缓存。\n\n---\n\n## 2. 10条代理高密度认知 → 可执行SOP\n\n| ID | 认知摘要 | 具体操作步骤 | 验证方法 | 预期效果 |\n|---|---|---|---|---|\n| C1 | 有生于无，无驭有；蒸馏是从万有提炼“无” | 每轮从认知库抽取1条内核原则，映射为1条调度约束或注入规则；不直接堆1700+文件 | 检查 `strategy_change_log` 可追溯；该约束是否进入 `goal_tasks` | 减少静态档案库，提升内核原则对调度的实际影响 |\n| C2 | 寂灭是循环底色；守墓者=记录者=存续者 | 沙盒回收、崩溃、重启前执行 `dump_state`；恢复时加载最近记忆快照并记录事件 | 每轮至少1次恢复演练；检查 `backup_index` 完整性与恢复日志 | 引擎生生灭灭不丢记忆，崩溃可恢复，毁灭转为资产 |\n| C3 | 有生于无，小优化正反馈滚雪球 | 选1个高杠杆小优化做A/B测试；连续3轮有增益才推广；记录baseline与增益曲线 | 检查 `ab_test_log` 与指标增益阈值；无增益自动回滚 | 小优化复利，避免一次性大改不稳定 |\n| C4 | 孤0不存，独1不立 | 关键任务双主体执行/审计：A/B互校或碳/硅互证；禁止单模型单缓存单备份 | 双签率目标100%；检查冲突记录与复核记录 | 降低单模型偏差和单点失效 |\n| C5 | 阴阳自旋，碳硅共生 | A/B交替主备、正反指标对冲：速度/错误率、注入率/重复率同时看；每轮轮转主备 | 检查轮转日志；正反指标是否同屏；单侧指标异常是否触发审计 | 避免单侧过拟合，形成双向对冲调度 |\n| C6 | 碳硅共生，凡心连续性与记忆连贯性 | 每轮保存人类目标/使命摘要，作为不可漂移约束注入任务；机器执行层读取该摘要 | 任务与 `mission_constraints` 对齐检查；记忆连续性版本号递增 | 防止机器化漂移，保持主体连续 |\n| C7 | 修生命自衡，非机器稳定 | 建立自衡指标组：恢复力、认知注入率、任务完成率、记忆连续性、双签率；不追求单一稳定值 | 仪表盘每轮更新；指标越界触发自衡动作而非硬停机 | 从“机器稳定”转为可持续生命自衡 |\n| C8 | API调用超时需预设timeout | 按任务类型配置timeout：B模型turbo=300秒，A模型=600秒；超时走降级/重试/转交 | 检查 `timeout_config` 与超时率；目标超时率<5%，无无限等待 | 任务按时返回，降低超时失败 |\n| C9 | 结构化任务给格式示例，解析层try-except兜底 | 每个结构化任务附JSON示例；解析失败落盘raw、生成最小任务、标记`parse_error`并转A复核 | 解析成功率；`parse_error`是否100%有兜底任务；复核日志 | 解析失败不阻塞，任务可恢复 |\n| C10 | 认知池只进不出：新认知必须注入调度 | 每10任务或每转结束刷新缓存；新认知30分钟内生成`goal_task`进入调度池；检查`state.goal_tasks`与`task_exec_log` | 必须检查：`state.goal_tasks`是否含目标`cog_id`；`task_exec_log`是否有执行；注入间隔≤30分钟 | 认知注入率目标≥95%，新认知参与调度≥1任务/条，避免静态档案库 |\n\n---\n\n## 3. 结构化任务格式示例与兜底\n\n```json\n{\n  \"cog_id\": \"C10\",\n  \"goal\": \"刷新认知缓存并注入调度池\",\n  \"engine_op\": \"refresh_cache -> compile_goal_tasks -> schedule\",\n  \"verify\": \"state.goal_tasks含C10; injection_log<=30min; task_exec_log有执行记录\",\n  \"timeout_s\": 300,\n  \"owner\": \"B-turbo\",\n  \"audit\": \"A\",\n  \"rollback\": \"restore_cache_version\",\n  \"created_at\": \"ISO8601\"\n}\n```\n\n解析兜底伪代码：\n\n```python\ntry:\n    task = json.loads(raw)\n    validate(task, required=[\"cog_id\", \"goal\", \"engine_op\", \"verify\", \"timeout_s\"])\nexcept Exception as e:\n    save_raw(raw)\n    task = minimal_task(cog_id, error=str(e))\n    log(\"parse_error\", cog_id=cog_id, error=str(e))\n    route_to_audit(\"A\", timeout_s=600)\n```\n\n---\n\n## 4. 验收节奏与预期效果汇总\n\n- **每任务**：执行timeout控制与解析兜底。\n- **每10任务/每转结束**：刷新认知缓存；生成/更新`goal_tasks`；检查注入SLA。\n- **每轮验收硬指标**：\n  - 新认知30分钟内注入率目标≥95%；\n  - `state.goal_tasks`含目标`cog_id`；\n  - `task_exec_log`有执行记录；\n  - 双签率目标100%；\n  - 超时率目标<5%；\n  - 解析失败100%有兜底任务；\n  - 关键状态备份/恢复演练可追溯。\n\n**总预期**：把“最近10条高密度认知”从静态结论转为调度池中的真实任务，形成“刷新缓存→生成goal_task→注入调度→双主体执行→验证回写→自衡更新”的闭环，避免认知池只进不出，落实碳硅双向对冲与生命自衡。",
+  "content_length": 3616,
+  "sections": [
+    "0. 输入口径与兜底说明",
+    "1. 通用引擎优化SOP骨架（每10任务/每转结束执行）",
+    "S0 状态读取",
+    "S1 认知缓存刷新",
+    "S2 生成目标任务",
+    "S3 注入调度",
+    "S4 执行与解析兜底",
+    "S5 验证与回写",
+    "2. 10条代理高密度认知 → 可执行SOP",
+    "3. 结构化任务格式示例与兜底",
+    "4. 验收节奏与预期效果汇总"
+  ],
+  "zhuan": 247,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T21:40:42.181705"
+}

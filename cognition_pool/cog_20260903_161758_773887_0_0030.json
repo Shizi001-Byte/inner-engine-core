@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260903_161710_0030",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对坑库中记录的【L1】老阴模式阴阳矛盾自锁机制（良性bug·P0保护级），我们的方案不是修复它，而是“加固保护”",
+      "source": "selfgen_20260903_161710_0030",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]核心原则：**不改变任何现有行为，只增加不可移除的语义标记、断言测试和CI守护**，确保未来任何修改都不会破坏这个自锁机制",
+      "source": "selfgen_20260903_161710_0030",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| `run_idle_task()` 返回 `False` | 该函数体内（A/C额度未耗尽时的分支） | 老阴模式下因额度不足，必须返回 `False`，且打印“阴转阳”后交替打印“阳转阴” |",
+      "source": "selfgen_20260903_161710_0030",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-03T16:17:58.807057"
+}

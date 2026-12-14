@@ -1,0 +1,161 @@
+{
+  "task_id": "selfgen_20261102_210414_0005",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演：eng 的「未知」揭示了哪些深层结构缺陷",
+      "source": "selfgen_20261102_210414_0005",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：立刻补四件事，先让 eng 可复现、可回传、可恢复",
+      "source": "selfgen_20261102_210414_0005",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：把「未知」变成可归因状态",
+      "source": "selfgen_20261102_210414_0005",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：防止保护机制异化",
+      "source": "selfgen_20261102_210414_0005",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小验收标准",
+      "source": "selfgen_20261102_210414_0005",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因此，**「未知」不是答案，而是观测缺口的一等状态**。修复目标是把 `unknown` 从遮蔽转为可归因：`unknown_code + carbon_evidence + silicon_trace + checkpoint + termination_trace`。",
+      "source": "selfgen_20261102_210414_0005",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.719,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.735,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **解析层 try-except 兜底**\n   - 解析流程：`json.loads` → schema 校验 → 失败保存 `raw_output + parse_error + prompt_schema_ref` → 带格式修复提示重试一次 → 再失败返回 `status=parse_failed`，不抛「未知」。\n   - 返回对象必须含：`status, task, phase, checkpoint, unknown_code, raw_output_ref, parse_error`。",
+      "source": "selfgen_20261102_210414_0005",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话修复原则：**  \neng 的未知，不应再用“未知”结束；应以 **SIGTERM 优雅终止 + heartbeat 蓄力可见 + schema 解析兜底 + 碳硅成对留证**，把失败从黑箱转成可复现、可回传、可修复的因果链。",
+      "source": "selfgen_20261102_210414_0005",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "，**「未知」不是答案，而是观测缺口的一等状态**",
+      "source": "selfgen_20261102_210414_0005",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T21:04:41.424389"
+}

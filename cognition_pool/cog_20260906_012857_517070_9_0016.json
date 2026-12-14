@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260906_012819_0016",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "现有系统对任务只有三种认知：**成功**、**超时**、**格式错**",
+      "source": "selfgen_20260906_012819_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]而“eng”失败后原因未知，意味着它落入了一个未命名的地带——任务走完了HTTP生命期（非超时），产出了响应体（非空），但响应体无法被任何已知schema解析（非常规格式错）",
+      "source": "selfgen_20260906_012819_0016",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-06T01:28:57.540747"
+}

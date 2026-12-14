@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261102_050653_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前“坑库发现=''”应视为**无效发现**，不能直接进入修复流程，否则会出现空转/解析异常",
+      "source": "selfgen_20261102_050653_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复策略：**空发现回退到已登记坑位（超时、格式不符）**，同时把两个历史失败坑做成工程化防护：调用侧超时/重试/总 deadline，解析侧 JSON schema + try-except 兜底",
+      "source": "selfgen_20261102_050653_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 修改点 | 文件/模块 | 具体动作 |",
+      "source": "selfgen_20261102_050653_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 空发现兜底 | `pitfall/normalize.py` | `normalize_finding()` 对 `None/''/空白` 回退到已知坑位，记录 `pitfall_finding_empty` |",
+      "source": "selfgen_20261102_050653_0009",
+      "type": "eng",
+      "density": 0.62,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.926,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 超时配置 | `config/timeouts.py` | A 模型 600s，B turbo 300s，default 180s；支持任务级覆盖 |",
+      "source": "selfgen_20261102_050653_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T05:14:10.624235"
+}

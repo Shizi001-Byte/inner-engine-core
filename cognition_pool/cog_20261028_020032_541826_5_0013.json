@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261028_020005_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "原待验证认知 **“所有 API 调用必须有 content/结构兜底，空值即降级”** 方向正确，但工程上有硬缺陷：**全称量词过宽**、**空值语义未分类**、**合法空会被误降级**、**控制面/确认型/流结束/仅 tool_calls 响应被误伤**",
+      "source": "selfgen_20261028_020005_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **仅对声明为内容消费型（`content_contract=REQUIRED` 或调用方后续必须读取 content/结构化载荷）的 API 强制 content/结构兜底",
+      "source": "selfgen_20261028_020005_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "空响应必须先分类：合法空 E0 不降级；仅 E1 内容必需但为空、E2 结构缺失/解析失败、E4 模型推理耗尽导致 content 空，在重试预算耗尽后降级；E3 传输超时/代理错误按重试预算处理后再降级；E5 兜底后仍空则熔断告警",
+      "source": "selfgen_20261028_020005_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "控制面、确认型、流正常结束、仅 tool_calls、多模态非文本载荷等合法空不得误降级",
+      "source": "selfgen_20261028_020005_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T02:00:32.551304"
+}

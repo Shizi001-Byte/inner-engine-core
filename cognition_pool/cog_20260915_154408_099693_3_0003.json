@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260915_153853_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次故障本质是**双配置源孤立维护、无锚定无校验**，违背「孤0不存、独1不立」的共生原则：",
+      "source": "selfgen_20260915_153853_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 配置双源割裂：超时硬编码映射`TASK_TIMEOUT_MAP`与业务全量配置`TASK_CONFIG`独立维护，新增/调整重度任务时极易漏改其中一处",
+      "source": "selfgen_20260915_153853_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 读取逻辑无兜底：超时取值优先读独立MAP，缺失/值错误时直接用短超时默认值，无分级容错，直接导致重度任务提前终止",
+      "source": "selfgen_20260915_153853_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. 校验机制缺失：配置一致性校验完全后置到运行时，问题暴露即故障，没有左移拦截手段",
+      "source": "selfgen_20260915_153853_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "核心思路：**舍形存神，单源锚定**——摒弃「双份手动维护」的形式，锚定「任务业务等级决定超时」的本源；MAP降级为自动派生的运行时缓存，配套三级校验+分级兜底，形成自衡循环，而非静态硬编码的机器式稳定",
+      "source": "selfgen_20260915_153853_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-15T15:44:08.116006"
+}

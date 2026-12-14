@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261028_015848_0009",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "我无法实时访问火山引擎/豆包的官方文档与技能库，**不编造具体端点、参数、model_id**",
+      "source": "selfgen_20261028_015848_0009",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本方案交付的是「能力发现的方法论 + 引擎架构 + 可验证的落地单元」，所有涉具体API的条目都标注为 `[待核对文档]`，由你在执行时用官方文档补齐",
+      "source": "selfgen_20261028_015848_0009",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 孤0不存 | 空值必须带语义，区分「确认为空」与「未观测」 | 解析层三态：`OK / EMPTY_CONFIRMED / UNKNOWN`，`UNKNOWN` 一律重试或告警，禁止静默当空 |",
+      "source": "selfgen_20261028_015848_0009",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T01:59:14.664607"
+}

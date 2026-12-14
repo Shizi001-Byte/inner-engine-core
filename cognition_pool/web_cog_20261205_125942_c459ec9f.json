@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-12-05T12:59:42.459255",
+  "title": "GitHub Trending概览（11项目，6个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-12-05T12:59:41.126770\n- 提取项目数: 11\n- AI相关项目: 6\n- 技术趋势关键词: typescript(5), python(2)\n\n热门项目TOP10：\n1. mattpocock/skills [Shell]: Skills for Real Engineers. Straight from my .agents directory.\n2. bitcoin/bitcoin [C]: Bitcoin Core integration/staging tree\n3. thesysdev/openui [TypeScript]: The Open Standard for Generative UI\n4. andrewyng/openworker [Python]\n5. Universidade-Livre/ciencia-da-computacao: 🎓 Um caminho para a educação autodidata em Ciência da Computação!\n6. ravindu644/Droidspaces-OSS [Kotlin]: A lightweight, LXC-like container runtime for Android and Linux. Run full Linux \n7. BitterSecurity/Decepticon [Python]: Autonomous Hacking Agent for Red Team\n8. Infisical/infisical [TypeScript]: Infisical is the open-source platform for securing secrets, certificates, access\n9. cursor/plugins [TypeScript]: Cursor plugin specification and official plugins\n10. ChromeDevTools/chrome-devtools-mcp [TypeScript]: Chrome DevTools for coding agents\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 11,
+  "ai_project_count": 6
+}

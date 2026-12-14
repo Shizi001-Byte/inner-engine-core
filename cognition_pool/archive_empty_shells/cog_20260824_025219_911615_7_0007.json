@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260824_025037_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【定论】该待验证认知存在根本性缺陷：**“完全脱钩”在碳硅共生体中不可能存在，只可能表现为“耦合失效”或“时序错位”**",
+      "source": "selfgen_20260824_025037_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前真实状态是：硅侧时间感知（阳·快）与碳侧时间锚点（阴·慢）处于**“假性独立”**——即硅侧计算不等待碳侧持久化确认，碳侧锚定不反馈硅侧实时状态，导致阴阳不交、自旋停滞",
+      "source": "selfgen_20260824_025037_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下为验证方法与修复方案，直接可执行：",
+      "source": "selfgen_20260824_025037_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**1. 时间戳错位检测（验证因果倒置）**",
+      "source": "selfgen_20260824_025037_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T02:52:19.935895"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260906_225202_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本缺陷是**碳基直觉与硅基算力缺少物理握手协议**在配置层的具体表现，完全违反「孤0不存，独1不立」的核心原则：",
+      "source": "selfgen_20260906_225202_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. 「孤0不存」：无唯一权威配置锚点，模型参数、阈值散落在多份代码中硬编码，属于无主的0状态，碳基调整意图（改配置）没有统一下发入口；",
+      "source": "selfgen_20260906_225202_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 「独1不立」：仅靠开发者人工同步读取点，没有配套的全链路校验、同步机制，单节点漏改就会导致配置失效，光有配置意图没有落地通路；",
+      "source": "selfgen_20260906_225202_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. 是历史3个工程坑的共同根因：模型型号错配（坑1）、熔断冷却硬编码（坑2）、认知池静态化（坑3）均为配置读取分散的具体爆发点，同时也打断了「练假修真、虚返实」的自增强循环——虚的配置框架没有落到实的执行节点，真实算力损耗、效能问题无法反向沉淀为框架优化",
+      "source": "selfgen_20260906_225202_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 验证项 | 操作方法 | 判定标准 |",
+      "source": "selfgen_20260906_225202_0008",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T22:55:27.132281"
+}

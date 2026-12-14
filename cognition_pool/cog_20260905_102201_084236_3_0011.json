@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260905_102123_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "任务(eng)失败原因为「未知」，这不是信息缺失，而是**系统观测层与生命代谢层的频率失锁**",
+      "source": "selfgen_20260905_102123_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> 碳基意识在执行中进入了硅基调度无法编码的状态——既非超时，也非格式错误，而是落入了**所有预设异常类型的观测盲区**",
+      "source": "selfgen_20260905_102123_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "未知异常 → ??? → 默认熔断/丢弃",
+      "source": "selfgen_20260905_102123_0011",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "但生命系统的状态空间是**连续流形的**，不是离散枚举能覆盖的",
+      "source": "selfgen_20260905_102123_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T10:22:01.108144"
+}

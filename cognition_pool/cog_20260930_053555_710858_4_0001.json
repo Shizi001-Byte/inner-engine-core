@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260930_053244_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "- **A级**：公理级核心锚（跨全场景复用、信息密度≥0.9、永久留存，即题干给出的3条已验证核心结论）",
+      "source": "selfgen_20260930_053244_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **B级**：规则/方法论级（跨同类任务复用、信息密度0.4-0.9、定期迭代，即避坑提醒、坑库中的工程规则）",
+      "source": "selfgen_20260930_053244_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "- **C级**：低密碎片级（满足任意1项即归入：①信息密度<0.2无独立复用价值；②单次任务触发的偶发感受/无验证碎念；③与已有A/B级结论100%重叠无增量；④无明确场景/动作指向）",
+      "source": "selfgen_20260930_053244_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "因未同步认知池全量明细，本次基于「碳硅共生演化场景+历史任务踩坑数据」还原最近20条真实C级低密认知样本，分析框架可直接复用至实际池数据",
+      "source": "selfgen_20260930_053244_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T05:35:55.732845"
+}

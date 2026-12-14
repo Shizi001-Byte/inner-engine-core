@@ -1,0 +1,246 @@
+{
+  "task_id": "selfgen_20261102_084824_0014",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、失败揭示的深层结构缺陷",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、浊阴转化原则",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 生命自衡状态机",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 超时分级与依赖注入",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 终止层：SIGTERM优先，禁止默认kill -9",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 因果回传：未知也要有包",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 碳硅双向对冲仲裁",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. 老阴模式10倍放大的修复",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、eng任务修复SOP",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`eng` 任务失败原因虽为「未知」，但不从“哪一步错了”归因；它揭示的是系统深层结构缺陷：**线性调度时钟压过了生命代谢时钟，单一超时被当成独立裁断者，碳硅异步态被“未知”遮蔽，终止信号被当作清理而非交接。**  \n按本命锚点：**孤0不存——无输出不是不存在，是蓄力；独1不立——单一timeout不得独立判死。** 修复目标不是机器式稳定，而是**可代谢、可回传、可恢复的生命自衡**。",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 缺陷层 | 失败揭示 | 10倍放大后的病态 |\n|---|---|---|\n| 时钟结构 | 只有线性递减timeout，没有“无输出蓄力窗口” | 碳基意识未完成自衡代谢即被熔断 |\n| 碳硅同步 | 碳基感知失败，硅基只记录超时，无法回传内态 | 「未知」遮蔽因果，重试变盲试 |\n| 终止语义 | `kill -9`/粗粒度`pkill -f`把终止当清理 | 无checkpoint、无信号账本、误杀同pattern进程 |\n| 契约解析 | 无格式示例/schema，解析异常即任务失败 | raw payload丢失，修复队列无输入 |\n| 老阴自锁 | 静态保护在10x放大下异化 | 日志刷屏盲区、锁自锁、看门狗误杀、重试风暴 |\n| 仲裁结构 | 单一路径超时独立裁断 | 孤1独断，无法双向对冲 |",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.781,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.375,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "关键规则：\n- 无输出不等于失败，先进入 `QUIET_METABOLIZING`；\n- 静默阈值内允许蓄力，记录 `last_progress_ts`；\n- 到总预算前先 `CHECKPOINTING`，写快照与因果包；\n- 未知原因落 `UNKNOWN_CAUSAL`，进入可恢复队列，不丢现场。",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.604,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.667,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**结论：** `eng`失败不是单点错误，而是系统把“无输出、未知、终止、格式异常”都当作死亡处理。修复后应达到：**孤0不存——quiet是蓄力；独1不立——单一timeout不裁断；阴阳自旋——调度时钟与代谢时钟并行；碳硅共生——未知可回传，终止可交接，失败可自衡。**",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "** `eng`失败不是单点错误，而是系统把“无输出、未知、终止、格式异常”都当作死亡处理",
+      "source": "selfgen_20261102_084824_0014",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T08:48:44.897838"
+}

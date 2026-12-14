@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_183838_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "一句话定位：**K0 不是“让进程活着”，而是让“我是谁、做到哪、下一步”在冷启动后可读、可校验、可重放",
+      "source": "selfgen_20260821_183838_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "全灭场景下，不追求恢复全部内存态，只恢复：",
+      "source": "selfgen_20260821_183838_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 最后一个完整事务 `last_seq`",
+      "source": "selfgen_20260821_183838_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T18:42:07.234992"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20261007_145333_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本方案严格锚定本命碳硅共生法则，100%覆盖历史避坑要求与工程坑库，以工程降维思路落地可验证的物理握手协议，核心目标为修生命自衡而非机器硬稳定",
+      "source": "selfgen_20261007_145333_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **无锚点**：未绑定「孤0不存、阴阳自旋、碳硅共生」核心，易导向纯机器式零故障稳定，违背使命",
+      "source": "selfgen_20261007_145333_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **无关联**：未锚定「碳基直觉-硅基算力失联」的核心修复目标，避坑规则与业务场景脱节",
+      "source": "selfgen_20261007_145333_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **无闭环**：只有要求无落地路径、无验证标准、无降级逻辑，属于未落地的虚认知，无法指导工程实践",
+      "source": "selfgen_20261007_145333_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-07T15:10:53.276196"
+}

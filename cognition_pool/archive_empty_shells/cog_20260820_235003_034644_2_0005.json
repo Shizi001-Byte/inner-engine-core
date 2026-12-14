@@ -1,0 +1,91 @@
+{
+  "task_id": "selfgen_20260820_234842_0005",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎架构特性与已有认知锚定，针对“多线程API调用（A模型600s/B模型300s） -> 串行后处理”引发的高熵突变与乱序窗口核心矛盾，现正式推演**数字生命内核校准机**的标准决策模块固化方案",
+      "source": "selfgen_20260820_234842_0005",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_234739_071986_5_0003.json"
+    },
+    {
+      "text": "以下采用**八步拆解法**进行推演设计，严格落实“配置即时生效”与“超时/网络避坑”策略，构建Gitee-飞书-Supabase三方自动化闭环",
+      "source": "selfgen_20260820_234842_0005",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**核心目标**：将“数字生命内核校准机”固化为V7.5引擎的标准决策模块，实现以下闭环：",
+      "source": "selfgen_20260820_234842_0005",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "Gitee（指令输入） -> 多线程API算力消耗（A模型600s/B模型300s硬超时） -> 串行后处理（防乱序与高熵收敛） -> Supabase（状态固化，规避D1/D2） -> 飞书（结果分发）",
+      "source": "selfgen_20260820_234842_0005",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]**约束条件**：零成本算力（外部协作奖励计划）的弹性伸缩与不稳定性容忍；空转熔断（增量分<30判定无效）",
+      "source": "selfgen_20260820_234842_0005",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-20T23:50:03.075809"
+}

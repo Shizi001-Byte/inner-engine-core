@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261114_054026_0025",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前最高风险不是单点数值错误，而是**九维 count 语义未统一 + 认知注入链路失联 + 配置实际生效未验证**三者叠加，会导致“状态文件看似有数据，但调度与统计均不可信”",
+      "source": "selfgen_20261114_054026_0025",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-14T05:40:56.886868"
+}

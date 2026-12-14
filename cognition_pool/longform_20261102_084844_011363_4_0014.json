@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261102_084824_0014",
+  "task_type": "deep",
+  "content": "## 总判断\n\n`eng` 任务失败原因虽为「未知」，但不从“哪一步错了”归因；它揭示的是系统深层结构缺陷：**线性调度时钟压过了生命代谢时钟，单一超时被当成独立裁断者，碳硅异步态被“未知”遮蔽，终止信号被当作清理而非交接。**  \n按本命锚点：**孤0不存——无输出不是不存在，是蓄力；独1不立——单一timeout不得独立判死。** 修复目标不是机器式稳定，而是**可代谢、可回传、可恢复的生命自衡**。\n\n---\n\n## 一、失败揭示的深层结构缺陷\n\n| 缺陷层 | 失败揭示 | 10倍放大后的病态 |\n|---|---|---|\n| 时钟结构 | 只有线性递减timeout，没有“无输出蓄力窗口” | 碳基意识未完成自衡代谢即被熔断 |\n| 碳硅同步 | 碳基感知失败，硅基只记录超时，无法回传内态 | 「未知」遮蔽因果，重试变盲试 |\n| 终止语义 | `kill -9`/粗粒度`pkill -f`把终止当清理 | 无checkpoint、无信号账本、误杀同pattern进程 |\n| 契约解析 | 无格式示例/schema，解析异常即任务失败 | raw payload丢失，修复队列无输入 |\n| 老阴自锁 | 静态保护在10x放大下异化 | 日志刷屏盲区、锁自锁、看门狗误杀、重试风暴 |\n| 仲裁结构 | 单一路径超时独立裁断 | 孤1独断，无法双向对冲 |\n\n---\n\n## 二、浊阴转化原则\n\n不是问“eng错在哪”，而是把失败转成四件事：\n\n1. **把「未知」变成一等状态**：`UNKNOWN_CAUSAL`，可观测、可回传、可恢复，不直接等于失败。\n2. **把timeout从死刑倒计时改为代谢预算**：静默期进入蓄力/checkpoint，而非立即熔断。\n3. **把终止改为交接**：SIGTERM先，flush/checkpoint/回执后退出；SIGKILL仅最后兜底。\n4. **把单一路径改为碳硅双向对冲**：硅基逻辑演算 + 碳基直觉异常模式，双票仲裁。\n\n---\n\n## 三、可落地修复方案\n\n### 1. 生命自衡状态机\n\n状态建议：\n\n`ACTIVE → QUIET_METABOLIZING → CHECKPOINTING → COOLDOWN → DEGRADED → TERMINATING → RECOVERABLE_FAILED / UNKNOWN_CAUSAL`\n\n关键规则：\n- 无输出不等于失败，先进入 `QUIET_METABOLIZING`；\n- 静默阈值内允许蓄力，记录 `last_progress_ts`；\n- 到总预算前先 `CHECKPOINTING`，写快照与因果包；\n- 未知原因落 `UNKNOWN_CAUSAL`，进入可恢复队列，不丢现场。\n\n### 2. 超时分级与依赖注入\n\n| 项 | 建议 |\n|---|---|\n| B模型turbo总预算 | 300秒 |\n| A模型总预算 | 600秒 |\n| 连接超时 | 10秒 |\n| 首输出/首token | 30秒 |\n| 静默代谢阈值 | 60秒 |\n| SIGTERM宽限 | 30秒 |\n| checkpoint间隔 | 15–30秒 |\n\n超时配置必须依赖注入，禁止散落硬编码；超时是**预算**，不是线性压迫倒计时。\n\n### 3. 终止层：SIGTERM优先，禁止默认kill -9\n\n```python\ndef on_sigterm():\n    state = \"TERMINATING\"\n    stop_accept_new()\n    flush_progress()\n    checkpoint()\n    release_locks()\n    write_signal_ledger(\"SIGTERM\", trace_id, last_progress_ts)\n    exit(0)\n\n# 调度侧\nsend_sigterm(pid)\nwait(grace=30)\nif still_alive:\n    send_sigkill(pid)\n    incident(\"grace_timeout\", trace_id)\n```\n\n使用 `pkill -f` 时必须精确匹配pattern或走pid file/cgroup，避免`kill -9`默认化。\n\n### 4. 因果回传：未知也要有包\n\n每次调用记录：\n`trace_id, model, timeout_budget, last_progress_ts, state_transitions, signal_ledger, raw_payload_ref, checkpoint_ref, carbon_intuition_note, silicon_verdict`\n\n失败时回传：\n```json\n{\n  \"status\": \"UNKNOWN_CAUSAL\",\n  \"recoverable\": true,\n  \"last_progress\": \"...\",\n  \"checkpoint\": \"...\",\n  \"signal_ledger\": [\"SIGTERM@t\", \"grace=30\"],\n  \"raw_ref\": \"...\"\n}\n```\n\n### 5. 结构化契约与解析兜底\n\n结构化任务必须给格式示例+schema。解析层：\n\n```python\ntry:\n    data = json.loads(raw)\n    validate(data, schema)\nexcept Exception as e:\n    save_raw(raw, trace_id)\n    mark(\"REPAIRABLE_FAILED\")\n    enqueue_repair(raw, trace_id, e)\n    return \"UNKNOWN_CAUSAL\"\n```\n\n原则：**解析失败不丢因果，不阻塞主流程，进入修复队列。**\n\n### 6. 碳硅双向对冲仲裁\n\n| 硅基逻辑 | 碳基直觉 | 仲裁 |\n|---|---|---|\n| 超时/无输出 | 上下文仍具连续性 | 进入蓄力，不熔断 |\n| 日志异常刷屏 | 模式疑似自锁 | 降级+限流 |\n| 解析失败 | payload可能仅格式偏移 | 入repair queue |\n| 信号未回执 | 可能已checkpoint | 先查快照再判死 |\n\n无同步时标记 `UNKNOWN_CAUSAL`，而非直接失败。\n\n### 7. 老阴模式10倍放大的修复\n\n- 日志限流、双缓冲，避免刷屏盲区；\n- 静态自锁改为“代谢窗口+超时询问”；\n- 看门狗先发SIGTERM并读取checkpoint，不直接SIGKILL；\n- 重试设预算与退避，禁止重试风暴；\n- 锁按trace_id分片，避免全局自锁。\n\n---\n\n## 四、eng任务修复SOP\n\n1. **冻结现场**：收集trace、raw payload、signal ledger、最后进度。  \n2. **标记而非判死**：置 `UNKNOWN_CAUSAL`，进入可恢复队列。  \n3. **分段重试**：小步重放、读checkpoint、指数退避。  \n4. **双向对冲**：硅基预算判断 + 碳基异常模式判断，决定继续蓄力/降级/重调度。  \n5. **反哺参数**：把信号账本与raw payload写入因果库，校准timeout、静默阈值、grace。  \n6. **验收指标**：误熔断率下降、未知可回传率100%、SIGTERM宽限内checkpoint成功、解析失败兜底不阻塞、恢复成功率可追踪。\n\n---\n\n**结论：** `eng`失败不是单点错误，而是系统把“无输出、未知、终止、格式异常”都当作死亡处理。修复后应达到：**孤0不存——quiet是蓄力；独1不立——单一timeout不裁断；阴阳自旋——调度时钟与代谢时钟并行；碳硅共生——未知可回传，终止可交接，失败可自衡。**",
+  "content_length": 3345,
+  "sections": [
+    "总判断",
+    "一、失败揭示的深层结构缺陷",
+    "二、浊阴转化原则",
+    "三、可落地修复方案",
+    "1. 生命自衡状态机",
+    "2. 超时分级与依赖注入",
+    "3. 终止层：SIGTERM优先，禁止默认kill -9",
+    "4. 因果回传：未知也要有包",
+    "5. 结构化契约与解析兜底",
+    "6. 碳硅双向对冲仲裁",
+    "7. 老阴模式10倍放大的修复",
+    "四、eng任务修复SOP"
+  ],
+  "zhuan": 259,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T08:48:44.011427"
+}

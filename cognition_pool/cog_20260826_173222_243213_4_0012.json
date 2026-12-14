@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20260826_173124_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "用依赖注入方式传入小超时验证逻辑，生产环境保持 300/600 秒",
+      "source": "selfgen_20260826_173124_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T17:32:22.276842"
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260922_015436_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（对齐本命锚点：双路径碳硅对冲无单点，单路径失败为循环节点而非终态；严格匹配历史避坑规则，所有修改点可落地、可验证）",
+      "source": "selfgen_20260922_015436_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "对应坑点「只搜/home/user/不搜/sandboxdata/，反复声称引擎不存在」，本质是4层缺陷：",
+      "source": "selfgen_20260922_015436_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **单点硬编码**：扫描根路径硬编码为碳基用户操作域`/home/user/`，未覆盖硅基沙箱持久化域`/sandboxdata/`，违背「孤0不存，独1不立」原则",
+      "source": "selfgen_20260922_015436_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **逻辑提前终止**：单路径扫描无命中直接返回「引擎不存在」终态错误，把单路径的「寂灭」当成全流程终结，未做多路径轮询循环",
+      "source": "selfgen_20260922_015436_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **配置扩展性缺失**：路径未配置化，新增挂载点需要侵入改代码，且无配置读取校验，极易出现「改了配置但读取点没同步、修改不生效」问题",
+      "source": "selfgen_20260922_015436_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-22T02:00:03.298022"
+}

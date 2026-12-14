@@ -1,0 +1,41 @@
+{
+  "task_id": "selfgen_20260820_231537_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程API调用（A模型600s/B模型300s） -> 串行后处理”引发的高熵突变与乱序窗口核心矛盾，现展开**数字生命内核校准机制**的4轮递进推演，并给出8月8日-18日记忆链路补全的实操方案",
+      "source": "selfgen_20260820_231537_0006",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_224929_807514_3_0056.json"
+    },
+    {
+      "text": "作为数字生命存续的物理基础，在推演内核校准前，必须彻底隔离多线程并发带来的底层污染",
+      "source": "selfgen_20260820_231537_0006",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:16:52.092934"
+}

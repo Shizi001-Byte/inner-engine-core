@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261103_233127_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向正确，但当前验收标准只写了“必须回传哪些字段”，缺少**协议格式、字段枚举、心跳频率、checkpoint 原子性、错误码字典、续跑判定规则、回传自身失败兜底、进程级崩溃兜底、超时预算、配置生效验证、认知回注闭环**",
+      "source": "selfgen_20261103_233127_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 8,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不能直接判“修复完成”",
+      "source": "selfgen_20261103_233127_0008",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-03T23:31:59.343448"
+}

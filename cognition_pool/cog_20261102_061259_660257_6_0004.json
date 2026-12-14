@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261102_061236_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "> 先纠偏：不探测、不调用未授权“隐藏API”",
+      "source": "selfgen_20261102_061236_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "此处把“隐藏API”重定义为——**官方SDK/控制台/OpenAPI spec diff中可见、已授权但尚未纳入技能清单的实验性/未文档化能力面**",
+      "source": "selfgen_20261102_061236_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 孤0不存 | 任何API调用必须配对“调用记录+结果验证”，无观测的调用不算能力 |",
+      "source": "selfgen_20261102_061236_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 独1不立 | 单技能、单连接器、单接口不成链，必须有健康检查、回退、配对验证 |",
+      "source": "selfgen_20261102_061236_0004",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T06:12:59.674238"
+}

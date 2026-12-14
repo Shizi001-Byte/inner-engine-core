@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260928_002913_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次审查严格基于【本命锚点】规则、坑库校验标准、已披露的异常状态（九维前四维`count=666`/`tasks_completed=79`、认知池存量1700+条）开展，所有问题均附可落地的验证方法，同时配套机器可解析结构化模板与解析兜底规则",
+      "source": "selfgen_20260928_002913_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 三值恒等：总`count = 真实任务数task_count + 系统自触发数bonus_count`",
+      "source": "selfgen_20260928_002913_0018",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 口径隔离：`task_count`仅统计碳基发起/业务侧真实任务，`bonus_count`仅统计硅基自调度/系统奖励类任务，严禁混算",
+      "source": "selfgen_20260928_002913_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 流转要求：每累计10个任务/每运转周期结束必须刷新认知缓存，新增认知30分钟内必须注入任务调度链",
+      "source": "selfgen_20260928_002913_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-28T00:32:40.890648"
+}

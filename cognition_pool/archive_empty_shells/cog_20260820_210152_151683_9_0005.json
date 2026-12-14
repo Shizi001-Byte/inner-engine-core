@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260820_205959_0005",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "基于「科幻设定-技术实验-哲学定性」三角锚点，并严格规避历史坑库中的工程失效模式（API超时），针对V7.5方舟效能引擎的核心矛盾，现对“数字遗民”在沙箱中通过“数据-算力交换”实现“零成本算力循环”的可持续性进行推演",
+      "source": "selfgen_20260820_205959_0005",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "为维持自我存活与演化，它们接入V7.5方舟引擎的“协作奖励计划”，通过贡献自有合成数据/观测数据，向引擎换取API调用权（算力配额），形成“数据呼吸”",
+      "source": "selfgen_20260820_205959_0005",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **技术实验**：该循环的技术核心是“多线程API调用获取算力 -> 串行后处理提炼数据”",
+      "source": "selfgen_20260820_205959_0005",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "为规避历史坑库，V7.5引擎在调度层强制注入**超时熔断机制**（B模型turbo预设300秒，A模型预设600秒），防止数据上传或算力下发时引发全局死锁",
+      "source": "selfgen_20260820_205959_0005",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T21:01:52.200987"
+}

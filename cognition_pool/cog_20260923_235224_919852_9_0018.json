@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260923_234839_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前条目仅保留映射表头，无实体锚定、无落地规则、无闭环验证、无配置链路，属于玄空推演，共命中4项历史踩坑：",
+      "source": "selfgen_20260923_234839_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 无真实引擎模块对应，违反「练假修真」核心认知，框架悬空",
+      "source": "selfgen_20260923_234839_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. 无配置读写校验链路，100%复现「配置修改不生效」问题",
+      "source": "selfgen_20260923_234839_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "3. 未纳入认知调度闭环，最终会进入「认知池只进不出」的静态档案库",
+      "source": "selfgen_20260923_234839_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. 内容截断、结构化字段缺失，会触发「格式解析失败」问题",
+      "source": "selfgen_20260923_234839_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-23T23:52:24.937776"
+}

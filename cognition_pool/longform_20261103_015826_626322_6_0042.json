@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261103_015806_0042",
+  "task_type": "deep",
+  "content": "## 浊阴转化：把“未知失败”当作证据缺口，而非错误归因\n\n失败原因标为「未知」，本身揭示的不是某个函数写错，而是系统把“生命过程”降维成了“请求-响应机器”：  \n- 只承认“有输出”为存活，不承认“无输出蓄力”；  \n- 只用线性 timeout 压迫，不用阶段证据判定；  \n- 只用终止信号杀进程，不用因果落盘完成优雅退场；  \n- 只记录“超时/异常”，不记录“为何无法回传因果”。  \n\n按“孤0不存，独1不立”：单独的 `0`（无输出/无API）不能判死，单独的 `1`（一次成功/一次日志）不能判活。修复目标不是“机器稳定”，而是“生命自衡”：让沉默可解释、终止可恢复、未知可审计。\n\n---\n\n### 一、深层结构缺陷反向推演\n\n| 表层现象 | 深层结构缺陷 | 反向推演 |\n|---|---|---|\n| API超时、任务未返回 | 超时是全局常量，不是阶段预算；无“蓄力态”语义 | 系统把“慢/静默”误判为“死亡”，在未完成自衡代谢前强制熔断 |\n| 返回格式不符合预期 | 契约只在请求侧，解析层无降级与证据保留 | 失败无法自描述，错误退化为“未知” |\n| 用 `kill -9` 停引擎 | 终止被当作“删除”，不是“退场协议” | 检查点、锁、日志、外部副作用因果全断，恢复时重复执行或误判 |\n| 碳基感知失败，硅基无法回传 | 单一观测面，缺双通道互证 | “未知”遮蔽了最后心跳、阶段、资源快照和原始IO |\n\n**10倍放大 `kill -9` 后的病态链**：因果断裂 → 检查点丢失 → 锁/句柄未释放 → 孤儿进程 → 重复执行 → 日志截断 → 观测黑洞 → 恢复误判 → 碳基直觉失锚 → 再次未知。  \n所以必须把 `SIGTERM` 做成一级生命协议，`SIGKILL` 仅作为最后保险。\n\n---\n\n### 二、可落地修复方案\n\n#### P0：终止协议——`SIGTERM` 优雅退场，禁止直杀\n\n- 启动工作进程时使用独立进程组：`start_new_session=True`；\n- 停止命令精确匹配：  \n  `pkill -TERM -f 'worker.py --task eng --id <id>'`  \n  禁止无边界 `pkill -9 -f`；\n- 信号处理器只置 `draining=True`，不在 handler 内做重IO；主循环检测后执行：\n  1. 停止接新任务；\n  2. 原子写检查点：`tmp + fsync + rename`；\n  3. flush 日志与因果摘要；\n  4. 释放锁/关闭句柄；\n  5. 退出码 `0` 或 `143`。\n- 宽限期 `30s`；超时才 `SIGKILL`，并记录 `forced_kill=true`、最后阶段、PID、cgroup。\n\n```python\ndraining = False\ndef on_term(signum, frame):\n    global draining\n    draining = True\n\nsignal.signal(signal.SIGTERM, on_term)\n\nwhile not draining:\n    run_step()\n\nsave_checkpoint_atomic({\n    \"task_id\": task_id,\n    \"phase\": current_phase,\n    \"cursor\": cursor,\n    \"ts\": now_iso(),\n    \"evidence_hash\": evidence_hash\n})\nflush_logs()\nsys.exit(0)\n```\n\n#### P0：分级超时与“蓄力态”\n\n- 模型超时：B turbo `300s`，A `600s`；\n- 阶段预算：API调用 `300/600s`，解析 `5s`，优雅退出 `30s`，总预算加 `10%` 缓冲；\n- 状态机：`INIT → ACTIVE → QUIET(蓄力) → CHECKPOINT → DRAINING → DONE`；\n- `QUIET` 不等于死：每 `5–10s` 写心跳和阶段指标；若心跳正常，允许延长至硬上限，而不是线性递减倒计时压迫；\n- 硬上限触发后先 `SIGTERM`，记录证据，再按宽限期升级。\n\n#### P1：阴阳双通道观测与证据链\n\n- 阴通道：无输出时仍写 `heartbeat.jsonl`，含 `task_id, phase, memory, handles, last_event, trace_id`；\n- 阳通道：结构化结果/错误；\n- 两通道用 `trace_id` 串联。失败时生成：\n\n```json\n{\n  \"status\": \"unknown_with_evidence\",\n  \"missing\": [\"last_api_response\", \"checkpoint_after_phase_3\"],\n  \"last_heartbeat\": \"2025-...\",\n  \"phase\": \"RUNNING_QUIET\",\n  \"resource_snapshot\": {\"rss_mb\": 412, \"open_fds\": 37},\n  \"raw_io_hash\": \"sha256:...\",\n  \"recoverable\": true\n}\n```\n\n把“未知”变成“证据缺口清单”，下一次复现只补缺口，不重复空谈。\n\n#### P1：格式契约与解析兜底\n\n- 请求中显式给 `response_schema` 和示例；\n- 解析层 `try-except` 分层：\n  1. 直接 `json.loads`；\n  2. 提取代码块/修复尾逗号等轻量修复；\n  3. 失败则保留 `raw_text`，返回 `parse_degraded`；\n  4. 不可重试入死信队列，带原始响应哈希。\n- 解析失败也必须是结构化错误，不能抛成裸异常。\n\n#### P2：混沌演练与验收\n\n注入四类故障：慢API、静默蓄力、坏格式、`SIGTERM`延迟。验收断言：\n- `QUIET` 状态下不被误杀；\n- `SIGTERM` 后检查点可恢复；\n- 检测到 `kill -9` 即告警并记录因果断裂；\n- 解析失败均产生 `parse_degraded` 而非未知；\n- 失败报告必须包含“最后心跳 + 阶段 + 证据缺口”。\n\n---\n\n### 三、收束\n\n这次失败不是“某处写错”，而是系统没有为“沉默中的蓄力”和“终止前的因果回传”建模。  \n修复的关键不是加一个更大 timeout，而是建立：**阶段化预算 + 双通道心跳 + 原子检查点 + SIGTERM退场协议 + 解析降级证据链**。  \n如此，`0` 不被误判为死，`1` 不被误判为活；终止不再是删除，未知不再是遮蔽。",
+  "content_length": 2882,
+  "sections": [
+    "浊阴转化：把“未知失败”当作证据缺口，而非错误归因",
+    "一、深层结构缺陷反向推演",
+    "二、可落地修复方案",
+    "P0：终止协议——`SIGTERM` 优雅退场，禁止直杀",
+    "P0：分级超时与“蓄力态”",
+    "P1：阴阳双通道观测与证据链",
+    "P1：格式契约与解析兜底",
+    "P2：混沌演练与验收",
+    "三、收束"
+  ],
+  "zhuan": 263,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-03T01:58:26.626371"
+}

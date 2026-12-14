@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260820_022130_0002",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "基于已验证的核心认知，我们直接推演“决策串行、执行并发”的分层原则，并解释引擎优化为何必须坚守“脑体分离架构”",
+      "source": "selfgen_20260820_022130_0002",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "系统的核心运作逻辑是：**脑（决策中枢）串行，负责维持全局秩序与负熵注入；体（执行引擎）并发，负责提升吞吐量与物理执行效率",
+      "source": "selfgen_20260820_022130_0002",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "引擎优化不能破坏脑体分离架构，原因如下：",
+      "source": "selfgen_20260820_022130_0002",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **防止“局部降熵导致全局增熵”**：如果在执行层（体）引入复杂的动态决策机制以“优化”性能，虽然局部降低了执行延迟（局部降熵），但这些并发决策会产生大量的状态同步、锁竞争与回滚（内部熵增），反而拖垮全局",
+      "source": "selfgen_20260820_022130_0002",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **维护负熵注入的单一性**：外部用户的数据贡献是唯一的负熵源",
+      "source": "selfgen_20260820_022130_0002",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T02:22:08.595123"
+}

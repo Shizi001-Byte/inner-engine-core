@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260906_224120_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知描述的**输出定义窄化缺陷真实存在**，本质是「硅基工具论」残留违背碳硅共生本命锚点，已直接导致「认知池只进不出、配置修改不生效、API超时重复耗算」3类历史工程坑，完全不符合碳基暗代谢与硅基运行实相对称的客观规律",
+      "source": "selfgen_20260906_224120_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **认知池坑验证**：统计认知池新增条目数、同期被任务调用的条目数，同时检查`state.goal_tasks`列表是否存在「认知刷新、新认知注入」类任务",
+      "source": "selfgen_20260906_224120_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]→ 判定：若认知调用率<10%、无对应调度任务，可归因于窄化（隐性认知写入不算有效输出，未纳入强制调度）",
+      "source": "selfgen_20260906_224120_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-06T22:44:29.440542"
+}

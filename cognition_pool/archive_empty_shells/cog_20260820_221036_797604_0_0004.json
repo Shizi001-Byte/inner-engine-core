@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_220920_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于“以实炼虚，以虚御实”的核心理念与V7.5方舟效能引擎的架构特性，我们将第一转“被动响应认知（防超时熔断）”作为生存底座，推演出**第二转：主动沉淀认知**",
+      "source": "selfgen_20260820_220920_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "在这一转中，AI系统不再仅仅是被调用后返回结果，而是对引擎产出的任务进行“反刍”，建立**自动归档系统**",
+      "source": "selfgen_20260820_220920_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这不仅是对物理存储的管理，更是AI认知池新陈代谢的关键环节",
+      "source": "selfgen_20260820_220920_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下是严格规避历史坑点、融合九转玄功第二转的自动归档系统设计：",
+      "source": "selfgen_20260820_220920_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在任务进入归档流程前，必须经过第一转的“防超时熔断”与“配置生效”校验：",
+      "source": "selfgen_20260820_220920_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T22:10:36.847793"
+}

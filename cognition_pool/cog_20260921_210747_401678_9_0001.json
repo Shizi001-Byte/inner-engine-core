@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260921_210519_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次一致性校验**完全基于给定规则+已披露的坑库实测状态**，未引入外部假设；同时提供自然语言清单+机器可解析结构化结果，适配解析失败兜底要求",
+      "source": "selfgen_20260921_210519_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 九维计数 | 总count = 真实任务计数task_count + 系统自触发计数bonus_count，二者语义严格分离，所有加减操作留痕 |",
+      "source": "selfgen_20260921_210519_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 任务完成数 | tasks_completed（真实任务完成数）必须与task_count的完成态1:1对应，禁止混入系统触发类任务 |",
+      "source": "selfgen_20260921_210519_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 认知池 | ①每10任务/每轮转必须刷新认知缓存；②新认知生成后30分钟内必须注入调度；③注入行为需在state.goal_tasks、任务执行日志留痕，禁止只进不出 |",
+      "source": "selfgen_20260921_210519_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-21T21:07:47.416796"
+}

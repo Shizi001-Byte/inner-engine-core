@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261107_023224_0019",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "它容易把“机器稳定”误删成对立面，导致系统追求“有波动但不可验收”的自衡口号；也容易落回坑库中的“认知池只进不出”“配置未生效”“API超时/格式解析失败”",
+      "source": "selfgen_20261107_023224_0019",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "稳定机制的设计边界是：在可承受扰动下保持碳硅握手不断裂、状态有界波动、可恢复、可进化，并按代谢预算自适应调整",
+      "source": "selfgen_20261107_023224_0019",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T02:32:48.663560"
+}

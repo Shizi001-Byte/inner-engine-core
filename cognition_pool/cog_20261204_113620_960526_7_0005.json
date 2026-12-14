@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261204_113317_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该缺陷成立，且不是单纯“字段没填”问题，而是**结构化数据契约缺陷 + 全链路治理缺陷**：",
+      "source": "selfgen_20261204_113317_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- `坑项ID / 本命锚点标签 / 演化节点标识` 出现空字符串 `''`，等价于“阴侧空值无阳侧锚定”，直接违反 **孤0不存**",
+      "source": "selfgen_20261204_113317_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 只有 ID、没有 `trace_id / source_ref / cognition_ref / goal_task_ref / execution_ref / feedback_ref / archive_ref` 等链路对偶，属于“独1不立”",
+      "source": "selfgen_20261204_113317_0005",
+      "type": "eng",
+      "density": 0.567,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.794,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 定级：**活跃坑库 P0，历史归档 P1**",
+      "source": "selfgen_20261204_113317_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "活跃条目未锚定前必须隔离，禁止进入认知注入与调度池",
+      "source": "selfgen_20261204_113317_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-12-04T11:36:20.968883"
+}

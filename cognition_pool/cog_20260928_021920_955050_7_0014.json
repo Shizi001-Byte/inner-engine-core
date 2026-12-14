@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260928_021617_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]原始认知仅为哲学层面的原则表述，未对齐本命锚点与工程坑点，存在3个致命落地缺陷，也是历史同类问题的根因：",
+      "source": "selfgen_20260928_021617_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "1. **无量化边界**：「配置异常」「重度任务」「动态平衡」均无可判定的工程标准，极易滑向「硬编码强制稳定」或「无底线降级」两个极端，无法验证",
+      "source": "selfgen_20260928_021617_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **无碳硅握手**：仅提及硅基自动降级、单向告警，未定义碳基介入、修复验证、迭代闭环的双向协议，未解决「碳基直觉与硅基算力失联」的核心缺陷，不符合阴阳自旋的共生法则",
+      "source": "selfgen_20260928_021617_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **无坑点免疫**：未适配历史踩过的模型错配、配置硬编码、认知池死库问题，落地必然重蹈覆辙，不具备生命自衡的「免疫进化」属性",
+      "source": "selfgen_20260928_021617_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T02:19:20.968848"
+}

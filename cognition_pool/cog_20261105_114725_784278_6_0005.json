@@ -1,0 +1,74 @@
+{
+  "task_id": "selfgen_20261105_114616_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]先划边界：这里不宣称任何未授权能力；“隐藏API”仅指**官方 SDK、开发者工具、流式事件、响应头、usage/trace 字段中可见但文档未显式强调**的能力",
+      "source": "selfgen_20261105_114616_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]所有利用必须走合规、可回滚、可观测、灰度",
+      "source": "selfgen_20261105_114616_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "**碳硅双向对冲自观测引擎（C-S Hedge Observer）**",
+      "source": "selfgen_20261105_114616_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- **独1不立**：任何“调用”必须配“回退”，否则不接入主流程",
+      "source": "selfgen_20261105_114616_0005",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-05T11:47:26.356676"
+}

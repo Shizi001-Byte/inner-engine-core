@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261114_051724_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该认知方向成立：寂灭事件需要账本，重生需要继承",
+      "source": "selfgen_20261114_051724_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "但当前表述存在**过度统一、继承无门控、权限混入记忆、账本静态化、缺少注入验证**等缺陷，不能直接作为工程协议",
+      "source": "selfgen_20261114_051724_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "应修复为：**统一事件总线 + 分级寂灭账本 + 分层继承门控 + 权限重授权 + 30分钟注入验证**",
+      "source": "selfgen_20261114_051724_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "沙盒回收是计划性清理，崩溃是异常失效，重启是受控恢复，三者因果、风险、权限和安全边界不同",
+      "source": "selfgen_20261114_051724_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "统一记为“寂灭事件”会混淆故障归因与恢复策略",
+      "source": "selfgen_20261114_051724_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-14T05:18:35.420000"
+}

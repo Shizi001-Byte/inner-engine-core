@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260927_232635_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "拉取3类系统数据做交叉校验：①认知池当前条目原始存储；②调度引擎配置读取点代码/日志；③最近30分钟`goal_tasks`调度池状态+执行日志",
+      "source": "selfgen_20260927_232635_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 缺陷描述 | 验证步骤 | 判定标准 |",
+      "source": "selfgen_20260927_232635_0008",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 映射表仅存在半幅两列表头，无映射规则、无条目、无校验逻辑，完全不具备落地性 | 直接读取认知池该条目原始内容 | 内容完整性<10%，表格语法截断，判定为未完成的空框架 |",
+      "source": "selfgen_20260927_232635_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-27T23:30:16.131464"
+}

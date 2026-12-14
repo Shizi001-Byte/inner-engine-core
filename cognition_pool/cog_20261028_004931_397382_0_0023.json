@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261028_004900_0023",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该认知应从“差异<5%硬边界”修复为 **“5%默认业务观察线 + 统计置信门控 + 连续去抖 + state参数化 + 冷却半开 + 认知注入”的碳硅握手协议**",
+      "source": "selfgen_20261028_004900_0023",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T00:49:31.408627"
+}

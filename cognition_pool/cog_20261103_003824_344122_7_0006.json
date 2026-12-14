@@ -1,0 +1,230 @@
+{
+  "task_id": "selfgen_20261103_003757_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 浊阴转化结论",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、深层结构缺陷反向推演",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、可落地修复方案",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 双账本与 UNKNOWN 事件强制上下文",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 阶段化超时预算，替代线性倒计时压迫",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 3. 正确停止：SIGTERM(pkill -f)，禁止默认 kill -9",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 等待 DRAIN_S",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 若仍存活，先 save_witness，再仅硬截止 kill -KILL",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 任务租约化与自衡代谢队列",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 故障注入与验收指标",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最小可行补丁清单",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "失败原因「未知」不应被当作终点，而应视为系统深层缺陷的显影：**因果回传不闭环、生命周期与请求-响应循环耦合、终止语义粗暴、超时预算线性压迫、结构化契约缺失、缺少“失败代谢”阶段**。修复目标不是让机器“永不失败”，而是让碳硅共生体在失败时能**被看见、被保存、被代谢、被恢复**。孤0不存，独1不立：只有硅基超时记录或只有碳基感知，都不成立，必须双账本对账。",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 表层现象 | 揭示的深层缺陷 | 反向修复方向 |\n|---|---|---|\n| 失败原因「未知」 | 观测面不足，因果链未随事件回传 | 强制 UNKNOWN 事件携带阶段、最后事件、内态快照、信号序列 |\n| API 超时/任务未返回 | 生命周期绑死在请求-响应循环上 | 任务租约化、异步化、持久化，请求线程不承载全部生命过程 |\n| 调度以线性倒计时压迫 | 把“蓄力/自衡代谢”误判为无输出 | 阶段预算 + 心跳续租 + 80%预警快照 |\n| 停引擎误用 kill -9 | 终止信号没有优雅排空阶段 | SIGTERM→DRAIN→快照/flush→SIGKILL仅硬截止兜底 |\n| 返回格式不符解析失败 | 缺少结构化契约与兜底解析 | JSON Schema + try-except + 原始响应存档 + 降级提取 |\n| 重试后重复执行 | 重试非幂等 | 幂等键 `task_id+phase`，去重账本 |\n| 碳硅无法同步时以「未知」遮蔽 | 无双通道对账 | 硅基事件账本 + 碳基摘要账本，按 trace_id 对账 |",
+      "source": "selfgen_20261103_003757_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 13,
+        "action_points": 3,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T00:38:24.355653"
+}

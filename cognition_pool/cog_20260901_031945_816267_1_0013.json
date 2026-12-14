@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260901_031851_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该条认知 **半验通过，但有 3 处缺陷**，不能直接进认知池参与调度：",
+      "source": "selfgen_20260901_031851_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **“格式需结构化”缺少 schema 和 fallback 示例**",
+      "source": "selfgen_20260901_031851_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **“API 按模型设超时”缺失完整模型 ID 映射**",
+      "source": "selfgen_20260901_031851_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "`turbo300s/A模型600s` 不是合法配置，`A/B` 是代号，不能直接用于代码；必须用官方完整 `model_id`，否则会再次出现“把 pro 当 turbo 用”的错配",
+      "source": "selfgen_20260901_031851_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T03:19:45.834505"
+}

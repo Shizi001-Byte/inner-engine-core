@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261105_033105_0008",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "下面把“碳硅双向对冲自观测引擎”落到**当前技术边界内的合规能力探索与利用方案**",
+      "source": "selfgen_20261105_033105_0008",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "先明确边界：只探索**官方公开技能库、官方连接器、官方文档/OpenAPI/SDK中已公开但当前未启用或未组合使用的能力**；“隐藏API”一律限定为**需官方授权/白名单/开发者后台可见的能力**，不做逆向、未授权探测、绕过鉴权或限流",
+      "source": "selfgen_20261105_033105_0008",
+      "type": "exp",
+      "density": 0.939,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.847,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "目标：把“未知=缺乏自观测能力”工程化为调用链全量观测",
+      "source": "selfgen_20261105_033105_0008",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-05T03:32:01.766757"
+}

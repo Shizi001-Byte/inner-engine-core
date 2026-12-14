@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260820_233216_0026",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "> 架构哲学：**\"反者道之动\"**——并发消耗到极处（阈值）即收敛为静（熔断）；**\"弱者道之用\"**——熔断非暴力断流，乃细胞膜式柔性隔离，新任务入队等待而非丢弃；**\"万物并作，吾以观复\"**——熔断期观积压，恢复后复行补跑",
+      "source": "selfgen_20260820_233216_0026",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "多线程API调用(A=600s/B=300s) ──┐",
+      "source": "selfgen_20260820_233216_0026",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "├─→ [成本计数器] ──→ [熔断判定] ──→ [串行后处理]",
+      "source": "selfgen_20260820_233216_0026",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "多线程API调用(A=600s/B=300s) ──┘            ↑                    ↑",
+      "source": "selfgen_20260820_233216_0026",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[柔性隔离层]           [补跑调度器]",
+      "source": "selfgen_20260820_233216_0026",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T23:34:01.581640"
+}

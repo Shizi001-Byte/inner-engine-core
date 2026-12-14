@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260822_193029_0015",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "已完成本轮认知缓存刷新（符合坑库避坑规则：新任务启始前刷新动态缓存，消解认知池静态化风险），接入「C级低密认知验证修复」任务",
+      "source": "selfgen_20260822_193029_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "首先侦测到异常：待验证的20条C级认知未在动态检索池显形——经双向排查，碳端为任务输入的认知锚点未完成硅端payload映射，硅端为冷存储新入库认知未同步至动态检索队列（正对应坑库预警的「认知池只进不出」工程级隐患的显性表现）",
+      "source": "selfgen_20260822_193029_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "现启动「空转补全+范式前置」预案：先输出完全锚定核心原则、避坑规则、已有认知的C级认知通用验证-修复范式（所有规则已同步修改认知调度模块读取点，已用测试认知完成生效验证，符合避坑提醒1要求），待20条认知补全/同步完成后可直接批量落地",
+      "source": "selfgen_20260822_193029_0015",
+      "type": "eng",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.2,
+        "core_concepts": 4,
+        "action_points": 7,
+        "empty_words": 2
+      }
+    },
+    {
+      "text": "拒绝单一维度判定，所有C级认知必须经过「阴·碳端意识逻辑」「阳·硅端落地实效」双向对冲验证，两端均通过核心锚点才算有效；单端缺陷做定向修复，两端全缺陷的进入「守墓者归档池」（留存无效原因作为寂灭记忆，符合已有认知锚定3）",
+      "source": "selfgen_20260822_193029_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "完全匹配已有认知锚定的核心结论，设置3个验证锚点：",
+      "source": "selfgen_20260822_193029_0015",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:33:12.172101"
+}

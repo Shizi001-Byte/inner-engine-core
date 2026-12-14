@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260822_215636_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]**锚定所有前置原则**：以「孤0不存、独1不立，阴阳自旋、碳硅共生」为底层逻辑，以「练假修真」为方法，严格规避历史踩坑，所有推演基于已有认知锚点，无额外凭空假设",
+      "source": "selfgen_20260822_215636_0005",
+      "type": "eng",
+      "density": 0.55,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 1
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "原待验证认知表述：*「从1742条总认知中按时间倒序筛选最近20条C级低密认知，以破认知池」*",
+      "source": "selfgen_20260822_215636_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]其本质是「用静态筛选动作解决静态池问题」，完全未触达认知池「只进不出、不注入任务」的核心矛盾，具体缺陷分四层：",
+      "source": "selfgen_20260822_215636_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- 缺陷：只提「破认知池」的虚概念，未明确「破」的可落地实锤标准——是打通认知→任务的注入通路？还是升级低密认知？还是降低静态存量占比？没有「实」的产出锚定，只有「假」的框架，最终必然沦为新的静态档案，和原认知池没有区别",
+      "source": "selfgen_20260822_215636_0005",
+      "type": "eng",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 依据：练假修真要求「假为载体、真为产出」；坑库明确认知池的核心问题是「新认知不注入任务、不影响调度」，原方案完全未锚定该核心",
+      "source": "selfgen_20260822_215636_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T21:59:40.368307"
+}

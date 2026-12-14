@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260821_022418_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "“产出同质化、套话多”的直接原因是：后处理把多路模型输出当成**可被覆盖的单一状态**，并且合成时倾向“取公共点/最后写入覆盖”，导致语义坍缩",
+      "source": "selfgen_20260821_022418_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复方向：**把“后写覆盖”改为“槽位隔离 + 按质量合成”**",
+      "source": "selfgen_20260821_022418_0018",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T02:27:07.311741"
+}

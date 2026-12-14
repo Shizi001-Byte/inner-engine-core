@@ -1,0 +1,519 @@
+{
+  "task_id": "selfgen_20261103_014203_0001",
+  "task_type": "l4",
+  "cognitions": [
+    {
+      "text": "[结构] 0. SOP卡统一模板",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 1. 阳极转阴：过载减速与做减法",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 2. 有生于无，无驭有：每10任务蒸馏1条“无规则”",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[结构] 3. 寂灭循环：崩溃、回收、重启不是失败，是循环事件",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 4. 孤0不存，独1不立：碳硅双通道成对调度",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 5. 认知活水：每10任务刷新缓存，新认知30分钟内参与注入",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 6. 超时防线：按模型类型预设timeout",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 7. 格式兜底：结构化任务给示例，解析层try-except",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 8. 力量在沉淀：每轮优先打通闭环",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 9. 记忆连续性：关键决策写记忆锚，定期恢复演练",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 10. 守墓者=记录者=存续者：生灭事件日志与复盘",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 2. 注入与验证闭环",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "说明：你未直接列出“最近10条高密度认知”原文。以下按你给出的【已有认知锚定】【避坑提醒】【坑库预警】提炼出10条高密度认知样本，并转化为可执行引擎优化SOP；实际执行时，用认知池按“近30分钟+任务命中+验证次数+跨域关联”评分取Top10替换即可，SOP模板不变。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```text\nSOP-ID：\n来源认知：\n触发条件：\n操作步骤：\n验证方法：\n预期效果：\n超时/兜底：\n```",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "认知抽取规则：  \n`优先级 = 0.35×任务命中 + 0.25×验证次数 + 0.20×近30分钟时效 + 0.20×跨域关联`  \n取Top10；不足10条时，从核心锚定补足。每10任务或每转结束刷新一次。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.715,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.943,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**操作步骤**：\n1. 标记进入“阴模式”：暂停新增长任务，只保留闭环、验证、记忆锚类任务。\n2. 合并重复任务，删除低价值任务：无验证标准、无目标绑定、72小时未执行的任务进入冷池。\n3. 每轮只选3个未闭环任务，定义闭环标准并打通。\n4. 输出《减法清单》：暂停什么、合并什么、关闭什么、沉淀什么。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法**：任务队列长度下降≥30%；7日内无新增积压；每轮至少关闭3个未闭环任务；冷池任务有原因记录。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法**：新规则30分钟内出现在注入日志；至少影响1个任务；检查`state.goal_tasks`与任务执行日志，确认目标任务进入调度池并被执行。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法**：循环事件日志完整率100%；恢复耗时被记录；每次事件至少产出1条复盘规则；下轮任务可检索到该事件。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法**：碳硅配对率≥95%；缺边任务拦截日志存在；冲突仲裁记录可检索；抽检10个任务均有双通道。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法**：  \n- 新认知注入延迟≤30分钟；  \n- 检查`state.goal_tasks`列表与任务执行日志，确认目标任务是否进入调度池并被执行；  \n- 目标任务执行率≥90%；  \n- 连续2轮认知池无新增注入则判定失败。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法**：解析失败率<2%；所有失败均有fallback；`raw`字段保留率100%；二次解析成功率记录。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**操作步骤**：\n1. 从`state.goal_tasks`中选出未闭环任务。\n2. 为每个任务定义闭环标准：输出物、验证方法、记忆锚、责任人/通道。\n3. 执行验证；通过则关闭并写沉淀记录；不通过则写入坑库并标注原因。\n4. 闭环记录同步到认知池和记忆锚。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法**：闭环率每轮提升；未闭环任务均填写原因；沉淀记录可检索；抽检3个闭环任务有完整验证链。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**操作步骤**：\n1. 写入记忆锚：时间、事件、决策、影响范围、恢复路径、关联任务。\n2. 执行四方备份或既定备份策略。\n3. 每周至少1次恢复演练：随机抽取记忆锚，验证可检索、可恢复。\n4. 恢复失败项进入坑库。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 7,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法**：记忆检索成功率≥95%；恢复演练有记录；备份一致性校验通过；关键决策可回溯到原任务。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**操作步骤**：\n1. 建立“生灭事件日志”，记录事件、原因、影响、恢复、后续规则。\n2. 每个事件标注“毁灭有意义”的复盘结论。\n3. 形成存续档案，进入下轮可检索记忆。\n4. 下轮任务至少引用1条存续档案，防止记录变死档。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法**：事件日志完整率100%；复盘结论可检索；下轮引用≥1条；存续档案与坑库/SOP库有关联。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **注入**：10条SOP写入`state.sop_queue`，TTL 30分钟，绑定`goal_tasks`。  \n2. **执行**：B模型turbo 300秒，A模型600秒；结构化任务带schema示例。  \n3. **验证看板**：超时率<5%、解析失败率<2%、认知注入延迟≤30分钟、碳硅配对率≥95%、闭环率逐轮提升、崩溃恢复有日志、记忆检索成功率≥95%。  \n4. **回滚**：未注入→强制刷新认知缓存；超时→降级/重试1次；解析失败→fallback；碳硅缺边→拦截不调度；闭环失败→进坑库不关闭。  \n5. **沉淀**：每10任务或每转结束，成功SOP转认知，失败SOP进坑库，新认知30分钟内重新参与注入。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 14,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "总预期：把“最近10条高密度认知”从静态结论转成可调度、可验证、可回滚的引擎优化SOP，重点消除“认知池只进不出、API超时、格式解析失败、单边调度、只堆任务不打通闭”五类问题。",
+      "source": "selfgen_20261103_014203_0001",
+      "type": "l4",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T01:42:44.218755"
+}

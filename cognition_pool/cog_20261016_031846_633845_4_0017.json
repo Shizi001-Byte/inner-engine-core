@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261016_031534_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "- 操作：拉取锚点元数据表、任务调度全链路日志、缓存刷新规则，检查3项：",
+      "source": "selfgen_20261016_031534_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]① 锚点是否仅在系统初始化/首次配置时加载1次，无版本号、校验时间戳、漂移阈值字段",
+      "source": "selfgen_20261016_031534_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "② 近10个任务的执行日志中，是否无锚点版本比对、哈希校验的埋点日志",
+      "source": "selfgen_20261016_031534_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "③ 调度池的周期任务列表中，是否无锚点校准类任务",
+      "source": "selfgen_20261016_031534_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 判定标准：满足任意2项即实锤「阴期绝对自治」的规则缺陷存在，对齐坑库「查`state.goal_tasks`+执行日志」的验证标准",
+      "source": "selfgen_20261016_031534_0017",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-16T03:18:46.651709"
+}

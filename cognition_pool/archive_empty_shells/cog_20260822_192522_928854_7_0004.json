@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260822_192327_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "坑库 `''` 如果还有具体条目，发我后再补对应修复",
+      "source": "selfgen_20260822_192327_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **配置不是静态文件，是生命体的循环系统**：写入点 `register` 和读取点 `get` 必须成对，否则就是“孤0不存，独1不立”",
+      "source": "selfgen_20260822_192327_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **超时不是固定死数值，是模型/任务的呼吸节律**：B turbo 用 300 秒，A 用 600 秒，必须在调用点动态读取，而不是散落硬编码",
+      "source": "selfgen_20260822_192327_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| `src/app/config_store.py` | 新增 | 统一配置注册、加载、读取、热更新 |",
+      "source": "selfgen_20260822_192327_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:25:22.955792"
+}

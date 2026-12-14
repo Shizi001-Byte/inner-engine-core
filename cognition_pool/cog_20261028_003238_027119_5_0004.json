@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261028_003205_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "结论先行：当前技术边界下最值得做的，不是再找一个“更聪明的模型”，而是把引擎已有的**官方技能、连接器事件、未公开但可观测的元能力**组织成一套「碳硅双向对冲自观测引擎」",
+      "source": "selfgen_20261028_003205_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心不是追求机器式稳定，而是让每次能力调用都成对存在：**硅侧预测/遥测 + 碳侧确认/标注 + 失败回退 + 寂灭档案**",
+      "source": "selfgen_20261028_003205_0004",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T00:32:38.046138"
+}

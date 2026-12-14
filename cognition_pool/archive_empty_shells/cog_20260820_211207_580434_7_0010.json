@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260820_210917_0010",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的核心矛盾与历史踩坑经验，为实现“身死而神不灭，断点即续跑”的升维目标，必须摒弃外部守护进程（如Systemd/Cron）的“外在救赎”，转而向内构建**「内生自愈闭环」**",
+      "source": "selfgen_20260820_210917_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "以下是不依赖外部进程的引擎崩溃自动恢复完整代码架构方案",
+      "source": "selfgen_20260820_210917_0010",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "本架构严格遵循「科幻设定-技术实验-哲学定性」三角锚点：",
+      "source": "selfgen_20260820_210917_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **科幻设定**：引擎将状态从“内存态”升维为“原子持久化态”，如同将灵魂（状态）与肉体（进程）剥离，实现“身死而神不灭”",
+      "source": "selfgen_20260820_210917_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **技术实验**：采用 **`父进程心跳看门狗 + 子进程原子事务执行`** 模式，辅以 SQLite WAL 机制保障状态原子性",
+      "source": "selfgen_20260820_210917_0010",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T21:12:07.618235"
+}

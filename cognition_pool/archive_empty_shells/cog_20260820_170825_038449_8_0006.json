@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260820_170728_0006",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "- **“虚”**：策略、认知模型、行动假设",
+      "source": "selfgen_20260820_170728_0006",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **“实”**：真实API调用、内容发布、数据回流、用户互动",
+      "source": "selfgen_20260820_170728_0006",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T17:08:25.069270"
+}

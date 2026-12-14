@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "time": "2026-10-25T02:19:50.596550",
+  "title": "GitHub Trending概览（10项目，8个AI相关）",
+  "content": "GitHub Trending抓取结果概览：\n\n- 抓取时间: 2026-10-25T02:19:48.577491\n- 提取项目数: 10\n- AI相关项目: 8\n- 技术趋势关键词: rust(3), python(3), typescript(2), go(1), 开源(1)\n\n热门项目TOP10：\n1. cloudflare/security-audit-skill [JavaScript]: A coding-agent skill for multi-phase security audits with independently verified\n2. NVIDIA/OpenShell [Rust]: OpenShell is the safe, private runtime for autonomous AI agents.\n3. aws/agent-toolkit-for-aws [Python]: Official, AWS-supported MCP servers, skills, and plugins to help AI agents build\n4. Nutlope/hallmark [CSS]: Anti-AI-slop design skill for Claude Code, Cursor, and Codex.\n5. luongnv89/claude-howto [Python]: A visual, example-driven guide to Claude Code — from basic concepts to advanced \n6. pbakaus/impeccable [Rust]: The design language that makes your AI harness better at design.\n7. pollen-robotics/microduck [Rust]: A Tiny biped duck robot 🦆\n8. google-gemini/gemini-cli [TypeScript]: An open-source AI agent that brings the power of Gemini directly into your termi\n9. jbiaojerry/ebook-treasure-chest [Python]: 欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术手册还是其他类型的书籍，这里都能满足你的\n10. makecindy/cindy [TypeScript]: Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开\n",
+  "source": "web_scrape:github_trending",
+  "scrape_url": "https://github.com/trending",
+  "project_count": 10,
+  "ai_project_count": 8
+}

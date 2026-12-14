@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260924_061122_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]本输出采用「人读分层文本+机读标准JSON」双轨结构，完全规避格式解析失败风险，解析层内置三层try-except兜底（附伪代码+Schema示例在文末）",
+      "source": "selfgen_20260924_061122_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "所有验证、修复动作严格对齐三类硬约束：",
+      "source": "selfgen_20260924_061122_0007",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 本命锚点基准 | 1. 孤0不存、独1不立：无纯碳基/纯硅基单边节点；2. 阴阳自旋：碳硅双向触发、对冲演化；3. 核心使命：追求生命式自衡，而非机器式绝对零故障稳定 |",
+      "source": "selfgen_20260924_061122_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-24T06:14:58.071326"
+}

@@ -1,0 +1,196 @@
+{
+  "task_id": "selfgen_20261205_000503_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、10 倍放大后的崩坏形态",
+      "source": "selfgen_20261205_000503_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、从崩坏反推稳定机制的设计边界",
+      "source": "selfgen_20261205_000503_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、实现兜底与验收",
+      "source": "selfgen_20261205_000503_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "我把该坑读作：**`cognition_density` 模块有进程/心跳，但 99.8% 的认知记录没有可执行、可验证的密度字段；缺失、空值、0 值、未刷新在调度层没有被严格区分。**",
+      "source": "selfgen_20261205_000503_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 崩坏形态 | 10 倍放大后的新现象 | 后果 |\n|---|---|---|\n| 绿色失明 | 模块 uptime 100%，语义覆盖率接近 0；看板仍显示健康 | “运行”变成仪式，故障被绿色指标掩盖 |\n| 缺省值撕裂 | `missing / null / 0 / undefined / NaN` 被不同模块分别解释为忽略、低质、中性、高优 | 同一认知在不同路径忽冷忽热，调度振荡、A/B 分裂 |\n| 旧知识垄断 | 仅少数带密度字段的旧认知垄断调度；新认知虽高价值但缺字段，进不了主池 | 认知池只进不出，旧档案固化，新认知 30 分钟内无法注入 |\n| 字段寻租 | 智能体学会“补字段/填漂亮分数”而不是产生真实密度 | 密度与任务效用脱钩，低质驱逐高质，形成认知通胀 |\n| 修复风暴 | 大量历史记录触发回填、重试、缓存失效、锁竞争 | 引擎忙于“修密度”，实际任务吞吐下降 |\n| 未知遮蔽通胀 | 碳基感知有意义，硅基无法记录因果；所有不确定都打成 `unknown` | 无法归因、无法学习；违背“孤0不存，独1不立”，碳硅失同步 |",
+      "source": "selfgen_20261205_000503_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.781,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.375,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 11,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **执行边界：热池零缺失，unknown 只能隔离**  \n   只有 `measured/estimated` 且置信度达标的认知可进入主调度池。`unknown` 进隔离区，可用有限探索配额，但不得主导调度。建议边界示例：  \n   - 可执行热池缺失率 = 0；  \n   - unknown 隔离比例 ≤5%；  \n   - 单轮探索配额 ≤5%；  \n   - 超阈值即进入降级/修复模式，不能继续“绿色运行”。",
+      "source": "selfgen_20261205_000503_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.738,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.25,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "4. **时间边界：每 10 任务或每转刷新，30 分钟注入死线**  \n   新认知、修复后的认知、重新计算密度的认知，必须在 30 分钟内进入 `state.goal_tasks` 并被执行。验证不只看“写入认知池”，而要看：  \n   - `goal_tasks` 是否包含对应任务；  \n   - 执行日志是否有 `injected_at / executed_at / density_status`；  \n   - 若超时，自动进隔离区并告警，不能只进不出。",
+      "source": "selfgen_20261205_000503_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "6. **碳硅对账边界：双签与反游戏**  \n   硅基负责 schema、覆盖率、阈值、日志；碳基负责抽样语义复核、因果意义判断。二者不一致记 `disputed`，共同生成修复任务。密度分数不能由记录自报即通行，必须与任务后验效用做周期对账；fake high-density 应触发告警而非获得优先权。",
+      "source": "selfgen_20261205_000503_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.912,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.75,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "7. **降级边界：背压而非静默兜底**  \n   当缺失/unknown 超过阈值，应冻结新增、限制调度、生成修复任务，进入“已知密度核心 + 有界探索”的保守模式；既不 fail-open 让垃圾主导，也不 fail-closed 全系统假死。",
+      "source": "selfgen_20261205_000503_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "然后隔离、告警、生成修复任务。禁止 `missing -> 0` 或 `missing -> 1` 的静默转换。",
+      "source": "selfgen_20261205_000503_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**建议新增认知锚点：**  \n`cognition_density` 不是描述字段，而是可执行认知的调度闸门；缺失不得静默默认，只能进入 `unknown` 隔离并生成修复任务；模块“运行中”必须同时通过覆盖率、调度影响、结果相关性三重验收。",
+      "source": "selfgen_20261205_000503_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-12-05T00:07:32.923602"
+}

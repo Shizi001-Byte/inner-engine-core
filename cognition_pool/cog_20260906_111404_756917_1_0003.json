@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260906_111331_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "针对“三模型切换单一模型后，A并发上限3不足导致select_engine返回None”的问题，我基于工程实践与自衡原则给出如下修复方案",
+      "source": "selfgen_20260906_111331_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "核心思路是**“疏而非堵”**——不因短暂拥挤而拒绝请求，而是建立缓冲与等待机制，同时允许容量弹性扩展，最终实现系统在压力下的自平衡",
+      "source": "selfgen_20260906_111331_0003",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 原三模型并行时，总并发能力 = 三模型上限之和（假设每模型3，总上限9）",
+      "source": "selfgen_20260906_111331_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "切换为单一模型A后，并发能力骤降至3",
+      "source": "selfgen_20260906_111331_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- `select_engine` 是同步返回型：当所有engine均被占用（并发数已达上限）时，返回`None`，调用方无法获得可用资源，导致任务失败或丢失",
+      "source": "selfgen_20260906_111331_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-06T11:14:04.781067"
+}

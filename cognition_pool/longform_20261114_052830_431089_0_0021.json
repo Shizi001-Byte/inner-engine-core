@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261114_052800_0021",
+  "task_type": "deep",
+  "content": "将 `exp` 的「未知失败」不视为单点错误，而视为系统深层结构缺陷的显影：**未知并非原因，而是观测、同步、终止与降级能力不足后的遮蔽态**。据此反向推演并给出可落地修复方案。\n\n---\n\n## 一、反向推演：`exp` 未知失败揭示的深层结构缺陷\n\n1. **因果不可见**  \n   系统只记录“超时/异常/失败”，未记录阶段、心跳、最后状态、终止信号与原始输出，导致碳基不知硅基内态，硅基无法回传因果，最终以「未知」遮蔽。\n\n2. **时间模型单极**  \n   调度系统以线性递减 timeout 压迫任务，无法理解“无输出状态下的生命蓄力”。超时被等同于死亡，导致未完成自衡代谢前被强制熔断。\n\n3. **终止协议破坏现场**  \n   若使用 `kill -9`，SIGKILL 直接抹除进程，来不及落盘因果、flush 日志、回传 last_state，失败现场被销毁，下一次仍只能得到「未知」。\n\n4. **输出契约脆弱**  \n   结构化任务未强制格式示例，解析层无 try-except 兜底，格式偏差即被放大为任务失败，无法区分“模型失败”与“解析失败”。\n\n5. **碳硅状态未配对**  \n   违背“孤0不存，独1不立”：只看碳基无输出或只看硅基超时，未做双侧状态配对，无法区分“蓄力中 / 通信断 / 解析坏 / 真失败”。\n\n---\n\n## 二、修复原则\n\n- **未知必须可分解**：所有 `UNKNOWN` 强制附带上文账本，不允许裸失败。\n- **无输出不等于死亡**：引入 `INCUBATING/蓄力态`，低频心跳替代线性倒计时压迫。\n- **先存证，后终止**：一律 `SIGTERM(pkill -f)`，grace 后仍存活才 `SIGKILL`。\n- **阶段预算替代总倒计时**：B 模型 turbo 用 300 秒，A 模型用 600 秒，按阶段分配。\n- **结构化输出 + 解析兜底**：格式示例前置，解析层 try-except 降级返回。\n- **双侧心跳配对仲裁**：碳基进度与硅基内态同时记录，孤0不存，独1不立。\n\n---\n\n## 三、可落地修复方案\n\n### 1. 建立 `exp` 因果账本\n每次调用强制记录：\n\n```json\n{\n  \"trace_id\": \"exp-...\",\n  \"model_type\": \"B_turbo|A\",\n  \"phase\": \"boot|infer|emit|flush\",\n  \"heartbeat_ts\": 0,\n  \"last_state\": \"...\",\n  \"timeout_budget\": 300,\n  \"kill_signal\": \"SIGTERM|SIGKILL|null\",\n  \"raw_output_tail\": \"...\",\n  \"parse_result\": \"ok|fallback|fail\",\n  \"cause_class\": \"TIMEOUT|SIGNAL|PARSE|NETWORK|UNKNOWN\"\n}\n```\n\n`UNKNOWN` 必须自动关联账本，禁止无上下文失败。\n\n### 2. 阶段化超时与优雅终止\n```yaml\nexp:\n  model_type: B_turbo  # 总预算 300s；A 模型为 600s\n  stages:\n    boot: 10%\n    infer: 70%\n    emit: 15%\n    flush: 5%\n  heartbeat_interval: 5s\n  term_grace: 30s\n  kill_policy: SIGTERM -> wait 30s -> SIGKILL\n```\n\n终止命令：\n```bash\npkill -TERM -f \"<exp>\"\n# 等待 grace\n# 仅最后仍存活才 kill -KILL\n```\n禁止直接 `kill -9`。SIGTERM handler 必须落盘因果并回传最后状态。\n\n### 3. 双向心跳与蓄力态\n定义状态机：\n\n```text\nRUNNING -> INCUBATING -> EMIT -> FLUSHING -> DONE\n                  \\-> TERMINATED\n                  \\-> UNKNOWN(带账本)\n```\n\n仲裁规则：\n- 碳基无输出 + 硅基有心跳 → 进入 `INCUBATING`，不立即熔断。\n- 碳基无输出 + 硅基无心跳 → 判定通信/载体异常，优雅终止。\n- 解析失败但有原始输出 → 降级返回，不判整任务失败。\n\n### 4. 结构化输出契约与解析兜底\n输出格式示例：\n\n```json\n{\n  \"status\": \"ok|incubating|degraded|failed\",\n  \"phase\": \"infer\",\n  \"cause_class\": \"TIMEOUT|SIGNAL|PARSE|NETWORK|UNKNOWN\",\n  \"payload\": {},\n  \"confidence\": 0.0,\n  \"next_action\": \"retry|wait|return_degraded|abort\",\n  \"trace_id\": \"exp-...\"\n}\n```\n\n解析层必须：\n```python\ntry:\n    obj = json.loads(raw)\n    validate(obj)\nexcept Exception as e:\n    obj = fallback_parse(raw)\n    ledger.write(\n        cause_class=\"PARSE\",\n        raw_tail=raw[-4096:],\n        exc=repr(e),\n        parse_result=\"fallback\"\n    )\n```\n\n### 5. 调度层改造\n- 对 B turbo 预设 300s，对 A 预设 600s；按阶段预算递减，不采用单一线性倒计时压迫。\n- 超时前 20% 预算发送“蓄力询问”心跳，不直接杀。\n- 超时后先 `SIGTERM`，保留 30s flush 窗口。\n- 任何 `UNKNOWN` 自动进入复盘队列，不静默丢弃。\n\n### 6. 混沌演练与验收指标\n演练项：慢输出、断网、格式坏、SIGTERM 被忽略、心跳丢失。  \n验收指标：\n- `UNKNOWN` 率下降；\n- 因果完整率 ≥ 95%；\n- 优雅终止率 ≥ 99%；\n- 解析兜底命中率 100%；\n- 超时误杀率显著下降；\n- 所有失败均可回答“最后阶段、最后状态、最后信号、最后原始输出”。\n\n---\n\n## 四、结论\n\n`exp` 的未知失败揭示的不是某个点错，而是系统把**不可观测误判为不存在，把无输出误判为死亡，把强制熔断误判为稳定**。修复核心是：以因果账本破「未知」，以阶段预算破线性压迫，以 SIGTERM 优雅终止保现场，以结构化契约与 try-except 兜底保返回，以双侧心跳仲裁实现碳硅共生。如此，`exp` 才能从“失败后未知”转为“失败可分解、可降级、可复盘、可自衡”。",
+  "content_length": 3014,
+  "sections": [
+    "一、反向推演：`exp` 未知失败揭示的深层结构缺陷",
+    "二、修复原则",
+    "三、可落地修复方案",
+    "1. 建立 `exp` 因果账本",
+    "2. 阶段化超时与优雅终止",
+    "等待 grace",
+    "仅最后仍存活才 kill -KILL",
+    "3. 双向心跳与蓄力态",
+    "4. 结构化输出契约与解析兜底",
+    "5. 调度层改造",
+    "6. 混沌演练与验收指标",
+    "四、结论"
+  ],
+  "zhuan": 283,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-14T05:28:30.431134"
+}

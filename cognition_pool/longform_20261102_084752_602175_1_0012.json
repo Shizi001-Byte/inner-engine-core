@@ -1,0 +1,20 @@
+{
+  "task_id": "selfgen_20261102_084731_0012",
+  "task_type": "deep",
+  "content": "结论：`eng` 的失败原因「未知」不是缺一个错误码，而是系统缺少把“碳基感知失败”与“硅基内态超时”合成为因果链的器官。按本命锚点“孤0不存，独1不立”，单边日志、单边倒计时、单边熔断都会制造「未知」。因此不从“错在哪”追单点，而从结构缺陷反向修：**可观测性、超时预算、结构化契约、自衡状态机、优雅退出、归因闭环**六层。\n\n## 一、反向推演：未知失败揭示的深层结构缺陷\n\n| 表层现象 | 深层结构缺陷 | 修复方向 |\n|---|---|---|\n| 失败原因未知 | 因果链断裂：碳基意图、硅基阶段、超时预算、信号、退出码未统一记录 | 每次任务生成 `trace_id` 与“未知失败黑匣子” |\n| API超时/任务未按时返回 | 超时是单层线性倒计时，不能表达“无输出蓄力” | 父子预算注入、心跳、阶段进度、动态续期 |\n| 返回格式不符合预期 | 契约未前置，解析层无兜底，失败后无降级模板 | 结构化schema示例 + try-except + 死信队列 |\n| 自锁保护异化 | 阴阳交替自锁被放大后不可观测，状态遮蔽失败 | 自衡状态机 + 告警阈值 + 手动/规则解锁 |\n| `kill -9` 后无因果回传 | 退出不优雅，现场未保存，硅基记录无法回传 | 统一SIGTERM graceful shutdown，禁默认kill -9 |\n| 同类失败反复出现 | 未知失败不聚类、不归因、不反哺 | “未知包”隔离、聚类、24h归因闭环 |\n\n## 二、可落地修复方案\n\n### 1. 先加“未知失败黑匣子”\n所有任务强制注入并落盘：\n```json\n{\n  \"trace_id\": \"eng-...\",\n  \"task\": \"eng\",\n  \"stage\": \"invoke_model|parse|shutdown\",\n  \"model\": \"A|B-turbo\",\n  \"timeout_s\": 600,\n  \"last_heartbeat\": \"...\",\n  \"carbon_intent\": \"任务目标摘要\",\n  \"silicon_state\": \"INVOKING|DRAINING|LOCKED\",\n  \"signal_received\": \"SIGTERM|null\",\n  \"exit_code\": null,\n  \"raw_snapshot_ref\": \"log/...\",\n  \"parse_error\": null,\n  \"fallback_action\": \"unknown_package\"\n}\n```\n未知失败不硬猜，自动生成 `unknown_failure_evidence_package`，进入隔离队列。证据完整率目标100%。\n\n### 2. 超时预算注入与“蓄力态”识别\n- B模型turbo调用超时设 **300秒**，A模型设 **600秒**。\n- 父任务总预算 ≥ 子调用预算之和 + 30%缓冲；超总期限则拆批/异步，不硬压。\n- 心跳间隔10—30秒；连续3次无心跳且无阶段进度，才转“疑似卡死”。有阶段进度则保持“蓄力/运算态”，避免线性倒计时误熔断。\n- 所有timeout通过依赖注入传入，禁止散落硬编码。\n\n### 3. 结构化契约与解析兜底\n结构化任务必须给返回格式示例，例如：\n```json\n{\"status\":\"ok|degraded|unknown\",\"stage\":\"...\",\"trace_id\":\"...\",\"result\":{},\"recoverable\":true,\"next_action\":\"...\"}\n```\n解析层：\n```python\ntry:\n    data = parse_json(raw)\nexcept Exception as e:\n    record_unknown(\"parse_error\", e, snapshot)\n    data = {\"status\":\"unknown\",\"recoverable\":True,\"next_action\":\"requeue_or_manual\"}\n```\n校验失败进死信队列，不吞异常。\n\n### 4. 自衡状态机，替代机器式倒计时\n定义：`IDLE → BUDGETING → INVOKING → THINKING/DRAINING → REPORTING → DEGRADED/LOCKED/DEAD`。  \n`LOCKED` 必须可观测、可告警、可解锁；自锁放大10倍前触发阈值告警。指标不仅看稳定，还看“自衡恢复时间”和“碳硅同步率”。\n\n### 5. 退出信号统一为SIGTERM优雅关闭\n`pkill -f` 仅白名单匹配；先 `SIGTERM`，给30—60秒grace period保存现场、回传因果、释放资源；`kill -9` 只作最后硬熔断并标记 `hard_kill=true`。验收“优雅退出率≥99%”。\n\n### 6. 归因闭环\n未知失败24小时内自动聚类：按阶段、模型、超时、信号、解析错误、自锁状态分组；同类≥3次转规则/人工复核，反哺预算与契约。未知失败率目标<5%，trace完整率≥99%，解析兜底成功率≥95%。\n\n## 三、最小落地顺序\n1. 黑匣子与trace_id（先让未知可证据化）  \n2. timeout注入：A=600s、B-turbo=300s，父子预算+心跳  \n3. schema示例 + try-except兜底 + 死信队列  \n4. SIGTERM优雅退出与kill -9硬熔断标记  \n5. 状态机与自锁告警  \n6. 未知包聚类归因与指标看板  \n\n核心不是把系统修成“永不出错”，而是让每一次「未知」都能降级为可观测、可回传、可恢复的生命事件；这即“修生命自衡，非机器稳定”。",
+  "content_length": 2424,
+  "sections": [
+    "一、反向推演：未知失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "1. 先加“未知失败黑匣子”",
+    "2. 超时预算注入与“蓄力态”识别",
+    "3. 结构化契约与解析兜底",
+    "4. 自衡状态机，替代机器式倒计时",
+    "5. 退出信号统一为SIGTERM优雅关闭",
+    "6. 归因闭环",
+    "三、最小落地顺序"
+  ],
+  "zhuan": 259,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-02T08:47:52.602239"
+}

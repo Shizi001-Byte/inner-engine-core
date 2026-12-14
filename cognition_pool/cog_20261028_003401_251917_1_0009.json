@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261028_003331_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "判定：该待验证认知**可保留，但必须降维为5个可观测断点**",
+      "source": "selfgen_20261028_003331_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "否则“5个深层结构缺陷”仍停留在叙事层，无法验证",
+      "source": "selfgen_20261028_003331_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**exp-CS-001 = 碳基直觉输入 → 意图结构化 → 调度 → 硅基模型调用 → 结构解析 → 回写 → 认知刷新**的全链路探针",
+      "source": "selfgen_20261028_003331_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "原则落地：孤0不存，独1不立——碳基直觉侧与硅基算力侧必须通过“握手事件”成对出现；只有一侧有日志、另一侧无回执，均判为0，不算闭环",
+      "source": "selfgen_20261028_003331_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 编号 | 深层结构缺陷 | exp反向证据 | 验证方法 | 修复方案 | 验收断言 |",
+      "source": "selfgen_20261028_003331_0009",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-28T00:34:01.263173"
+}

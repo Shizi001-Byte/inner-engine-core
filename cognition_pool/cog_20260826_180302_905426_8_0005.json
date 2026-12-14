@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260826_180158_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "官方技能库里很多能力其实可以像函数一样组合：",
+      "source": "selfgen_20260826_180158_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 图像理解 → 代码沙箱 → 数据可视化 → 飞书连接器推送",
+      "source": "selfgen_20260826_180158_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T18:03:02.933200"
+}

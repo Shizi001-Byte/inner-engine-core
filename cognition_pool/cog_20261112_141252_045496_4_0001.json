@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261112_141224_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "** 若状态文件中仍存在“前四维 `count=666` 且 `tasks_completed=79`”“认知池 1700+ 但近 30 分钟注入为 0”“`count ≠ task_count + bonus_count`”中任意一项，则判定为 P0 一致性缺陷",
+      "source": "selfgen_20261112_141224_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-12T14:12:52.058847"
+}

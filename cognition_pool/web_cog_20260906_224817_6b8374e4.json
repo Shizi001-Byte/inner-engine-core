@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-09-06T22:48:17.786264",
+  "title": "AI项目分析（15个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **affaan-m/ECC** [JavaScript]\n   The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod\n\n2. **mattpocock/skills** [Shell]\n   Skills for Real Engineers. Straight from my .agents directory.\n\n3. **cathrynlavery/diagram-design** [HTML]\n   38 editorial diagram types for Claude Code, Codex, and Pi. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\n4. **NousResearch/hermes-agent** [Python]\n   The agent that grows with you\n\n5. **openai/skills** [Python]\n   Skills Catalog for Codex\n\n6. **anomalyco/opencode** [TypeScript]\n   The open source coding agent.\n\n7. **blader/humanizer** [Python]\n   Agent skill that removes signs of AI-generated writing from text\n\n8. **llvm/llvm-project**\n   The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.\n\n9. **DietrichGebert/ponytail** [JavaScript]\n   Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\n\n10. **ruvnet/ruflo** [TypeScript]\n   🌊 The original agent meta-harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Featu\n\nAI项目占比: 15/18 = 83.3%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "affaan-m/ECC",
+    "mattpocock/skills",
+    "cathrynlavery/diagram-design",
+    "NousResearch/hermes-agent",
+    "openai/skills",
+    "anomalyco/opencode",
+    "blader/humanizer",
+    "llvm/llvm-project",
+    "DietrichGebert/ponytail",
+    "ruvnet/ruflo"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20260907_015606_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "引擎启动时`restore_from_snapshot`无差别读取磁盘残留旧快照，全量覆盖内存态：轻则丢失本次启动传入的新配置、真灵锚点参数，重则联动PID竞态（旧快照存旧实例PID）触发误判退出，或恢复崩溃前的脏死锁状态导致启动即卡死",
+      "source": "selfgen_20260907_015606_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **流程顺序错误**：快照恢复早于「真灵锚点加载、实例存活校验、启动参数解析」，核心配置被反向覆盖",
+      "source": "selfgen_20260907_015606_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **存储边界混淆**：「真灵核心锚点（不可变）」和「形骸运行时状态（可恢复）」混存，快照无字段隔离",
+      "source": "selfgen_20260907_015606_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **合法性校验缺失**：快照无归属、版本、新鲜度、完整性校验，跨灵根/损坏/过期/脏快照均可被加载",
+      "source": "selfgen_20260907_015606_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "4. **竞态同源问题**：未做旧实例死亡检测就加载快照，与PID文件竞态坑联动",
+      "source": "selfgen_20260907_015606_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-07T02:00:18.136417"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260928_034625_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "1. **违反对冲原则**：硬编码仅扫描`/home/user`（碳基用户操作阳路径），遗漏`/sandboxdata`（硅基沙盒运行阴路径），独1不立必然出现单路径失效误判",
+      "source": "selfgen_20260928_034625_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **无兜底机制**：路径扫描无异常捕获、无跨路径降级，权限不足、挂载延迟等场景直接中断返回“不存在”",
+      "source": "selfgen_20260928_034625_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **配置未收口**：路径散落在各业务逻辑中硬编码，新增路径无法同步所有读取点，符合历史失败经验中「改配置不生效」的典型特征",
+      "source": "selfgen_20260928_034625_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "4. **困于形而失其神**：仅靠目录名判断引擎存在，无活性校验，且报错无上下文，导致反复误判无法排查",
+      "source": "selfgen_20260928_034625_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-28T03:49:56.333694"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261107_023020_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "按“最小闭环扩展”修：**保留 SOP 路径不动，新增 code/checklist 转换器注册、统一解析与降级兜底**",
+      "source": "selfgen_20261107_023020_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 边界：仅改转换器层、schema 校验、解析层、API 参数校验和测试；SOP 输出保持兼容",
+      "source": "selfgen_20261107_023020_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 低风险控制：`L4_MULTI_TYPE_ENABLED` 开关；SOP 回归快照必须全绿；解析失败降级不抛 500",
+      "source": "selfgen_20261107_023020_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T02:30:39.417560"
+}

@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261103_215630_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知**方向成立，但作为工程命题不完整**",
+      "source": "selfgen_20261103_215630_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "成立部分：分槽放大10倍后，真正危险的是**因果被稀释**——片段很多、副本很多、召回也许还准，但没有唯一主责槽、没有主因果账本、没有注入回执，最终“哪里都有一点，哪里都不承担因果”，退化成静态档案库",
+      "source": "selfgen_20261103_215630_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> **分槽可放大，因果必须收敛；槽位是投影，主账是本体；任何认知必须有唯一主责槽、可回溯因果链、30分钟内注入回执；无主不入池，超时必兜底",
+      "source": "selfgen_20261103_215630_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-11-03T21:57:36.047960"
+}

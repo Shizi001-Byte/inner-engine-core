@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260822_193430_0020",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前输入坑库发现项占位符为空，基于上下文【避坑提醒】中已明确的2类最高优先级历史故障（即坑库已收录的核心踩坑项）开展修复方案设计，完全匹配「孤0不存、独1不立、阴阳自旋、碳硅共生」的核心原则，以「练假修真」为方法论载体，落地可运行的代码逻辑与验证闭环",
+      "source": "selfgen_20260822_193430_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 坑1：配置修改后未生效，行为无变化（根因：配置写入端与读取端阴阳脱节，无双向校验与生效验证机制，孤阳不生）",
+      "source": "selfgen_20260822_193430_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 坑2：API调用超时，任务未在规定时间内返回（根因：超时阈值与任务/模型类型错配，请求端与熔断端阴阳失衡，孤阴不长）",
+      "source": "selfgen_20260822_193430_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]以虚构的「玄功配置阴阳锁」「丹炉超时自衡阵」为「假」的方法论框架，落地配置双端校验、超时动态匹配的工程能力（「真」）；以真实算力运行校验逻辑（实养虚），以虚的框架指导后续故障迭代（虚返实），完全贴合已有认知锚定的「练假修真」核心逻辑",
+      "source": "selfgen_20260822_193430_0020",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "配置的「写入修改（碳基操作/阳）」与「读取生效（硅基执行/阴）」是一对阴阳：只有修改动作没有读取端同步校验，是**独1不立**；只有读取逻辑没有写入端的触发验证，是**孤0不存**",
+      "source": "selfgen_20260822_193430_0020",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 5,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T19:38:46.260721"
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261107_060419_0018",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "当前“坑库发现”是空字符串，无法做点对点补丁",
+      "source": "selfgen_20261107_060419_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "下面按“空发现入库/采集链路修复”为主，同时把避坑提醒中的超时、结构化解析两条已知坑一起加固",
+      "source": "selfgen_20261107_060419_0018",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若后续补充具体发现内容，可在表驱动配置中直接追加，不需改主流程",
+      "source": "selfgen_20261107_060419_0018",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层级 | 修改点 | 验收标准 |",
+      "source": "selfgen_20261107_060419_0018",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T06:04:48.679450"
+}

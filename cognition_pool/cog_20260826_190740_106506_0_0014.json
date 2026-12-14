@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260826_190710_0014",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "我们正在验证的认知缺陷是：**“系统以硅基的线性时钟（绝对Deadline）暴力切割碳基的认知沉淀过程",
+      "source": "selfgen_20260826_190710_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这个判断需要被拆解为可工程化验证的命题，而不是停留在哲学隐喻层面",
+      "source": "selfgen_20260826_190710_0014",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "下面给出**验证方法**与**修复方案**，并确保与已有的认知锚定和坑库预警兼容",
+      "source": "selfgen_20260826_190710_0014",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]当前调度系统（硅基侧）使用固定、绝对的Deadline来驱动所有任务，导致碳基侧（人类/类人认知过程）的认知沉淀——如概念关联、反思性理解、跨领域迁移——被强制中断或压缩，从而造成认知质量下降或认知资产流失",
+      "source": "selfgen_20260826_190710_0014",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-26T19:07:40.141945"
+}

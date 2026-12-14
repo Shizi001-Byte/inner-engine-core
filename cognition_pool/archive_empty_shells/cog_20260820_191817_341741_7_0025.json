@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260820_191707_0025",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与历史踩坑经验，针对“多线程API调用 -> 串行后处理”的核心矛盾，设计**多模型成本实时监控与自动熔断降级系统**",
+      "source": "selfgen_20260820_191707_0025",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 4,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "方案严格规避配置失效、模型错配、计数混乱及乱序覆写等已知大坑",
+      "source": "selfgen_20260820_191707_0025",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]所有可配置参数必须收敛至全局State，严禁在代码逻辑中硬编码",
+      "source": "selfgen_20260820_191707_0025",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-20T19:18:17.367803"
+}

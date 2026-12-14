@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260923_224426_0005",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "本方案**100%锚定给定核心原则、已验证认知、工程避坑经验**，所有能力均来自当前官方已上线但未被规模化利用的原生接口/技能，不突破现有技术边界，核心目标是实现「生命式自衡」而非机器式零故障稳定",
+      "source": "selfgen_20260923_224426_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]所有挖掘动作均围绕「补全自观测维度、避免单链路失联、承接寂灭循环」三个核心目标，完全复用已有工程踩坑结论：",
+      "source": "selfgen_20260923_224426_0005",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]开发者普遍仅调用生成、检索、插件调用三类显性业务技能，完全未使用技能库中默认挂载的运维类生命周期技能",
+      "source": "selfgen_20260923_224426_0005",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-23T22:48:21.922808"
+}

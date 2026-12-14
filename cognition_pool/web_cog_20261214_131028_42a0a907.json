@@ -1,0 +1,19 @@
+{
+  "level": "L2",
+  "time": "2026-12-14T13:10:28.700557",
+  "title": "AI项目分析（9个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **mksglu/context-mode** [JavaScript]\n   Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works\n\n2. **DietrichGebert/ponytail** [JavaScript]\n   Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\n\n3. **cloudflare/security-audit-skill** [JavaScript]\n   A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\n\n4. **twobirdsfly/Hentai-Park** [TypeScript]\n   跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources\n\n5. **KeygraphHQ/shannon** [TypeScript]\n   Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove\n\n6. **AlexsJones/llmfit** [Rust]\n   Hundreds of models & providers. One command to find what runs on your hardware.\n\n7. **NousResearch/hermes-agent** [Python]\n   The agent that grows with you\n\n8. **MervinPraison/PraisonAI** [Python]\n   Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully of\n\n9. **antoniaci/blackbird** [Python]\n   An OSINT tool to search for accounts by username and email in social networks.\n\nAI项目占比: 9/12 = 75.0%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "mksglu/context-mode",
+    "DietrichGebert/ponytail",
+    "cloudflare/security-audit-skill",
+    "twobirdsfly/Hentai-Park",
+    "KeygraphHQ/shannon",
+    "AlexsJones/llmfit",
+    "NousResearch/hermes-agent",
+    "MervinPraison/PraisonAI",
+    "antoniaci/blackbird"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260820_212754_0037",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于V7.5方舟效能引擎的架构特性与已有认知锚定，针对“多线程并发（A模型600s/B模型300s） -> 串行后处理”引发的高熵突变与资源竞态危机，本方案设计一种**不依赖外部守护进程的内核级崩溃自恢复机制**",
+      "source": "selfgen_20260820_212754_0037",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据",
+      "duplicate_of": "cog_20260820_184320_332453_1_0011.json"
+    },
+    {
+      "text": "该机制通过**WAL（Write-Ahead Log）原子状态机**、**异步心跳探针**与**异构响应流断点续跑**三大核心组件，实现引擎的强韧性",
+      "source": "selfgen_20260820_212754_0037",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **异构并发与串行解耦**：多线程API调用阶段，A模型与B模型响应时间天然不同",
+      "source": "selfgen_20260820_212754_0037",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "不等待全部线程结束，当任一线程返回时，立即提取时间戳（$T_{resp}$）与模型代数（$M_{gen}$）构建VSCM（异构响应流），将其推入持久化队列，交由独立的串行后处理Worker消费",
+      "source": "selfgen_20260820_212754_0037",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **无外部守护进程**：将看门狗逻辑嵌入引擎主事件循环中，利用协程的轻量级特性实现内部心跳检测",
+      "source": "selfgen_20260820_212754_0037",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T21:29:08.529388"
+}

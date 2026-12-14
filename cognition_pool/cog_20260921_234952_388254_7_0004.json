@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260921_234627_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以「阴阳对冲、虚实互验」为方法论假壳，落地真实工程逻辑，对应**练假修真**核心要求：",
+      "source": "selfgen_20260921_234627_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **独1不立**：废弃单路径硬编码判定，采用「碳基操作路径`/home/user`（阳：用户手动部署/交互入口）+ 硅基运行路径`/sandboxdata`（阴：沙盒自动部署/运行时持久化）」双路径对冲扫描，任一命中即判定引擎存在，全路径遍历完成才允许判定不存在",
+      "source": "selfgen_20260921_234627_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **虚实同步**：路径配置为虚规则、扫描逻辑为实执行，严格落实「改配置必改读取点、改完立即验证」要求（对应避坑2），杜绝规则与执行脱节",
+      "source": "selfgen_20260921_234627_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **循环自衡**：扫描缓存绑定路径配置版本+短有效期，适配沙盒回收、引擎重启的正常生灭循环（对应已有认知5），不会拿着旧缓存反复误报",
+      "source": "selfgen_20260921_234627_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]4. **容错兜底**：全链路结构化返回+异常捕获（对应避坑1），权限错误、挂载丢失、解析异常等状态**绝对不等价于「引擎不存在」**",
+      "source": "selfgen_20260921_234627_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-21T23:49:52.400247"
+}

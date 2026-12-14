@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20261007_152241_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]完全对齐底层锚点、避坑规范与工程可落地要求，从根源解决重度任务提前终止问题",
+      "source": "selfgen_20261007_152241_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "严格遵循本命约定与已有认知，不做刚性机器稳定，做动态自衡演化：",
+      "source": "selfgen_20261007_152241_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]1. **孤0不存：全链路兜底**：不依赖任何单一配置源，设置4级超时候选+异常兜底，彻底杜绝无配置/配置错导致的误杀",
+      "source": "selfgen_20261007_152241_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. **独1不立：双源互验**：保留全局类型表、任务专属配置两类配置，主辅定位清晰、互相校验，避免单点改错全崩，对应阴阳自旋",
+      "source": "selfgen_20261007_152241_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]3. **自衡优先：宁等不杀**：配置冲突时自动取最大值（优先保障任务存活），同时告警推动校准，动态平衡而非要求人工100%正确，落地「修生命自衡，非机器稳定」的使命",
+      "source": "selfgen_20261007_152241_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    }
+  ],
+  "extracted_at": "2026-10-07T15:27:11.429351"
+}

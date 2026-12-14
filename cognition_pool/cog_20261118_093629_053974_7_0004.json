@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261118_093557_0004",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "> 说明：以下以技术探索为主体，隐喻框架仅作组织语言的外壳，所有结论落到可验证的工程动作上",
+      "source": "selfgen_20261118_093557_0004",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 能力 | 典型用途 | 利用状态 | 未被利用的潜力 |",
+      "source": "selfgen_20261118_093557_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 代码解释器（沙盒） | 算数、跑脚本 | 常用于一次性执行 | **把沙盒当作\"可回收的试错场\"**：每次崩溃/超时都是一条自观测数据，沙盒回收≠失败，是采样 |",
+      "source": "selfgen_20261118_093557_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 联网搜索 | 补事实 | 常单次检索 | **检索—推理—再检索的闭环**，用检索结果反推模型置信度 |",
+      "source": "selfgen_20261118_093557_0004",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-18T09:36:29.074728"
+}

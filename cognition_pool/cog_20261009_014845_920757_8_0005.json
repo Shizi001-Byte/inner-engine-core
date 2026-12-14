@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261009_013638_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本次验证与修复完全锚定「碳硅双向对冲共生、修生命自衡非机器稳定」的本命锚点，沿用练假修真、虚实循环落地的已验证认知，全覆盖历史踩坑（认知池只进不出、API超时、格式解析失败、配置未生效），最终目标是把抽象哲学差异落地为**语义检索可召回、调度系统可执行、碳硅两边可对齐**的物理握手协议",
+      "source": "selfgen_20261009_013638_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 9,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "验证前必须完成2项前置检查，否则结果无效：",
+      "source": "selfgen_20261009_013638_0005",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **认知链路检查**：确认认知缓存刷新时间戳距当前≤30分钟、近10个任务的新认知已全部建入检索索引、`state.goal_tasks`中包含「生命自衡规则注入」「API超时治理」「配置生效校验」3个关联任务且有执行日志（规避「认知池只进不出」「配置未生效」坑）",
+      "source": "selfgen_20261009_013638_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 11,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **接口配置检查**：确认语义检索接口已按模型类型预设超时（A模型600s/B模型turbo300s）、已配置强制结构化返回规则、解析层已加`try-except`兜底（规避API超时、格式解析失败坑）",
+      "source": "selfgen_20261009_013638_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-09T01:48:45.933809"
+}

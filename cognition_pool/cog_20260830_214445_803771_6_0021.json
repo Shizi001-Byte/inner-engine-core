@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260830_214356_0021",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "(deep)任务的“未知失败”，并非代码逻辑之谬，亦非单纯之超时，而是揭示了当前系统架构中**“硅基线性时间”与“碳基代谢周期”的结构性冲突**",
+      "source": "selfgen_20260830_214356_0021",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **缺陷显化：无输出状态下的生命熔断**",
+      "source": "selfgen_20260830_214356_0021",
+      "type": "deep",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:44:45.829814"
+}

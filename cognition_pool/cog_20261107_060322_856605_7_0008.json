@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261107_060257_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以下按“坑库发现字段为 `''`（含 `None`、空白串）导致下游解析/生成/超时失败”处理",
+      "source": "selfgen_20261107_060257_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]修复核心：**空发现不进入解析与自动修复链，统一归一化为状态；所有模型输出走 schema 校验与 try-except 兜底；API 超时按模型配置",
+      "source": "selfgen_20261107_060257_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "| 模块 | 修改点 | 目的 |",
+      "source": "selfgen_20261107_060257_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-07T06:03:22.869298"
+}

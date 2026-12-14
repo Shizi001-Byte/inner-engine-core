@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260901_031539_0008",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "本缺陷的本质是「格式阳面独大，容错阴面缺失」",
+      "source": "selfgen_20260901_031539_0008",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "仅规定了理想形态的「输出规范」，却未定义「解析兜底」「同步验证」「生命周期刷新」，正是孤0不存、独1不立",
+      "source": "selfgen_20260901_031539_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "需要以「阴阳对冲」方式补全：既要有刚性的「标题正则」，也要有柔性的「容错解析」；既要有「生成端规范」，也要有「读取端同步」；既要有「认知注入」，也要有「失效退出」",
+      "source": "selfgen_20260901_031539_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "以下是该待验证认知的具体缺陷，已按「工程层级」归类：",
+      "source": "selfgen_20260901_031539_0008",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-01T03:16:09.274526"
+}

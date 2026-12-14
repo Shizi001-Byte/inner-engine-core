@@ -1,0 +1,14 @@
+{
+  "level": "L2",
+  "time": "2026-10-24T14:35:56.656195",
+  "title": "AI项目分析（4个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **cloudflare/security-audit-skill** [JavaScript]\n   A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\n\n2. **NVIDIA/OpenShell** [Rust]\n   OpenShell is the safe, private runtime for autonomous AI agents.\n\n3. **Renhuai123/ziwei-doushu** [TypeScript]\n   紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据\n\n4. **SnailSploit/Claude-Red** [Python]\n   claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that prim\n\nAI项目占比: 4/8 = 50.0%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "cloudflare/security-audit-skill",
+    "NVIDIA/OpenShell",
+    "Renhuai123/ziwei-doushu",
+    "SnailSploit/Claude-Red"
+  ]
+}

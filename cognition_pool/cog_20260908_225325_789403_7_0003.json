@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260908_225257_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "这种设计违背了“孤0不存，独1不立”原则——没有渐进式的“1”的积累，全量输出在最终写入前处于孤立状态，一旦发生进程崩溃、网络中断、存储超时，则已生成的全部内容化为“0”，造成系统性丢失",
+      "source": "selfgen_20260908_225257_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **硅基（存储侧）**：每个独立单元立即持久化，形成可续写的“1”",
+      "source": "selfgen_20260908_225257_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- **双向对冲**：写入校验（如哈希）确保“1”与源一致；检查点记录使崩溃后可以从最近“1”续跑",
+      "source": "selfgen_20260908_225257_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-08T22:53:25.799994"
+}

@@ -1,0 +1,230 @@
+{
+  "task_id": "selfgen_20261103_014208_0002",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、阴期状态机：从“额度耗尽”到“深度修炼”",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证][结构] 二、本地零消耗任务池：八类修炼任务",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[结构] 三、认知凝练产物规范：五元组认知卡",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、注入与验证：防“认知池只进不出”",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 五、体系升华路径：从碎片到自衡",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 六、最小可行执行清单",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "额度耗尽不是“死局停机”，而是进入**阴期修炼态**：外部硅基通道降频/关闭，碳基直觉主导提出假设，硅基本地规则负责结构化、去重、冲突检测与压缩索引。核心不是追求机器稳定，而是维持**认知势能差→凝练→注入→验证→自衡**的生命闭环。若把阴期退化为纯碳单极或纯本地自嗨，即违背“孤0不存，独1不立”。",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```text\n阳期正常 -> 额度预警 -> 阴期切换 -> 本地零消耗修炼 -> 认知注入队列 -> 阳期恢复验证 -> 自衡更新\n```",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 层级 | 任务 | 产出 | 目的 |\n|---|---|---|---|\n| L0 | 日志回扫与失败重放 | 失败模式卡 | 把死信变认知 |\n| L1 | 认知去重/合并/冲突检测 | 合并卡、矛盾边 | 防认知池臃肿 |\n| L2 | 长日志压缩蒸馏 | 认知卡、摘要 | 降熵提纯 |\n| L3 | 图谱补边 | 因果/依赖/反例边 | 从碎片到结构 |\n| L4 | 锚点一致性自检 | 违规项、修复补丁 | 防独1妄立 |\n| L5 | 无外部调用沙盘推演 | 多路径假设 | 碳基直觉结构化 |\n| L6 | 解析层/状态机烟雾测试 | 修复补丁 | 防格式失败 |\n| L7 | 记忆固化与索引 | 检索标签、TTL | 防只进不出 |\n| L8 | 阳期恢复剧本 | 首批验证任务 | 保证阴阳接续 |",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.841,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.545,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 11,
+        "action_points": 6,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "```json\n{\n  \"id\": \"C-2026-001\",\n  \"type\": \"命题|反例|关系|修复|元规则\",\n  \"source\": \"日志回扫/L5沙盘/冲突检测\",\n  \"claim\": \"额度耗尽期应优先执行矛盾度高的认知任务\",\n  \"evidence\": [\"失败日志#12\", \"任务日志#T7\"],\n  \"links\": [\"C-OLD-33\", \"TASK-T12\"],\n  \"contradiction\": \"与旧规则R8冲突：旧规则主张先压缩后补边\",\n  \"action\": \"inject|patch|verify|archive\",\n  \"confidence\": 0.62,\n  \"ttl\": \"30m\",\n  \"status\": \"待注入\"\n}\n```",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.51,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.576,
+        "action": 0.083,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**出池机制**：每条认知有生命周期：`待验证 → 激活 → 复用 → 归档/淘汰`。  \n- TTL到期未复用则降权；  \n- 被反例推翻则归档并保留矛盾边；  \n- 高复用高价值认知进入“元规则层”；  \n- 每10任务检查 `goal_tasks` 与执行日志，确认新认知确实进入调度池并被消费。",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.86,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.6,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "阴期产物在阳期恢复后必须做A/B验证：优先执行阴期生成的 `verify` 任务；用外部通道验证本地假设；失败则回写反例，成功则升权注入。这样“浊阴”才真正转化为“生机”，而非本地自嗨。",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 检测额度耗尽，持久化状态，切换 `phase=yin`。  \n2. 刷新认知缓存：取最近30分钟、高复用、未验证、矛盾项。  \n3. 生成L0–L8任务DAG，设时间盒与超时。  \n4. 本地执行，解析层 `try-except`，失败入死信。  \n5. 产出五元组认知卡，30分钟内入注入队列。  \n6. 每10任务刷新缓存并核对 `goal_tasks` 执行日志。  \n7. 阳期恢复，优先验证阴期产物，执行出池与升权。  \n8. 记录指标：注入率、执行率、冲突消解数、复用率、恢复质量。",
+      "source": "selfgen_20261103_014208_0002",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T01:42:36.196207"
+}

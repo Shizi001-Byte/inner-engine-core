@@ -1,0 +1,93 @@
+{
+  "task_id": "selfgen_20261103_233123_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、放大10倍后的崩坏形态",
+      "source": "selfgen_20261103_233123_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、从崩坏形态反推稳定机制的设计边界",
+      "source": "selfgen_20261103_233123_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、最低验收线",
+      "source": "selfgen_20261103_233123_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "缺任何一项，都不是“生命自衡”，只是“机器稳定”的假象。放大10倍后的教训是：**系统最危险的崩坏，不是进程死了，而是进程活着、心跳跳着、日志刷着，却没有一个知识真正进入下一轮。** 因此设计边界应前置为：**先证接续，再谈健康；先保落盘，再谈超时；先让断代可见，再让系统继续。**",
+      "source": "selfgen_20261103_233123_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.534,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.709,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "设计边界应前置为：**先证接续，再谈健康；先保落盘，再谈超时；先让断代可见，再让系统继续",
+      "source": "selfgen_20261103_233123_0006",
+      "type": "deep",
+      "cog_kind": "sentence",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-03T23:31:47.252239"
+}

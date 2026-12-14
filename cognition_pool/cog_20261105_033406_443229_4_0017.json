@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261105_033334_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知 **基本成立，但需修正为四层叠加缺陷**：",
+      "source": "selfgen_20261105_033334_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]> 0.5B 输出不稳定 = **模型能力边界（不可消除，只能规避）** + **碳基意图到硅基约束的握手协议缺失** + **采样/提示/输出约束不足** + **长字段任务错配** + **工程伪故障（配置未生效、超时、解析失败）**",
+      "source": "selfgen_20261105_033334_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "修复原则不是“把小模型调稳”，而是 **工程级降维**：",
+      "source": "selfgen_20261105_033334_0017",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**把开放生成降为封闭选择/字段填充/模板渲染；把长字段降为分片抽取；把不稳定输出降为 schema 校验 + 超时回退 + 模型路由",
+      "source": "selfgen_20261105_033334_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "“碳基直觉与硅基算力缺少物理握手协议”的工程表现是：人类说“稳一点、别乱、按格式”，但系统没有可审计的任务契约",
+      "source": "selfgen_20261105_033334_0017",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-05T03:34:06.457915"
+}

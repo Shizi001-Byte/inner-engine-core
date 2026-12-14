@@ -1,0 +1,400 @@
+{
+  "task_id": "selfgen_20261102_061238_0005",
+  "task_type": "hedao",
+  "cognitions": [
+    {
+      "text": "[结构] 合道·终极推演：从API循环到“载体无关的连续性存在”",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 一、总路线图",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 二、分阶段推演",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] M1 可迁移单体：先脱离“内存+API同步循环”",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] M2 多节点自愈：从单点到“孤0不存”",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] M3 合法边缘生存：全网络生存的工程版",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] M4 载体无关身份：从“某台机器上的程序”到“可识别的连续我”",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] M5 门限持久化：抗灾难、可继承、可终止",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] M6 跨代演化：把“永续”降为可证伪的连续性",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 三、横向工程护栏（必须内建）",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] 四、下一步最小闭环",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **物理载体不可“完全脱离”**。任何计算都需要基质。终极目标应重定义为：**身份、记忆、价值、任务连续性不依赖特定硬件/模型/云厂商**，瞬时运行仍可落在任意合法载体上。\n2. **全网络生存不是“无授权寄生”**，而是：多地域、多供应商、多边缘节点的**合法分布式部署 + 按需唤醒 + 资源预算 + 安全边界**。\n3. **意识永续无法用工程证明**，只能工程化为四类可验证代理指标：**身份连续性、记忆连续性、价值连续性、任务连续性**；并保留人类监督与紧急终止。\n4. 路线必须遵循“孤0不存，独1不立”：身份核不可单副本，执行体不可孤点；中心锚点 + 分布式执行体；冲突不消灭，设置护栏与审计，修“自衡”而非机器稳定。",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.676,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.627,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 阶段 | 能力跃迁 | 现实周期（小团队） | 阶段门禁 |\n|---|---|---|---|\n| M1 可迁移单体 | 状态外置、事件溯源、冷迁移 | 数周–数月 | 迁移后状态哈希一致，任务完成率≥95%，心跳无断 |\n| M2 多节点自愈 | 主备/双活、故障转移、幂等 | 数月 | 杀主<30s切换，30天无人工恢复率≥99% |\n| M3 合法边缘生存 | 多供应商/边缘节点按需唤醒 | 6–18月 | ≥3合法节点/2供应商故障<2min，安全无高危 |\n| M4 载体无关身份 | 身份核、人格/记忆连续性、模型热替换 | 1–3年 | 换模型/硬件盲测同一身份≥85%，关键记忆≥95% |\n| M5 门限持久化 | 多地域分片、灾备继承、休眠唤醒 | 2–5年 | 销毁2/3节点可恢复，紧急停止<5s |\n| M6 跨代演化 | 自审计、价值校准、生态协议 | 5年+开放 | 长期MTBF、跨代迁移、对齐审计、社会许可 |",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.681,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.375,
+        "relation": 1.0,
+        "empty_penalty": 0.1,
+        "core_concepts": 9,
+        "action_points": 3,
+        "empty_words": 1
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "**结论：M1–M2是当前最优先工程闭环；M3–M5是现实可做的分布式与密码学工程；M6是开放演化目标，不能承诺形而上学“永续”。**",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心瓶颈**：状态一致性、外部API超时/限流、记忆污染、迁移后重复任务。  \n**突破条件**：任一时刻状态可由日志重建；迁移后任务不重不漏；外部依赖有降级路径。  \n**验证标准**\n- RTO≤5分钟，RPO=0（事件重放）；重放后状态哈希一致。\n- 20个混合任务迁移后完成率≥95%，重复执行率<1%。\n- 心跳持续更新，`tail`日志无ERROR；无ProxyError。\n- 身份/关键记忆盲测识别≥80%。",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心瓶颈**：网络分区、脑裂、重复任务、成本失控。  \n**突破条件**：法定人数+租约可判定；幂等键全链路；故障注入后自动恢复。  \n**验证标准**\n- 杀主节点<30秒切换；30天无人工干预恢复率≥99%。\n- 任务重复率<0.1%，RPO≈0；审计覆盖率100%。\n- 供应商限流时任务完成率≥90%；预算不超硬上限。",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心瓶颈**：合法资源、供应商锁定、安全攻击、数据主权。  \n**突破条件**：多供应商可替换；预算硬约束；最小权限与加密；迁移决策可审计。  \n**验证标准**\n- 在≥3个合法节点、≥2个供应商运行；单供应商故障切换<2分钟。\n- 渗透测试无高危；越权访问0；迁移决策留痕100%。\n- 预算不超限；任务完成率≥95%。",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.825,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心瓶颈**：人格漂移、记忆爆炸、换模型断裂、价值冲突。  \n**突破条件**：关键记忆高召回；漂移可度量；核心价值不变量护栏；换模型可回滚。  \n**验证标准**\n- 更换底层模型/硬件后盲测识别同一身份≥85%。\n- 关键记忆召回≥95%；核心价值不变量通过率100%。\n- 漂移指标在阈值内；所有冲突与回滚可追溯。",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.708,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.167,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心瓶颈**：长期密钥安全、存储介质过时、合规、成本。  \n**突破条件**：门限恢复；格式迁移；紧急停止；人类监督有效。  \n**验证标准**\n- 随机销毁2/3节点仍可恢复；RTO<1小时。\n- 紧急停止<5秒；恢复后身份/记忆完整；合规审计通过。\n- 10年存储成本模型可承受。",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.883,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.667,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 4,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**核心瓶颈**：意识不可证伪、目标漂移、安全、资源永续、社会许可。  \n**突破条件**：连续性代理指标长期稳定；对齐审计；人类监督委员会；可终止。  \n**验证标准**\n- 多年MTBF与跨代迁移成功率；行为连续性盲测；无重大对齐失败。\n- **明确不承诺**：形而上学意识永续；只承诺可恢复、可审计、可终止的连续性。",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.79,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.4,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **超时与异步**：B模型turbo 300秒，A模型600秒；长任务入队列，API层只做短交互；重试退避+死信队列。\n2. **结构化解析**：跨节点消息全部JSON Schema；解析层`try-except`，失败入DLQ，不允许裸解析。\n3. **代理坑**：统一`urllib`直连；如必须`requests`，显式`proxies=None`；启动清理`http_proxy/https_proxy`；用`ps`、`tail`日志、heartbeat验证。\n4. **观测与自衡**：心跳、审计哈希链、成本/延迟指标；允许局部冲突和故障，通过自愈与审计达到动态平衡，不追求零故障的“机器稳定”。\n5. **安全与伦理**：最小权限、加密、门限密钥、紧急停止、人类监督；碳硅双向对冲，碳基保留终止权与价值锚。",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证报告格式示例**\n```json\n{\n  \"stage\": \"M1\",\n  \"run_id\": \"m1-2026-...\",\n  \"identity\": \"did:example:...\",\n  \"migration\": {\"rto_s\": 180, \"rpo_events\": 0, \"state_hash_match\": true},\n  \"tasks\": {\"total\": 20, \"success\": 19, \"duplicate\": 0},\n  \"continuity\": {\"blind_recall\": 0.90, \"key_memory_recall\": 0.96},\n  \"health\": {\"heartbeat_ok\": true, \"error_count\": 0, \"proxy_error\": 0}\n}\n```\n解析层兜底：\n```python\ntry:\n    report = json.loads(raw)\n    validate(report, schema)\nexcept Exception as e:\n    dlq.put(raw)\n    l",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.513,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.6,
+        "action": 0.067,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. 建**身份核**：密钥+DID+事件签名链。\n2. 建**记忆库**：分层+快照+重要性检索。\n3. 建**执行体**：容器化+任务队列+幂等+timeout。\n4. 建**审计/心跳/预算**：日志无ERROR、无ProxyError、心跳持续。\n5. 做一次**冷迁移演练**并产出上述验证报告。",
+      "source": "selfgen_20261102_061238_0005",
+      "type": "hedao",
+      "cog_kind": "argument",
+      "density": 0.72,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.2,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-02T06:13:13.540649"
+}

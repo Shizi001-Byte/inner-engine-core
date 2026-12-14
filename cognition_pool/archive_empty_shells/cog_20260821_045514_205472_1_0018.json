@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20260821_045201_0018",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]800万token/天对应的原始语法熵约为1600万-2400万比特（约200-300KB有效编码量）",
+      "source": "selfgen_20260821_045201_0018",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T04:55:14.246880"
+}

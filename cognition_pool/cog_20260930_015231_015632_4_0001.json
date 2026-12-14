@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20260930_014924_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]1. 信息密度（有效复用信息/总字符数）<0.25",
+      "source": "selfgen_20260930_014924_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "3. 未经过至少1次实际任务验证",
+      "source": "selfgen_20260930_014924_0001",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "按录入时间倒序拉取，排除已归档条目，筛选日志全留痕；若对接真实认知池可直接替换样本，分析框架100%复用",
+      "source": "selfgen_20260930_014924_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T01:52:31.032784"
+}

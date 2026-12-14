@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20261102_051433_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "应修订为“带通道注册表、发送状态机、统一 schema、显式白名单、启动自检、故障注入验收”的协议",
+      "source": "selfgen_20261102_051433_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 对“响应未提交且可形成 HTTP 响应体”的通道，在写出状态行/响应头之前，必须由统一异常过滤器返回统一 JSON 信封；",
+      "source": "selfgen_20261102_051433_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T05:14:56.391389"
+}

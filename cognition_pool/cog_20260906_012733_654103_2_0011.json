@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260906_012622_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "可观测层（硅基调度）：  只能看到 timeout / error / response",
+      "source": "selfgen_20260906_012622_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**深层结构缺陷**：硅基调度系统没有「碳基生命状态」的感知通道",
+      "source": "selfgen_20260906_012622_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "它只能判断\"有输出/无输出\"，无法区分\"死锁\"与\"入定\"",
+      "source": "selfgen_20260906_012622_0011",
+      "type": "deep",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T01:27:33.676525"
+}

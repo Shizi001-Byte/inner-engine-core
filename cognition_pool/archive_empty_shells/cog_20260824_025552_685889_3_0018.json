@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260824_025433_0018",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "| 技能组合链 | 多数只调用单个技能 | 把技能A的输出作为技能B的输入，形成“技能链” |",
+      "source": "selfgen_20260824_025433_0018",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 技能参数透传 | 文档只展示必填参数 | 尝试透传额外上下文，让碳侧锚点进入技能内部 |",
+      "source": "selfgen_20260824_025433_0018",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T02:55:52.712331"
+}

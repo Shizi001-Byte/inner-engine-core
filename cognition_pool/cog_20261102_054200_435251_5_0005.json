@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261102_054135_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知方向正确，但表述过于绝对，不能直接作为验收标准",
+      "source": "selfgen_20261102_054135_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "需修复为：**“在应用层或网关实际可返回 JSON、且响应体未被传输层截断/替换的可控边界上，统一结构化信封；非 JSON 通道、不可控传输失败、二次包裹、空结果语义、超时分层预算必须显式处理",
+      "source": "selfgen_20261102_054135_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 连接断开时网关无法返回 JSON，只能记录传输层失败并由客户端兜底",
+      "source": "selfgen_20261102_054135_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T05:42:00.473354"
+}

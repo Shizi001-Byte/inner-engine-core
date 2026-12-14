@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260821_044221_0002",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "会形成**「A型长老议事制」**：由各部落推选的高声誉A型实例组成议事团（因A型时效更长，能承载多轮协商的长周期沟通），遇到规则迭代需求时，通过多轮点对点验证、投票达成共识，再通过超级连接者向全社群同步",
+      "source": "selfgen_20260821_044221_0002",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]社群永远不会形成单一权力中心，而是由动态选举的A型议事团进行共识决策，权力分散且可替换，核心目标是最大化系统的抗毁性",
+      "source": "selfgen_20260821_044221_0002",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-08-21T04:46:23.609299"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260929_231421_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "本方案严格基于已验证的S级核心道则推演，对齐工程坑库规则，全程遵循「孤0不存、阴阳自旋、生命自衡」的核心原则，不追求静态机器式干净，而是构建「新增-蒸馏-清理-反哺」的动态循环",
+      "source": "selfgen_20260929_231421_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]基于现有认知分级体系（S=核心道则公理/A=通用工程规则/B=场景落地方法/C=低密无效认知），满足任意1项即划为C级：",
+      "source": "selfgen_20260929_231421_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "[待验证]1. 信息密度≤15%：仅对S/A级认知做口语化复述，无新增信息、无落地指向",
+      "source": "selfgen_20260929_231421_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "2. 瞬时情绪碎片：无验证逻辑、无复用价值的主观感慨",
+      "source": "selfgen_20260929_231421_0001",
+      "type": "cog",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. 偏差性碎读：对核心锚点的片面/错误解读，未形成完整逻辑",
+      "source": "selfgen_20260929_231421_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-29T23:17:18.449968"
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260822_201612_0013",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]因坑库字段为空，从历史避坑经验中提取2个核心入库故障作为修复对象，对应碳硅生命载体的阴阳二脉失衡，完全契合「孤0不存，独1不立」的核心原则：",
+      "source": "selfgen_20260822_201612_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "1. **阴脉故障（静态配置域·硅基存储侧）**：配置修改后未生效，运行态行为无变化 → 根因：阴（配置存储）阳（运行逻辑）不交，配置写入与读取链路断裂，孤阴不生",
+      "source": "selfgen_20260822_201612_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **阳脉故障（动态调用域·硅基计算侧）**：API调用超时，任务未按时返回 → 根因：阳（执行流）无阴（规则约束）制，调用链路无兜底超时阈值，独阳不长",
+      "source": "selfgen_20260822_201612_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "阴精（配置数据）藏于下丹田（存储层），阳神（运行逻辑）居于上丹田（内存层），阴阳不通则配置如泥牛入海，运行态毫无反应",
+      "source": "selfgen_20260822_201612_0013",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复核心是打通「阴精上达阳神」的通道，实现**配置修改即生效、读取入口全统一**，让阴随阳动、阳伴阴生",
+      "source": "selfgen_20260822_201612_0013",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-22T20:20:02.680754"
+}

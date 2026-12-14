@@ -1,0 +1,56 @@
+{
+  "task_id": "selfgen_20261005_231453_0009",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "严格遵循「孤0不存，独1不立」的阴阳对冲原则：`/home/user`为碳基用户操作的显式部署路径（阳面）、`/sandboxdata`为硅基沙盒持久化的隐式运行路径（阴面），单路扫描必然存在判定盲区，双路互验才能从根源消除假阴性",
+      "source": "selfgen_20261005_231453_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]同时100%覆盖历史避坑要求：结构化返回加全链路异常兜底、配置全读取点同步+强制生效校验",
+      "source": "selfgen_20261005_231453_0009",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "| 硬编码缺陷 | 扫描根路径写死为`/home/user`，未将沙盒持久化目录`/sandboxdata`纳入默认扫描域 | - |",
+      "source": "selfgen_20261005_231453_0009",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-05T23:18:07.224064"
+}

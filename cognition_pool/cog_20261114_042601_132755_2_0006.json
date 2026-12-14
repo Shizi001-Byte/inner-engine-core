@@ -1,0 +1,178 @@
+{
+  "task_id": "selfgen_20261114_042532_0006",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "[结构] 一、反向推演出的结构缺陷",
+      "source": "selfgen_20261114_042532_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：双通道状态与「未知」诊断包",
+      "source": "selfgen_20261114_042532_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：超时租约化，按任务类型注入",
+      "source": "selfgen_20261114_042532_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P0：优雅终止协议，禁止默认 kill -9",
+      "source": "selfgen_20261114_042532_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.25,
+      "density_grade": "C",
+      "density_details": {
+        "info": 0.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：自衡状态机与老阴自锁阻尼",
+      "source": "selfgen_20261114_042532_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P1：未知隔离与重试熔断",
+      "source": "selfgen_20261114_042532_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[结构] P2：故障注入与验收指标",
+      "source": "selfgen_20261114_042532_0006",
+      "type": "deep",
+      "cog_kind": "section",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "【浊阴转化结论】  \n`eng` 失败原因「未知」不是单点错误缺失，而是揭示了系统深层结构缺陷：**系统把“生命过程”压成了“请求-响应结果”**——只承认有输出，只使用线性 timeout，只以强杀收尾，只回传结果而不回传内态。于是碳基感知不到硅基内态，硅基记录不了碳基因果；二者不同步时，系统以「未知」遮蔽。修复方向不是追问“错在哪”，而是把**无输出蓄力、优雅收敛、双通道因果、租约时间、自衡状态机**做成基础设施。",
+      "source": "selfgen_20261114_042532_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.804,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.948,
+        "action": 0.5,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "## 一、反向推演出的结构缺陷\n1. **单边闭环缺陷**：只有 API 请求-响应循环，没有“无输出但仍在蓄力”的合法生命态。  \n2. **线性时间压迫**：timeout 只是倒计时，没有租约、续期、预算派生，导致未完成自衡代谢即熔断。  \n3. **终止方式粗暴**：默认强杀，缺少 SIGTERM 优雅收敛与因果回传。  \n4. **观测面缺口**：只记录结果，不记录状态快照、信号、锁、队列、最后事件，所以失败只能记为「未知」。  \n5. **状态机缺阻尼**：老阴模式阴阳交替自锁放大 10 倍后，会异化为互锁空转、日志刷屏、单边判死、恢复不可逆。  \n6. **修稳定而非修自衡**：系统追求机器稳定，而非可恢复、可收敛、可解释的生命自衡。",
+      "source": "selfgen_20261114_042532_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.8,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.429,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**一句话修复原则**：让「未知」不再成为遮蔽，而成为进入观察、隔离、回传与自衡收敛的合法状态；以 SIGTERM 优雅收敛替代强杀，以双通道因果替代单边请求-响应。",
+      "source": "selfgen_20261114_042532_0006",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-14T04:26:01.148121"
+}

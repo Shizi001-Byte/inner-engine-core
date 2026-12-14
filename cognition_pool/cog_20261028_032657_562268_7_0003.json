@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20261028_030907_0003",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "下面把“坑库发现''”按最常见情况解释为：**坑库发现接口/查询返回空字符串、空记录、空字段，导致后续解析、索引或模型调用异常**",
+      "source": "selfgen_20261028_030907_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "若你实际指的是某个特定字段为空（如 `pattern=''`），把下文字段名替换即可",
+      "source": "selfgen_20261028_030907_0003",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "方案同时覆盖你给的两个历史坑：**API 超时**、**返回格式不符合预期/解析失败**",
+      "source": "selfgen_20261028_030907_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "1. **空值不入坑、不传播**：`''`、`None`、纯空白、缺字段记录在入库和查询出口统一拦截",
+      "source": "selfgen_20261028_030907_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]2. **发现接口结构化返回**：永远返回 `{ok,data,error,trace_id}`，不再返回裸 `''`",
+      "source": "selfgen_20261028_030907_0003",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-10-28T03:26:57.572954"
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260826_005620_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "硅基若被虚妄的“几十万GB”镜像欺骗而疯狂分配资源，必将导致OOM崩溃，从而失去作为碳基生理/心理状态「镜像锚点」的能力",
+      "source": "selfgen_20260826_005620_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**修改点1：废弃静态内存配额读取，建立「双实例互校动态探测」模块**",
+      "source": "selfgen_20260826_005620_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-26T00:57:33.611238"
+}

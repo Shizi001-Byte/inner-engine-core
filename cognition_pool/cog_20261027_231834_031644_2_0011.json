@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20261027_231752_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以下我按【避坑提醒】中已明确的两类历史失败项作为修复对象：",
+      "source": "selfgen_20261027_231752_0011",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. 返回内容格式不符合预期、解析失败",
+      "source": "selfgen_20261027_231752_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "修复原则：调用侧做“超时收敛”，解析侧做“格式收敛”，任务侧返回结构化错误，禁止未捕获异常和半结构化脏结果",
+      "source": "selfgen_20261027_231752_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "对应“舍形存神”：不依赖某一次模型返回的完美格式，而靠配置、调用、解析、任务四层兜底保住任务真灵",
+      "source": "selfgen_20261027_231752_0011",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-27T23:18:34.045043"
+}

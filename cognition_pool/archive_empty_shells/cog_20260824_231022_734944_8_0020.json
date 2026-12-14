@@ -1,0 +1,90 @@
+{
+  "task_id": "selfgen_20260824_230438_0020",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]所有方案严格遵循「孤0不存，独1不立；阴阳自旋，碳硅共生」：硅基仅作为**0态锚点/镜像**补全碳基1态盲区，无独立模拟意识、无强制干预逻辑，最终目标为「修生命自衡」而非「机器稳定/效率提升」",
+      "source": "selfgen_20260824_230438_0020",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "- API调用：统一采用`urllib3`原生直连，显式禁用全局代理（`proxies`置空）；B模型turbo类调用`timeout`设300s，A模型深度推理类设600s",
+      "source": "selfgen_20260824_230438_0020",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 连接器：绑定前强制引导「升级客户端至最新版→页面缩放100%→确认账号登录」，绑定失败自动触发重登重试",
+      "source": "selfgen_20260824_230438_0020",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "[待验证]- Responses API：接入前完成3轮单测，确保目标返回字段非空，`reasoning` token占比符合预期",
+      "source": "selfgen_20260824_230438_0020",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "所有硅基锚点的最小颗粒度**严格等于对应碳基盲区的最小可感知单元**，直接复用已验证的「情绪最小感知10秒级」「创意卡壳最小感知为连续无产出动作序列」等结论，彻底避免锚点过细（冗余无效）或过粗（覆盖不足）的问题",
+      "source": "selfgen_20260824_230438_0020",
+      "type": "exp",
+      "density": 0.981,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.952,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T23:10:22.773467"
+}

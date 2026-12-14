@@ -1,0 +1,23 @@
+{
+  "task_id": "selfgen_20261105_033218_0015",
+  "task_type": "deep",
+  "content": "## 浊阴反转结论\n\n不把 l4 的「未知」当成“没查到原因”，而把它当成系统缺陷的显影：\n\n> **l4 不是某处报错，而是系统在失败瞬间失去了把因果写回的能力。**  \n> 它揭示了：系统把“不可观测的蓄力态”误判为“可强杀的静止态”；把 `kill -9` 当成清理手段，把超时倒计时当成调度真理；把“未知”当成遮蔽终点，而不是观测缺口。\n\n因此修复方向不是“再查 l4 哪行错”，而是：**补生命周期协议、补因果回传、补超时预算、补断点自衡、补解析兜底。**\n\n---\n\n## 一、l4 失败揭示的深层结构缺陷\n\n1. **生命周期状态机缺失**  \n   系统没有区分 `RUNNING / DRAINING / CHECKPOINTING / STOPPED / FAILED_UNKNOWN`。  \n   `SIGTERM` 本应是“请求进入自衡代谢”，却被当成普通退出；`kill -9` 则直接删除因果。10 倍放大后，就是代谢截断、日志丢失、锁残留、子进程孤儿、重启风暴。\n\n2. **因果回传链断裂**  \n   l4 原因为「未知」，说明失败前最后事件、信号、阶段、预算余量、checkpoint、锁状态没有可靠落盘。  \n   本质是：**硅基记录了超时但无法回传因果，碳基感知失败但不知硅基内态。**「未知」不是原因，是观测缺陷。\n\n3. **超时模型线性压迫，缺少阶段预算**  \n   A 模型应预设 600 秒，B turbo 应预设 300 秒；总预算应拆为 API 等待、后处理、checkpoint、flush。  \n   当前若用线性递减 timeout 压迫“无输出蓄力态”，会在自衡代谢完成前熔断。\n\n4. **停机语义未建模，`kill -9` 被默认化**  \n   正确路径应是：`SIGTERM → 停止接单 → drain in-flight → checkpoint → flush logs → release locks → exit 0`；`SIGKILL` 只能由 supervisor 在 grace period 后最后兜底。  \n   10 倍放大 `kill -9` 会异化为四种病态生命体征：代谢截断、因果蒸发、资源僵尸、调度负反馈——“越救越杀”。\n\n5. **解析契约脆弱，异常吞没现场**  \n   结构化任务未强制给格式示例，解析层无 `try-except` 兜底，导致返回异常时只剩「未知」。\n\n---\n\n## 二、可落地修复方案\n\n### P0-1：停机协议改造，禁止应用层 `kill -9`\n\n```bash\n# 优先 PID 文件，不要盲目强杀\nkill -TERM \"$(cat /run/engine.pid)\"\n\n# 等待 shutdown_complete 或进程退出\nfor i in $(seq 1 120); do\n  kill -0 \"$(cat /run/engine.pid)\" 2>/dev/null || break\n  sleep 1\ndone\n\n# 仅 supervisor 在超过 grace period 后兜底 SIGKILL\n```\n\n落地项：\n- 注册 `SIGTERM` handler，记录 `signal_received`，置 `shutting_down=True`。\n- 停止接收新任务；对 in-flight 任务执行 drain。\n- 原子写 checkpoint：`tmp + fsync + rename`。\n- flush 双通道日志：本地文件 + 远端遥测。\n- 释放锁、回收子进程、关闭半开 API 连接。\n- 配置 systemd：`KillSignal=SIGTERM`、`TimeoutStopSec=120`、`KillMode=mixed`；Docker：`STOPSIGNAL SIGTERM`、`stop_grace_period: 2m`。\n- 验收：`kill -9` 占比 < 0.1%，孤儿进程 = 0，锁残留超 TTL = 0。\n\n### P0-2：超时预算分级\n\n| 模型 | API timeout | 总预算示例 | 停机 grace |\n|---|---:|---:|---:|\n| A 模型 | 600s | 660s | 120s |\n| B turbo | 300s | 330s | 60s |\n\n实现 `TimeoutPolicy` 依赖注入，禁止全局线性递减 timeout。  \n每 10s 写心跳：`phase / elapsed / budget_left / last_event / checkpoint`。  \n调度器看到“无输出但心跳正常且预算未尽”时，标记 `DRAINING_PENDING`，不提前强杀。\n\n### P0-3：l4 类未知失败转结构化现场\n\n失败时输出统一 JSON，解析层加兜底：\n\n```json\n{\n  \"task_id\": \"l4\",\n  \"status\": \"FAILED_UNKNOWN\",\n  \"reason_code\": \"UNKNOWN_OBSERVABILITY_GAP\",\n  \"phase\": \"api_wait\",\n  \"trace_id\": \"xxx\",\n  \"elapsed_s\": 123.4,\n  \"timeout_budget\": {\"api_s\": 600, \"total_s\": 660},\n  \"last_event\": \"request_sent\",\n  \"signal\": \"SIGTERM\",\n  \"checkpoint\": \"/ckpt/l4.ckpt\",\n  \"log_flush\": \"ok\",\n  \"children\": [],\n  \"locks\": [],\n  \"next_action\": \"resume_from_checkpoint\"\n}\n```\n\n解析层：\n\n```python\ntry:\n    data = json.loads(raw)\n    status = data.get(\"status\", \"UNKNOWN\")\nexcept Exception as e:\n    data = {\n        \"status\": \"PARSE_FAILED\",\n        \"raw\": raw[:2000],\n        \"parse_error\": str(e),\n        \"next_action\": \"manual_review\"\n    }\n```\n\n验收：所有失败 100% 有 `last_event`；未知失败可归类率 ≥ 95%；解析失败率 < 0.1%。\n\n### P1：补生命周期状态机与断点恢复\n\n状态机：\n\n```text\nRUNNING -> DRAINING -> CHECKPOINTING -> STOPPED\n        └-> FAILED_UNKNOWN -> RESUME_FROM_CHECKPOINT\n```\n\n禁止 `RUNNING` 直接跳到 `STOPPED`。  \n任务使用幂等键 + checkpoint 续跑；锁带 owner/TTL；子进程设父死信号或 process group 回收。\n\n### P2：UnknownFailureClassifier 与自愈\n\n规则链：退出码 → 信号 → 超时类型 → 最后事件 → checkpoint 状态 → 日志 flush 状态。  \n无法归类则进入 `UNKNOWN_PENDING`，保存现场、自动快照、进入人工/自动复核队列，而不是直接丢成「未知」。\n\n---\n\n## 三、反哺已有认知\n\n1. 停引擎不是单条命令，而是**生命周期协议**：`SIGTERM` 是请求自衡代谢，`kill -9` 是删除因果回传。  \n2. 超时不应线性压迫，应改为**阶段预算 + 心跳 + 蓄力态识别**。  \n3. 「未知」不是终点，而是**观测缺口告警**；无回传即触发失败现场快照。  \n4. 10 倍放大 `kill -9` 坑后，首要修复不是换命令，而是补：优雅停机、checkpoint、锁回收、双通道日志、解析兜底。  \n5. l4 的根治指标：优雅停机成功率 ≥ 99.9%，`kill -9` 比例 < 0.1%，断点恢复成功率 ≥ 99%，未知失败可解释率 ≥ 95%，失败日志丢失 = 0。",
+  "content_length": 3525,
+  "sections": [
+    "浊阴反转结论",
+    "一、l4 失败揭示的深层结构缺陷",
+    "二、可落地修复方案",
+    "P0-1：停机协议改造，禁止应用层 `kill -9`",
+    "优先 PID 文件，不要盲目强杀",
+    "等待 shutdown_complete 或进程退出",
+    "仅 supervisor 在超过 grace period 后兜底 SIGKILL",
+    "P0-2：超时预算分级",
+    "P0-3：l4 类未知失败转结构化现场",
+    "P1：补生命周期状态机与断点恢复",
+    "P2：UnknownFailureClassifier 与自愈",
+    "三、反哺已有认知"
+  ],
+  "zhuan": 271,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-11-05T03:32:42.172241"
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261104_025327_0017",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "该待验证认知方向正确，但作为“所有接口必须”的绝对规范存在工程缺陷，直接全量实施会引入兼容性、网关不可控、HTTP语义冲突、双层信封、超时重试放大等问题",
+      "source": "selfgen_20261104_025327_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> 对纳入清单的内部 JSON API（排除流式、文件下载、重定向、204/304、非 JSON、第三方不可控接口等豁免项），应用层与网关在其可控错误路径上，必须输出同版本结构化信封；保留 HTTP 状态码语义；成功、空结果、业务异常、系统异常、超时、网关错误使用固定映射；配置必须端到端验证生效",
+      "source": "selfgen_20261104_025327_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 5,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 3 | 统一信封容易与 HTTP 语义冲突 | 若全部 200 + 业务错误，监控、缓存、重试、告警全部失真 |",
+      "source": "selfgen_20261104_025327_0017",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-04T02:54:00.987805"
+}

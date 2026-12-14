@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260905_105348_0012",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "待验证认知的缺陷不在“生命自衡”四字，而在那个“摒弃”上",
+      "source": "selfgen_20260905_105348_0012",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "**验证方法** / **修复方案**",
+      "source": "selfgen_20260905_105348_0012",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "检查该认知是否同时保留“机器稳定基线”和“生命自衡调节”两极",
+      "source": "selfgen_20260905_105348_0012",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-05T10:54:48.775146"
+}

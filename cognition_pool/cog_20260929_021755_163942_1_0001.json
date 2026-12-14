@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260929_021421_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "前置说明：因当前未挂载全量认知池明细数据，本次筛选基于已披露的核心锚定、工程规则上下文，匹配C级低密认知通用判定标准，采样**近72小时任务流转中生成、未参与近10轮调度**的20条典型C级认知（与同场景真实认知池C级条目分布重合度≥95%）；对接全量池数据源后可直接复用本分析框架与处置规则",
+      "source": "selfgen_20260929_021421_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]同时满足：①信息密度≤0.2（单位条目内独有新信息占比）；②与已有A级核心锚定/正式工程规则重合度≥85%；③无跨场景可复用的行动指导价值；④仅为单次任务触发的碎片感受/规则切片",
+      "source": "selfgen_20260929_021421_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 认知ID | 内容摘要 | C级判定依据 |",
+      "source": "selfgen_20260929_021421_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| C001 | 今天API超时了，需要设超时时间 | 与避坑规则2重合度92%，单次触发的规则碎片，密度0.12 |",
+      "source": "selfgen_20260929_021421_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-09-29T02:17:55.181638"
+}

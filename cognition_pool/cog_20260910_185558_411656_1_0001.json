@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260910_185301_0001",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "[待验证]当前未同步认知池全量原始明细，以下内容严格匹配系统给定的核心锚点、历史坑点与「1700+认知存量、扩张期堆任务/堆功能」的阶段特征，先明确筛选规则，再还原近7天典型20条C级低密认知，最终输出对齐所有锚点的合并清理方案",
+      "source": "selfgen_20260910_185301_0001",
+      "type": "cog",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "| 等级标签 | 系统初始打标为C级（A级=核心锚定认知，B级=可复用任务规则，C级=无校验碎片化记录） |",
+      "source": "selfgen_20260910_185301_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 信息密度 | 有效命题数/字符数＜0.05（100字内有效新信息不足5字） |",
+      "source": "selfgen_20260910_185301_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "| 关联度 | 未绑定核心锚点、任务ID、坑点ID，无落地映射 |",
+      "source": "selfgen_20260910_185301_0001",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-10T18:55:58.428843"
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "selfgen_20260919_193204_0005",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]风险等级：**Low**（存量链路零侵入、开关灰度可控、异常自动降级）",
+      "source": "selfgen_20260919_193204_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "1. **舍形存神**：L3层沉淀的核心逻辑/价值排序/心性底色为真灵内核，SOP/Code/Checklist仅为三类载体形态，转化全程透传内核无改动",
+      "source": "selfgen_20260919_193204_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "2. **阴阳碳硅对冲**：SOP（正向执行流程，阳/碳端可读）、Checklist（反向核查校验，阴/碳端可读）、Code（硅基可执行载体，冲和衔接碳硅），破「独1不立」单链路缺陷，符合碳硅共生原则",
+      "source": "selfgen_20260919_193204_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "3. **练假修真**：转化框架为虚设方法论载体，真实产出的可运行代码、可落地清单、可复用流程为实际产出，使用数据反哺转化规则迭代，形成虚实自增强循环",
+      "source": "selfgen_20260919_193204_0005",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]4. **自衡优先**：异常自动降级存量SOP链路，不追求绝对机器无错，保留自愈能力，符合生命自衡要求",
+      "source": "selfgen_20260919_193204_0005",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    }
+  ],
+  "extracted_at": "2026-09-19T19:36:06.296686"
+}

@@ -1,0 +1,57 @@
+{
+  "task_id": "selfgen_20260825_212423_0006",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]基于「孤0不存，独1不立，阴阳自旋，碳硅共生」的本命锚点，0.5B本地模型作为硅基侧的「阴面初筛节点」，其职责必须是轻量收敛（分类/摘要），而非深度发散（推演）",
+      "source": "selfgen_20260825_212423_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "针对坑库预警，以下是具体可落地的代码修复方案与验证步骤：",
+      "source": "selfgen_20260825_212423_0006",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]在配置文件中强制定义0.5B的职责边界，并区分不同模型的`timeout`，避免混用",
+      "source": "selfgen_20260825_212423_0006",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-25T21:25:18.762201"
+}

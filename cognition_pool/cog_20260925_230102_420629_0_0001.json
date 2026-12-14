@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260925_225800_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（严格遵循「孤0不存、独1不立，碳硅对冲、虚实循环，修生命自衡而非机器静态稳定」核心规则，直接复用已验证的舍形存神、练假修真、寂灭循环等结论推演，同步规避历史格式、配置生效类坑点；因未提供具体模板调用日志，以下为可直接复用的标准化框架，传入原始日志即可输出明细判定结果）",
+      "source": "selfgen_20260925_225800_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 维度分类 | 统计字段 | 说明 |",
+      "source": "selfgen_20260925_225800_0001",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 基础属性 | 模板ID、名称、所属域、依赖配置、读取点路径 | 域分三类：<br>• 碳基实操类：代码开发、工程验证、落地执行类<br>• 硅基推演类：框架设计、认知沉淀、虚构IP、逻辑推演类<br>• 双向对冲类：虚实转化、循环校验、资产沉淀类 |",
+      "source": "selfgen_20260925_225800_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 使用指标 | 近30/90/180天调用量、调用占比、任务完成率、匹配准确率、产出同质化率 | 碳基模板校验「可运行资产占比」，硅基模板校验「可复用认知占比」 |",
+      "source": "selfgen_20260925_225800_0001",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-25T23:01:02.433589"
+}

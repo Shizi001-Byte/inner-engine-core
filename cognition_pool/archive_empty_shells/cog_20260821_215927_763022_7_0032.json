@@ -1,0 +1,40 @@
+{
+  "task_id": "selfgen_20260821_215757_0032",
+  "task_type": "cog",
+  "cognitions": [
+    {
+      "text": "| API超时 | 产出速度 >> 消化速度 | 阳极（动到极点） | 系统在说\"我承载不了这个速度\" |",
+      "source": "selfgen_20260821_215757_0032",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]| 认知池只进不出 | 积累到极点无释放 | 阴极（静到极点） | 1700条认知变成死水 |",
+      "source": "selfgen_20260821_215757_0032",
+      "type": "cog",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-21T21:59:27.798895"
+}

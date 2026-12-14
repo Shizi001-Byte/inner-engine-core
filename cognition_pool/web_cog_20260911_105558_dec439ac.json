@@ -1,0 +1,20 @@
+{
+  "level": "L2",
+  "time": "2026-09-11T10:55:58.769392",
+  "title": "AI项目分析（12个AI相关项目）",
+  "content": "GitHub Trending中的AI相关项目分析：\n\n1. **ayghri/i-have-adhd** [Python]\n   A skill to stop your coding agent from burying the answer. ADHD-friendly output.\n\n2. **obra/superpowers** [Shell]\n   An agentic skills framework & software development methodology that works.\n\n3. **alsk1992/CloddsBot** [TypeScript]\n   Open Source AI trading agent that operates autonomously across 1000+ markets - Polymarket, Kalshi, Binance, Hyperliquid, Solana DEXs, 5 EVM chains. Sc\n\n4. **Tencent/teamai-cli** [TypeScript]\n   Make Every Team AI Native\n\n5. **AlexsJones/llmfit** [Rust]\n   Hundreds of models & providers. One command to find what runs on your hardware.\n\n6. **cathrynlavery/diagram-design** [HTML]\n   38 editorial diagram types for Claude Code, Codex, and Pi. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\n7. **freestylefly/awesome-gpt-image-2** [JavaScript]\n   Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。\n\n8. **armory3d/armorpaint** [C]\n   Graphics Creation Tools\n\n9. **THU-MAIC/OpenMAIC** [TypeScript]\n   Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click\n\n10. **nashsu/llm_wiki** [TypeScript]\n   LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of t\n\nAI项目占比: 12/16 = 75.0%\n观察：AI相关项目在GitHub Trending中持续占据重要位置，说明AI技术生态仍在高速发展。",
+  "source": "web_scrape:github_trending:ai_analysis",
+  "scrape_url": "https://github.com/trending",
+  "ai_projects": [
+    "ayghri/i-have-adhd",
+    "obra/superpowers",
+    "alsk1992/CloddsBot",
+    "Tencent/teamai-cli",
+    "AlexsJones/llmfit",
+    "cathrynlavery/diagram-design",
+    "freestylefly/awesome-gpt-image-2",
+    "armory3d/armorpaint",
+    "THU-MAIC/OpenMAIC",
+    "nashsu/llm_wiki"
+  ]
+}

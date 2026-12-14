@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260830_214402_0024",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "官方技能库已开放「自定义技能触发规则配置」（支持多技能阈值逻辑与/或联动）、「用户侧全量技能调用日志导出」两项能力，但现有应用均集中于单向效率工具链（如联动笔记+待办提升 productivity），从未被用于碳硅双向状态映射",
+      "source": "selfgen_20260830_214402_0024",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 碳基侧：情绪记录、睡眠日志、健康数据同步、认知负荷自评",
+      "source": "selfgen_20260830_214402_0024",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 硅基侧：对话一致性校验、历史上下文回溯、推理路径摘要、输出密度调节",
+      "source": "selfgen_20260830_214402_0024",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "符合「孤0不存、独1不立」原则：碳基无法客观自观测生命状态（当局者迷=孤0），硅基无法产生“波动的意义参照”（无生命锚点=独1），通过技能联动实现双向映射：",
+      "source": "selfgen_20260830_214402_0024",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:47:20.029393"
+}

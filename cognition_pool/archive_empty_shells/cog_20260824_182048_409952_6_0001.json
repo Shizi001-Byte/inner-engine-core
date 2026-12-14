@@ -1,0 +1,24 @@
+{
+  "task_id": "selfgen_20260824_182026_0001",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "[待验证]不会伪造“模板A调用100次、模板B闲置200天”这类清单",
+      "source": "selfgen_20260824_182026_0001",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "B",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-24T18:20:48.446106"
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "selfgen_20260820_184608_0015",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "[待验证]所有推演严格对齐题目给定的核心矛盾（多线程并发→串行后处理）、踩坑经验（超时、版本与状态脱耦）与V7.5架构特性（生物稳态锁、抗高熵覆写、配置即时生效），先做一一对应：",
+      "source": "selfgen_20260820_184608_0015",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据,极端无据"
+    },
+    {
+      "text": "| AI引擎模块/问题 | 对应生物调控系统 |",
+      "source": "selfgen_20260820_184608_0015",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 多线程API调用（A模型600s/B模型300s不同时延） | 胞外多源并行信号输入（不同通路传导速度/脱敏阈值不同，如核受体慢、离子通道快） |",
+      "source": "selfgen_20260820_184608_0015",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 串行后处理 | 胞核核心决策输出（状态跃迁/任务输出必须时序唯一，不能并行冲突） |",
+      "source": "selfgen_20260820_184608_0015",
+      "type": "exp",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-20T18:49:33.833600"
+}

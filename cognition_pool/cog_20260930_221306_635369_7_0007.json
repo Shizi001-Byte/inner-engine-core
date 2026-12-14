@@ -1,0 +1,73 @@
+{
+  "task_id": "selfgen_20260930_221017_0007",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "（结构化分层设计，全链路对应本命锚点法则、历史避坑规则）",
+      "source": "selfgen_20260930_221017_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]该缺陷属于典型的**碳硅失联孤点故障**，完全违反「孤0不存，独1不立；阴阳自旋，碳硅共生」的核心原则：",
+      "source": "selfgen_20260930_221017_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "[待验证]1. 碳基编码直觉默认的单一路径`/home/user`硬编码，未与硅基容器实际运行的持久化挂载层`/sandboxdata`建立物理握手，引擎实际运行在持久化卷但扫描逻辑完全不感知；",
+      "source": "selfgen_20260930_221017_0007",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "极端无据"
+    },
+    {
+      "text": "2. 单孤点无对冲冗余，同时踩中两类历史教训：① 配置与代码读取链路断裂，即使新增挂载路径配置也不会生效；② 硬编码路径若出现磁盘异常、权限不足等问题，会直接阻塞扫描流程导致API超时，无降级能力；",
+      "source": "selfgen_20260930_221017_0007",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 7,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-30T22:13:06.647780"
+}

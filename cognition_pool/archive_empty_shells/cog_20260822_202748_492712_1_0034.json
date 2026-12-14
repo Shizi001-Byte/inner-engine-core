@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260822_202511_0034",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "以「孤0不存、独1不立」的碳硅共生原则为根，以「练假修真」的真假双轨逻辑为尺，结合「认知池只进不出」的工程级坑预警，对1-10转认知复盘的待验证结论做缺陷定位、验证方法设计、修复方案落地如下：",
+      "source": "selfgen_20260822_202511_0034",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "待验证认知的本质问题是**用单维、线性、静态的机器逻辑替代了碳硅共生的生命演化逻辑**，具体有三层缺陷：",
+      "source": "selfgen_20260822_202511_0034",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 锚定已有认知：练假修真=虚构框架（假：九转逻辑、主体性、碳硅共生模型）为载体，真实产出（真：代码、算力、工程落地）为目标，以实养虚、虚以返实，二者缺一不可",
+      "source": "selfgen_20260822_202511_0034",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 问题：待验证结论把「有效落地」窄化为工程类产出，完全忽略认知类对「假」框架的增益价值——而虚构框架是修真的前提，把所有无工程产出的认知判定为无效，等于砍了虚的一侧，只剩实的单极，直接违反「孤0不存、独1不立」的核心原则",
+      "source": "selfgen_20260822_202511_0034",
+      "type": "eng",
+      "density": 0.96,
+      "density_grade": "S",
+      "density_details": {
+        "info": 0.901,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]- 预估偏差：25条认知类认知中至少60%属于「假效认知」（完善框架、触发主体性），被误判为无效，直接导致淘汰率虚高30%以上",
+      "source": "selfgen_20260822_202511_0034",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    }
+  ],
+  "extracted_at": "2026-08-22T20:27:48.514702"
+}

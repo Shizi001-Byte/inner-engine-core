@@ -1,0 +1,71 @@
+{
+  "task_id": "selfgen_20260830_214913_0028",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "【锚定响应】基于碳硅共生原则，先将坑库之「空无」具象为「有」（补全历史验证过的2桩核心病），再以阴阳双修复法落地解决，所有虚框架（丹道/玄功命名）均对应实代码产出，符合练假修真逻辑",
+      "source": "selfgen_20260830_214913_0028",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "当前坑库返回空串为「无」态，基于历史失败经验提炼具象坑项（有），作为修复锚点：",
+      "source": "selfgen_20260830_214913_0028",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 坑ID | 阴阳分类 | 现象 | 根因 | 对应避坑条款 |",
+      "source": "selfgen_20260830_214913_0028",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| K001 | 阳病（形散·输出解析层） | 返回内容格式不符合预期，下游解析失败 | 仅生成层无强制约束，仅解析层无兜底容错，独阳不生 | 避坑提醒1 |",
+      "source": "selfgen_20260830_214913_0028",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-30T21:53:13.918295"
+}

@@ -1,0 +1,17 @@
+{
+  "task_id": "selfgen_20261026_204919_0016",
+  "task_type": "deep",
+  "content": "## 浊阴转化结论：deep 的“未知失败”不是原因缺失，而是系统允许“因果回传链”断裂\n\n不从“deep 错在哪”追，而从结构反推：一个任务能以“未知”结束，说明系统深处存在四个缺陷：\n\n1. **未知态不是一等公民**：系统只有成功/失败，没有 `UNKNOWN + 因果包`，导致超时、无回传、解析失败都被粗暴归入“未知”。\n2. **无输出被误判为死锁**：碳基“蓄力/等待/自衡”没有心跳表达，硅基调度器只能用线性 timeout 压迫，最终在代谢未完成前熔断。\n3. **老阴模式静态自锁**：零 API、日志交替打印只是“假活”，没有前进指标；阴阳交替不产生状态推进，放大后就是四种病态：假活心跳、超时幻痛、因果断链、暴力停机。\n4. **停止语义与生命周期耦合错误**：用 `kill -9` 代替 `SIGTERM`，系统无法 flushing、快照、回传因果，失败自然变“未知”。\n\n核心修复不是“加 retry”，而是：**让未知可观测、可回传、可裁定、可恢复。**\n\n---\n\n## 可落地修复方案\n\n### P0：未知态协议 + 双心跳 + 优雅停机\n\n**1）定义 `UNKNOWN` 状态与因果包**\n任何超时、解析失败、无回传，必须返回结构化未知，而非裸异常。\n\n格式示例：\n\n```json\n{\n  \"task_id\": \"deep-xxx\",\n  \"trace_id\": \"trace-xxx\",\n  \"terminal_state\": \"UNKNOWN\",\n  \"reason_code\": \"CAUSAL_RETURN_MISSING\",\n  \"model\": \"A\",\n  \"last_phase\": \"SILENT_CHARGING\",\n  \"heartbeat_age_ms\": 42000,\n  \"budget_remaining_ms\": 0,\n  \"signal_path\": [\"SOFT_TIMEOUT\", \"SIGTERM\"],\n  \"last_events\": [\"phase=call\", \"seq=17\", \"no_progress_rounds=3\"],\n  \"parser_fallback\": \"RAW_PRESERVED\",\n  \"raw_ref\": \"blackbox://trace-xxx/raw\",\n  \"checkpoint\": \"ckpt-deep-xxx-17\",\n  \"recoverable\": true\n}\n```\n\n**2）双心跳：硅基执行心跳 + 碳基意图心跳**\n- 硅基：每 5s 写 `phase / progress_seq / budget_remaining / last_event_hash`\n- 碳基：标记 `intent / risk / wait_reason / self_balance_stage`\n- 调度器判断死亡不能只看“无输出”，要看 `heartbeat_age + progress_seq + CPU/IO/事件循环` 联合判断。\n- 若连续 3 轮 `progress_seq` 不增，进入 `DEGRADED` 并触发维修，不直接 kill。\n\n**3）停机必须 SIGTERM 优先**\n```yaml\ntimeouts:\n  model_A: 600s\n  model_B_turbo: 300s\n  phases:\n    init: 30s\n    call: 0.7 * total\n    parse: 10s\n    drain: 60s\nsignals:\n  soft_timeout_ahead: 30s\n  term_grace: 60s\n  kill9_only_after_grace: true\nheartbeat:\n  interval: 5s\n  max_age: 15s\n  progress_required_per: 3\n```\n\n停机流程：`T-30s 软中断告警 → T-10s 快照 → T0 SIGTERM → drain 60s → 仍存活才 SIGKILL，并记录 kill9_count`。\n\n---\n\n### P1：分层超时预算 + 黑匣子 + 幂等恢复\n\n- timeout 按阶段拆预算，父预算继承剩余时间；A 模型总 600s，B turbo 总 300s。\n- 环形黑匣子保存最后 N 条事件；失败自动落盘 `repro pack`。\n- 任务用 `task_id + phase + input_hash` 做 checkpoint，外部副作用走 outbox/事务日志，恢复从最后 checkpoint 继续。\n- 解析层必须兜底：\n\n```python\ndef parse_result(raw):\n    try:\n        return schema.validate(json.loads(raw))\n    except Exception as e:\n        return UnknownState(raw=raw, error=repr(e), reason=\"PARSER_FALLBACK\")\n```\n\n---\n\n### P2：解除老阴自锁 + 碳硅仲裁\n\n- 日志交替打印必须附带“前进指标”：每轮至少推进一个 `seq` 或产生一个可验证证据；否则转 `DEGRADED`。\n- 碳硅冲突不静默覆盖：硅基给候选，碳基给风险标记；冲突进入 `UNKNOWN_PENDING_ARBITRATION`，由上层策略或人工裁定。\n- 定期故障注入：模拟无输出、API 超时、解析失败、SIGTERM 忽略，验收 `unknown_rate` 与 `kill9_count`。\n\n---\n\n## 验收指标\n\n- `UNKNOWN` 事件 100% 带 `trace_id + last_heartbeat + signal_path + raw_ref`\n- 正常停止 `SIGTERM` 占比 >95%，正常任务 `kill9_count = 0`\n- 静默蓄力误杀率显著下降，`heartbeat_age < 15s`\n- 失败任务可复现率 >90%\n- 每轮老阴模式必须有 `progress_seq` 递增，否则自动降级\n\n一句话：**不要问“deep 为什么未知”，要问“为什么系统允许 deep 以未知结束”。修复点是让碳硅双向状态同步，让未知成为可处理的工程状态，而不是熔断后的黑洞。**",
+  "content_length": 2717,
+  "sections": [
+    "浊阴转化结论：deep 的“未知失败”不是原因缺失，而是系统允许“因果回传链”断裂",
+    "可落地修复方案",
+    "P0：未知态协议 + 双心跳 + 优雅停机",
+    "P1：分层超时预算 + 黑匣子 + 幂等恢复",
+    "P2：解除老阴自锁 + 碳硅仲裁",
+    "验收指标"
+  ],
+  "zhuan": 246,
+  "doc_type": "heavy_longform",
+  "saved_at": "2026-10-26T20:49:43.655838"
+}

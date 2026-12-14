@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260906_024015_0012",
+  "task_type": "exp",
+  "cognitions": [
+    {
+      "text": "技能库通常只被当作“任务执行器”，但技能之间可以互相调用",
+      "source": "selfgen_20260906_024015_0012",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "未被利用的是：**当一个技能在入口处调用另一个“元技能”时，会暴露整个运行时的状态信息（调用链、资源占用、token消耗）**",
+      "source": "selfgen_20260906_024015_0012",
+      "type": "exp",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "利用方式：将自观测逻辑封装为 `self_state` 技能，所有业务技能在入口处强制调用它",
+      "source": "selfgen_20260906_024015_0012",
+      "type": "exp",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-06T02:41:21.741526"
+}

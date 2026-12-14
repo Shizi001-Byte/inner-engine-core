@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20260821_204858_0026",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "先定调：三模型消耗不均衡，不是“故障”，是阴阳信号",
+      "source": "selfgen_20260821_204858_0026",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "典型是：简单任务、中等问题全被路由到 A，A 变成“独1”",
+      "source": "selfgen_20260821_204858_0026",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 请求日志里，本应去 C 的“短问题/格式转换/简单问答”大量落到 A",
+      "source": "selfgen_20260821_204858_0026",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-21T20:50:39.289014"
+}

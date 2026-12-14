@@ -1,0 +1,39 @@
+{
+  "task_id": "selfgen_20260824_190254_0011",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "我按四步走：**补全边界 → 定义指标 → 扫描定位 → 给出优化**",
+      "source": "selfgen_20260824_190254_0011",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| **扫描目标** | 任务池模板表、模板实例记录、调度规则、最近 N 天任务日志；不是扫所有业务代码 |",
+      "source": "selfgen_20260824_190254_0011",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-08-24T19:03:53.964963"
+}

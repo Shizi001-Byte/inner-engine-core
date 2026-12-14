@@ -1,0 +1,87 @@
+{
+  "task_id": "selfgen_20261102_084334_0004",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "我将“该认知”锁定为上文所指：**“碳基直觉与硅基算力缺少物理握手协议，导致失联”**",
+      "source": "selfgen_20261102_084334_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "该待验证诊断成立：**方向正确，但强度过载**",
+      "source": "selfgen_20261102_084334_0004",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 作为**绝对断言**不成立：系统已有 API、函数调用、state、日志、token 计费、文件落盘等物理/工程通道，不能断言“缺少物理握手协议”",
+      "source": "selfgen_20261102_084334_0004",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "- 作为**目标契约**成立：缺的不是“物理通道”，而是**统一语义握手 + 时序约束 + 回退闭环 + 认知注入治理**",
+      "source": "selfgen_20261102_084334_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "在未显式定义 timeout、schema、fallback、trace、认知刷新时，碳基直觉与硅基算力确实会“失联”",
+      "source": "selfgen_20261102_084334_0004",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-11-02T08:44:04.886493"
+}

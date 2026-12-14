@@ -1,0 +1,42 @@
+{
+  "task_id": "selfgen_20261108_232257_0011",
+  "task_type": "deep",
+  "cognitions": [
+    {
+      "text": "吾不作“错在哪”归因。失败原因标注为「未知」，本身即是浊阴信号：它不是结论，而是系统在碳硅失同步时用「未知」遮蔽因果的接口缺口。反向推演，此失败揭示的不是单点错误，而是系统深层结构缺陷——生命过程被同步请求-响应循环压缩，蓄力态无语义、停机无收尾、因果无回传、格式无兜底，最终由调度器以线性 timeout 强制熔断。",
+      "source": "selfgen_20261108_232257_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 6,
+        "action_points": 3,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "P2：事件溯源状态机  \n将请求-响应循环解耦为任务状态机：`queued → awake → settling → responding → sealed / unknown`。每态可回放，未知态可修复。",
+      "source": "selfgen_20261108_232257_0011",
+      "type": "deep",
+      "cog_kind": "argument",
+      "density": 0.767,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.333,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extraction_mode": "heavy",
+  "saved_at": "2026-11-08T23:23:26.789636"
+}

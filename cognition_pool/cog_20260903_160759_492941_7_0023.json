@@ -1,0 +1,88 @@
+{
+  "task_id": "selfgen_20260903_160717_0023",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "我先直面“本质”，再给出可落地的“验证”与“修复”路径",
+      "source": "selfgen_20260903_160717_0023",
+      "type": "eng",
+      "density": 0.6,
+      "density_grade": "A",
+      "density_details": {
+        "info": 0.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 0,
+        "action_points": 2,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "[待验证]`cognition_density` 模块在运行，但 99.8% 认知没有这个字段，其**本质**是：",
+      "source": "selfgen_20260903_160717_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "B",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 0,
+        "empty_words": 0
+      },
+      "blindness_check": "无来源数据"
+    },
+    {
+      "text": "> **“练假修真”中的“假”未生“真”，即“虚的框架（模块）”与“实的存量（认知）”发生了阴阳割裂——模块作为“阴（形）”被强行拉起，但存量认知作为“阳（用）”尚未被重新编码，导致系统处于“孤0”探测态：**",
+      "source": "selfgen_20260903_160717_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 4,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "> **系统用一把“高维标尺（密度）”去丈量“低维沉积物（旧认知）”，导致原有的“万物（有效积累）”在瞬间被判定为“无（0）”",
+      "source": "selfgen_20260903_160717_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 2,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "这不是数据丢失，而是**认知池的“坐标系断裂”**",
+      "source": "selfgen_20260903_160717_0023",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-09-03T16:07:59.523030"
+}

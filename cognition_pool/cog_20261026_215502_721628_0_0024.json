@@ -1,0 +1,55 @@
+{
+  "task_id": "selfgen_20261026_215430_0024",
+  "task_type": "eng",
+  "cognitions": [
+    {
+      "text": "只修超时，任务仍会死在解析；只修解析，任务早被砍在超时前",
+      "source": "selfgen_20261026_215430_0024",
+      "type": "eng",
+      "density": 0.65,
+      "density_grade": "A",
+      "density_details": {
+        "info": 1.0,
+        "action": 0.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 1,
+        "action_points": 0,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 1. API 超时未返回 | 无单一超时真源；HTTP 客户端裸调（默认 5s/无超时）；重试叠加导致总时长爆炸；外层无硬 deadline | `llm/client.py`、各业务调用点、`retry.py` |",
+      "source": "selfgen_20261026_215430_0024",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    },
+    {
+      "text": "| 2. 解析失败 | Prompt 无格式契约；解析器 `json.loads` 一锤子买卖；异常裸抛污染主流程；无 schema 校验 | `prompts/*.md`、`llm/parser.py`（不存在，散落在调用点） |",
+      "source": "selfgen_20261026_215430_0024",
+      "type": "eng",
+      "density": 1.0,
+      "density_grade": "S",
+      "density_details": {
+        "info": 1.0,
+        "action": 1.0,
+        "relation": 1.0,
+        "empty_penalty": 0.0,
+        "core_concepts": 3,
+        "action_points": 1,
+        "empty_words": 0
+      }
+    }
+  ],
+  "extracted_at": "2026-10-26T21:55:02.741636"
+}
